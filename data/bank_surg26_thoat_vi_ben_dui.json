@@ -1,0 +1,972 @@
+{
+  "description": "40 câu hỏi trắc nghiệm khó (vignette + khái niệm) về thoát vị bẹn gián tiếp/trực tiếp và thoát vị đùi: giải phẫu, cơ chế, thăm khám, chẩn đoán phân biệt, biến chứng và điều trị theo HerniaSurge",
+  "format": "medmcq-bank",
+  "group": "Ngoại khoa",
+  "id": "bank_surg26_thoat_vi_ben_dui",
+  "lesson": "SURG-26",
+  "questions": [
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Hố bẹn trong (medial inguinal fossa) nằm giữa nếp rốn trong và nếp rốn ngoài, tương ứng với tam giác Hesselbach, là nơi thoát vị bẹn trực tiếp chui qua. Hố bẹn ngoài nằm phía ngoài nếp rốn ngoài, là vị trí lỗ bẹn sâu và thoát vị gián tiếp. Hố trên bàng quang nằm giữa nếp rốn giữa và nếp rốn trong, hiếm khi có thoát vị. Hố đùi là chỗ phúc mạc lõm xuống trên vòng đùi, liên quan thoát vị đùi.",
+      "id": "HERN-01",
+      "option_explanations": [
+        "Đúng: hố bẹn trong nằm giữa nếp rốn trong và nếp rốn ngoài, tương ứng tam giác Hesselbach, là nơi thoát vị trực tiếp chui qua.",
+        "Sai: hố bẹn ngoài nằm phía ngoài nếp rốn ngoài, là vị trí lỗ bẹn sâu và đường đi của thoát vị gián tiếp.",
+        "Sai: hố trên bàng quang nằm giữa nếp rốn giữa và nếp rốn trong, không phải giữa nếp rốn trong và nếp rốn ngoài; thoát vị qua hố này rất hiếm.",
+        "Sai: hố đùi là chỗ phúc mạc lõm xuống trên vòng đùi, liên quan thoát vị đùi chứ không phải thoát vị trực tiếp."
+      ],
+      "options": [
+        "Hố bẹn trong (medial inguinal fossa)",
+        "Hố bẹn ngoài (lateral inguinal fossa)",
+        "Hố trên bàng quang (supravesical fossa)",
+        "Hố đùi (femoral fossa), trên vòng đùi"
+      ],
+      "source": "Giải phẫu vùng bẹn kinh điển (Gray's Anatomy); SURG-26 §1.0 (tam giác Hesselbach, lỗ bẹn sâu)",
+      "subtopic": "5 nếp rốn và 3 hố nhìn từ trong ổ bụng",
+      "text": "Trong mổ nội soi thoát vị bẹn, phẫu thuật viên quan sát mặt trong thành bụng trước và thấy 5 nếp phúc mạc: nếp rốn giữa (median umbilical fold, chứa dây chằng rốn giữa), 2 nếp rốn trong (medial umbilical folds, chứa động mạch rốn đã tắc) và 2 nếp rốn ngoài (lateral umbilical folds, chứa động mạch thượng vị dưới). Hố nào nằm giữa nếp rốn trong và nếp rốn ngoài, tương ứng với tam giác Hesselbach và là nơi thoát vị bẹn trực tiếp chui qua?",
+      "topic": "Giải phẫu ống bẹn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Thành sau ống bẹn do mạc ngang (transversalis fascia) và gân kết hợp (conjoint tendon) tạo thành, là thành yếu nhất của ống bẹn và là nơi thoát vị trực tiếp chui qua. Cân cơ chéo ngoài tạo thành trước, cung cơ chéo trong và cơ ngang bụng tạo thành trên, dây chằng bẹn tạo thành dưới của ống bẹn.",
+      "id": "HERN-02",
+      "option_explanations": [
+        "Sai: cung cơ chéo trong và cơ ngang bụng tạo thành trên của ống bẹn, không phải thành sau.",
+        "Sai: cân cơ chéo ngoài tạo thành trước của ống bẹn, không phải thành sau.",
+        "Sai: dây chằng bẹn tạo thành dưới của ống bẹn, không phải thành sau.",
+        "Đúng: mạc ngang và gân kết hợp tạo thành sau ống bẹn, là thành yếu nhất và là nơi thoát vị trực tiếp chui qua."
+      ],
+      "options": [
+        "Cung của cơ chéo trong và cơ ngang bụng (arch)",
+        "Cân cơ chéo ngoài (external oblique aponeurosis)",
+        "Dây chằng bẹn (inguinal ligament) nối gai chậu và củ mu",
+        "Mạc ngang (transversalis fascia) và gân kết hợp (conjoint tendon)"
+      ],
+      "source": "SURG-26 §0.1 và §1.4 (4 thành ống bẹn; thành sau yếu nhất)",
+      "subtopic": "4 thành ống bẹn — thành sau",
+      "text": "Một cụ ông 74 tuổi có khối phồng vùng bẹn phải, xuất hiện từ từ trong 1 năm, nằm ngay trên dây chằng bẹn, ấn xẹp khi nằm, không xuống bìu. Trong mổ, bao thoát vị được thấy chui thẳng qua thành sau ống bẹn. Thành sau ống bẹn được tạo thành bởi cấu trúc nào?",
+      "topic": "Giải phẫu ống bẹn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Thoát vị gián tiếp chui qua lỗ bẹn sâu, đi theo thừng tinh (spermatic cord) qua ống bẹn ra lỗ bẹn nông, xuống bìu, bao nằm trong thừng tinh. Ở nữ, thoát vị gián tiếp đi theo dây chằng tròn (round ligament) xuống môi lớn. Thoát vị trực tiếp xuyên thành sau và nằm ngoài thừng tinh; thoát vị đùi qua lỗ đùi xuống ống đùi.",
+      "id": "HERN-03",
+      "option_explanations": [
+        "Sai: xuyên thành sau và nằm ngoài thừng tinh là đường đi của thoát vị trực tiếp, không phải thoát vị gián tiếp.",
+        "Sai: thoát vị gián tiếp qua lỗ bẹn sâu theo thừng tinh là đúng, nhưng bao nằm trong thừng tinh chứ không nằm ngoài thừng tinh.",
+        "Sai: qua lỗ đùi xuống ống đùi là đường đi của thoát vị đùi, nằm dưới dây chằng bẹn.",
+        "Đúng: thoát vị gián tiếp qua lỗ bẹn sâu, theo thừng tinh ra lỗ bẹn nông, xuống bìu, bao nằm trong thừng tinh."
+      ],
+      "options": [
+        "Xuyên thành sau ống bẹn qua tam giác Hesselbach, nằm ngoài thừng tinh",
+        "Qua lỗ bẹn sâu, theo thừng tinh ra lỗ bẹn nông nhưng bao nằm ngoài thừng tinh",
+        "Qua lỗ đùi xuống ống đùi, nằm dưới dây chằng bẹn trong bao đùi",
+        "Qua lỗ bẹn sâu, theo thừng tinh (spermatic cord) ra lỗ bẹn nông, xuống bìu"
+      ],
+      "source": "SURG-26 §0.1 và §1.4 (lỗ bẹn sâu/nông; thừng tinh; bao trong thừng tinh)",
+      "subtopic": "Lỗ bẹn sâu, lỗ bẹn nông và thừng tinh",
+      "text": "Một thanh niên 22 tuổi có khối phồng vùng bẹn phải xuống tới bìu, xuất hiện khi đứng và ho, xẹp khi nằm. Trong mổ, bao thoát vị đi theo thừng tinh ra lỗ bẹn nông. Bao thoát vị này đã đi qua lỗ nào và theo cấu trúc nào?",
+      "topic": "Giải phẫu ống bẹn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Cơ chế van lá (flap-valve): ống bẹn chạy chéo qua thành bụng nên khi áp lực ổ bụng tăng, thành sau (mạc ngang) bị ép sát vào thành trước (cân cơ chéo ngoài), ống bẹn khép lại như một lá van. Cơ chế cửa chớp là cung cơ chéo trong và cơ ngang bụng co kéo xuống dây chằng bẹn; cơ bìu co ép thừng tinh là một cơ chế khác. Dây chằng bẹn căng khi duỗi đùi là tính chất theo tư thế, không phải cơ chế đóng ống bẹn.",
+      "id": "HERN-04",
+      "option_explanations": [
+        "Sai: cơ chế cửa chớp là cung cơ chéo trong và cơ ngang bụng co kéo xuống dây chằng bẹn, không phải ép thành sau vào thành trước.",
+        "Sai: cơ bìu co kéo tinh hoàn lên và ép thừng tinh là một cơ chế khác, không phải hiện tượng thành sau bị ép vào thành trước.",
+        "Sai: dây chằng bẹn đúng là căng khi duỗi đùi, nhưng đó là tính chất theo tư thế khớp háng, không phải cơ chế đóng ống bẹn.",
+        "Đúng: áp lực ổ bụng ép thành sau vào thành trước, đóng ống bẹn như lá van — đó là cơ chế van lá."
+      ],
+      "options": [
+        "Cơ chế cửa chớp (shutter): cơ chéo trong và cơ ngang bụng co, kéo cung gân xuống dây chằng bẹn",
+        "Cơ chế co cơ bìu (cremaster): cơ bìu co, kéo tinh hoàn lên và ép thừng tinh vào thành ống bẹn",
+        "Cơ chế dây chằng bẹn căng: khi duỗi đùi, dây chằng bẹn căng lên và làm hẹp ống bẹn",
+        "Cơ chế van lá (flap-valve): áp lực ổ bụng ép thành sau vào thành trước, đóng ống bẹn"
+      ],
+      "source": "Cơ chế bảo vệ ống bẹn kinh điển (flap-valve); SURG-26 §2.1 (thành bụng chịu áp lực ổ bụng)",
+      "subtopic": "Cơ chế van lá (flap-valve)",
+      "text": "Khi một người ho mạnh, ống bẹn bình thường vẫn không để ruột chui qua. Cơ chế bảo vệ nào ngăn ruột chui qua trong tình huống này?",
+      "topic": "Cơ chế bảo vệ ống bẹn",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Cơ chế cửa chớp (shutter): khi cơ chéo trong và cơ ngang bụng co, cung gân của chúng (gân kết hợp) được kéo xuống sát dây chằng bẹn, làm thu hẹp lỗ bẹn sâu và đóng ống bẹn lại như cửa chớp. Cơ chế van lá dựa vào áp lực ép thành sau vào thành trước; cơ bìu co ép thừng tinh là cơ chế khác; cân cơ chéo ngoài tạo thành trước và lỗ bẹn nông, co cơ này không đóng ống bẹn.",
+      "id": "HERN-05",
+      "option_explanations": [
+        "Sai: cơ chế van lá dựa vào áp lực ổ bụng ép thành sau vào thành trước, không liên quan co cơ làm thu hẹp lỗ bẹn sâu.",
+        "Đúng: cơ chéo trong và cơ ngang bụng co, kéo cung gân xuống dây chằng bẹn, thu hẹp lỗ bẹn sâu — đó là cơ chế cửa chớp.",
+        "Sai: cân cơ chéo ngoài tạo thành trước ống bẹn và lỗ bẹn nông; co cơ này không phải cơ chế cửa chớp.",
+        "Sai: cơ bìu co kéo tinh hoàn lên và ép thừng tinh là một cơ chế khác, không làm thu hẹp lỗ bẹn sâu."
+      ],
+      "options": [
+        "Cơ chế van lá (flap-valve): áp lực ổ bụng ép thành sau ống bẹn vào thành trước",
+        "Cơ chế cửa chớp (shutter): cơ chéo trong và cơ ngang bụng co, kéo cung gân xuống dây chằng bẹn",
+        "Cơ chế co cơ chéo ngoài: cân cơ chéo ngoài căng lên, thu hẹp lỗ bẹn nông",
+        "Cơ chế co cơ bìu (cremaster): cơ bìu co, kéo tinh hoàn lên trên và ép thừng tinh vào thành ống bẹn"
+      ],
+      "source": "Cơ chế bảo vệ ống bẹn kinh điển (shutter); SURG-26 §2.1 (cơ thành bụng chịu áp lực)",
+      "subtopic": "Cơ chế cửa chớp (shutter)",
+      "text": "Một nam thanh niên 28 tuổi, vận động viên thể hình, có khối phồng nhỏ vùng bẹn phải chỉ xuất hiện khi mang vác nặng. Khi anh gồng cứng cơ bụng, khối phồng nhỏ lại. Cơ chế bảo vệ nào giải thích hiện tượng này?",
+      "topic": "Cơ chế bảo vệ ống bẹn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Thoát vị gián tiếp ở trẻ em không phải do thành ống bẹn yếu mà do ống phúc mạc–tinh mạc (processus vaginalis) không đóng kín sau khi tinh hoàn xuống bìu, để lại đường thông sẵn từ ổ bụng xuống bìu; ruột chỉ việc đi theo đường có sẵn mà không cần xuyên qua thành ống bẹn, nên các cơ chế van lá và cửa chớp còn nguyên vẹn cũng không ngăn được. Tăng áp lực ổ bụng khi khóc chỉ làm khối phồng ra rõ hơn, không phải nguyên nhân gốc rễ; nang nước thừng tinh và mỡ tiền phúc mạc là các khối vùng bẹn khác, không giải thích vì sao thoát vị hình thành.",
+      "id": "HERN-06",
+      "option_explanations": [
+        "Sai: nang nước thừng tinh là dịch ứ trong ống phúc mạc–tinh mạc còn mở một phần, không phải thoát vị và không giải thích vì sao ruột chui ra.",
+        "Đúng: ống phúc mạc–tinh mạc còn mở tạo đường thông sẵn, ruột đi theo đường có sẵn mà không cần xuyên qua thành ống bẹn.",
+        "Sai: mỡ tiền phúc mạc có thể tạo khối giống thoát vị, nhưng không phải cơ chế hình thành thoát vị gián tiếp ở trẻ em.",
+        "Sai: áp lực ổ bụng tăng khi khóc chỉ làm khối phồng ra rõ hơn, không phải nguyên nhân gốc rễ khiến thoát vị hình thành."
+      ],
+      "options": [
+        "Nang nước thừng tinh (hydrocele) ứ dịch chèn ép làm ống bẹn giãn rộng ra",
+        "Ống phúc mạc–tinh mạc (processus vaginalis) còn mở, tạo đường thông sẵn",
+        "Mỡ tiền phúc mạc chui qua lỗ bẹn sâu tạo thành khối phồng giống hệt thoát vị",
+        "Áp lực ổ bụng tăng vọt mỗi khi khóc làm bao thoát vị phồng ra ngoài"
+      ],
+      "source": "SURG-26 §2.2 (ống phúc mạc–tinh mạc còn mở; chuỗi cơ chế thoát vị gián tiếp)",
+      "subtopic": "Vì sao cơ chế bảo vệ không ngăn được thoát vị gián tiếp",
+      "text": "Một bé trai 3 tuổi có khối phồng vùng bẹn trái xuống tới bìu mỗi khi khóc hoặc ho, xẹp hoàn toàn khi nằm ngủ. Cơ chéo trong, cơ ngang bụng và mạc ngang của cháu đều bình thường, không có dấu hiệu yếu thành bụng. Vì sao thoát vị vẫn hình thành dù các cơ chế bảo vệ ống bẹn còn nguyên vẹn?",
+      "topic": "Cơ chế bảo vệ ống bẹn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Thoát vị gián tiếp chui qua lỗ bẹn sâu, đi theo thừng tinh qua ống bẹn, bao nằm trong thừng tinh, có thể xuống tới bìu, thường do ống phúc mạc–tinh mạc còn mở. Thoát vị trực tiếp chui qua tam giác Hesselbach, nằm ngoài thừng tinh, hiếm xuống bìu. Thoát vị đùi qua lỗ đùi dưới dây chằng bẹn. Nang nước thừng tinh là dịch ứ trong ống phúc mạc–tinh mạc còn mở một phần, không phải thoát vị.",
+      "id": "HERN-07",
+      "option_explanations": [
+        "Sai: chui qua lỗ đùi dưới dây chằng bẹn, cổ túi hẹp nên dễ kẹt, là thoát vị đùi, không phải thoát vị bẹn gián tiếp.",
+        "Sai: nang nước thừng tinh là dịch ứ trong ống phúc mạc–tinh mạc còn mở một phần, khối căng và soi đèn xuyên sáng, không phải thoát vị.",
+        "Sai: chui qua tam giác Hesselbach, xuyên thành sau yếu, nằm ngoài thừng tinh là thoát vị trực tiếp, không phải loại ở bé trai này.",
+        "Đúng: thoát vị gián tiếp qua lỗ bẹn sâu, theo thừng tinh qua ống bẹn, bao nằm trong thừng tinh, có thể xuống bìu."
+      ],
+      "options": [
+        "Thoát vị đùi: chui qua lỗ đùi, nằm dưới dây chằng bẹn, phía trong tĩnh mạch đùi, cổ túi hẹp nên dễ kẹt",
+        "Nang nước thừng tinh (hydrocele): dịch ứ trong ống phúc mạc–tinh mạc, khối căng, soi đèn xuyên sáng",
+        "Thoát vị trực tiếp: chui qua tam giác Hesselbach, xuyên thành sau ống bẹn yếu, nằm ngoài thừng tinh",
+        "Thoát vị gián tiếp: chui qua lỗ bẹn sâu, đi theo thừng tinh qua ống bẹn, bao nằm trong thừng tinh"
+      ],
+      "source": "SURG-26 §1.4 (gián tiếp: lỗ bẹn sâu, theo thừng tinh, xuống bìu)",
+      "subtopic": "Đường đi của thoát vị gián tiếp",
+      "text": "Một bé trai 8 tuổi được đưa đến khám vì khối phồng vùng bẹn phải xuống tới bìu, xuất hiện mỗi khi khóc hoặc chạy nhảy, xẹp khi nằm ngủ, không đau. Loại thoát vị nào và đường đi của nó là gì?",
+      "topic": "Thoát vị bẹn gián tiếp",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bao thoát vị gián tiếp chui qua lỗ bẹn sâu, nằm trong thừng tinh và đi theo thừng tinh qua lỗ bẹn nông xuống bìu. Bao thoát vị trực tiếp chui qua thành sau ống bẹn tại tam giác Hesselbach, nằm ngoài thừng tinh nên chỉ phồng ở vùng bẹn, hiếm khi xuống bìu.",
+      "id": "HERN-08",
+      "option_explanations": [
+        "Đúng: bao gián tiếp nằm trong thừng tinh, theo thừng tinh xuống bìu; bao trực tiếp nằm ngoài thừng tinh nên chỉ phồng ở bẹn.",
+        "Sai: qua lỗ đùi xuống ống đùi là đường đi của thoát vị đùi, không phải thoát vị gián tiếp.",
+        "Sai: lỗ bẹn sâu là đường đi của thoát vị gián tiếp, còn thành sau là đường đi của thoát vị trực tiếp — phương án này đã đảo ngược hai đường đi.",
+        "Sai: bao gián tiếp nằm trong thừng tinh, không nằm ngoài; bao trực tiếp mới nằm ngoài thừng tinh."
+      ],
+      "options": [
+        "Bao gián tiếp theo thừng tinh xuống bìu; bao trực tiếp nằm ngoài thừng tinh, chỉ phồng ở vùng bẹn",
+        "Bao gián tiếp qua lỗ đùi xuống ống đùi; bao trực tiếp qua lỗ bẹn sâu theo thừng tinh",
+        "Bao trực tiếp chui qua lỗ bẹn sâu nên bị lỗ bẹn nông chặn lại; bao gián tiếp qua thành sau nên xuống bìu",
+        "Bao gián tiếp nằm ngoài thừng tinh nên trượt xuống bìu; bao trực tiếp nằm trong thừng tinh nên bị giữ lại"
+      ],
+      "source": "SURG-26 §1.4 (gián tiếp theo thừng tinh xuống bìu; trực tiếp ngoài thừng tinh)",
+      "subtopic": "Vì sao gián tiếp xuống bìu, trực tiếp không",
+      "text": "Thoát vị bẹn gián tiếp thường xuống tới bìu, còn thoát vị bẹn trực tiếp hiếm khi xuống bìu. Điều nào sau đây giải thích đúng nhất sự khác biệt này?",
+      "topic": "Thoát vị bẹn gián tiếp",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Phân loại Nyhus: type 1 là thoát vị gián tiếp, lỗ bẹn trong bình thường; type 2 là thoát vị gián tiếp, lỗ bẹn trong giãn nhưng thành sau ống bẹn còn nguyên; type 3A là thoát vị trực tiếp, khiếm khuyết thành sau tại tam giác Hesselbach; type 3B là thoát vị gián tiếp lớn kèm thành sau yếu (thoát vị quần, pantaloon). Trường hợp này lỗ giãn nhưng thành sau còn nguyên nên là type 2.",
+      "id": "HERN-09",
+      "option_explanations": [
+        "Sai: type 3A là thoát vị trực tiếp với khiếm khuyết thành sau tại tam giác Hesselbach.",
+        "Sai: type 1 là thoát vị gián tiếp với lỗ bẹn trong bình thường, không phải lỗ đã giãn.",
+        "Đúng: type 2 là thoát vị gián tiếp, lỗ bẹn trong giãn, thành sau ống bẹn còn nguyên.",
+        "Sai: type 3B là thoát vị gián tiếp lớn kèm thành sau yếu, tức thoát vị quần."
+      ],
+      "options": [
+        "Nyhus type 3A: thoát vị trực tiếp, khiếm khuyết thành sau ống bẹn",
+        "Nyhus type 1: thoát vị gián tiếp ở trẻ em, lỗ bẹn trong bình thường",
+        "Nyhus type 2: thoát vị gián tiếp, lỗ bẹn trong giãn rộng",
+        "Nyhus type 3B: thoát vị gián tiếp lớn kèm thành sau yếu, gọi là thoát vị quần"
+      ],
+      "source": "SURG-26 §1.2 (phân loại Nyhus)",
+      "subtopic": "Phân loại Nyhus — gián tiếp",
+      "text": "Một thanh niên 24 tuổi được chẩn đoán thoát vị bẹn gián tiếp bên phải. Trong mổ, phẫu thuật viên ghi nhận lỗ bẹn trong (deep inguinal ring) rộng hơn bình thường, nhưng thành sau ống bẹn còn nguyên vẹn, không có khiếm khuyết. Theo phân loại Nyhus, đây là type nào?",
+      "topic": "Thoát vị bẹn gián tiếp",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Thoát vị trực tiếp chui qua tam giác Hesselbach do thành sau yếu (thoái hóa collagen theo tuổi) cộng với tăng áp lực ổ bụng mạn tính (ho mạn, táo bón, bí tiểu); hay gặp ở nam lớn tuổi, thường 2 bên, hiếm khi xuống bìu. Thoát vị gián tiếp do ống phúc mạc còn mở, hay gặp ở trẻ và thanh niên. Thoát vị đùi qua lỗ đùi, hay gặp ở nữ. Thoát vị trượt là thành tạng tạo thành một phần của thành bao.",
+      "id": "HERN-10",
+      "option_explanations": [
+        "Sai: qua lỗ bẹn sâu do ống phúc mạc còn mở, bao nằm trong thừng tinh là thoát vị gián tiếp, không phải loại ở cụ ông này.",
+        "Sai: qua lỗ đùi dưới dây chằng bẹn là thoát vị đùi, không phải loại ở cụ ông này.",
+        "Sai: thành đại tràng sigma tạo thành một phần của thành bao là thoát vị trượt.",
+        "Đúng: thoát vị trực tiếp qua tam giác Hesselbach do thành sau yếu, hay gặp ở nam lớn tuổi."
+      ],
+      "options": [
+        "Thoát vị gián tiếp: qua lỗ bẹn sâu do ống phúc mạc–tinh mạc còn mở từ lúc sinh, bao nằm trong thừng tinh",
+        "Thoát vị đùi: qua lỗ đùi dưới dây chằng bẹn, phía trong tĩnh mạch đùi",
+        "Thoát vị trượt (sliding): thành đại tràng sigma tạo thành một phần của thành bao",
+        "Thoát vị trực tiếp: qua tam giác Hesselbach, thành sau yếu"
+      ],
+      "source": "SURG-26 §1.4 và §2.3 (trực tiếp: tam giác Hesselbach, nam lớn tuổi)",
+      "subtopic": "Thoát vị trực tiếp — đối tượng và đường đi",
+      "text": "Một cụ ông 75 tuổi, ho mạn do hút thuốc lá 30 năm, táo bón lâu năm, xuất hiện khối phồng cả 2 bên bẹn trong 1 năm, khối mềm, ấn xẹp khi nằm, không xuống bìu, đau âm ỉ khi đứng lâu. Loại thoát vị nào phù hợp nhất với bệnh cảnh này?",
+      "topic": "Thoát vị bẹn trực tiếp",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Tam giác Hesselbach được giới hạn bởi bao cơ thẳng bụng ở phía trong, động mạch thượng vị dưới ở phía ngoài và dây chằng bẹn ở phía dưới. Dây chằng lược (Cooper) là bờ sau của vòng đùi, tĩnh mạch đùi là bờ ngoài của vòng đùi, cơ chéo trong tạo thành trên của ống bẹn — cả ba đều không phải bờ của tam giác Hesselbach.",
+      "id": "HERN-11",
+      "option_explanations": [
+        "Sai: bờ dưới của tam giác Hesselbach là dây chằng bẹn, không phải dây chằng lược (dây chằng lược là bờ sau của vòng đùi).",
+        "Sai: bờ trong của tam giác Hesselbach là bao cơ thẳng bụng, không phải cơ chéo trong (cơ chéo trong tạo thành trên của ống bẹn).",
+        "Sai: bờ ngoài của tam giác Hesselbach là động mạch thượng vị dưới, không phải tĩnh mạch đùi (tĩnh mạch đùi là bờ ngoài của vòng đùi).",
+        "Đúng: trong là bao cơ thẳng bụng, ngoài là động mạch thượng vị dưới, dưới là dây chằng bẹn."
+      ],
+      "options": [
+        "Trong: bao cơ thẳng bụng; ngoài: động mạch thượng vị dưới; dưới: dây chằng lược (Cooper)",
+        "Trong: cơ chéo trong; ngoài: động mạch thượng vị dưới; dưới: dây chằng lược (Cooper)",
+        "Trong: bao cơ thẳng bụng; ngoài: tĩnh mạch đùi; dưới: dây chằng lược (Cooper)",
+        "Trong: bao cơ thẳng bụng; ngoài: động mạch thượng vị dưới; dưới: dây chằng bẹn"
+      ],
+      "source": "SURG-26 §0.1 và §1.4 (tam giác Hesselbach: 3 bờ)",
+      "subtopic": "Tam giác Hesselbach — 3 bờ (decoy-centroid)",
+      "text": "Tam giác Hesselbach là vùng tam giác trên thành sau ống bẹn, nơi thoát vị bẹn trực tiếp chui qua. Tam giác này được giới hạn bởi 3 cấu trúc nào?",
+      "topic": "Thoát vị bẹn trực tiếp",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Thoát vị trực tiếp vẫn kẹt và nghẹt được, chỉ hiếm hơn vì cổ bao thường rộng — dạy rằng trực tiếp không bao giờ nghẹt là bẫy nguy hiểm. Bệnh cảnh này là kẹt có tắc ruột (đau quặn từng cơn, nôn, khối căng không đẩy lên được) nhưng chưa chắc đã nghẹt (chưa đau liên tục dữ dội, chưa sốt, da chưa đỏ), nên thử nắn nhẹ nhàng rồi mổ sớm. Sau khi nắn được vẫn cần nhập viện theo dõi và mổ sớm, không cho về ngoại trú; khi nghi ngờ hoại tử ruột thì không đặt lưới nhân tạo.",
+      "id": "HERN-12",
+      "option_explanations": [
+        "Đúng: kẹt có tắc ruột, thử nắn nhẹ nhàng rồi mổ sớm.",
+        "Sai: sau khi nắn được khối thoát vị kẹt có tắc ruột, bệnh nhân cần nhập viện theo dõi và mổ sớm, không cho về ngoại trú.",
+        "Sai: khi nghi ngờ hoại tử ruột thì không đặt lưới nhân tạo vào vùng có thể nhiễm khuẩn; mổ cấp cứu thì đúng nhưng đặt lưới ngay là sai.",
+        "Sai: chưa đủ bằng chứng kết luận chắc chắn đã nghẹt (đau còn từng cơn, chưa sốt, da chưa đỏ); thử nắn nhẹ nhàng được phép khi chưa nghi ngờ thiếu máu ruột."
+      ],
+      "options": [
+        "Kẹt có tắc ruột, thử nắn nhẹ nhàng rồi mổ sớm",
+        "Thử nắn nhẹ nhàng cho khối tụt vào rồi cho bệnh nhân về nhà theo dõi ngoại trú",
+        "Mổ cấp cứu ngay trong đêm và đặt lưới nhân tạo dù đang nghi ngờ có hoại tử ruột",
+        "Đây đã nghẹt và hoại tử ruột, cấm thử nắn, mổ cấp cứu ngay trong đêm"
+      ],
+      "source": "SURG-26 §1.4 và §2.4 (trực tiếp vẫn kẹt được; kẹt có tắc ruột)",
+      "subtopic": "Bẫy: thoát vị trực tiếp vẫn kẹt được",
+      "text": "Một cụ ông 76 tuổi có thoát vị bẹn trực tiếp bên phải đã biết từ 2 năm nay. Hôm nay ông đến vì khối thoát vị căng, không đẩy lên được, đau quặn từng cơn đã 3 giờ, nôn 2 lần, chưa sốt, da trên khối chưa đỏ. Nhận định và xử trí nào sau đây là đúng?",
+      "topic": "Thoát vị bẹn trực tiếp",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Vòng đùi được giới hạn bởi dây chằng bẹn ở phía trước, dây chằng lược (pectineal ligament, dây chằng Cooper) ở phía sau, dây chằng khuyết (lacunar ligament, dây chằng Gimbernat) ở phía trong và tĩnh mạch đùi ở phía ngoài. Gân kết hợp tạo thành sau ống bẹn, động mạch thượng vị dưới là mốc của tam giác Hesselbach, động mạch đùi nằm ngoài bao đùi — không cấu trúc nào trong số đó là bờ của vòng đùi.",
+      "id": "HERN-13",
+      "option_explanations": [
+        "Sai: bờ trong của vòng đùi là dây chằng khuyết, không phải động mạch thượng vị dưới.",
+        "Đúng: trước là dây chằng bẹn, sau là dây chằng lược, trong là dây chằng khuyết, ngoài là tĩnh mạch đùi.",
+        "Sai: bờ sau của vòng đùi là dây chằng lược, không phải gân kết hợp (gân kết hợp tạo thành sau ống bẹn).",
+        "Sai: bờ ngoài của vòng đùi là tĩnh mạch đùi, không phải động mạch đùi."
+      ],
+      "options": [
+        "Trước: dây chằng bẹn; sau: gân kết hợp; trong: động mạch thượng vị dưới; ngoài: tĩnh mạch đùi",
+        "Trước: dây chằng bẹn; sau: dây chằng lược (Cooper); trong: dây chằng khuyết; ngoài: tĩnh mạch đùi",
+        "Trước: dây chằng bẹn; sau: gân kết hợp; trong: dây chằng khuyết; ngoài: tĩnh mạch đùi",
+        "Trước: dây chằng bẹn; sau: gân kết hợp; trong: dây chằng khuyết; ngoài: động mạch đùi"
+      ],
+      "source": "SURG-26 §0.1 và §1.5 (vòng đùi: 4 bờ)",
+      "subtopic": "4 bờ của vòng đùi (decoy-centroid)",
+      "text": "Một phụ nữ 62 tuổi có khối nhỏ dưới dây chằng bẹn phải, ấn đau, không đẩy lên được. Trong mổ thoát vị đùi, phẫu thuật viên xác định vòng đùi (femoral ring) là miệng trên của ống đùi. Vòng đùi được giới hạn bởi 4 cấu trúc nào?",
+      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Bao đùi (femoral sheath) có 3 ngăn: ngăn ngoài chứa động mạch đùi, ngăn giữa chứa tĩnh mạch đùi, ngăn trong cùng là ống đùi (femoral canal) chứa mô mỡ và hạch bạch huyết (hạch Cloquet, hạch Rosenmüller), dài khoảng 1,25 cm. Thần kinh đùi nằm ngoài bao đùi, không nằm trong ngăn nào của bao đùi.",
+      "id": "HERN-14",
+      "option_explanations": [
+        "Sai: thần kinh đùi nằm ngoài bao đùi; hạch Cloquet thì đúng là nằm trong ống đùi.",
+        "Sai: động mạch đùi và tĩnh mạch đùi nằm ở ngăn ngoài và ngăn giữa của bao đùi, không nằm trong ống đùi.",
+        "Đúng: ống đùi chứa mô mỡ và hạch Cloquet, dài khoảng 1,25 cm.",
+        "Sai: bao đùi có 3 ngăn riêng biệt, không phải một ngăn duy nhất chứa toàn bộ bó mạch đùi."
+      ],
+      "options": [
+        "Thần kinh đùi và hạch bạch huyết (hạch Cloquet)",
+        "Động mạch đùi ở ngăn ngoài và tĩnh mạch đùi ở ngăn giữa",
+        "Mô mỡ và hạch bạch huyết (hạch Cloquet)",
+        "Toàn bộ bó mạch đùi: thần kinh, động mạch và tĩnh mạch đùi"
+      ],
+      "source": "SURG-26 §0.1 và §1.5 (ống đùi chứa mỡ và hạch); ống đùi dài ~1,25 cm (đã kiểm chứng 29/11/2026)",
+      "subtopic": "Bao đùi 3 ngăn và ống đùi",
+      "text": "Một phụ nữ 58 tuổi có khối nhỏ dưới dây chằng bẹn, nằm phía trong mạch đùi. Bao đùi (femoral sheath) bao quanh các cấu trúc đi dưới dây chằng bẹn được chia thành 3 ngăn. Ngăn trong cùng là ống đùi (femoral canal), dài khoảng 1,25 cm. Ống đùi chứa gì?",
+      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Thoát vị đùi mổ cấp cứu chiếm 36–39% so với chỉ khoảng 5% ở thoát vị bẹn, và nguy cơ nghẹt của thoát vị đùi cao gấp nhiều lần thoát vị bẹn (xác suất tích lũy nghẹt 22% sau 3 tháng và 45% sau 21 tháng, so với 2,8% sau 3 tháng và 4,5% sau 2 năm ở thoát vị bẹn), vì lỗ đùi hẹp và vòng xơ cứng không giãn được. Mổ cấp cứu thoát vị đùi làm tăng nguy cơ tử vong 10 lần, trong khi mổ chương trình thì không vượt dân số chung — vì vậy HerniaSurge quy định thoát vị đùi phải mổ kịp thời, không bao giờ theo dõi chờ.",
+      "id": "HERN-15",
+      "option_explanations": [
+        "Đúng: mổ cấp cứu 36–39%, nghẹt tích lũy 22% sau 3 tháng và 45% sau 21 tháng, cao gấp nhiều lần thoát vị bẹn.",
+        "Sai: cặp số này mô tả thoát vị bẹn, không phải thoát vị đùi; dùng nó để cho thoát vị đùi theo dõi chờ là sai.",
+        "Sai: mổ cấp cứu ~5% là số của thoát vị bẹn; nguy cơ nghẹt của thoát vị đùi là xác suất tích lũy 22% sau 3 tháng và 45% sau 21 tháng, không phải một con số 39% duy nhất.",
+        "Sai: mổ cấp cứu 36–39% là đúng cho thoát vị đùi, nhưng nguy cơ nghẹt ~5% là số của thoát vị bẹn, không phải của thoát vị đùi."
+      ],
+      "options": [
+        "Mổ cấp cứu 36–39%, nghẹt tích lũy 22% sau 3 tháng và 45% sau 21 tháng, cao gấp nhiều lần thoát vị bẹn",
+        "Mổ cấp cứu khoảng 5% và nguy cơ nghẹt khoảng 5%, tương đương với thoát vị bẹn",
+        "Mổ cấp cứu chỉ khoảng 5% nhưng nguy cơ nghẹt lại khoảng 39%, cao hơn hẳn thoát vị bẹn",
+        "Mổ cấp cứu 36–39% nhưng nguy cơ nghẹt lại chỉ khoảng 5%, tương đương thoát vị bẹn"
+      ],
+      "source": "SURG-26 §4.6 (Nilsson 2007; Dahlstrand 2009; Gallegos 1991); số liệu đã kiểm chứng: mổ cấp cứu 36–39% vs ~5%; nguy cơ nghẹt ~39% vs ~5%",
+      "subtopic": "Vì sao thoát vị đùi phải mổ kịp thời — số liệu",
+      "text": "Một phụ nữ 70 tuổi có thoát vị đùi nhỏ bên phải, không đau, khối đẩy lên được. Bà hỏi vì sao bác sĩ khuyên mổ kịp thời thay vì theo dõi chờ như thoát vị bẹn không triệu chứng ở nam giới. Cặp số liệu nào sau đây giải thích đúng nhất quyết định này?",
+      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Tam giác đùi (tam giác Scarpa) có đáy là dây chằng bẹn, bờ ngoài là bờ trong của cơ may (sartorius), bờ trong là bờ ngoài của cơ khép dài (adductor longus); đỉnh là chỗ cơ may bắt chéo cơ khép dài, tiếp nối xuống ống khép. Mào chậu, cơ chậu–thắt lưng và cơ lược thuộc về sàn tam giác, còn động mạch và tĩnh mạch đùi là nội dung bên trong tam giác, không phải bờ của nó.",
+      "id": "HERN-16",
+      "option_explanations": [
+        "Sai: bờ trong của tam giác là bờ ngoài của cơ khép dài, không phải bờ trong của cơ khép dài.",
+        "Sai: bờ ngoài là bờ trong của cơ may và bờ trong là bờ ngoài của cơ khép dài — phương án này đã đổi bên hai bờ.",
+        "Đúng: trên là dây chằng bẹn, ngoài là bờ trong cơ may, trong là bờ ngoài cơ khép dài.",
+        "Sai: bờ ngoài của tam giác là bờ trong của cơ may, không phải bờ ngoài của cơ may."
+      ],
+      "options": [
+        "Trên: dây chằng bẹn; ngoài: bờ trong cơ may; trong: bờ trong của cơ khép dài",
+        "Trên: dây chằng bẹn; ngoài: bờ ngoài của cơ may; trong: bờ trong của cơ khép dài",
+        "Trên: dây chằng bẹn; ngoài: bờ trong cơ may; trong: bờ ngoài cơ khép dài",
+        "Trên: dây chằng bẹn; ngoài: bờ ngoài của cơ may; trong: bờ ngoài cơ khép dài"
+      ],
+      "source": "Giải phẫu vùng bẹn–đùi kinh điển (tam giác Scarpa); SURG-26 §1.5 (khối đùi trong tam giác Scarpa)",
+      "subtopic": "Tam giác Scarpa — 3 bờ",
+      "text": "Một phụ nữ 65 tuổi có khối phồng nhỏ vùng đùi trên bên phải, nằm trong tam giác đùi (tam giác Scarpa). Tam giác này được giới hạn bởi 3 bờ nào?",
+      "topic": "Tam giác vùng bẹn–đùi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Tam giác nguy hiểm (triangle of doom) được giới hạn bởi ống dẫn tinh ở phía trong, mạch sinh dục (mạch tinh hoàn/mạch buồng trứng) ở phía ngoài và nếp phúc mạc ở phía dưới; bên trong có động mạch và tĩnh mạch chậu ngoài, vì vậy tuyệt đối tránh bóc tách và đặt tack ở đây. Các thần kinh chậu–bẹn, chậu–hạ vị và nhánh sinh dục thuộc về tam giác đau (triangle of pain). Động mạch thượng vị dưới thuộc về tam giác Hesselbach; hạch Cloquet thuộc về ống đùi.",
+      "id": "HERN-17",
+      "option_explanations": [
+        "Sai: động mạch thượng vị dưới là mốc của tam giác Hesselbach; động mạch bịt nằm sâu hơn, không nằm trong tam giác này.",
+        "Sai: hạch Cloquet và ống đùi nằm trong bao đùi dưới dây chằng bẹn, không nằm trong tam giác này.",
+        "Đúng: tam giác nguy hiểm chứa động mạch và tĩnh mạch chậu ngoài.",
+        "Sai: các thần kinh này thuộc về tam giác đau (triangle of pain), không phải tam giác nguy hiểm."
+      ],
+      "options": [
+        "Động mạch thượng vị dưới (inferior epigastric artery) và động mạch bịt (obturator artery)",
+        "Hạch Cloquet và ống đùi (femoral canal) nằm dưới dây chằng bẹn",
+        "Động mạch và tĩnh mạch chậu ngoài (external iliac vessels) chạy ngay dưới phúc mạc",
+        "Thần kinh chậu–bẹn, thần kinh chậu–hạ vị và nhánh sinh dục của sinh dục–đùi"
+      ],
+      "source": "Giải phẫu nội soi vùng bẹn kinh điển (tam giác Doom); SURG-26 §4.5 (TAPP/TEP)",
+      "subtopic": "Tam giác nguy hiểm (Doom) — mạch chậu ngoài",
+      "text": "Trong mổ nội soi thoát vị bẹn (TAPP), phẫu thuật viên quan sát thấy một vùng tam giác được giới hạn bởi ống dẫn tinh (vas deferens) ở phía trong, mạch sinh dục (mạch tinh hoàn/mạch buồng trứng) ở phía ngoài và nếp phúc mạc ở phía dưới. Trong tam giác này có cấu trúc mạch máu lớn nào mà phẫu thuật viên tuyệt đối phải tránh?",
+      "topic": "Tam giác vùng bẹn–đùi",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Tam giác đau (triangle of pain) được giới hạn bởi mạch sinh dục ở phía trong và dải chậu–mu (iliopubic tract) ở phía ngoài–trên, chứa các thần kinh cảm giác vùng bẹn: thần kinh chậu–bẹn, thần kinh chậu–hạ vị, nhánh sinh dục của thần kinh sinh dục–đùi và thần kinh bì đùi ngoài; đặt tack vào đây gây đau mạn sau mổ. Tam giác nguy hiểm chứa mạch chậu ngoài; tam giác Hesselbach là nơi thoát vị trực tiếp chui qua; tam giác Scarpa là tam giác đùi trên mặt trước đùi.",
+      "id": "HERN-18",
+      "option_explanations": [
+        "Sai: tam giác nguy hiểm chứa động mạch và tĩnh mạch chậu ngoài, không phải các thần kinh cảm giác.",
+        "Sai: tam giác Hesselbach được giới hạn bởi bao cơ thẳng bụng, động mạch thượng vị dưới và dây chằng bẹn — không phải vùng được giới hạn bởi mạch sinh dục và dải chậu–mu, và không phải nơi đặt tack trong mổ nội soi.",
+        "Đúng: tam giác đau chứa các thần kinh cảm giác vùng bẹn, đặt tack vào đây gây đau mạn sau mổ.",
+        "Sai: tam giác đùi (Scarpa) là tam giác trên mặt trước đùi, không phải vùng tam giác trong mổ nội soi được giới hạn bởi mạch sinh dục và dải chậu–mu."
+      ],
+      "options": [
+        "Tam giác nguy hiểm (triangle of doom), vì chứa động mạch và tĩnh mạch chậu ngoài chạy ngay dưới phúc mạc",
+        "Tam giác Hesselbach, vì chứa động mạch thượng vị dưới chạy sát thành sau ống bẹn",
+        "Tam giác đau (triangle of pain), vì chứa thần kinh chậu–bẹn, chậu–hạ vị, sinh dục–đùi và bì đùi ngoài",
+        "Tam giác đùi (tam giác Scarpa), vì chứa thần kinh bì đùi ngoài và nhánh đùi của thần kinh sinh dục–đùi"
+      ],
+      "source": "Giải phẫu nội soi vùng bẹn kinh điển (tam giác Pain); SURG-26 §2.6 (3 thần kinh bẹn)",
+      "subtopic": "Tam giác đau (Pain) — thần kinh",
+      "text": "Khi cố định lưới bằng tack trong mổ nội soi thoát vị bẹn, phẫu thuật viên phải tránh đặt tack vào vùng tam giác được giới hạn bởi mạch sinh dục ở phía trong và dải chậu–mu (iliopubic tract) ở phía ngoài–trên. Vùng tam giác này được gọi là gì và vì sao phải tránh?",
+      "topic": "Tam giác vùng bẹn–đùi",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Corona mortis là vòng nối giữa hệ mạch bịt (obturator) và hệ mạch thượng vị dưới/chậu ngoài, bắt ngang ngành trên xương mu trong khoang sau mu, nằm ngay sau dây chằng khuyết — tức bờ trong của vòng đùi. Túi thoát vị đùi bị kẹp giữa mạch máu 3 phía: ngoài là tĩnh mạch đùi, trên là bó mạch thượng vị dưới, trong là dây chằng khuyết kèm corona mortis. Cắt phải corona mortis gây chảy máu ồ ạt, mạch co rút vào khung chậu khó cầm máu — vì vậy gọi là vòng tử thần.",
+      "id": "HERN-19",
+      "option_explanations": [
+        "Sai: động mạch thượng vị dưới nằm phía trên bao thoát vị, không nằm ngay sau dây chằng khuyết.",
+        "Đúng: corona mortis nằm ngay sau dây chằng khuyết, cắt phải gây chảy máu ồ ạt khó cầm.",
+        "Sai: tĩnh mạch đùi nằm ở bờ ngoài vòng đùi, không nằm ngay sau dây chằng khuyết.",
+        "Sai: động mạch chậu ngoài nằm trong tam giác nguy hiểm, sâu hơn và ngoài vùng mổ này."
+      ],
+      "options": [
+        "Động mạch thượng vị dưới (inferior epigastric artery), nằm phía trên bao thoát vị",
+        "Corona mortis, vòng nối giữa mạch bịt và mạch thượng vị dưới, bắt ngang ngành trên xương mu",
+        "Tĩnh mạch đùi (femoral vein), nằm ở bờ ngoài của vòng đùi, phía ngoài bao thoát vị",
+        "Động mạch chậu ngoài (external iliac artery), nằm trong tam giác nguy hiểm, ngay dưới phúc mạc"
+      ],
+      "source": "SURG-26 §1.5 (dây chằng khuyết là bờ trong vòng đùi); corona mortis — tổng quan hệ thống (PMC7011932)",
+      "subtopic": "Corona mortis — vị trí sau dây chằng khuyết",
+      "text": "Một phụ nữ 68 tuổi được mổ cấp cứu thoát vị đùi nghẹt. Để mở rộng vòng đùi, phẫu thuật viên cần cắt dây chằng khuyết (lacunar ligament) ở bờ trong vòng đùi. Mạch máu nào nằm ngay sau dây chằng khuyết và có thể gây chảy máu ồ ạt nếu bị cắt phải?",
+      "topic": "Corona mortis",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo tổng quan hệ thống, corona mortis gặp ở khoảng 46% nửa khung chậu; loại tĩnh mạch gặp nhiều hơn loại động mạch (tĩnh mạch khoảng 42%, động mạch khoảng 25%). Vì loại tĩnh mạch gặp nhiều hơn nên nguy cơ chảy máu tĩnh mạch khi cắt dây chằng khuyết cũng là điều phải lường trước, không chỉ mạch động mạch.",
+      "id": "HERN-20",
+      "option_explanations": [
+        "Sai: loại tĩnh mạch gặp nhiều hơn là đúng, nhưng tỉ lệ gặp chung là khoảng 46%, không phải 25%.",
+        "Sai: 25% là tỉ lệ của loại động mạch, không phải tỉ lệ gặp chung; và loại động mạch không gặp nhiều hơn loại tĩnh mạch.",
+        "Sai: tỉ lệ gặp chung khoảng 46% là đúng, nhưng loại gặp nhiều hơn là tĩnh mạch, không phải động mạch.",
+        "Đúng: khoảng 46% nửa khung chậu; tĩnh mạch (~42%) gặp nhiều hơn động mạch (~25%)."
+      ],
+      "options": [
+        "Khoảng 25% nửa khung chậu; loại tĩnh mạch gặp nhiều hơn loại động mạch",
+        "Khoảng 25% nửa khung chậu; loại động mạch gặp nhiều hơn loại tĩnh mạch",
+        "Khoảng 46% nửa khung chậu; loại động mạch gặp nhiều hơn loại tĩnh mạch",
+        "Khoảng 46% nửa khung chậu; loại tĩnh mạch gặp nhiều hơn loại động mạch"
+      ],
+      "source": "Corona mortis — tổng quan hệ thống (PMC7011932): ~46% nửa khung chậu; tĩnh mạch ~42% > động mạch ~25%",
+      "subtopic": "Corona mortis — tỉ lệ gặp và loại mạch",
+      "text": "Theo tổng quan hệ thống về giải phẫu corona mortis, vòng nối mạch máu này gặp ở khoảng bao nhiêu nửa khung chậu, và loại mạch nào gặp nhiều hơn?",
+      "topic": "Corona mortis",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Khối nằm dưới dây chằng bẹn là mốc phân biệt thoát vị đùi với thoát vị bẹn; thoát vị đùi nằm dưới dây chằng bẹn và phía trong mạch đùi, tức ngoài củ mu. Xung ho rất yếu không loại trừ thoát vị đùi, vì cổ túi đùi hẹp nên xung ho thường yếu hoặc không có.",
+      "id": "HERN-21",
+      "option_explanations": [
+        "Sai: thoát vị trượt (sliding hernia) là thoát vị bẹn (thường gián tiếp) với một tạng tạo thành một phần của thành bao; bao vẫn chui qua lỗ bẹn trên dây chằng bẹn, không phải dưới dây chằng bẹn.",
+        "Sai: thoát vị bẹn trực tiếp nằm trên dây chằng bẹn, trong củ mu — ngược vị trí với khối này.",
+        "Đúng: thoát vị đùi nằm dưới dây chằng bẹn, ngoài củ mu; xung ho yếu là đặc điểm thường gặp của thoát vị đùi vì cổ túi hẹp.",
+        "Sai: thoát vị bẹn gián tiếp nằm trên dây chằng bẹn, ngoài củ mu — ngược vị trí với khối này."
+      ],
+      "options": [
+        "Thoát vị trượt (sliding hernia)",
+        "Thoát vị bẹn trực tiếp (direct)",
+        "Thoát vị đùi (femoral hernia)",
+        "Thoát vị bẹn gián tiếp (indirect)"
+      ],
+      "source": "SURG-26 §3.1",
+      "subtopic": "Vị trí khối so với dây chằng bẹn và củ mu",
+      "text": "Một phụ nữ 68 tuổi đến khám vì khối phồng nhỏ vùng bẹn–đùi phải, xuất hiện 2 tháng nay, không đau. Khám thấy khối tròn, căng, nằm dưới dây chằng bẹn, phía ngoài củ mu, đẩy lên khó. Bảo bệnh nhân ho, chỉ thấy xung ho rất yếu.\nVị trí khối so với dây chằng bẹn và củ mu gợi ý chẩn đoán nào sau đây?",
+      "topic": "Thăm khám thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Động mạch đùi chui dưới dây chằng bẹn tại điểm giữa bẹn (giữa gai chậu trước trên và khớp mu), nên điểm mạch đập là một điểm nằm ngay dưới dây chằng bẹn; nối gai chậu trước trên qua điểm mạch về phía củ mu sẽ ra đường dây chằng bẹn. Nếp gấp bẹn ở người béo xệ xuống dưới dây chằng thật nên không dùng làm mốc được.",
+      "id": "HERN-22",
+      "option_explanations": [
+        "Sai: siêu âm là xét nghiệm xác định vị trí khối khi khám không rõ, nhưng câu hỏi hỏi cách xác định bằng mốc giải phẫu khi khám lâm sàng.",
+        "Đúng: mạch đùi tại điểm giữa bẹn nằm ngay dưới dây chằng bẹn, nên đường nối gai chậu trước trên qua điểm mạch về phía củ mu chính là đường dây chằng bẹn.",
+        "Sai: nếp gấp bẹn ở người béo bị mỡ xệ kéo xuống thấp hơn dây chằng thật vài cm, lấy nếp gấp làm mốc sẽ xác định sai vị trí khối.",
+        "Sai: mạch đùi nằm tại điểm giữa bẹn (gai chậu trước trên–khớp mu), không phải điểm giữa dây chằng bẹn (gai chậu trước trên–củ mu); dây chằng bẹn bám vào củ mu, không phải khớp mu."
+      ],
+      "options": [
+        "Chụp siêu âm vùng bẹn để nhìn trực tiếp dây chằng bẹn và xác định vị trí khối so với dây chằng",
+        "Bắt mạch đùi tại điểm giữa bẹn, rồi xác định dây chằng bẹn là đường đi qua điểm mạch về phía củ mu",
+        "Dùng nếp gấp bẹn làm mốc của dây chằng bẹn, rồi định vị khối phồng so với nếp gấp da vùng bẹn",
+        "Bắt mạch đùi tại điểm giữa dây chằng bẹn, rồi xác định dây chằng bẹn là đường đi qua điểm mạch về phía khớp mu"
+      ],
+      "source": "SURG-26 §1.0, §3.2",
+      "subtopic": "Xác định dây chằng bẹn ở người béo — mạch đùi và siêu âm",
+      "text": "Một bệnh nhân nam béo phì có khối phồng vùng bẹn phải. Khám thấy lớp mỡ dưới da dày, sờ không thấy củ mu, nếp gấp bẹn xệ xuống thấp.\nCách xác định dây chằng bẹn bằng mốc giải phẫu khi khám lâm sàng là gì?",
+      "topic": "Thăm khám thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Nghiệm pháp Zieman đặt 3 ngón tay lên 3 lỗ: lỗ bẹn sâu, lỗ bẹn nông và vòng đùi; xung ho dội vào ngón nào thì thoát vị chui qua lỗ đó. Xung chỉ dội vào ngón đeo nhẫn trên vòng đùi nên đây là thoát vị đùi.",
+      "id": "HERN-23",
+      "option_explanations": [
+        "Sai: thoát vị quần cho xung ho dội vào cả ngón trỏ và ngón giữa, vì bao có cả phần gián tiếp và phần trực tiếp.",
+        "Đúng: xung ho dội vào ngón đeo nhẫn đặt trên vòng đùi, nên bao thoát vị chui qua vòng đùi dưới dây chằng bẹn.",
+        "Sai: xung ho dội vào ngón giữa trên lỗ bẹn nông mới gợi ý thoát vị bẹn trực tiếp qua tam giác Hesselbach.",
+        "Sai: xung ho dội vào ngón trỏ trên lỗ bẹn sâu mới là thoát vị bẹn gián tiếp; ở đây xung chỉ dội vào ngón đeo nhẫn."
+      ],
+      "options": [
+        "Thoát vị quần chui qua cả lỗ bẹn sâu và tam giác Hesselbach",
+        "Thoát vị đùi chui qua vòng đùi dưới dây chằng bẹn",
+        "Thoát vị bẹn trực tiếp chui qua tam giác Hesselbach",
+        "Thoát vị bẹn gián tiếp chui qua lỗ bẹn sâu"
+      ],
+      "source": "SURG-26 §1.0, §3.1",
+      "subtopic": "Nghiệm pháp Zieman 3 ngón",
+      "text": "Một bệnh nhân nam 55 tuổi có khối phồng vùng bẹn phải. Bác sĩ khám đặt 3 ngón tay lên vùng bẹn: ngón trỏ trên lỗ bẹn sâu, ngón giữa trên lỗ bẹn nông, ngón đeo nhẫn trên vòng đùi, rồi bảo bệnh nhân ho. Chỉ thấy xung ho dội vào ngón đeo nhẫn.\nKết luận nào sau đây đúng nhất?",
+      "topic": "Thăm khám thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Thoát vị đùi có cổ túi hẹp và vòng đùi cứng không giãn được, nên xung ho truyền vào bao thường yếu hoặc không có; không có xung ho rõ không loại trừ được thoát vị đùi khi vị trí khối đã gợi ý (dưới dây chằng bẹn, ngoài củ mu). Quy tắc 'không có xung ho thì nghĩ u mỡ, tràn dịch hoặc hạch' áp dụng cho thoát vị bẹn nói chung, thoát vị đùi là ngoại lệ vì cổ túi hẹp.",
+      "id": "HERN-24",
+      "option_explanations": [
+        "Đúng: cổ túi đùi hẹp và vòng cứng làm xung ho yếu hoặc mất; không có xung ho rõ không loại trừ thoát vị đùi.",
+        "Sai: u mỡ không có xung ho thật, nhưng khối này nằm dưới dây chằng bẹn, ngoài củ mu — vị trí của thoát vị đùi — nên không thể kết luận là u mỡ chỉ vì không có xung ho.",
+        "Sai: thoát vị vùng bẹn thường cho xung ho rõ, nhưng thoát vị đùi là ngoại lệ vì cổ túi hẹp nên xung ho thường yếu hoặc không có.",
+        "Sai: hạch không có xung ho thật, nhưng vị trí khối dưới dây chằng bẹn, ngoài củ mu gợi ý thoát vị đùi hơn là hạch."
+      ],
+      "options": [
+        "Không loại trừ thoát vị, vì cổ túi đùi hẹp nên xung ho thường yếu hoặc không có",
+        "Chứng tỏ đây là u mỡ dây tinh, vì u mỡ không thông với ổ bụng nên không có xung ho",
+        "Loại trừ thoát vị, vì thoát vị vùng bẹn thường cho xung ho rõ khi ho",
+        "Chứng tỏ đây là hạch bẹn, vì hạch không thay đổi khi ho và không đẩy lên được"
+      ],
+      "source": "SURG-26 §1.5, §3.1",
+      "subtopic": "Xung ho ở thoát vị đùi — thường yếu hoặc không có",
+      "text": "Một phụ nữ 70 tuổi có khối nhỏ, tròn, căng dưới dây chằng bẹn phải, ngoài củ mu, đẩy lên khó. Bảo bệnh nhân ho, không thấy xung ho rõ.\nDiễn giải nào sau đây đúng nhất về nghiệm pháp ho ở bệnh nhân này?",
+      "topic": "Thăm khám thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Giãn tĩnh mạch hiển lớn (saphena varix) là tĩnh mạch hiển lớn giãn phình tại lỗ tĩnh mạch hiển, dưới dây chằng bẹn; khối mềm, mất hẳn khi nằm, có xung ho kèm rung khi ho vì áp lực tĩnh mạch truyền lên, và thường kèm giãn tĩnh mạch chi dưới. Thoát vị đùi thì khối căng, khó đẩy lên và xung ho thường yếu.",
+      "id": "HERN-25",
+      "option_explanations": [
+        "Sai: thoát vị đùi thường khối căng, khó đẩy lên và xung ho yếu; khối này mềm, mất hẳn khi nằm và có rung khi ho.",
+        "Sai: u mỡ không thay đổi khi nằm hay khi ho, vì không thông với ổ bụng hay hệ tĩnh mạch.",
+        "Sai: hạch bẹn chắc, không đẩy lên được, không mất khi nằm và không có xung ho hay rung.",
+        "Đúng: khối mềm dưới dây chằng bẹn, mất khi nằm, có rung khi ho và kèm giãn tĩnh mạch chi dưới là hình ảnh của giãn tĩnh mạch hiển lớn."
+      ],
+      "options": [
+        "Thoát vị đùi qua vòng đùi, khối căng và khó đẩy lên được",
+        "U mỡ dưới da vùng bẹn không thông với ổ bụng",
+        "Hạch bẹn to do viêm hoặc u vùng dẫn lưu",
+        "Giãn tĩnh mạch hiển lớn (saphena varix) tại lỗ tĩnh mạch hiển"
+      ],
+      "source": "SURG-26 §3.3",
+      "subtopic": "Thoát vị đùi so với giãn tĩnh mạch hiển (saphena varix)",
+      "text": "Một phụ nữ 65 tuổi có khối mềm vùng bẹn–đùi phải, xuất hiện khi đứng, mất hẳn khi nằm ngửa. Bảo bệnh nhân ho, thấy khối phồng lên kèm cảm giác rung dưới tay. Khám chi dưới thấy nhiều tĩnh mạch giãn ngoằn ngoèo.\nChẩn đoán nào sau đây phù hợp nhất?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Tràn dịch màng tinh hoàn là dịch tích trong bao tinh hoàn, khối mềm ở bìu, không thông với ổ bụng nên không có xung ho và không thay đổi khi ho; soi đèn thấy ánh sáng xuyên qua vì bên trong là dịch trong. Thoát vị xuống bìu thì có xung ho và soi đèn không xuyên sáng.",
+      "id": "HERN-26",
+      "option_explanations": [
+        "Đúng: khối bìu mềm, không xung ho, soi đèn xuyên sáng là tràn dịch màng tinh hoàn chứa dịch trong.",
+        "Sai: giãn tĩnh mạch tinh sờ như túi giun, tăng khi đứng và giảm khi nằm, soi đèn không xuyên sáng.",
+        "Sai: u tinh hoàn là khối đặc trong tinh hoàn, không tách khỏi tinh hoàn và soi đèn không xuyên sáng.",
+        "Sai: thoát vị bẹn gián tiếp xuống bìu có xung ho và soi đèn không xuyên sáng, vì trong bao là ruột hoặc mạc nối."
+      ],
+      "options": [
+        "Tràn dịch màng tinh hoàn (hydrocele) quanh tinh hoàn",
+        "Giãn tĩnh mạch tinh (varicocele) dạng túi giun",
+        "U tinh hoàn dạng khối đặc, không tách khỏi tinh hoàn",
+        "Thoát vị bẹn gián tiếp xuống bìu theo thừng tinh ở nam"
+      ],
+      "source": "SURG-26 §3.3",
+      "subtopic": "Soi đèn (transillumination) — tràn dịch màng tinh hoàn",
+      "text": "Một bệnh nhân nam 40 tuổi có khối phồng bìu phải, mềm, không đau, không thay đổi khi ho và không có xung ho. Soi đèn qua khối thấy ánh sáng xuyên qua rõ.\nChẩn đoán nào sau đây phù hợp nhất?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Phình động mạch đùi là đoạn động mạch đùi giãn khu trú, nằm dưới dây chằng bẹn; sờ thấy mạch đập lan tỏa theo nhịp tim và nghe tiếng thổi là dấu hiệu quyết định, khác với thoát vị đùi (khối căng, không đập theo mạch) và hạch (khối chắc, không đập).",
+      "id": "HERN-27",
+      "option_explanations": [
+        "Sai: giãn tĩnh mạch hiển lớn mềm, mất hẳn khi nằm và có rung khi ho, không đập theo mạch.",
+        "Đúng: khối dưới dây chằng bẹn đập lan tỏa theo nhịp tim kèm tiếng thổi là phình động mạch đùi.",
+        "Sai: hạch bẹn khối chắc, không đẩy lên được, nhưng không đập theo mạch và không có tiếng thổi.",
+        "Sai: thoát vị đùi khối căng và khó đẩy lên, nhưng không đập theo nhịp tim và không có tiếng thổi."
+      ],
+      "options": [
+        "Giãn tĩnh mạch hiển lớn, mất hẳn khi nằm ngửa",
+        "Phình động mạch đùi với mạch đập lan tỏa",
+        "Hạch bẹn to, khối chắc và không đẩy lên được",
+        "Thoát vị đùi qua vòng đùi, khối căng và khó đẩy lên"
+      ],
+      "source": "SURG-26 §3.3",
+      "subtopic": "Phình động mạch đùi so với thoát vị đùi",
+      "text": "Một bệnh nhân nam 72 tuổi có khối phồng dưới dây chằng bẹn phải, sờ thấy mạch đập lan tỏa theo nhịp tim, nghe thấy tiếng thổi trên khối. Khối không thay đổi khi ho và không đẩy lên được.\nChẩn đoán nào sau đây phù hợp nhất?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Thoát vị đùi nằm dưới dây chằng bẹn, ngoài củ mu (phía trong mạch đùi); cổ túi hẹp và vòng đùi cứng nên xung ho thường yếu hoặc không có và khối khó đẩy lên. Tập hợp có đủ 4 dấu hiệu này ủng hộ thoát vị đùi nhất; xung ho rõ và dễ đẩy lên là đặc điểm của thoát vị bẹn hơn.",
+      "id": "HERN-28",
+      "option_explanations": [
+        "Sai: khối dưới dây chằng bẹn nhưng trong củ mu không phải vị trí vòng đùi; thoát vị đùi nằm ngoài củ mu, phía trong mạch đùi.",
+        "Sai: 3 trong 4 dấu hiệu đúng, nhưng xung ho rõ không phải đặc điểm của thoát vị đùi; thoát vị đùi thường có xung ho yếu hoặc không có vì cổ túi hẹp.",
+        "Sai: khối dễ đẩy lên là đặc điểm của thoát vị bẹn nắn được, không phải thoát vị đùi vốn căng và khó đẩy lên.",
+        "Đúng: đủ 4 dấu hiệu cổ điển của thoát vị đùi — dưới dây chằng bẹn, ngoài củ mu, xung ho yếu hoặc không có, khó đẩy lên."
+      ],
+      "options": [
+        "Khối dưới dây chằng bẹn; trong củ mu; xung ho rõ; khó đẩy lên",
+        "Khối dưới dây chằng bẹn; ngoài củ mu; xung ho rõ; khó đẩy lên",
+        "Khối dưới dây chằng bẹn; ngoài củ mu; xung ho rõ; dễ đẩy lên",
+        "Khối dưới dây chằng bẹn; ngoài củ mu; xung ho yếu hoặc không có; khó đẩy lên"
+      ],
+      "source": "SURG-26 §3.1, §3.3",
+      "subtopic": "Tập hợp dấu hiệu ủng hộ thoát vị đùi (decoy-centroid)",
+      "text": "Một phụ nữ 75 tuổi đến khám vì khối phồng vùng bẹn–đùi trái, xuất hiện 3 tháng nay, to lên khi đứng lâu. Khám thấy khối tròn, căng, nằm dưới dây chằng bẹn, phía ngoài củ mu, đẩy lên khó.\nTập hợp dấu hiệu nào sau đây ủng hộ nhất chẩn đoán thoát vị đùi thay vì thoát vị bẹn?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Thoát vị Richter chỉ kẹt một phần chu vi thành ruột, phần còn lại của lòng ruột vẫn thông nên bệnh nhân không nôn, không chướng bụng và vẫn trung tiện được, trong khi đoạn thành ruột bị kẹt đã thiếu máu và có thể hoại tử từng phần. Đây là bẫy lâm sàng kinh điển: không có dấu hiệu tắc ruột hoàn toàn không loại trừ được nghẹt.",
+      "id": "HERN-29",
+      "option_explanations": [
+        "Đúng: chỉ một phần thành ruột bị kẹt nên lòng ruột vẫn thông, không có dấu tắc ruột hoàn toàn, nhưng đoạn thành bị kẹt vẫn có thể hoại tử.",
+        "Sai: thoát vị nắn được thì khối mềm, không đau, đẩy lên được và xẹp khi nằm; khối này căng, đau dữ dội và không đẩy lên được.",
+        "Sai: tắc ruột hoàn toàn gây nôn, chướng bụng và không trung tiện; bệnh nhân này bụng mềm, không nôn và vẫn trung tiện được.",
+        "Sai: viêm hạch gây khối chắc và đau nhưng không giải thích được khối phồng vùng bẹn có từ trước và căng đau dữ dội khi chạm."
+      ],
+      "options": [
+        "Thoát vị Richter: chỉ một phần chu vi thành ruột bị kẹt, lòng ruột vẫn thông",
+        "Thoát vị bẹn nắn được chưa biến chứng: khối mềm, không đau, đẩy lên được và xẹp khi nằm",
+        "Thoát vị kẹt với tắc ruột: quai ruột bị chẹn kín, hơi và dịch ứ đọng gây nôn và chướng bụng",
+        "Viêm hạch bẹn do nhiễm trùng: hạch chắc, đau, kèm nhiễm trùng ở vùng da hoặc tạng dẫn lưu"
+      ],
+      "source": "SURG-26 §1.6, §2.7",
+      "subtopic": "Thoát vị Richter",
+      "text": "Một bệnh nhân nam 60 tuổi đến khám vì khối thoát vị bẹn phải nhỏ, căng, đau dữ dội khi chạm. Bụng mềm, không chướng, không nôn, bệnh nhân vẫn trung tiện được.\nChẩn đoán nào sau đây giải thích đúng nhất tình trạng này?",
+      "topic": "Biến chứng thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Đau chuyển từ từng cơn thành liên tục dữ dội, kèm khối căng cứng, da đỏ nóng và sốt, nghĩa là ruột đã chuyển từ kẹt sang nghẹt (thiếu máu, hoại tử); đây là cấp cứu ngoại khoa, phải mổ cấp cứu ngay trong vài giờ và cấm nắn mạnh vì có thể đẩy ruột hoại tử vào ổ bụng. Thử nắn chỉnh bằng tay chỉ được làm khi kẹt cấp chưa nghi ngờ thiếu máu ruột.",
+      "id": "HERN-30",
+      "option_explanations": [
+        "Sai: đau liên tục dữ dội, khối căng cứng, da đỏ nóng và sốt là nghẹt chứ không còn là kẹt đơn thuần; thử nắn lúc này là sai.",
+        "Sai: chẩn đoán nghẹt là đúng, nhưng thử nắn khi đã nghi ngờ nghẹt là sai dù nắn nhẹ và dù mổ cấp cứu ngay sau đó — nắn có thể đẩy ruột hoại tử vào ổ bụng gây viêm phúc mạc; phải mổ cấp cứu ngay trong vài giờ và cấm nắn.",
+        "Đúng: đau liên tục dữ dội kèm khối căng cứng, da đỏ nóng và sốt là nghẹt; mổ cấp cứu ngay trong vài giờ và cấm nắn mạnh.",
+        "Sai: chẩn đoán kẹt chưa nghẹt là sai — đau đã chuyển thành liên tục dữ dội kèm dấu hiệu viêm, nghĩa là ruột đã nghẹt."
+      ],
+      "options": [
+        "Kẹt chưa nghẹt: thử nắn nhẹ nhàng một lần, nắn được thì mổ cấp cứu ngay trong vài giờ",
+        "Nghẹt ruột: thử nắn nhẹ nhàng một lần, nắn được thì mổ cấp cứu ngay trong vài giờ",
+        "Nghẹt ruột: mổ cấp cứu ngay trong vài giờ, cấm nắn mạnh khối thoát vị",
+        "Kẹt chưa nghẹt: mổ cấp cứu ngay trong vài giờ, cấm nắn mạnh khối thoát vị"
+      ],
+      "source": "SURG-26 §2.4, §5.2 (HerniaSurge 2023)",
+      "subtopic": "Kẹt so với nghẹt — đau từng cơn chuyển thành đau liên tục",
+      "text": "Một bệnh nhân nam 55 tuổi có khối thoát vị bẹn phải căng, đau quặn từng cơn 3 giờ nay. Trong giờ vừa qua, đau chuyển thành liên tục dữ dội, không giảm khi nằm yên; khối căng cứng, đau dữ dội khi chạm, da trên khối đỏ và nóng, sốt 38,5°C.\nChẩn đoán và xử trí nào sau đây đúng nhất?",
+      "topic": "Biến chứng thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo Gallegos 1991, xác suất tích lũy nghẹt của thoát vị đùi là 22% sau 3 tháng và 45% sau 21 tháng, trong khi thoát vị bẹn chỉ là 2,8% sau 3 tháng và 4,5% sau 2 năm. Tốc độ tăng nguy cơ nghẹt nhanh nhất trong 3 tháng đầu ở cả hai loại, vì vậy trì hoãn mổ thoát vị đùi là nguy hiểm.",
+      "id": "HERN-31",
+      "option_explanations": [
+        "Sai: 2,8% là xác suất tích lũy nghẹt sau 3 tháng của thoát vị bẹn, không phải thoát vị đùi.",
+        "Sai: 4,5% là xác suất tích lũy nghẹt sau 2 năm của thoát vị bẹn, không phải sau 3 tháng của thoát vị đùi.",
+        "Đúng: xác suất tích lũy nghẹt sau 3 tháng của thoát vị đùi là 22% theo Gallegos 1991.",
+        "Sai: 45% là xác suất tích lũy nghẹt sau 21 tháng của thoát vị đùi, không phải sau 3 tháng."
+      ],
+      "options": [
+        "2,8%",
+        "4,5%",
+        "22%",
+        "45%"
+      ],
+      "source": "SURG-26 §4.6 (Gallegos 1991)",
+      "subtopic": "Xác suất tích lũy nghẹt — Gallegos 1991",
+      "text": "Một phụ nữ 70 tuổi có thoát vị đùi không triệu chứng hỏi về nguy cơ nghẹt nếu trì hoãn mổ.\nTheo nghiên cứu Gallegos 1991, xác suất tích lũy nghẹt sau 3 tháng của thoát vị đùi là bao nhiêu?",
+      "topic": "Biến chứng thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Cổ bao hẹp chèn ép tĩnh mạch và bạch huyết trước vì thành tĩnh mạch mỏng và áp lực thấp, máu không thoát ra được nên tạng kẹt phù nề và to lên; tạng càng to thì cổ bao siết càng chặt, đến khi áp lực trong bao vượt áp lực động mạch thì máu động mạch không vào được và tạng bắt đầu thiếu máu rồi hoại tử.",
+      "id": "HERN-32",
+      "option_explanations": [
+        "Đúng: tĩnh mạch và bạch huyết bị chèn trước vì thành mỏng, áp lực thấp; tạng phù nề to lên rồi mới chèn động mạch gây thiếu máu.",
+        "Sai: động mạch có thành dày và áp lực cao nên bị chèn sau, không phải trước; tạng phù nề trước khi thiếu máu.",
+        "Sai: tĩnh mạch và bạch huyết đúng là bị chèn trước, nhưng hệ quả là tạng phù nề to lên chứ không thiếu máu ngay; động mạch chỉ bị chèn sau khi tạng đã phù nề.",
+        "Sai: thứ tự ngược — tĩnh mạch và bạch huyết bị chèn trước động mạch; phù nề xảy ra trước khi động mạch bị chèn, không phải tĩnh mạch bị chèn sau động mạch."
+      ],
+      "options": [
+        "Tĩnh mạch và bạch huyết bị chèn trước, tạng phù nề to lên rồi mới chèn động mạch",
+        "Động mạch bị chèn trước, tạng thiếu máu ngay mà không qua giai đoạn phù nề",
+        "Tĩnh mạch và bạch huyết bị chèn trước, tạng thiếu máu ngay mà không qua giai đoạn phù nề",
+        "Động mạch bị chèn trước, tạng phù nề to lên rồi mới chèn tĩnh mạch"
+      ],
+      "source": "SURG-26 §2.4",
+      "subtopic": "Chuỗi kẹt → nghẹt — tĩnh mạch bị chèn trước động mạch",
+      "text": "Trong chuỗi kẹt → nghẹt → hoại tử của một thoát vị, mạch máu nào bị chèn ép trước và hệ quả của nó là gì?",
+      "topic": "Biến chứng thoát vị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo dõi chờ chỉ chấp nhận được ở nam thoát vị bẹn không triệu chứng hoặc triệu chứng nhẹ. Nữ có thoát vị vùng bẹn nên mổ sớm vì tỉ lệ thoát vị đùi cao và hay bị bỏ sót; thoát vị đùi không bao giờ theo dõi chờ vì nguy cơ nghẹt rất cao; thoát vị bẹn có triệu chứng (đau tăng) thì mổ chương trình.",
+      "id": "HERN-33",
+      "option_explanations": [
+        "Sai: nữ có thoát vị vùng bẹn nên mổ sớm, vì ở nữ tỉ lệ thoát vị đùi cao và thoát vị đùi hay bị bỏ sót trong lần mổ đầu.",
+        "Sai: thoát vị bẹn đau tăng dần là thoát vị có triệu chứng, chỉ định mổ chương trình chứ không theo dõi chờ.",
+        "Sai: thoát vị đùi không bao giờ theo dõi chờ, kể cả không triệu chứng và đẩy lên được, vì xác suất nghẹt tích lũy rất cao.",
+        "Đúng: nam thoát vị bẹn không triệu chứng là đối tượng duy nhất trong 4 người phù hợp theo dõi chờ, với tái khám sau 6 tháng rồi hằng năm."
+      ],
+      "options": [
+        "Nữ 65 tuổi, thoát vị bẹn không triệu chứng, khối mềm và đẩy lên được",
+        "Nam 65 tuổi, thoát vị bẹn đau tăng dần, khối to hơn khi đứng lâu, đỡ đau khi nằm",
+        "Nam 65 tuổi, thoát vị đùi không triệu chứng, khối dưới dây chằng bẹn, đẩy lên được",
+        "Nam 65 tuổi, thoát vị bẹn không triệu chứng, khối mềm và đẩy lên được"
+      ],
+      "source": "SURG-26 §4.3, §5.2 (HerniaSurge 2018)",
+      "subtopic": "Theo dõi chờ — chỉ nam thoát vị bẹn không triệu chứng",
+      "text": "Trong 4 bệnh nhân sau, bệnh nhân nào phù hợp nhất với theo dõi chờ (watchful waiting) thay vì mổ?",
+      "topic": "Điều trị thoát vị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Mổ lưới là lựa chọn đầu tiên theo HerniaSurge, nhưng khâu mô Shouldice được khuyến cáo cho thoát vị gián tiếp nguyên phát ở nam trẻ dưới 40 tuổi khi phẫu thuật viên có chuyên môn, đặc biệt khi bệnh nhân từ chối lưới sau khi đã thảo luận đầy đủ. Kỹ thuật plug không được khuyến cáo vì tỉ lệ xói mòn cao hơn lưới phẳng, và Bassini không đủ bằng chứng mức cao.",
+      "id": "HERN-34",
+      "option_explanations": [
+        "Sai: Bassini là khâu mô 1 lớp, không đủ bằng chứng mức cao để được khuyến cáo riêng; Shouldice 4 lớp là khâu mô được khuyến cáo.",
+        "Đúng: nam trẻ dưới 40 tuổi, thoát vị gián tiếp nguyên phát nhỏ, từ chối lưới, phẫu thuật viên có kinh nghiệm Shouldice — đúng chỉ định khâu mô Shouldice.",
+        "Sai: kỹ thuật plug không được khuyến cáo vì tỉ lệ xói mòn cao hơn so với lưới phẳng.",
+        "Sai cho bệnh nhân này: Lichtenstein là lựa chọn đầu tiên nói chung, nhưng bệnh nhân từ chối lưới sau khi thảo luận và đủ điều kiện Shouldice; Lichtenstein là đáp án cho bệnh nhân chấp nhận lưới."
+      ],
+      "options": [
+        "Khâu mô Bassini 1 lớp, khâu gân kết hợp vào dây chằng bẹn bằng chỉ không tiêu",
+        "Khâu mô Shouldice 4 lớp, tái tạo thành sau ống bẹn bằng chính mô bệnh nhân",
+        "Mổ lưới plug, đặt nút lưới cuộn vào lỗ thoát vị rồi phủ lưới phẳng bên trên",
+        "Mổ lưới Lichtenstein, đặt lưới phẳng polypropylene tăng cường thành sau ống bẹn"
+      ],
+      "source": "SURG-26 §4.4, §5.2 (HerniaSurge 2018; HerniaSurge 2023)",
+      "subtopic": "Khâu mô Shouldice so với lưới Lichtenstein và plug",
+      "text": "Một bệnh nhân nam 28 tuổi có thoát vị bẹn gián tiếp nguyên phát nhỏ, không muốn đặt vật liệu lạ trong cơ thể. Phẫu thuật viên có nhiều kinh nghiệm với kỹ thuật khâu mô.\nLựa chọn nào sau đây phù hợp nhất cho bệnh nhân này?",
+      "topic": "Điều trị thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Thoát vị đùi phải mổ lưới kịp thời, ưu tiên nội soi; mổ nội soi đặt lưới ở khoang trước phúc mạc bao phủ cả lỗ bẹn và lỗ đùi, nên sửa được thoát vị đùi và phát hiện thoát vị bẹn kèm theo mà mổ mở phía trước có thể bỏ sót. Nữ có thoát vị vùng bẹn nên mổ nội soi nếu có chuyên môn.",
+      "id": "HERN-35",
+      "option_explanations": [
+        "Sai: thoát vị đùi không bao giờ theo dõi chờ, kể cả không triệu chứng.",
+        "Sai: khâu mô Bassini không đủ bằng chứng và không phải lựa chọn cho thoát vị đùi, vốn nên sửa bằng lưới.",
+        "Đúng: mổ nội soi đặt lưới trước phúc mạc bao phủ cả lỗ bẹn và lỗ đùi, là lựa chọn ưu tiên cho thoát vị đùi khi có chuyên môn.",
+        "Sai: Lichtenstein đặt lưới phía trước, tốt cho thoát vị bẹn nhưng không bao phủ lỗ đùi như lưới trước phúc mạc; không phải lựa chọn ưu tiên cho thoát vị đùi."
+      ],
+      "options": [
+        "Theo dõi chờ, khám lại sau 6 tháng rồi hằng năm, chỉ mổ khi triệu chứng tăng",
+        "Khâu mô Bassini, khâu gân kết hợp vào dây chằng bẹn để đóng lỗ thoát vị",
+        "Mổ nội soi TAPP, đặt lưới trước phúc mạc bao phủ lỗ bẹn và lỗ đùi",
+        "Mổ mở Lichtenstein, đặt lưới phía trước thành bụng tăng cường ống bẹn"
+      ],
+      "source": "SURG-26 §5.2 (HerniaSurge 2018)",
+      "subtopic": "Mổ thoát vị đùi — ưu tiên nội soi đặt lưới trước phúc mạc",
+      "text": "Một phụ nữ 70 tuổi có thoát vị đùi phải không biến chứng, được xếp mổ chương trình.\nLựa chọn nào sau đây phù hợp nhất?",
+      "topic": "Điều trị thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Vòng đùi giới hạn bởi dây chằng bẹn ở trước, dây chằng lược ở sau, tĩnh mạch đùi ở ngoài và dây chằng khuyết ở trong; dây chằng khuyết là bờ duy nhất có thể cắt an toàn để mở rộng vòng đùi khi thoát vị đùi nghẹt. Cắt dây chằng bẹn làm yếu thành bụng, cắt dây chằng lược không giải phóng được vòng, và đẩy ruột qua vòng hẹp mà không mở rộng có thể làm rách ruột hoại tử.",
+      "id": "HERN-36",
+      "option_explanations": [
+        "Đúng: dây chằng khuyết là bờ trong của vòng đùi, cắt nó mở rộng vòng đùi để giải phóng ruột bị nghẹt.",
+        "Sai: dây chằng bẹn là bờ trước của vòng đùi và là ranh giới bụng–đùi; cắt nó làm yếu thành bụng và không phải thao tác giải phóng vòng đùi.",
+        "Sai: đẩy ruột qua vòng đùi hẹp và cứng mà không mở rộng có thể làm rách đoạn ruột đã hoại tử.",
+        "Sai: dây chằng lược là bờ sau của vòng đùi, bám vào xương mu; cắt nó không mở rộng được vòng đùi."
+      ],
+      "options": [
+        "Cắt dây chằng khuyết ở phía trong vòng đùi để mở rộng vòng đùi",
+        "Cắt dây chằng bẹn ở phía trước vòng đùi để mở rộng vòng đùi bị nghẹt",
+        "Đẩy ruột trở lại ổ bụng mà không cần mở rộng vòng đùi",
+        "Cắt dây chằng lược ở phía sau vòng đùi để mở rộng vòng đùi bị nghẹt"
+      ],
+      "source": "SURG-26 §1.0, §1.5",
+      "subtopic": "Mổ thoát vị đùi nghẹt — cắt dây chằng khuyết",
+      "text": "Một phụ nữ 68 tuổi được mổ cấp cứu vì thoát vị đùi phải nghẹt, trong bao có quai ruột non đã hoại tử. Vòng đùi hẹp và cứng, ruột không thể đẩy trở lại ổ bụng.\nThao tác nào sau đây là cần thiết để giải phóng vòng đùi bị nghẹt?",
+      "topic": "Điều trị thoát vị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Khung chậu nữ rộng hơn nam nên lỗ đùi rộng hơn, ruột dễ chui qua ống đùi hơn; các lần mang thai còn làm tăng áp lực ổ bụng và giãn các dây chằng vùng chậu. Vì vậy thoát vị đùi chiếm tỉ trọng lớn trong các ca mổ thoát vị vùng bẹn ở nữ.",
+      "id": "HERN-37",
+      "option_explanations": [
+        "Sai: lỗ đùi hẹp hơn làm tăng nguy cơ kẹt chứ không làm tăng khả năng ruột chui qua; ở nữ lỗ đùi rộng hơn mới là yếu tố gây thoát vị đùi.",
+        "Đúng: khung chậu nữ rộng hơn nên lỗ đùi rộng hơn, ruột dễ chui qua ống đùi.",
+        "Sai: cơ thành bụng ở nữ không dày hơn nam; áp lực ổ bụng tăng ở nữ chủ yếu do mang thai, không phải do cơ dày.",
+        "Sai: độ dài ống bẹn không quyết định thoát vị đùi; thoát vị đùi chui qua ống đùi dưới dây chằng bẹn, không liên quan ống bẹn."
+      ],
+      "options": [
+        "Dây chằng bẹn ở nữ ngắn hơn nên lỗ đùi hẹp hơn, ruột dễ bị kẹt khi áp lực ổ bụng tăng",
+        "Khung chậu nữ rộng hơn nên lỗ đùi rộng hơn, ruột dễ chui qua khi áp lực ổ bụng tăng",
+        "Cơ thành bụng ở nữ dày hơn nên áp lực ổ bụng cao hơn khi ho, đẩy ruột qua lỗ đùi",
+        "Ống bẹn ở nữ dài hơn nên ruột dễ chui qua lỗ đùi xuống đùi khi đứng lâu, ho hoặc rặn"
+      ],
+      "source": "SURG-26 §1.5",
+      "subtopic": "Vì sao nữ hay gặp thoát vị đùi — khung chậu rộng",
+      "text": "Một phụ nữ 62 tuổi, sinh 4 con, có thoát vị đùi phải.\nYếu tố giải phẫu nào sau đây giải thích vì sao thoát vị đùi hay gặp ở nữ hơn nam?",
+      "topic": "Thoát vị theo giới và tuổi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Ở trẻ em, thoát vị bẹn gián tiếp là bẩm sinh do ống phúc mạc–tinh mạc (processus vaginalis) không đóng kín sau khi tinh hoàn di chuyển xuống bìu, để lại đường thông từ ổ bụng xuống bìu; ruột chui vào đường thông mỗi khi áp lực ổ bụng tăng (rặn, khóc) và xẹp khi nằm ngủ.",
+      "id": "HERN-38",
+      "option_explanations": [
+        "Sai: nang nước thừng tinh là dịch ứ, khối căng không xẹp hoàn toàn khi nằm và không có ruột trong bao, khác với thoát vị.",
+        "Đúng: ống phúc mạc–tinh mạc còn mở để lại đường thông ổ bụng–bìu, ruột chui vào khi áp lực ổ bụng tăng và xẹp khi nằm ngủ.",
+        "Sai: mỡ tiền phúc mạc có thể tạo khối phồng vùng bẹn ở người lớn, nhưng ở trẻ em khối mềm dọc thừng tinh xuống bìu là bao thoát vị qua ống phúc mạc–tinh mạc còn mở.",
+        "Sai: lỗ bẹn sâu rộng bẩm sinh có thể đi kèm, nhưng đường thông bẩm sinh tạo bao thoát vị là ống phúc mạc–tinh mạc còn mở, không phải chỉ lỗ bẹn sâu rộng."
+      ],
+      "options": [
+        "Nang nước thừng tinh, dịch ứ trong ống phúc mạc–tinh mạc đã đóng kín",
+        "Ống phúc mạc–tinh mạc còn mở, ruột chui vào đường thông từ ổ bụng",
+        "Mỡ tiền phúc mạc chui qua lỗ bẹn sâu tạo thành khối phồng vùng bẹn",
+        "Lỗ bẹn sâu bẩm sinh rộng, bao phúc mạc phồng ra mỗi khi áp lực ổ bụng tăng"
+      ],
+      "source": "SURG-26 §1.4, §2.2",
+      "subtopic": "Thoát vị bẹn gián tiếp bẩm sinh ở trẻ em — ống phúc mạc–tinh mạc",
+      "text": "Một bé trai 5 tuổi có khối phồng bẹn phải mỗi khi rặn đi tiêu, khối xẹp khi nằm ngủ. Khám thấy khối mềm, dọc theo thừng tinh, có thể xuống bìu.\nCơ chế nào sau đây giải thích thoát vị này?",
+      "topic": "Thoát vị theo giới và tuổi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Ống Nuck là túi phúc mạc đi theo dây chằng tròn ở nữ, tương ứng với ống phúc mạc–tinh mạc ở nam; khi ống Nuck không đóng kín sau sinh, phúc mạc và ruột có thể chui theo dây chằng tròn xuống môi lớn, tạo thành thoát vị bẹn gián tiếp bẩm sinh ở bé gái.",
+      "id": "HERN-39",
+      "option_explanations": [
+        "Sai: thoát vị đùi chui qua lỗ đùi dưới dây chằng bẹn, không đi dọc dây chằng tròn xuống môi lớn; khối này dọc theo dây chằng tròn.",
+        "Sai: u nang dây chằng tròn là nang chứa dịch dọc dây chằng tròn, không thông với ổ bụng nên không phồng khi khóc và xẹp khi ngủ.",
+        "Đúng: ống Nuck còn mở là đường thông từ ổ bụng theo dây chằng tròn xuống môi lớn, tương ứng với ống phúc mạc–tinh mạc ở nam.",
+        "Sai: hạch bẹn to là khối chắc, đau, không thay đổi khi khóc hay khi ngủ; khối này mềm, phồng khi khóc và xẹp khi ngủ."
+      ],
+      "options": [
+        "Thoát vị đùi qua lỗ đùi, ruột chui xuống ống đùi dưới dây chằng bẹn",
+        "U nang dây chằng tròn, nang chứa dịch dọc theo dây chằng tròn",
+        "Ống Nuck còn mở, phúc mạc chui theo dây chằng tròn xuống môi lớn",
+        "Hạch bẹn to do nhiễm trùng vùng dẫn lưu, hạch chắc và đau"
+      ],
+      "source": "SURG-26 §1.0, §1.4",
+      "subtopic": "Ống Nuck ở nữ",
+      "text": "Một bé gái 7 tuổi có khối phồng bẹn phải mỗi khi khóc, xẹp khi ngủ. Khám thấy khối mềm dọc theo dây chằng tròn, hướng xuống môi lớn.\nCơ chế nào sau đây giải thích thoát vị này?",
+      "topic": "Thoát vị theo giới và tuổi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Khối phồng xuất hiện dưới dây chằng bẹn sau mổ thoát vị bẹn ở nữ phải nghĩ đến thoát vị đùi bị bỏ sót trong lần mổ đầu trước tiên: khoảng 40% ca mổ lại ở nữ phát hiện 'tái phát' thực chất là thoát vị đùi đã bị bỏ sót. Lần mổ đầu chỉ sửa lỗ bẹn mà không kiểm tra lỗ đùi.",
+      "id": "HERN-40",
+      "option_explanations": [
+        "Đúng: khối dưới dây chằng bẹn sau mổ thoát vị bẹn ở nữ là thoát vị đùi bị bỏ sót trong lần mổ đầu — khoảng 40% ca mổ lại ở nữ.",
+        "Sai: tái phát thật sự qua lỗ bẹn đã mổ gây khối phồng tại vị trí mổ cũ trên dây chằng bẹn, không phải dưới dây chằng bẹn.",
+        "Sai: u mỡ dây tinh tạo khối phồng thật, nhưng siêu âm ở đây thấy bao thoát vị chứa mạc nối chứ không phải khối mỡ đặc; khối nằm dưới dây chằng bẹn gợi ý thoát vị đùi bị bỏ sót.",
+        "Sai: tụ dịch quanh lưới là khối mềm chứa dịch, tự hết theo thời gian; siêu âm ở đây thấy bao thoát vị chứa mạc nối."
+      ],
+      "options": [
+        "Thoát vị đùi bị bỏ sót trong lần mổ đầu, nay phồng dưới dây chằng bẹn",
+        "Thoát vị bẹn tái phát thật sự qua lỗ bẹn đã mổ vì lưới xô lệch hoặc quá nhỏ",
+        "U mỡ dây tinh, khối mỡ lành tính trong ống bẹn gây phồng vùng bẹn",
+        "Tụ dịch quanh lưới sau mổ, khối mềm và tự hết theo thời gian"
+      ],
+      "source": "SURG-26 §0, §11 Tip 18",
+      "subtopic": "Thoát vị đùi bị bỏ sót — tái phát giả sau mổ ở nữ",
+      "text": "Một phụ nữ 70 tuổi đã mổ thoát vị bẹn phải 2 năm trước, nay đến khám vì khối phồng nhỏ xuất hiện dưới dây chằng bẹn cùng bên, ấn đau nhẹ. Siêu âm thấy bao thoát vị chứa mạc nối.\nChẩn đoán nào sau đây phải nghĩ đến đầu tiên?",
+      "topic": "Thoát vị theo giới và tuổi",
+      "type": "vignette"
+    }
+  ],
+  "title": "SURG-26: Thoát vị bẹn và thoát vị đùi",
+  "updated": "2026-11-29T15:50:00Z",
+  "version": 1
+}
