@@ -1,0 +1,1884 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_vet_thuong_mach_mau_ngoai_vi",
+  "lesson": "VTMM",
+  "group": "Ngoại khoa",
+  "title": "Vết thương mạch máu ngoại vi",
+  "description": "Bank Vết thương mạch máu ngoại vi: 78 câu (VTMM-01..78), bao phủ 100% ý thi được lâm sàng/giải phẫu/bệnh học của bài Bot G 30/11/2026 — phân loại tổn thương thành mạch, dấu hiệu cứng/mềm, ABI, CTA, C-ABCDE, kỹ thuật nối mạch, shunt, cắt cân, MESS. Không hỏi về nghiên cứu. Vòng sửa bổ sung r7 (01/12, theo lệnh Hưng): 53 câu sửa cue, tập trung cụm ABI.",
+  "updated": "2026-11-30T17:17:13Z",
+  "questions": [
+    {
+      "bloom": "Remember",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Bài định nghĩa vết thương mạch máu ngoại vi là tổn thương động mạch và/hoặc tĩnh mạch chi trên và chi dưới, do xuyên thấu, chấn thương tù hoặc thủ thuật (WTA 2011).",
+      "id": "VTMM-01",
+      "option_explanations": [
+        "Động mạch vành và động mạch chủ ngực thuộc mạch máu trung tâm, không phải mạch máu ngoại vi chi.",
+        "Đúng định nghĩa của bài: động mạch và/hoặc tĩnh mạch chi trên và chi dưới.",
+        "Vết thương phần mềm không kèm tổn thương mạch máu thì không phải vết thương mạch máu.",
+        "Xơ vữa gây hẹp lòng mạch là bệnh lý mạn tính của động mạch và tĩnh mạch chi, không phải vết thương mạch máu do chấn thương."
+      ],
+      "options": [
+        "Tổn thương động mạch và/hoặc tĩnh mạch trung tâm ở ngực do chấn thương.",
+        "Tổn thương động mạch và/hoặc tĩnh mạch chi trên và chi dưới do chấn thương.",
+        "Tổn thương phần mềm chi trên và/hoặc chi dưới, không kèm tổn thương mạch máu.",
+        "Bệnh mạn tính của động mạch và/hoặc tĩnh mạch chi trên và chi dưới do xơ vữa."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Định nghĩa",
+      "text": "Vết thương mạch máu ngoại vi được định nghĩa là tổn thương nào sau đây?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Bài chia 3 nhóm nguyên nhân: xuyên thấu, chấn thương tù và thủ thuật (iatrogenic) như chọc động mạch, đặt catheter, phẫu thuật vùng lân cận.",
+      "id": "VTMM-02",
+      "option_explanations": [
+        "Xuyên thấu là dao đâm, đạn bắn, mảnh vỡ — không phải chọc kim làm thủ thuật.",
+        "Chấn thương tù là gãy xương, trật khớp, dập nát — không có yếu tố này ở đây.",
+        "Không có bằng chứng thành mạch yếu sẵn hay bệnh lý tự phát trong vignette này.",
+        "Đúng: tổn thương do thủ thuật (iatrogenic) — chọc động mạch đùi để đặt catheter."
+      ],
+      "options": [
+        "Chấn thương xuyên thấu do vật nhọn đâm trực tiếp vào mạch máu.",
+        "Chấn thương tù do gãy xương kéo giãn và xé rách thành mạch.",
+        "Bệnh lý mạch máu tự phát do thành mạch yếu sẵn từ trước.",
+        "Tổn thương do thủ thuật (iatrogenic) trong can thiệp mạch máu."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Nhóm nguyên nhân",
+      "text": "Một bệnh nhân 55 tuổi được chọc động mạch đùi để đặt catheter tim mạch. Sau thủ thuật, vùng bẹn sưng đau, nghe thấy tiếng thổi và sờ thấy rung tại chỗ chọc.\nCơ chế gây tổn thương mạch máu trong trường hợp này thuộc nhóm nguyên nhân nào?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Bài nêu tiên lượng phụ thuộc 3 thứ: mức độ mất máu (chết vì chảy máu), thời gian thiếu máu chi (mất chi vì hoại tử) và tổn thương phối hợp (gãy xương, thần kinh, hội chứng khoang). Tuổi, vị trí chi và mức độ sốc không nằm trong 3 yếu tố tiên lượng này — tuổi và sốc chỉ là thành phần của thang MESS (§5.1).",
+      "id": "VTMM-03",
+      "option_explanations": [
+        "Đủ 3 yếu tố tiên lượng theo bài: mất máu, thời gian thiếu máu chi, tổn thương phối hợp.",
+        "Tuổi bệnh nhân không nằm trong 3 yếu tố tiên lượng của bài.",
+        "Thiếu thời gian thiếu máu chi và tổn thương phối hợp; tuổi và mức độ sốc không nằm trong 3 yếu tố tiên lượng ở §1 (chúng là thành phần của thang MESS, §5.1).",
+        "Thiếu mức độ mất máu và tổn thương phối hợp; tuổi bệnh nhân và vị trí chi tổn thương không nằm trong 3 yếu tố tiên lượng của bài."
+      ],
+      "options": [
+        "Mức độ mất máu, thời gian thiếu máu chi, tổn thương phối hợp.",
+        "Mức độ mất máu, thời gian thiếu máu chi, tuổi của bệnh nhân.",
+        "Mức độ mất máu, tuổi bệnh nhân, mức độ sốc khi nhập viện.",
+        "Thời gian thiếu máu chi, tuổi bệnh nhân, vị trí chi tổn thương."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Yếu tố tiên lượng",
+      "text": "Tiên lượng của vết thương mạch máu ngoại vi phụ thuộc vào những yếu tố nào?",
+      "topic": "Sinh lý bệnh thiếu máu chi",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Đứt một phần: thành mạch bị mô xung quanh giữ căng, không co rút được nên máu phun liên tục — chảy máu nhiều nhất. Ngược lại, đứt hoàn toàn thì hai đầu co rút và co thắt nên chảy máu ít hơn tưởng.",
+      "id": "VTMM-04",
+      "option_explanations": [
+        "Vạt nội mạc gây huyết khối tắc mạch dần, không gây chảy máu ồ ạt ra ngoài.",
+        "Co rút và co thắt là cơ chế của đứt hoàn toàn, làm chảy máu ít hơn — ngược với vignette này.",
+        "Đúng: thành mạch bị mô xung quanh giữ căng, không co rút được, máu phun liên tục.",
+        "Máu được ngoại mạc giữ lại là giả phình mạch — khối phồng đập theo mạch, không phải máu phun liên tục."
+      ],
+      "options": [
+        "Vạt nội mạc lật vào lòng mạch gây huyết khối làm tắc mạch dần dần theo thời gian.",
+        "Hai đầu mạch co rút vào trong và co thắt mạch làm hạn chế chảy máu ra ngoài.",
+        "Thành mạch bị mô xung quanh giữ căng nên không co rút được.",
+        "Máu thoát ra được ngoại mạc và mô mềm giữ lại thành khối phồng đập theo mạch."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Đứt một phần thành mạch",
+      "text": "Một thanh niên 28 tuổi bị dao đâm vào đùi. Máu phun thành tia liên tục, lượng máu mất rất nhiều dù vết thương ngoài da chỉ dài khoảng 2 cm.\nVì sao vết đứt một phần thành động mạch lại chảy máu nhiều nhất?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Đứt hoàn toàn: hai đầu co rút vào trong và co thắt mạch nên chảy máu ít hơn tưởng, nhưng chi mất máu nuôi hoàn toàn — bàn tay lạnh, nhợt, mất mạch. Đừng đánh giá mức độ tổn thương bằng lượng máu thấy được.",
+      "id": "VTMM-05",
+      "option_explanations": [
+        "Đúng: co rút và co thắt hạn chế chảy máu, nhưng chi mất máu nuôi hoàn toàn.",
+        "Thành mạch bị giữ căng không co rút được là cơ chế của đứt một phần — chảy máu nhiều, ngược vignette.",
+        "Vạt nội mạc gây tắc mạch dần dần sau chấn thương tù, không phải đứt hoàn toàn.",
+        "Máu được ngoại mạc giữ lại là giả phình mạch, không giải thích bàn tay lạnh, nhợt, mất mạch."
+      ],
+      "options": [
+        "Hai đầu động mạch co rút vào trong và co thắt nên chảy máu ít, nhưng chi mất máu nuôi hoàn toàn.",
+        "Thành mạch bị mô xung quanh giữ căng nên không co rút được, máu phun liên tục, chảy máu nhiều nhất.",
+        "Vạt nội mạc lật vào lòng mạch sau chấn thương tù, tiểu cầu bám vào gây huyết khối tắc mạch dần.",
+        "Máu thoát qua lỗ thủng thành mạch nhưng được ngoại mạc và mô mềm giữ lại thành khối phồng."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Đứt hoàn toàn thành mạch",
+      "text": "Một công nhân bị máy cắt đứt hoàn toàn động mạch cánh tay. Lượng máu chảy ra tại hiện trường ít hơn nhiều so với dự đoán, nhưng bàn tay lạnh, nhợt và mất mạch quay.\nGiải thích nào đúng nhất cho diễn tiến này?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Nội mạc (intima) là lớp mỏng manh và kém đàn hồi nhất nên rách trước khi thành mạch bị kéo giãn — tạo vạt nội mạc gây huyết khối tắc mạch dần.",
+      "id": "VTMM-06",
+      "option_explanations": [
+        "Trung mạc là lớp cơ trơn dày, đàn hồi tốt hơn nội mạc nên không rách trước.",
+        "Ngoại mạc là lớp mô liên kết bao ngoài, dai và đàn hồi hơn nội mạc.",
+        "Sai: kéo giãn đủ mạnh làm rách nội mạc — không phải chỉ co thắt thoáng qua; co thắt tự hồi phục là một thể khác, không phải cơ chế ở đây.",
+        "Đúng: nội mạc là lớp mỏng manh và kém đàn hồi nhất, rách trước tiên."
+      ],
+      "options": [
+        "Lớp trung mạc — lớp cơ trơn dày nhất, co giãn tốt nhất của thành động mạch.",
+        "Lớp ngoại mạc — lớp mô liên kết dai bao quanh ngoài cùng thành mạch.",
+        "Không lớp nào rách — thành mạch chỉ co thắt tạm thời rồi hồi phục.",
+        "Lớp nội mạc — lớp lót trong cùng, mỏng nhất của thành mạch."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Lớp nội mạc",
+      "text": "Một bệnh nhân tai nạn giao thông bị kéo giãn mạnh động mạch đùi nhưng da không rách, không chảy máu ra ngoài.\nChấn thương tù kéo giãn thành mạch như vậy làm lớp nào của thành mạch rách trước tiên?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Vạt nội mạc (intimal flap) lật vào lòng mạch gây rối loạn dòng chảy, tiểu cầu bám vào tạo huyết khối rồi tắc mạch: chi thiếu máu dần, không chảy máu ra ngoài nên dễ bỏ sót. Mạch yếu dần rồi mất sau vài giờ là dấu hiệu điển hình — cần khám lại nhiều lần.",
+      "id": "VTMM-07",
+      "option_explanations": [
+        "Đứt hoàn toàn gây mất máu nuôi ngay lập tức, không phải thiếu máu dần sau 6 giờ.",
+        "Đúng: vạt nội mạc gây huyết khối tắc mạch dần dần, không chảy máu ra ngoài.",
+        "Giả phình vỡ gây chảy máu ồ ạt ra ngoài — vignette này không có chảy máu ngoài.",
+        "Co thắt mạch tự hồi phục, mạch sẽ trở lại — ngược với mạch mất hẳn và bàn chân lạnh, tê."
+      ],
+      "options": [
+        "Đứt hoàn toàn động mạch khiến chi mất máu nuôi ngay lập tức sau chấn thương.",
+        "Vạt nội mạc lật vào lòng mạch gây huyết khối làm tắc mạch dần dần.",
+        "Giả phình mạch vỡ đột ngột gây chảy máu ồ ạt ra ngoài vết thương và tụt huyết áp nhanh.",
+        "Co thắt mạch thoáng qua sau chấn thương rồi tự hồi phục sau vài giờ, mạch trở lại bình thường."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Vạt nội mạc",
+      "text": "Một bệnh nhân 40 tuổi bị tai nạn giao thông, chấn thương tù vùng đùi, không chảy máu ra ngoài. Lúc đầu bắt được mạch mu chân yếu, 6 giờ sau mạch mất hẳn, bàn chân lạnh và tê.\nCơ chế nào giải thích diễn tiến thiếu máu dần dần này?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Giả phình mạch (pseudoaneurysm): máu thoát qua lỗ thủng thành mạch nhưng được ngoại mạc và mô mềm xung quanh giữ lại; khối phồng đập theo mạch, thông với lòng động mạch; không đủ 3 lớp thành mạch như phình thật nên nguy cơ vỡ cao.",
+      "id": "VTMM-08",
+      "option_explanations": [
+        "Máu tụ không đập không giải thích khối phồng đập theo nhịp tim.",
+        "Rò động–tĩnh mạch gây tiếng thổi và rung, không gây khối phồng đập theo mạch.",
+        "Đúng: giả phình mạch — máu thoát qua lỗ thủng được ngoại mạc và mô mềm giữ lại.",
+        "Phình thật có đủ các lớp thành mạch cùng phồng lên — giả phình thì không đủ 3 lớp."
+      ],
+      "options": [
+        "Máu tụ không đập — máu đông lại trong mô mềm sau chấn thương, không thông với lòng mạch.",
+        "Rò động–tĩnh mạch — máu động mạch chảy thẳng sang tĩnh mạch kề bên gây tiếng thổi và rung.",
+        "Giả phình mạch — máu thoát qua lỗ thủng được ngoại mạc và mô mềm giữ lại thành khối phồng.",
+        "Phình mạch thật — thành mạch giãn khu trú nhưng các lớp còn nguyên vẹn, không có lỗ thủng."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Giả phình mạch",
+      "text": "Một bệnh nhân sau chọc động mạch đùi thấy vùng bẹn xuất hiện khối phồng, sờ thấy đập theo nhịp tim, da trên khối căng bóng.\nTổn thương nào phù hợp nhất?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Rò động–tĩnh mạch (arteriovenous fistula, AVF): động mạch và tĩnh mạch kề nhau cùng tổn thương, máu động mạch chảy thẳng sang tĩnh mạch gây tiếng thổi (bruit) và rung (thrill); lâu dài gây suy tim cung lượng cao.",
+      "id": "VTMM-09",
+      "option_explanations": [
+        "Đúng: rò động–tĩnh mạch giải thích cả tiếng thổi, rung lẫn suy tim cung lượng cao về sau.",
+        "Giả phình mạch gây khối phồng đập theo mạch, không gây tiếng thổi, rung hay suy tim.",
+        "Vạt nội mạc gây thiếu máu chi dần dần, không gây tiếng thổi, rung hay suy tim.",
+        "Co thắt mạch thoáng qua và tự hồi phục, không kéo dài 2 tháng hay gây suy tim."
+      ],
+      "options": [
+        "Rò động–tĩnh mạch — máu động mạch chảy thẳng sang tĩnh mạch kề bên.",
+        "Giả phình mạch — máu thoát qua lỗ thủng được mô mềm giữ lại thành khối phồng đập theo mạch.",
+        "Vạt nội mạc — huyết khối tắc dần lòng mạch gây thiếu máu chi từ từ sau chấn thương tù.",
+        "Co thắt mạch — mạch co lại thoáng qua làm giảm tưới máu chi tạm thời rồi tự hồi phục."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Rò động–tĩnh mạch",
+      "text": "Một bệnh nhân bị đạn bắn vùng đùi 2 tháng trước. Hiện nghe tiếng thổi liên tục tại vết thương cũ, sờ thấy rung, bệnh nhân khó thở khi gắng sức, tim đập nhanh, phù chân.\nTổn thương nào giải thích toàn bộ diễn tiến này?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Co thắt mạch (vasospasm) gây giảm hoặc mất mạch thoáng qua rồi tự hồi phục — nhưng hiếm. Bài dặn: đừng vội chẩn đoán co thắt mạch khi chi đang đe dọa (đau tăng, lạnh, nhợt, mạch yếu) — phải xử trí như tổn thương mạch thật cho tới khi chứng minh ngược lại.",
+      "id": "VTMM-10",
+      "option_explanations": [
+        "Co thắt mạch thoáng qua và tự hồi phục là một thể thật, nhưng hiếm — không vội kết luận khi chi đang đe dọa.",
+        "Hồi sức rồi đánh giá lại là bước hỗ trợ, nhưng không thay thế xử trí như tổn thương mạch thật khi chi đang đe dọa.",
+        "Đứt hoàn toàn gây mất mạch hẳn và mất máu nuôi ngay; ở đây mạch quay vẫn bắt được yếu, chưa đủ để khẳng định đứt hoàn toàn.",
+        "Đúng: co thắt mạch hiếm, không vội kết luận khi chi đe dọa — xử trí như tổn thương mạch thật."
+      ],
+      "options": [
+        "Co thắt mạch thoáng qua, theo dõi chờ mạch tự hồi phục dần.",
+        "Chưa kết luận được nguyên nhân, hồi sức rồi đánh giá lại mạch hai bên.",
+        "Động mạch đã đứt hoàn toàn, chuyển mổ nối mạch ngay lập tức.",
+        "Chưa kết luận co thắt mạch, xử trí như tổn thương mạch thật."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Co thắt mạch",
+      "text": "Một bệnh nhân bị chấn thương tù cẳng tay, mạch quay bắt yếu, bàn tay lạnh và nhợt, đau tăng dần. Một đồng nghiệp cho rằng đây chỉ là co thắt mạch thoáng qua và đề nghị theo dõi chờ mạch hồi phục.\nĐánh giá nào đúng nhất?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Chuỗi thiếu máu chi: thiếu oxy gây chuyển hóa yếm khí và toan lactic, phù nề trong khoang cân kín gây hội chứng khoang (compartment syndrome), chèn ép thêm mạch máu — vòng xoắn làm thiếu máu nặng thêm.",
+      "id": "VTMM-11",
+      "option_explanations": [
+        "Tăng kali máu là hậu quả của tổn thương tái tưới máu, không phải chuỗi gây phù và chèn ép mạch tại chỗ.",
+        "Đúng: thiếu oxy, yếm khí, toan lactic, phù trong khoang kín, hội chứng khoang, chèn ép mạch.",
+        "Huyết khối tĩnh mạch sâu không phải chuỗi sinh lý bệnh của thiếu máu động mạch sau chấn thương.",
+        "Co thắt mạch thoáng qua và tự hồi phục, không gây sưng căng và đau tăng dần như vignette."
+      ],
+      "options": [
+        "Tăng kali máu do cơ hoại tử gây rối loạn nhịp tim, tim giảm cung lượng khiến tưới máu chi giảm.",
+        "Thiếu oxy gây yếm khí và toan lactic, phù trong khoang kín gây hội chứng khoang chèn ép mạch.",
+        "Huyết khối tĩnh mạch sâu do máu ứ trệ gây tắc tĩnh mạch, máu ứ lại trong chi gây phù nề.",
+        "Co thắt mạch sau chấn thương làm mạch co tạm thời, tưới máu giảm rồi tự hồi phục dần dần."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Chuỗi thiếu máu chi",
+      "text": "Một bệnh nhân bị tắc động mạch đùi sau chấn thương, chi thiếu máu đã 4 giờ. Cẳng chân bắt đầu sưng căng, đau tăng dần dù không có thêm chảy máu.\nChuỗi sinh lý bệnh nào đang diễn ra và làm thiếu máu nặng thêm?",
+      "topic": "Sinh lý bệnh thiếu máu chi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Thời gian thiếu máu ấm (warm ischemia) trên 6 giờ — 'golden six hours' — làm nguy cơ cắt cụt tăng vọt. Đây là một trong hai con số phải thuộc lòng của bài (cùng ABI 0,9).",
+      "id": "VTMM-12",
+      "option_explanations": [
+        "Đã quá 6 giờ thiếu máu ấm — không còn trong thời gian an toàn để trì hoãn.",
+        "Bệnh nhân đã thiếu máu 7 giờ, vượt mốc 6 giờ — không còn trong thời gian an toàn.",
+        "Đúng: thiếu máu ấm quá 6 giờ làm nguy cơ cắt cụt tăng vọt, cần tái tưới máu khẩn cấp.",
+        "Chi thiếu máu 7 giờ không tự hồi phục khi chỉ theo dõi — cần tái tưới máu khẩn cấp."
+      ],
+      "options": [
+        "Chưa quá thời gian an toàn, trì hoãn tái tưới máu thêm 12 giờ nữa cũng không tăng nguy cơ.",
+        "Thiếu máu ấm mới 3 giờ, nguy cơ cắt cụt chưa tăng vọt, chuẩn bị mổ thường quy.",
+        "Thiếu máu ấm quá 6 giờ làm nguy cơ cắt cụt tăng vọt, cần tái tưới máu khẩn cấp.",
+        "Thiếu máu 7 giờ chưa vượt ngưỡng nguy hiểm, chi sẽ tự hồi phục sau 48 giờ theo dõi."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Thiếu máu ấm 6 giờ",
+      "text": "Một bệnh nhân bị đứt động mạch khoeo trong tai nạn giao thông, chi không có máu nuôi đã 7 giờ kể từ lúc bị thương.\nÝ nghĩa của mốc thời gian này là gì?",
+      "topic": "Sinh lý bệnh thiếu máu chi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Tổn thương tái tưới máu (reperfusion injury): sau khi máu trở lại, gốc tự do, phù nề tăng, myoglobin từ cơ hoại tử gây suy thận và tăng kali máu. Đây là dấu hiệu tái tưới máu cần theo dõi sau nối mạch.",
+      "id": "VTMM-13",
+      "option_explanations": [
+        "Đúng: tái tưới máu giải thích cả phù tăng, nước tiểu sẫm màu do myoglobin, tăng kali và suy thận.",
+        "Nhiễm khuẩn vết mổ không gây nước tiểu sẫm màu do myoglobin hay tăng kali máu cấp sau nối mạch.",
+        "Huyết khối tại chỗ nối gây thiếu máu trở lại — chi lạnh, mất mạch — không gây myoglobin niệu hay suy thận.",
+        "Hội chứng khoang gây sưng đau chi nhưng không giải thích nước tiểu sẫm màu, tăng kali và suy thận."
+      ],
+      "options": [
+        "Tổn thương tái tưới máu — phù nề tăng nhanh, myoglobin niệu, tăng kali máu, suy thận.",
+        "Nhiễm khuẩn vết mổ — sưng đau chi, sốt cao, bạch cầu tăng, creatinin tăng do nhiễm khuẩn huyết.",
+        "Huyết khối tại chỗ nối — chi lạnh và nhợt, mất mạch trở lại, đau tăng, cần mổ lại nối mạch ngay.",
+        "Hội chứng khoang — chi sưng căng và đau tăng, đau nhiều khi kéo giãn thụ động, cần cắt cân giải áp ngay."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Tổn thương tái tưới máu",
+      "text": "Một bệnh nhân được nối lại động mạch đùi sau 5 giờ thiếu máu. Sau mổ, chi sưng to nhanh, nước tiểu sẫm màu, kali máu tăng, creatinin tăng.\nCơ chế nào giải thích diễn tiến này?",
+      "topic": "Sinh lý bệnh thiếu máu chi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Trật khớp gối sau là manh mối kinh điển của tổn thương động mạch khoeo (popliteal artery) — hay gặp nhất và nguy hiểm nhất trong các tổn thương đi kèm. Các manh mối khác: gãy trên lồi cầu xương cánh tay ở trẻ em (động mạch cánh tay), gãy mâm chày cao, trật khớp khuỷu trước, gãy xương đùi hoặc chày nhiều đoạn.",
+      "id": "VTMM-14",
+      "option_explanations": [
+        "Động mạch cánh tay đi kèm gãy trên lồi cầu xương cánh tay ở trẻ em hoặc trật khớp khuỷu trước, không phải trật gối sau.",
+        "Động mạch đùi chung ở vùng bẹn/đùi trên, không đi ngay sau khớp gối và không phải động mạch nguy cơ cao nhất ở đây.",
+        "Động mạch chày sau nằm ở cẳng chân, đi sau mắt cá trong, không phải động mạch bị đe dọa trực tiếp khi trật khớp gối sau.",
+        "Đúng: động mạch khoeo đi ngay sau khớp gối, hay gặp nhất và nguy hiểm nhất khi trật khớp gối sau."
+      ],
+      "options": [
+        "Động mạch cánh tay — đi sát khớp khuỷu, dễ tổn thương khi trật khớp khuỷu trước.",
+        "Động mạch đùi chung — đi dưới dây chằng bẹn, dễ tổn thương khi gãy xương đùi.",
+        "Động mạch chày sau — đi sau mắt cá trong, dễ tổn thương khi gãy xương chày.",
+        "Động mạch khoeo — đi ngay sau khớp gối, là động mạch chính nuôi cẳng chân."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Trật khớp gối sau và động mạch khoeo",
+      "text": "Một bệnh nhân 30 tuổi bị tai nạn giao thông, trật khớp gối sau, đầu gối biến dạng, mạch mu chân bắt yếu.\nĐộng mạch nào có nguy cơ tổn thương cao nhất và nguy hiểm nhất trong trường hợp này?",
+      "topic": "Phân loại tổn thương thành mạch",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Chảy máu động mạch theo nhịp (pulsatile hemorrhage) là 1 trong 5 dấu hiệu cứng (hard signs) — máu phun thành tia theo nhịp tim chứng tỏ động mạch lớn bị tổn thương.",
+      "id": "VTMM-15",
+      "option_explanations": [
+        "Vết thương gần động mạch lớn là dấu hiệu mềm, nhưng máu phun theo nhịp trong vignette này là dấu hiệu cứng.",
+        "Đúng: dấu hiệu cứng — máu phun theo nhịp tim chứng tỏ động mạch lớn bị tổn thương.",
+        "Hội chứng khoang gây đau tăng và căng cứng chi, không phải máu phun thành tia theo nhịp.",
+        "Tái tưới máu xảy ra sau khi máu trở lại chi, không phải chảy máu phun thành tia theo nhịp tại vết thương."
+      ],
+      "options": [
+        "Dấu hiệu mềm — vết thương gần đường đi của một động mạch lớn, máu đã cầm.",
+        "Dấu hiệu cứng — máu phun thành tia theo nhịp tim, chứng tỏ động mạch lớn bị tổn thương.",
+        "Dấu hiệu hội chứng khoang — chi sưng căng cứng, đau tăng dần, đau khi kéo giãn thụ động.",
+        "Dấu hiệu tái tưới máu — chi phù tăng, nước tiểu sẫm màu sau khi nối mạch."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Chảy máu theo nhịp",
+      "text": "Một thanh niên bị dao đâm vào đùi, máu phun thành tia theo nhịp tim, ướt đẫm quần áo trong vài phút.\nDấu hiệu chảy máu này được xếp vào nhóm nào?",
+      "topic": "Dấu hiệu cứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Khối máu tụ to nhanh hoặc đập theo mạch (expanding/pulsatile hematoma) là dấu hiệu cứng: máu đang thoát ra ngoài lòng mạch, tụ to dần — một dấu hiệu cứng đã đủ chỉ định mổ ngay, không chụp CTA.",
+      "id": "VTMM-16",
+      "option_explanations": [
+        "Máu tụ nhỏ đã cầm máu, không to thêm mới là dấu hiệu mềm — vignette này ngược lại (to nhanh, đập theo mạch).",
+        "Rối loạn đông máu toàn thân không gây máu tụ to nhanh và đập theo nhịp tim tại chỗ.",
+        "Đúng: máu tụ to nhanh/đập là dấu hiệu cứng, máu đang thoát ra ngoài lòng mạch — cần mổ ngay, không chụp CTA.",
+        "Giả phình khu trú ở bệnh nhân ổn định mới cân nhắc nội mạch; đây là máu tụ to nhanh, dấu hiệu cứng đang diễn tiến."
+      ],
+      "options": [
+        "Máu tụ nhỏ đã cầm máu, không to thêm — máu đã đông lại trong mô mềm.",
+        "Máu tụ do rối loạn đông máu toàn thân — máu rỉ lan tỏa, không đập theo nhịp tim.",
+        "Máu tụ to nhanh, đập theo mạch — máu đang tiếp tục thoát ra ngoài lòng mạch.",
+        "Giả phình mạch khu trú, đã ổn định — máu được mô mềm giữ lại thành khối phồng."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Máu tụ to nhanh/đập",
+      "text": "Một bệnh nhân bị chấn thương tù vùng cánh tay, khối máu tụ tại chỗ to lên nhanh trong 30 phút, sờ thấy đập theo nhịp tim.\nNhận định nào sau đây là đúng nhất về khối máu tụ này?",
+      "topic": "Dấu hiệu cứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nghe tiếng thổi (bruit) hoặc sờ rung (thrill) là dấu hiệu cứng, đặc hiệu cho rò động–tĩnh mạch (AVF): động mạch và tĩnh mạch kề nhau cùng tổn thương, máu động mạch chảy thẳng sang tĩnh mạch.",
+      "id": "VTMM-17",
+      "option_explanations": [
+        "Đúng: dấu hiệu cứng, đặc hiệu cho rò động–tĩnh mạch.",
+        "Giả phình mạch gây khối phồng đập theo mạch, không gây tiếng thổi và rung.",
+        "Vạt nội mạc gây huyết khối tắc mạch dần, không gây tiếng thổi và rung tại vết thương.",
+        "Đứt hoàn toàn gây mất mạch và mất máu nuôi chi, không gây tiếng thổi và rung tại vết thương."
+      ],
+      "options": [
+        "Dấu hiệu cứng, gợi ý rò động–tĩnh mạch — máu chảy sang tĩnh mạch.",
+        "Dấu hiệu mềm, gợi ý giả phình mạch — máu thoát ra được mô mềm giữ lại.",
+        "Dấu hiệu mềm, gợi ý vạt nội mạc — huyết khối tắc dần lòng mạch.",
+        "Dấu hiệu cứng, gợi ý đứt hoàn toàn động mạch — hai đầu mạch co rút."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Bruit/thrill",
+      "text": "Một bệnh nhân bị vết thương xuyên thấu gần bó mạch đùi. Khám nghe thấy tiếng thổi tại vết thương, sờ thấy rung dưới tay.\nTiếng thổi và rung này phù hợp nhất với nhận định nào sau đây?",
+      "topic": "Dấu hiệu cứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Mất mạch ngoại vi (absent distal pulses) — mạch dưới chỗ tổn thương mất — là 1 trong 5 dấu hiệu cứng. Lưu ý: mạch còn bắt được không loại trừ tổn thương mạch, vì vạt nội mạc gây tắc dần sau vài giờ.",
+      "id": "VTMM-18",
+      "option_explanations": [
+        "Mạch mất hẳn là dấu hiệu cứng, không phải dấu hiệu mềm — mạch yếu (không mất hẳn) mới là dấu hiệu mềm.",
+        "Đúng: dấu hiệu cứng — mạch dưới chỗ tổn thương mất gợi ý động mạch nuôi chi bị tắc hoặc đứt.",
+        "Hội chứng khoang gây đau tăng và căng cứng chi, không phải mất mạch đơn độc dưới chỗ tổn thương.",
+        "Tổn thương thần kinh gây mất cảm giác và liệt vận động, không gây mất mạch ngoại vi."
+      ],
+      "options": [
+        "Dấu hiệu mềm — mạch ngoại vi giảm nhẹ, tưới máu chi vẫn còn.",
+        "Dấu hiệu cứng — mạch dưới chỗ tổn thương không bắt được.",
+        "Dấu hiệu hội chứng khoang — chi sưng căng, đau tăng dần.",
+        "Dấu hiệu tổn thương thần kinh — mất cảm giác và liệt chi."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Mất mạch ngoại vi",
+      "text": "Một bệnh nhân bị vết thương sâu cẳng tay, bàn tay nhợt và lạnh, không bắt được mạch quay dù mạch cánh tay bên trên vẫn rõ.\nMất mạch ngoại vi trong trường hợp này được xếp vào nhóm nào?",
+      "topic": "Dấu hiệu cứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "6P: Pain (đau), Pallor (nhợt), Pulselessness (mất mạch), Paresthesia (dị cảm/tê), Paralysis (liệt), Poikilothermia (chi lạnh). Pruritus (ngứa) và Petechiae (xuất huyết chấm) không nằm trong 6P.",
+      "id": "VTMM-19",
+      "option_explanations": [
+        "Thiếu Pain, thừa Pruritus — không phải 6P.",
+        "Thiếu Pain và Pallor, thừa Pruritus và Petechiae — không phải 6P.",
+        "Thiếu Pain và Pulselessness, thừa Pruritus và Petechiae — không phải 6P.",
+        "Đủ 6 thành phần: đau, nhợt, mất mạch, dị cảm/tê, liệt, chi lạnh."
+      ],
+      "options": [
+        "Pallor, Pulselessness, Paresthesia, Paralysis, Poikilothermia, Pruritus.",
+        "Pulselessness, Paresthesia, Paralysis, Poikilothermia, Pruritus, Petechiae.",
+        "Pallor, Paresthesia, Paralysis, Poikilothermia, Pruritus, Petechiae.",
+        "Pain, Pallor, Pulselessness, Paresthesia, Paralysis, Poikilothermia."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "6P thiếu máu chi",
+      "text": "Bộ 6 dấu hiệu thiếu máu chi cấp — 6P (viết tắt theo chữ P trong tiếng Anh) — gồm những thành phần nào?",
+      "topic": "Dấu hiệu cứng",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Bệnh nhân có tới 3 dấu hiệu cứng (chảy máu theo nhịp, máu tụ to nhanh, mất mạch). Một dấu hiệu cứng duy nhất đã đủ chỉ định mổ ngay, KHÔNG chụp CTA — chụp làm chậm trễ gây chi hoại tử không hồi phục hoặc chết vì mất máu (WTA 2011).",
+      "id": "VTMM-20",
+      "option_explanations": [
+        "Chụp CTA làm chậm mổ khi đã có dấu hiệu cứng — sai lầm chết người.",
+        "Siêu âm Doppler không thay thế quyết định mổ ngay khi đã có dấu hiệu cứng.",
+        "Đúng: mổ ngay, không chụp CTA — một dấu hiệu cứng đã đủ.",
+        "Một dấu hiệu cứng đã đủ chỉ định mổ — không chờ thêm dấu hiệu cứng khác."
+      ],
+      "options": [
+        "Chụp CTA trước để xác định vị trí tổn thương rồi mới mổ.",
+        "Siêu âm Doppler đánh giá dòng chảy rồi mới quyết định chụp hay mổ.",
+        "Đưa thẳng lên phòng mổ ngay để cầm máu và nối mạch tổn thương.",
+        "Băng ép cầm máu rồi theo dõi sát, chờ thêm dấu hiệu cứng khác."
+      ],
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "subtopic": "Một dấu hiệu cứng → mổ ngay",
+      "text": "Một bệnh nhân bị dao đâm đùi, máu phun theo nhịp, khối máu tụ to nhanh, mạch mu chân mất.\nXử trí đúng nhất là gì?",
+      "topic": "Dấu hiệu cứng",
+      "type": "vignette"
+    },
+    {
+      "id": "VTMM-21",
+      "type": "vignette",
+      "topic": "Dấu hiệu cứng",
+      "subtopic": "Ngoại lệ vẫn chụp hình dù có dấu hiệu cứng: lối vào ngực",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một nam thanh niên 28 tuổi bị đạn bắn vào vùng lối vào ngực (thoracic inlet), máu phun thành tia theo nhịp tim, khối máu tụ ở gốc cổ to nhanh, mạch quay bên tổn thương mất. Huyết động tạm ổn sau hồi sức ban đầu.\nTheo hướng dẫn về vết thương mạch máu ngoại vi, bước tiếp theo tốt nhất là gì?",
+      "options": [
+        "Đưa thẳng lên phòng mổ, để cầm máu ngay không cần chụp hình.",
+        "Chụp hình mạch máu trước mổ, để xác định vị trí tổn thương.",
+        "Siêu âm Doppler tại giường, để định vị tổn thương rồi mới mổ.",
+        "Đo chỉ số ABI tại giường, để quyết định có chụp CTA hay không."
+      ],
+      "correct": 1,
+      "explanation": "Có dấu hiệu cứng thường phải mổ ngay, không chụp CTA. Nhưng vết thương ở lối vào ngực là một trong ba ngoại lệ hiếm cần chụp hình trước mổ để xác định vị trí tổn thương (cùng với đạn ghém lan tỏa và gãy nhiều đoạn/nhiều tầng cùng chi), vì vùng này khó tiếp cận và cần định vị trước khi mổ.",
+      "option_explanations": [
+        "Là xử trí đúng cho dấu hiệu cứng thông thường, nhưng bỏ qua ngoại lệ lối vào ngực cần định vị trước mổ.",
+        "Đúng: lối vào ngực là ngoại lệ hiếm vẫn chụp hình trước mổ để xác định vị trí tổn thương.",
+        "Doppler không đủ để định vị tổn thương ở lối vào ngực trước mổ trong trường hợp này.",
+        "Sai: đo ABI không giúp định vị tổn thương ở lối vào ngực, và làm chậm việc mổ khi đã có dấu hiệu cứng."
+      ]
+    },
+    {
+      "id": "VTMM-22",
+      "type": "vignette",
+      "topic": "Dấu hiệu mềm",
+      "subtopic": "Tiền sử chảy máu nhiều tại hiện trường giờ đã cầm",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị dao đâm cẳng chân, tại hiện trường chảy máu nhiều nhưng máu đã cầm khi tới viện. Huyết áp 110/70 mmHg, mạch mu chân bắt được rõ, không có máu tụ to, không nghe thấy tiếng thổi.\nBước tiếp theo tốt nhất là gì?",
+      "options": [
+        "Đo ABI trước, rồi chụp CTA nếu ABI dưới 0,9.",
+        "Đo ABI trước, rồi theo dõi sát dù ABI dưới 0,9.",
+        "Đưa lên phòng mổ ngay vì đã chảy máu nhiều, không đo ABI.",
+        "Theo dõi sát tại viện, không đo ABI vì máu đã cầm."
+      ],
+      "correct": 0,
+      "explanation": "Tiền sử chảy máu nhiều tại hiện trường (giờ đã cầm) là một dấu hiệu mềm, không phải dấu hiệu cứng. Bệnh nhân chỉ có dấu hiệu mềm, huyết động ổn, nên bước tiếp theo là đo ABI để quyết định chụp CTA hay theo dõi — chứ không mổ ngay, và cũng không chỉ theo dõi mà bỏ qua bước đo ABI.",
+      "option_explanations": [
+        "Đúng: tiền sử chảy máu nhiều đã cầm là dấu hiệu mềm, cần đo ABI trước; ABI dưới 0,9 thì chụp CTA, ABI từ 0,9 trở lên thì theo dõi sát.",
+        "Sai: ABI dưới 0,9 là bất thường, cần chụp CTA — theo dõi sát mà bỏ qua CTA khi ABI đã thấp là chưa đủ.",
+        "Sai: tiền sử chảy máu nhiều giờ đã cầm là dấu hiệu mềm, không phải dấu hiệu cứng — mổ ngay là xử trí khi có dấu hiệu cứng như máu phun theo nhịp.",
+        "Sai: máu đã cầm không loại trừ tổn thương mạch; dấu hiệu mềm vẫn cần đo ABI, không thể chỉ theo dõi mà bỏ qua ABI."
+      ]
+    },
+    {
+      "id": "VTMM-23",
+      "type": "vignette",
+      "topic": "Dấu hiệu mềm",
+      "subtopic": "Vết thương gần đường đi của động mạch lớn",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị dao đâm đùi, vết thương nằm sát đường đi của động mạch đùi, không chảy máu theo nhịp, không có máu tụ to, mạch mu chân bắt được rõ.\nVết thương gần đường đi của động mạch lớn như trên được xếp vào nhóm dấu hiệu nào?",
+      "options": [
+        "Dấu hiệu cứng, mổ ngay mà không cần đo ABI.",
+        "Dấu hiệu mềm, cho ra viện mà không cần đo ABI.",
+        "Dấu hiệu mềm, đo ABI trước để quyết định chụp CTA.",
+        "Dấu hiệu mềm, chụp CTA ngay mà không cần đo ABI trước."
+      ],
+      "correct": 2,
+      "explanation": "Vết thương gần đường đi của động mạch lớn (proximity) là một dấu hiệu mềm: có thể có tổn thương mạch nên cần kiểm tra thêm bằng ABI và chụp hình, chứ không phải dấu hiệu cứng cần mổ ngay, cũng không phải dấu hiệu loại trừ tổn thương.",
+      "option_explanations": [
+        "Sai: vết thương sát động mạch lớn mà không có dấu hiệu cứng là dấu hiệu mềm, không phải dấu hiệu cứng nên không mổ ngay.",
+        "Sai: xếp loại mềm thì đúng, nhưng vết thương sát động mạch lớn không loại trừ tổn thương mạch — phải đo ABI trước, không cho ra viện ngay.",
+        "Đúng: vết thương gần đường động mạch lớn là dấu hiệu mềm, cần đo ABI để quyết định tiếp theo (chụp hình nếu ABI <0,9).",
+        "Sai: xếp loại mềm thì đúng, nhưng phải đo ABI sàng lọc trước — chụp CTA ngay bỏ qua bước ABI."
+      ]
+    },
+    {
+      "id": "VTMM-24",
+      "type": "vignette",
+      "topic": "Dấu hiệu mềm",
+      "subtopic": "Máu tụ nhỏ, không to lên, không đập theo mạch",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị mảnh kính cứa cẳng tay, có khối máu tụ nhỏ dưới da không to lên sau 2 giờ theo dõi, máu tụ không đập theo mạch, mạch quay bắt được rõ, không tê bì.\nNhận định và bước tiếp theo nào sau đây là đúng nhất?",
+      "options": [
+        "Xếp vào dấu hiệu cứng và đưa lên phòng mổ, để cầm máu ngay lập tức.",
+        "Xếp vào dấu hiệu mềm và cho ra viện, để theo dõi nếu mạch yếu đi.",
+        "Xếp vào dấu hiệu hội chứng khoang và cắt cân, để giải áp khoang chi.",
+        "Xếp vào dấu hiệu mềm và đo ABI, để quyết định có chụp CTA không."
+      ],
+      "correct": 3,
+      "explanation": "Khối máu tụ nhỏ, không to lên, không đập theo mạch là dấu hiệu mềm — khác với khối máu tụ to nhanh/đập theo mạch là dấu hiệu cứng. Bệnh nhân chỉ có dấu hiệu mềm nên cần đo ABI để quyết định có chụp hình không, chứ không mổ ngay.",
+      "option_explanations": [
+        "Sai: máu tụ nhỏ không to lên, không đập không phải dấu hiệu cứng; mổ ngay là xử trí khi có dấu hiệu cứng.",
+        "Sai: xếp loại mềm thì đúng, nhưng phải đo ABI trước đã — chỉ cho ra viện theo dõi khi ABI ≥0,9; theo dõi khi mạch yếu đi không thay thế được ABI.",
+        "Sai: không có dấu hiệu hội chứng khoang; cắt cân là xử trí khi có hội chứng khoang, không phải khi có máu tụ nhỏ.",
+        "Đúng: máu tụ nhỏ không to lên, không đập là dấu hiệu mềm, cần đo ABI để đánh giá mạch máu."
+      ]
+    },
+    {
+      "id": "VTMM-25",
+      "type": "vignette",
+      "topic": "Dấu hiệu mềm",
+      "subtopic": "Mạch ngoại vi yếu nhưng còn bắt được",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị tai nạn giao thông, vết thương vùng đùi, mạch mu chân yếu hơn bên lành nhưng còn bắt được, không mất mạch, không chảy máu theo nhịp, huyết áp ổn định.\nMạch ngoại vi yếu nhưng còn bắt được như trên có ý nghĩa gì?",
+      "options": [
+        "Dấu hiệu cứng, đo ABI rồi mới quyết định có mổ không.",
+        "Dấu hiệu mềm, đo ABI trước để quyết định có chụp CTA không.",
+        "Dấu hiệu mềm, theo dõi sát mà không đo ABI vì mạch còn bắt được.",
+        "Dấu hiệu mềm, chụp CTA ngay mà không cần đo ABI."
+      ],
+      "correct": 1,
+      "explanation": "Mạch ngoại vi yếu (không mất hẳn) là dấu hiệu mềm, khác với mất mạch ngoại vi là dấu hiệu cứng. Bệnh nhân có dấu hiệu mềm, huyết động ổn, nên cần đo ABI để quyết định có chụp CTA không.",
+      "option_explanations": [
+        "Sai: mạch yếu nhưng còn bắt được không phải dấu hiệu cứng; mà khi đã có dấu hiệu cứng thì mổ ngay, không đo ABI rồi mới quyết định.",
+        "Đúng: mạch yếu nhưng còn bắt được là dấu hiệu mềm, cần đo ABI để quyết định có chụp CTA không.",
+        "Sai: mạch yếu hơn bên lành là bất thường, không thể coi là bình thường chỉ vì còn bắt được — dấu hiệu mềm vẫn cần đo ABI.",
+        "Sai: xếp loại mềm thì đúng, nhưng phải đo ABI sàng lọc trước — chụp CTA ngay bỏ qua bước ABI."
+      ]
+    },
+    {
+      "id": "VTMM-26",
+      "type": "vignette",
+      "topic": "Dấu hiệu mềm",
+      "subtopic": "Tổn thương thần kinh lớn đi kèm",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị dao đâm vùng mông, không gấp được bàn chân, mất cảm giác mặt ngoài cẳng chân, nghĩ tới tổn thương thần kinh tọa. Vết thương nằm gần đường đi của mạch máu lớn, mạch mu chân còn bắt được, không có dấu hiệu cứng.\nBước tiếp theo tốt nhất là gì?",
+      "options": [
+        "Đo ABI trước, chụp CTA nếu ABI dưới 0,9.",
+        "Đo ABI trước, theo dõi sát dù ABI dưới 0,9.",
+        "Chụp CTA ngay, không cần đo ABI trước.",
+        "Theo dõi sát, đo lại ABI chỉ khi mạch yếu đi thêm."
+      ],
+      "correct": 0,
+      "explanation": "Tổn thương một thần kinh lớn (thần kinh tọa, đùi, giữa, trụ, quay) là dấu hiệu mềm: thần kinh và mạch máu đi cạnh nhau nên tổn thương thần kinh gợi ý có thể có tổn thương mạch đi kèm. Bệnh nhân cần đo ABI để quyết định có chụp CTA không, chứ không mổ ngay và cũng không được bỏ qua mạch máu chỉ vì mạch còn bắt được.",
+      "option_explanations": [
+        "Đúng: tổn thương thần kinh tọa là dấu hiệu mềm, cần đo ABI để quyết định chụp CTA tìm tổn thương mạch đi kèm.",
+        "Sai: ABI dưới 0,9 là bất thường, cần chụp CTA — theo dõi sát mà bỏ qua CTA khi ABI đã thấp là chưa đủ.",
+        "Sai: bệnh nhân chỉ có dấu hiệu mềm nên phải đo ABI sàng lọc trước; chụp CTA ngay bỏ qua bước ABI.",
+        "Sai: theo dõi sát là bước sau khi đã có ABI ≥0,9; ở đây ABI còn chưa đo nên chưa đủ căn cứ để chỉ theo dõi."
+      ]
+    },
+    {
+      "id": "VTMM-27",
+      "type": "vignette",
+      "topic": "Dấu hiệu mềm",
+      "subtopic": "Huyết áp thấp, mất máu vừa không giải thích được",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị tai nạn giao thông, vết thương cẳng chân, huyết áp 85/55 mmHg không giải thích được bằng các vết thương khác, tại hiện trường có mất máu vừa. Mạch mu chân còn bắt được, không có dấu hiệu cứng.\nBước tiếp theo tốt nhất là gì?",
+      "options": [
+        "Dấu hiệu cứng, đưa thẳng lên phòng mổ để cầm máu ngay lập tức.",
+        "Dấu hiệu mềm, cho ra viện mà không cần đo ABI.",
+        "Dấu hiệu mềm, chụp CTA ngay mà không cần đo ABI.",
+        "Dấu hiệu mềm, đo ABI trước để quyết định có chụp CTA không."
+      ],
+      "correct": 3,
+      "explanation": "Huyết áp thấp hoặc mất máu vừa tại hiện trường không giải thích được là một dấu hiệu mềm. Bệnh nhân huyết động chưa ổn hẳn nhưng không có dấu hiệu cứng, nên sau hồi sức ban đầu cần đo ABI để quyết định có chụp CTA không, chứ không phải mổ ngay hay cho về.",
+      "option_explanations": [
+        "Sai: huyết áp thấp không giải thích được là dấu hiệu mềm, không phải dấu hiệu cứng.",
+        "Sai: huyết áp thấp không giải thích được không phải dấu hiệu không đáng kể; cho ra viện bỏ qua bước đánh giá mạch máu bằng ABI.",
+        "Sai: xếp loại mềm thì đúng, nhưng phải đo ABI sàng lọc trước — chụp CTA ngay bỏ qua bước ABI.",
+        "Đúng: huyết áp thấp không giải thích được là dấu hiệu mềm, cần đo ABI để quyết định có chụp CTA không."
+      ]
+    },
+    {
+      "id": "VTMM-28",
+      "type": "vignette",
+      "topic": "Dấu hiệu mềm",
+      "subtopic": "Trật khớp gối sau, trật khớp khuỷu trước",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị tai nạn giao thông, trật khớp gối sau đã được nắn lại, mạch mu chân còn bắt được, không có dấu hiệu cứng, có vết thương phần mềm vùng khoeo.\nTrật khớp gối sau trong trường hợp này có ý nghĩa gì đối với mạch máu?",
+      "options": [
+        "Không liên quan tới mạch máu, cho ra viện để theo dõi ngoại trú.",
+        "Dấu hiệu cứng, đưa thẳng lên phòng mổ để cầm máu ngay lập tức.",
+        "Dấu hiệu mềm, đo ABI trước để quyết định có chụp CTA không.",
+        "Dấu hiệu mềm, theo dõi sát và đo lại ABI nếu mạch yếu đi thêm."
+      ],
+      "correct": 2,
+      "explanation": "Trật khớp gối sau (cùng với trật khớp khuỷu trước) là một dấu hiệu mềm của tổn thương mạch máu: động mạch khoeo nằm sát khớp gối sau nên rất dễ tổn thương khi trật khớp. Dù khớp đã nắn lại và mạch còn bắt được, vẫn cần đo ABI để quyết định có chụp CTA không.",
+      "option_explanations": [
+        "Sai: trật khớp gối sau liên quan chặt tới động mạch khoeo dù khớp đã nắn lại; nắn thành công không loại trừ tổn thương mạch.",
+        "Sai: trật khớp gối sau là dấu hiệu mềm, không phải dấu hiệu cứng.",
+        "Đúng: trật khớp gối sau là dấu hiệu mềm, cần đo ABI để quyết định có chụp CTA không.",
+        "Sai: theo dõi sát là bước sau khi đã có ABI ≥0,9; ở đây ABI còn chưa đo nên chưa đủ căn cứ để chỉ theo dõi rồi đo lại sau."
+      ]
+    },
+    {
+      "id": "VTMM-29",
+      "type": "concept",
+      "topic": "Khám mạch và ABI",
+      "subtopic": "Bắt mạch hai bên so sánh, nghe bruit, sờ thrill",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bác sĩ khám một bệnh nhân nghi ngờ tổn thương động mạch chi dưới sau tai nạn giao thông.\nKhi khám mạch bằng tay ở bệnh nhân này, cách khám nào sau đây là đúng nhất?",
+      "options": [
+        "Bắt mạch hai bên, nghe tiếng thổi và đo ABI bằng Doppler tại giường.",
+        "Bắt mạch hai bên, nghe tiếng thổi và sờ rung thật kỹ tại vết thương.",
+        "Bắt mạch hai bên, nghe tiếng thổi và khám thần kinh, vận động, cảm giác.",
+        "Bắt mạch một bên tổn thương, nghe tiếng thổi và sờ rung tại vết thương."
+      ],
+      "correct": 1,
+      "explanation": "Khám mạch bằng tay phải bắt mạch cả hai bên để so sánh (mạch yếu một bên chỉ có nghĩa khi bên kia mạnh), đồng thời nghe tiếng thổi (bruit) và sờ rung (thrill) tại vết thương để phát hiện rò động–tĩnh mạch. Đo ABI là bước đánh giá tiếp theo bằng Doppler, không thuộc khám mạch bằng tay.",
+      "option_explanations": [
+        "Sai: đo ABI bằng Doppler không thuộc khám mạch bằng tay, và thay sờ rung bằng ABI sẽ bỏ sót rò động–tĩnh mạch.",
+        "Đúng: bắt mạch hai bên để so sánh, nghe tiếng thổi và sờ rung tại vết thương.",
+        "Sai: khám thần kinh, vận động, cảm giác là khám kèm, không thay thế được sờ rung — thiếu sờ rung có thể bỏ sót rò động–tĩnh mạch.",
+        "Sai: phải bắt mạch hai bên để so sánh; mạch một bên yếu chỉ có nghĩa khi bên kia mạnh."
+      ]
+    },
+    {
+      "id": "VTMM-30",
+      "type": "concept",
+      "topic": "Khám mạch và ABI",
+      "subtopic": "Cách đo ABI",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Chỉ số ABI (ankle-brachial index, chỉ số huyết áp cổ chân – cánh tay) được tính bằng Doppler như thế nào?",
+      "options": [
+        "Huyết áp tâm thu ở chi tổn thương chia cho huyết áp tâm thu cánh tay bên lành.",
+        "Huyết áp tâm thu ở chi tổn thương chia cho huyết áp tâm thu cánh tay bên tổn thương.",
+        "Huyết áp tâm trương ở chi tổn thương chia cho huyết áp tâm trương cánh tay bên tổn thương.",
+        "Huyết áp tâm thu ở cổ chân bên lành chia cho huyết áp tâm thu cánh tay bên tổn thương."
+      ],
+      "correct": 0,
+      "explanation": "ABI được tính bằng huyết áp tâm thu ở chi tổn thương (cổ chân hoặc cẳng tay, đo bằng Doppler) chia cho huyết áp tâm thu cánh tay bên lành.",
+      "option_explanations": [
+        "Đúng: ABI là huyết áp tâm thu chi tổn thương chia cho huyết áp tâm thu cánh tay bên lành.",
+        "Sai: mẫu số phải là huyết áp tâm thu cánh tay bên lành, không phải cánh tay bên tổn thương.",
+        "Sai: ABI dùng huyết áp tâm thu, không dùng huyết áp tâm trương; mẫu số cũng phải là cánh tay bên lành.",
+        "Sai: tử số phải là chi tổn thương, không phải cổ chân bên lành; mẫu số cũng phải là cánh tay bên lành."
+      ]
+    },
+    {
+      "id": "VTMM-31",
+      "type": "vignette",
+      "topic": "Khám mạch và ABI",
+      "subtopic": "ABI <0,9 chụp CTA, ABI ≥0,9 theo dõi",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 35 tuổi bị tai nạn giao thông, vết thương gần động mạch khoeo, mạch mu chân yếu nhưng còn bắt được, không có dấu hiệu cứng. Huyết động ổn định. Đo ABI bên tổn thương được 0,82.\nBước tiếp theo tốt nhất là gì?",
+      "options": [
+        "Theo dõi sát tại viện với ABI 0,82, chụp CTA chỉ khi ABI dưới 0,5.",
+        "Đưa lên phòng mổ với ABI 0,82, không chụp CTA dù ABI dưới 0,9.",
+        "Chụp CTA ngay với ABI 0,82 đã thấp hơn ngưỡng 0,9 rồi.",
+        "Cho ra viện theo dõi với ABI 0,82, vì ABI vẫn trên ngưỡng 0,9."
+      ],
+      "correct": 2,
+      "explanation": "Bệnh nhân có dấu hiệu mềm (vết thương gần động mạch khoeo, mạch yếu) và ABI 0,82, tức dưới ngưỡng 0,9. ABI <0,9 là bất thường và chỉ định chụp CTA để xác định tổn thương mạch; ABI ≥0,9 mới theo dõi. Mạch yếu nhưng còn bắt được là dấu hiệu mềm, không phải dấu hiệu cứng nên không mổ ngay.",
+      "option_explanations": [
+        "Sai: ngưỡng quyết định là 0,9, không phải 0,5; ABI 0,82 đã dưới 0,9 nên cần chụp CTA.",
+        "Sai: mạch yếu nhưng còn bắt được là dấu hiệu mềm, không phải dấu hiệu cứng; ABI 0,82 dưới 0,9 là chỉ định chụp CTA, không phải mổ ngay.",
+        "Đúng: ABI <0,9 ở bệnh nhân có dấu hiệu mềm là chỉ định chụp CTA.",
+        "Sai: ABI 0,82 thấp hơn ngưỡng 0,9, không phải trên ngưỡng; cho ra viện theo dõi là xử trí khi ABI ≥0,9."
+      ]
+    },
+    {
+      "id": "VTMM-32",
+      "type": "vignette",
+      "topic": "Khám mạch và ABI",
+      "subtopic": "Khó bắt mạch: cuff lớn, hồi sức và làm ấm, vẫn không rõ kèm chi lạnh thì chụp hình",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân béo phì, đang sốc và hạ thân nhiệt sau tai nạn giao thông, vết thương vùng đùi. Bác sĩ không bắt được mạch mu chân rõ, bàn chân lạnh. Sau khi hồi sức, làm ấm và dùng cuff lớn đo ABI, mạch vẫn không bắt rõ và bàn chân vẫn lạnh.\nBước tiếp theo tốt nhất là gì?",
+      "options": [
+        "Tiếp tục hồi sức và làm ấm, rồi đánh giá lại mạch.",
+        "Theo dõi sát tại viện, khám mạch lại nhiều lần.",
+        "Chỉ siêu âm Doppler tại giường, không chụp CTA.",
+        "Chụp hình mạch máu (CTA) ngay, không chờ thêm."
+      ],
+      "correct": 3,
+      "explanation": "Khó bắt mạch do béo phì, sốc hoặc hạ thân nhiệt thì dùng cuff lớn đo ABI, hoặc hồi sức và làm ấm rồi đánh giá lại. Nếu sau các bước đó mạch vẫn không rõ và bàn tay hoặc bàn chân lạnh thì phải chụp hình mạch máu, vì không thể kết luận là không có tổn thương.",
+      "option_explanations": [
+        "Sai: hồi sức, làm ấm và cuff lớn đã làm rồi mà mạch vẫn không rõ kèm bàn chân lạnh — không lặp lại bước đã làm mà phải chụp hình.",
+        "Sai: mạch không bắt rõ kèm bàn chân lạnh không phải tình huống an toàn để chỉ theo dõi; cần chụp hình để xác định tổn thương.",
+        "Sai: chỉ siêu âm Doppler tại giường là chưa đủ khi mạch vẫn không rõ kèm bàn chân lạnh.",
+        "Đúng: sau hồi sức, làm ấm và cuff lớn mà mạch vẫn không rõ kèm bàn chân lạnh thì chụp hình mạch máu."
+      ]
+    },
+    {
+      "id": "VTMM-33",
+      "type": "vignette",
+      "topic": "Khám mạch và ABI",
+      "subtopic": "Khám kèm: thần kinh, gãy xương/trật khớp, hội chứng khoang",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị dao đâm đùi, mạch mu chân còn bắt được, không có dấu hiệu cứng. Bác sĩ đã bắt mạch hai bên và đo ABI.\nNgoài khám mạch, bộ khám kèm nào sau đây là đầy đủ nhất?",
+      "options": [
+        "Khám thần kinh, vận động, cảm giác; tìm gãy xương/trật khớp; đo ABI ở chi tổn thương.",
+        "Khám thần kinh, vận động, cảm giác; tìm gãy xương/trật khớp và hội chứng khoang.",
+        "Khám thần kinh, vận động, cảm giác; tìm hội chứng khoang; đo ABI ở chi tổn thương.",
+        "Tìm gãy xương/trật khớp; tìm dấu hiệu hội chứng khoang; đo ABI ở chi tổn thương."
+      ],
+      "correct": 1,
+      "explanation": "Ngoài khám mạch, cần khám thần kinh, vận động và cảm giác (tổn thương thần kinh đi kèm là dấu hiệu mềm và quyết định tiên lượng chức năng chi), khám gãy xương hoặc trật khớp, và tìm dấu hiệu hội chứng khoang (đau tăng, căng cứng chi, đau khi kéo giãn thụ động). Đo ABI và nghe tiếng thổi, sờ rung thuộc về khám mạch, không phải khám kèm — và ở đây ABI đã đo rồi.",
+      "option_explanations": [
+        "Sai: đo ABI thuộc về khám mạch và đã làm rồi, không thay thế được việc tìm dấu hiệu hội chứng khoang.",
+        "Đúng: khám kèm đầy đủ gồm thần kinh, vận động, cảm giác; gãy xương, trật khớp; và dấu hiệu hội chứng khoang.",
+        "Sai: bộ khám này thiếu tìm gãy xương/trật khớp; đo ABI thuộc khám mạch, không phải khám kèm.",
+        "Sai: thiếu khám thần kinh, vận động, cảm giác; đo ABI thuộc khám mạch, không phải khám kèm."
+      ]
+    },
+    {
+      "id": "VTMM-34",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Nguyên tắc chụp: huyết động ổn và không dấu hiệu cứng; sốc, chảy máu không cầm thì mổ ngay",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân bị đạn bắn vào đùi, đang sốc, máu chảy từ vết thương không cầm dù đã ấn trực tiếp và băng ép. Mạch quay nhanh, huyết áp tụt dần.\nBước xử trí tiếp theo tốt nhất là gì?",
+      "options": [
+        "Đưa thẳng lên phòng mổ ngay, không chụp hình chẩn đoán.",
+        "Chụp CTA trước để định vị, rồi đưa lên phòng mổ cầm máu.",
+        "Siêu âm Doppler tại giường để tìm chỗ chảy máu trước khi mổ.",
+        "Truyền máu 1:1:1 rồi đo ABI khi huyết động ổn định."
+      ],
+      "correct": 0,
+      "explanation": "Nguyên tắc chụp hình là chỉ chụp khi bệnh nhân huyết động ổn và không có dấu hiệu cứng (trừ ngoại lệ cần định vị). Bệnh nhân sốc, chảy máu không cầm thì phải mổ ngay, không chụp hình, vì chụp làm chậm trễ và có thể gây chết vì mất máu.",
+      "option_explanations": [
+        "Đúng: sốc và chảy máu không cầm thì mổ ngay, không chụp hình.",
+        "Sai: chụp CTA trước là bước đúng ở bệnh nhân ổn định có dấu hiệu mềm; ở bệnh nhân sốc, chảy máu không cầm thì chụp làm chậm mổ.",
+        "Sai: siêu âm Doppler cũng làm chậm việc đưa bệnh nhân sốc, chảy máu không cầm lên phòng mổ.",
+        "Sai: truyền máu cân bằng 1:1:1 là hồi sức ban đầu, nhưng không thay thế được việc đưa bệnh nhân chảy máu không cầm lên phòng mổ ngay; cũng không chờ ổn định rồi mới đo ABI."
+      ]
+    },
+    {
+      "id": "VTMM-35",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "CTA là tiêu chuẩn vàng ở bệnh nhân ổn định, chỉ định khi dấu hiệu mềm và ABI <0,9",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân ổn định sau tai nạn giao thông, có vết thương gần động mạch đùi và mạch mu chân yếu, không có dấu hiệu cứng. ABI bên tổn thương là 0,78.\nPhương tiện chẩn đoán hình ảnh nào sau đây là tiêu chuẩn vàng và phù hợp nhất?",
+      "options": [
+        "Siêu âm Doppler khi không chụp được CTA và chỉ cần sàng lọc nhanh.",
+        "Chụp mạch quy ước (DSA) khi ABI dưới 0,9 và cần can thiệp nội mạch.",
+        "Chụp CTA khi bệnh nhân ổn định và ABI dưới ngưỡng 0,9.",
+        "Chụp mạch trong mổ khi đang mổ và nghi tổn thương thêm đoạn khác."
+      ],
+      "correct": 2,
+      "explanation": "CTA là tiêu chuẩn vàng ở bệnh nhân ổn định: nhanh, không xâm lấn, thấy được tắc mạch, vạt nội mạc, giả phình, thoát thuốc cản quang và rò động–tĩnh mạch. Chỉ định CTA ở đây là dấu hiệu mềm kèm ABI <0,9.",
+      "option_explanations": [
+        "Sai: Doppler chỉ là phương tiện thay thế khi không chụp CTA được; ở đây bệnh nhân ổn định và chụp được CTA, cần chẩn đoán xác định chứ không chỉ sàng lọc nhanh.",
+        "Sai: DSA dành cho khi cần can thiệp nội mạch hoặc CTA không kết luận; ở đây chưa có chỉ định can thiệp, CTA mới là bước đầu ở bệnh nhân ổn định.",
+        "Đúng: CTA là tiêu chuẩn vàng ở bệnh nhân ổn định có dấu hiệu mềm và ABI <0,9.",
+        "Sai: chụp mạch trong mổ chỉ dùng khi đang mổ mà nghi tổn thương thêm ở đoạn khác."
+      ]
+    },
+    {
+      "id": "VTMM-36",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "DSA khi cần can thiệp nội mạch hoặc CTA không kết luận",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân ổn định, có dấu hiệu mềm và ABI <0,9. Chụp CTA không kết luận được rõ ràng, bác sĩ đang cân nhắc đặt stent-graft nội mạch.\nPhương tiện chẩn đoán nào sau đây là phù hợp nhất lúc này?",
+      "options": [
+        "Siêu âm Doppler khi CTA chưa kết luận và đang cân nhắc đặt stent-graft.",
+        "Chụp mạch trong mổ khi đang mổ và nghi tổn thương thêm đoạn khác.",
+        "Theo dõi sát tại viện khi chỉ thấy vạt nội mạc và chi không đe dọa.",
+        "Chụp mạch quy ước (DSA) khi CTA chưa kết luận và cần can thiệp."
+      ],
+      "correct": 3,
+      "explanation": "Chụp mạch quy ước (DSA) được chỉ định khi cần can thiệp nội mạch (đặt stent-graft) hoặc khi CTA không kết luận được. Cả hai điều kiện này đều có ở bệnh nhân trên, trong khi chụp lại CTA cùng kỹ thuật ít có khả năng cho thêm thông tin.",
+      "option_explanations": [
+        "Sai: Doppler là phương tiện thay thế khi không chụp CTA được; khi CTA đã chụp nhưng không kết luận và đang cân nhắc đặt stent-graft thì cần DSA để vừa chẩn đoán vừa chuẩn bị can thiệp.",
+        "Sai: bệnh nhân ổn định, không có dấu hiệu cứng nên không cần mổ ngay; chụp mạch trong mổ không phải phương tiện lúc này.",
+        "Sai: theo dõi là xử trí khi hình ảnh chỉ thấy vạt nội mạc hoặc co thắt đơn thuần; ở đây CTA chưa kết luận và đang cân nhắc đặt stent-graft nên cần DSA.",
+        "Đúng: DSA được chỉ định khi cần can thiệp nội mạch hoặc CTA không kết luận."
+      ]
+    },
+    {
+      "id": "VTMM-37",
+      "type": "concept",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Doppler thay thế khi không chụp CTA được, phụ thuộc người làm",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Khi không chụp được CTA, phương tiện nào sau đây có thể thay thế để đánh giá tổn thương mạch máu ngoại vi?",
+      "options": [
+        "Chụp X-quang thường quy, dù chỉ thấy gãy xương đi kèm.",
+        "Siêu âm Doppler, dù kết quả phụ thuộc vào người làm.",
+        "Chụp mạch quy ước (DSA), dù xâm lấn hơn CTA nhiều.",
+        "Chụp CT không thuốc, dù chỉ thấy mô mềm xung quanh."
+      ],
+      "correct": 1,
+      "explanation": "Siêu âm Doppler là phương tiện thay thế khi không chụp CTA được, với hạn chế là kết quả phụ thuộc vào người làm. X-quang thường quy và CT không thuốc cản quang không đánh giá được lòng mạch, còn DSA xâm lấn hơn CTA chứ không ít xâm lấn hơn.",
+      "option_explanations": [
+        "Sai: X-quang thường quy chỉ thấy được gãy xương đi kèm, không đánh giá được lòng mạch máu.",
+        "Đúng: Doppler thay thế CTA khi không chụp CTA được, dù phụ thuộc vào người làm.",
+        "Sai: DSA xâm lấn hơn CTA, không phải lựa chọn thay thế ít xâm lấn khi không chụp được CTA.",
+        "Sai: CT không thuốc cản quang chỉ thấy được mô mềm xung quanh, không đánh giá được lòng mạch máu."
+      ]
+    },
+    {
+      "id": "VTMM-38",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Chụp mạch trong mổ khi nghi tổn thương thêm đoạn khác",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Trong lúc mổ nối động mạch đùi cho một bệnh nhân bị dao đâm, bác sĩ nghi ngờ còn một tổn thương mạch khác ở đoạn xa hơn chưa được phát hiện trước mổ.\nBước tiếp theo tốt nhất trong lúc mổ là gì?",
+      "options": [
+        "Chụp mạch trong mổ ngay, kiểm tra đoạn mạch khác nghi ngờ.",
+        "Đóng vết mổ rồi chụp CTA sau mổ, kiểm tra đoạn mạch khác nghi ngờ.",
+        "Siêu âm Doppler sau mổ, kiểm tra tắc lại ngay tại chỗ nối.",
+        "Đặt shunt tạm thời, nối mạch dứt điểm sau khi đã ổn định."
+      ],
+      "correct": 0,
+      "explanation": "Chụp mạch trong mổ được chỉ định khi đang mổ mà nghi ngờ tổn thương thêm ở đoạn khác. Đóng vết mổ rồi mới kiểm tra sau mổ sẽ bỏ lỡ cơ hội xử trí ngay tổn thương đó trong cùng lần mổ.",
+      "option_explanations": [
+        "Đúng: chụp mạch trong mổ để kiểm tra đoạn mạch nghi ngờ còn tổn thương thêm.",
+        "Sai: đóng vết mổ rồi chụp CTA sau mổ sẽ bỏ lỡ cơ hội xử trí ngay trong mổ; chụp CTA sau mổ là bước theo dõi khi nghi tắc lại sau mổ.",
+        "Sai: chờ siêu âm Doppler sau mổ là quá muộn để xử trí tổn thương thêm trong cùng lần mổ; Doppler sau mổ là bước theo dõi khi nghi tắc lại.",
+        "Sai: shunt tạm thời là giải pháp khi không nối dứt điểm được ngay; ở đây đang nối mạch được, vấn đề là phải kiểm tra đoạn mạch nghi ngờ ngay trong mổ."
+      ]
+    },
+    {
+      "id": "VTMM-39",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Kết quả hình: thoát thuốc, giả phình, huyết khối, rò thì mổ hoặc nội mạch tùy vị trí",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân ổn định sau tai nạn giao thông được chụp CTA vì có dấu hiệu mềm và ABI <0,9. Kết quả CTA cho thấy giả phình khu trú (pseudoaneurysm) của động mạch chày sau, không có dấu hiệu cứng, chi còn ấm.\nHướng xử trí nào sau đây là phù hợp nhất với kết quả hình ảnh này?",
+      "options": [
+        "Theo dõi sát tại viện, can thiệp nếu diễn tiến xấu.",
+        "Mổ mở ngay để nối mạch ở động mạch chày sau này.",
+        "Cân nhắc can thiệp nội mạch ở động mạch chày sau.",
+        "Cắt cân giải áp dự phòng cùng lúc nối mạch chày sau."
+      ],
+      "correct": 2,
+      "explanation": "Kết quả hình ảnh có thoát thuốc, giả phình, huyết khối hoặc rò động–tĩnh mạch thì cần mổ hoặc can thiệp nội mạch, tùy vị trí: chi trên, đùi và khoeo thì mổ; động mạch chày trước hoặc chày sau thì cân nhắc nội mạch. Giả phình ở động mạch chày sau khu trú nên cân nhắc can thiệp nội mạch, không phải theo dõi đơn thuần và cũng không bắt buộc mổ mở.",
+      "option_explanations": [
+        "Sai: theo dõi là xử trí khi hình ảnh chỉ thấy vạt nội mạc hoặc co thắt đơn thuần; giả phình cần mổ hoặc can thiệp nội mạch, không theo dõi đơn thuần.",
+        "Sai: mổ mở là lựa chọn cho giả phình ở chi trên, đùi hoặc khoeo; ở động mạch chày sau khu trú thì cân nhắc nội mạch.",
+        "Đúng: giả phình ở động mạch chày sau khu trú thì cân nhắc can thiệp nội mạch.",
+        "Sai: cắt cân giải áp dự phòng là xử trí khi có chỉ định về khoang (thiếu máu kéo dài, năng lượng cao, tổn thương động–tĩnh mạch cùng lúc); giả phình ở đây không phải chỉ định cắt cân."
+      ]
+    },
+    {
+      "id": "VTMM-40",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Chỉ vạt nội mạc thì theo dõi; chỉ co thắt thì theo dõi trừ chi đe dọa",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân ổn định, có dấu hiệu mềm và ABI <0,9, được chụp CTA. Kết quả CTA chỉ thấy vạt nội mạc (intimal flap) nhỏ, không có thoát thuốc, không có giả phình hay huyết khối. Chi ấm, mạch ngoại vi còn bắt được, không có dấu hiệu chi đe dọa.\nHướng xử trí tốt nhất là gì?",
+      "options": [
+        "Mổ mở để khâu lại vạt nội mạc trong lần mổ này.",
+        "Đặt stent-graft nội mạch để ép vạt nội mạc vào thành mạch.",
+        "Cho ra viện theo dõi ngoại trú, khám lại nếu mạch yếu đi.",
+        "Theo dõi sát tại viện, khám mạch lại nhiều lần."
+      ],
+      "correct": 3,
+      "explanation": "Theo lưu đồ chẩn đoán, khi kết quả hình ảnh chỉ thấy vạt nội mạc đơn thuần thì theo dõi, không cần mổ hay can thiệp nội mạch. Bệnh nhân cần được theo dõi sát tại viện (không phải cho ra viện ngay) vì vạt nội mạc có thể gây huyết khối và tắc mạch dần sau đó. Tương tự, chỉ co thắt mạch đơn thuần cũng theo dõi, trừ khi chi đang đe dọa.",
+      "option_explanations": [
+        "Sai: chỉ có vạt nội mạc đơn thuần thì theo dõi, không cần mổ ngay.",
+        "Sai: chỉ có vạt nội mạc đơn thuần thì theo dõi, không cần đặt stent-graft.",
+        "Sai: vạt nội mạc có thể tắc mạch dần sau đó nên cần theo dõi sát tại viện, không cho ra viện ngay.",
+        "Đúng: chỉ có vạt nội mạc đơn thuần thì theo dõi sát tại viện, chưa cần can thiệp."
+      ]
+    },
+    {
+      "id": "VTMM-41",
+      "type": "vignette",
+      "topic": "Cấp cứu ban đầu C-ABCDE",
+      "subtopic": "C đứng trước A: cầm máu trước đường thở",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "ATLS / Bot G 30/11/2026",
+      "text": "Một nam thanh niên 25 tuổi được đưa vào cấp cứu sau khi bị dao đâm vào đùi phải. Máu phun thành tia theo nhịp tim từ vết thương, huyết áp 80/50 mmHg, mạch 130 lần/phút. Bệnh nhân thở khò khè, có máu trong miệng và SpO2 92%.\nTheo nguyên tắc C-ABCDE, bước xử trí đầu tiên là gì?",
+      "options": [
+        "Cầm máu đùi bằng ấn trực tiếp trước, rồi mới xử trí đường thở",
+        "Mở đường thở và hút máu trong miệng trước, rồi mới ấn cầm máu đùi",
+        "Đặt nội khí quản để kiểm soát đường thở trước, rồi mới ấn cầm máu đùi",
+        "Truyền dịch nâng huyết áp trước, rồi mới ấn cầm máu đùi"
+      ],
+      "correct": 0,
+      "explanation": "Theo ATLS, C (chảy máu thảm khốc, catastrophic hemorrhage) đứng trước A: cầm máu là việc đầu tiên, trước cả đường thở. Máu phun theo nhịp là chảy máu động mạch đe dọa tính mạng — phải ấn trực tiếp cầm máu ngay rồi mới xử trí đường thở.",
+      "option_explanations": [
+        "Đúng: cầm máu trước, đường thở sau — đúng thứ tự C-ABCDE.",
+        "Sai thứ tự: mở đường thở trước để máu tiếp tục phun sẽ làm bệnh nhân chết vì mất máu.",
+        "Sai thứ tự: đặt nội khí quản trước khi cầm máu để chảy máu thảm khốc tiếp diễn.",
+        "Sai thứ tự: truyền dịch trước khi cầm máu chỉ làm loãng máu và nặng thêm chảy máu."
+      ]
+    },
+    {
+      "id": "VTMM-42",
+      "type": "vignette",
+      "topic": "Cấp cứu ban đầu C-ABCDE",
+      "subtopic": "Cầm máu: ấn trực tiếp, băng ép, garô",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 30 tuổi bị mảnh kính cắt sâu vào cẳng chân trái, máu chảy nhiều. Nhân viên cấp cứu đã ấn trực tiếp và băng ép 10 phút nhưng máu vẫn chảy qua băng, huyết áp đang tụt dần.\nBước tiếp theo đúng nhất là gì?",
+      "options": [
+        "Tiếp tục ấn trực tiếp thêm và theo dõi huyết áp",
+        "Đặt garô phía trên vết thương ngay, ghi lại giờ đặt garô",
+        "Băng ép chặt hơn và nâng cao chân, theo dõi huyết áp",
+        "Đặt garô trên vết thương, truyền nhiều dịch tinh thể"
+      ],
+      "correct": 1,
+      "explanation": "Ấn trực tiếp + băng ép + nâng cao chi là bước đầu; khi ấn không cầm được máu chi thì đặt garô phía trên vết thương, ghi giờ đặt — garô là cầu nối tới phòng mổ, không phải điều trị dứt điểm.",
+      "option_explanations": [
+        "Tiếp tục ấn khi máu vẫn chảy qua băng sau 10 phút và huyết áp đang tụt là để mất máu tiếp diễn; ấn trực tiếp chỉ đủ khi máu cầm được bằng ấn.",
+        "Đúng: garô khi ấn trực tiếp không cầm, ghi giờ đặt, chuyển nhanh tới mổ.",
+        "Băng ép chặt hơn và nâng cao chân là bước đầu đã thử và không cầm được máu; khi ấn và băng ép thất bại, huyết áp tụt thì phải đặt garô.",
+        "Đặt garô là đúng, nhưng truyền nhiều dịch tinh thể làm loãng yếu tố đông máu, nặng thêm chảy máu."
+      ]
+    },
+    {
+      "id": "VTMM-43",
+      "type": "vignette",
+      "topic": "Cấp cứu ban đầu C-ABCDE",
+      "subtopic": "Truyền máu cân bằng 1:1:1",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nữ 40 tuổi bị tai nạn giao thông, gãy xương đùi kèm rách động mạch đùi, mất khoảng 1.500 mL máu, huyết áp 85/55 mmHg, mạch 125 lần/phút. Kíp cấp cứu quyết định hồi sức bằng truyền máu cân bằng theo nguyên tắc damage control.\nTỉ lệ truyền máu nào sau đây là đúng?",
+      "options": [
+        "Hồng cầu : huyết tương : tiểu cầu = 2:2:1, ưu tiên hồng cầu và huyết tương",
+        "Hồng cầu : huyết tương : tiểu cầu = 1:1:1, giữ cân bằng thành phần máu",
+        "Hồng cầu : huyết tương : tiểu cầu = 2:1:2, ưu tiên hồng cầu và tiểu cầu",
+        "Hồng cầu : huyết tương : tiểu cầu = 1:2:2, ưu tiên huyết tương và tiểu cầu"
+      ],
+      "correct": 1,
+      "explanation": "Hồi sức damage control truyền máu cân bằng hồng cầu : huyết tương : tiểu cầu = 1:1:1, tránh truyền nhiều dịch tinh thể làm loãng yếu tố đông máu.",
+      "option_explanations": [
+        "Thừa hồng cầu và huyết tương, thiếu tiểu cầu so với 1:1:1 — không phải tỉ lệ truyền máu cân bằng.",
+        "Đúng: 1:1:1 là tỉ lệ truyền máu cân bằng trong hồi sức damage control.",
+        "Thừa hồng cầu và tiểu cầu, thiếu huyết tương so với 1:1:1 — không phải tỉ lệ truyền máu cân bằng.",
+        "Thừa huyết tương và tiểu cầu, thiếu hồng cầu so với 1:1:1 — không phải tỉ lệ truyền máu cân bằng."
+      ]
+    },
+    {
+      "id": "VTMM-44",
+      "type": "vignette",
+      "topic": "Cấp cứu ban đầu C-ABCDE",
+      "subtopic": "Hạ huyết áp cho phép MAP 50–65, hạn chế dịch tinh thể",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 35 tuổi bị đạn bắn vào đùi, chảy máu động mạch đùi chưa cầm được, huyết áp 90/60 mmHg, mạch 120 lần/phút. Bệnh nhân đang được truyền máu và chờ chuyển lên phòng mổ.\nChiến lược hồi sức nào sau đây là đúng nhất trong lúc chờ cầm máu?",
+      "options": [
+        "Giữ MAP 50–65 mmHg, truyền máu cân bằng, hạn chế dịch tinh thể",
+        "Giữ MAP 50–65 mmHg, truyền nhiều dịch tinh thể thay cho truyền máu",
+        "Giữ MAP 80–90 mmHg, truyền máu cân bằng, hạn chế dịch tinh thể",
+        "Giữ MAP 80–90 mmHg, truyền nhiều dịch tinh thể thay cho truyền máu"
+      ],
+      "correct": 0,
+      "explanation": "Hạ huyết áp cho phép (permissive hypotension): giữ MAP 50–65 mmHg tới khi cầm máu được, vì nâng huyết áp cao sẽ bật cục máu đông và làm chảy máu thêm; đồng thời hạn chế dịch tinh thể để tránh loãng yếu tố đông máu.",
+      "option_explanations": [
+        "Đúng: MAP 50–65 mmHg + truyền máu cân bằng + hạn chế dịch tinh thể tới khi cầm máu.",
+        "Giữ MAP cho phép là đúng, nhưng truyền nhiều dịch tinh thể làm loãng yếu tố đông máu, nặng thêm chảy máu.",
+        "Truyền máu cân bằng và hạn chế dịch tinh thể là đúng, nhưng giữ MAP 80–90 mmHg trước khi cầm máu sẽ bật cục máu đông và làm chảy máu thêm.",
+        "Sai cả hai: giữ huyết áp cao sớm và truyền nhiều dịch tinh thể đều làm chảy máu nặng thêm."
+      ]
+    },
+    {
+      "id": "VTMM-45",
+      "type": "vignette",
+      "topic": "Cấp cứu ban đầu C-ABCDE",
+      "subtopic": "Nắn gãy xương/trật khớp trước khi đánh giá mạch",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "ATLS / WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 28 tuổi bị tai nạn giao thông, trật khớp gối sau bên phải, bàn chân phải lạnh, không bắt được mạch mu chân. X-quang không thấy gãy xương kèm theo.\nBước tiếp theo đúng nhất là gì?",
+      "options": [
+        "Đo ABI ở chi tổn thương trước, chụp CTA sau đó",
+        "Mổ thám sát động mạch khoeo trước, nắn khớp gối sau đó",
+        "Nắn lại khớp gối trước, bắt mạch mu chân lại sau",
+        "Nắn khớp gối trước, bó bột ngay sau đó mà không bắt mạch lại"
+      ],
+      "correct": 2,
+      "explanation": "Trật khớp gối sau có thể chèn ép hoặc kéo căng động mạch khoeo làm mất mạch giả; phải nắn lại khớp rồi bắt mạch lại — mạch mất sau nắn mới là tổn thương mạch thật.",
+      "option_explanations": [
+        "Đo ABI rồi chụp CTA là bước đúng cho dấu hiệu mềm, nhưng ở đây phải nắn khớp gối trước khi đánh giá mạch.",
+        "Mổ ngay khi chưa nắn là vội vàng: mất mạch có thể chỉ do khớp trật chèn ép, và nắn sau mổ là sai thứ tự.",
+        "Đúng: nắn lại rồi bắt mạch lại; mạch mất sau nắn mới là tổn thương thật.",
+        "Nắn rồi bó bột ngay mà không bắt mạch lại sẽ bỏ sót tổn thương động mạch khoeo."
+      ]
+    },
+    {
+      "id": "VTMM-46",
+      "type": "vignette",
+      "topic": "Cấp cứu ban đầu C-ABCDE",
+      "subtopic": "Kháng sinh và uốn ván như vết thương phần mềm",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "ATLS / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 22 tuổi bị dao đâm vào cẳng tay, rách động mạch quay đã được khâu nối. Bệnh nhân chưa rõ tiền sử tiêm phòng uốn ván, vết thương bẩn, dính đất.\nVề dự phòng nhiễm khuẩn và uốn ván, xử trí nào sau đây là đúng?",
+      "options": [
+        "Cho kháng sinh, hoãn tiêm phòng uốn ván tới khi ra viện",
+        "Tiêm phòng uốn ván ngay, không cho kháng sinh",
+        "Hoãn cả kháng sinh lẫn uốn ván tới khi ra viện",
+        "Cho kháng sinh, tiêm phòng uốn ván ngay"
+      ],
+      "correct": 3,
+      "explanation": "Vết thương mạch máu được xử trí kháng sinh + uốn ván như vết thương phần mềm.",
+      "option_explanations": [
+        "Tiêm phòng uốn ván bị hoãn trong khi vết thương bẩn, tiền sử tiêm không rõ.",
+        "Thiếu kháng sinh cho vết thương mạch máu nhiễm bẩn.",
+        "Hoãn cả kháng sinh lẫn uốn ván là sai với vết thương bẩn này.",
+        "Đúng: kháng sinh và tiêm phòng uốn ván ngay như vết thương phần mềm."
+      ]
+    },
+    {
+      "id": "VTMM-47",
+      "type": "vignette",
+      "topic": "Cấp cứu ban đầu C-ABCDE",
+      "subtopic": "Heparin toàn thân trước khi kẹp mạch",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Trong ca mổ nối động mạch đùi cho một bệnh nhân nam 45 tuổi, phẫu thuật viên đã bộc lộ được động mạch tổn thương và chuẩn bị kẹp mạch để khâu nối. Bệnh nhân không có chảy máu đang diễn tiến ở nơi khác và không có chống chỉ định dùng thuốc chống đông.\nXử trí nào sau đây là đúng nhất trước khi kẹp mạch?",
+      "options": [
+        "Tiêm heparin toàn thân trước khi kẹp động mạch bị tổn thương",
+        "Tiêm heparin tại chỗ vào lòng mạch trước khi kẹp động mạch",
+        "Tiêm heparin toàn thân sau khi đã kẹp động mạch",
+        "Tiêm heparin tại chỗ vào lòng mạch sau khi nối mạch xong"
+      ],
+      "correct": 0,
+      "explanation": "Heparin toàn thân trước khi kẹp mạch (khi không có chống chỉ định) ngừa huyết khối lan lên trên chỗ tổn thương trong lúc mạch bị kẹp.",
+      "option_explanations": [
+        "Đúng: heparin toàn thân trước khi kẹp mạch khi không có chống chỉ định.",
+        "Heparin tại chỗ không thay thế được heparin toàn thân trước khi kẹp; huyết khối vẫn lan lên trên chỗ tổn thương.",
+        "Heparin sau khi đã kẹp là quá muộn: huyết khối đã có thời gian lan lên trên chỗ tổn thương trong lúc mạch bị kẹp.",
+        "Heparin tại chỗ sau khi nối xong không thay thế được heparin toàn thân trước khi kẹp."
+      ]
+    },
+    {
+      "id": "VTMM-48",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Khâu bên: rách nhỏ thành bên",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nữ 32 tuổi bị mảnh thủy tinh cắt vào động mạch cánh tay, vết rách nhỏ ở thành bên, lòng mạch vẫn thông tốt, hai mép rách khép được dễ dàng không gây hẹp.\nKỹ thuật nào sau đây là phù hợp nhất?",
+      "options": [
+        "Cắt bỏ đoạn mạch dập nát rồi nối tận–tận hai đầu",
+        "Ghép đoạn tĩnh mạch hiển bắc cầu qua chỗ rách",
+        "Khâu bên trực tiếp chỗ rách thành mạch",
+        "Thắt động mạch cánh tay để cầm máu dứt điểm"
+      ],
+      "correct": 2,
+      "explanation": "Rách nhỏ ở thành bên, lòng mạch còn thông, mép rách khép được không hẹp — khâu bên (lateral suture) trực tiếp là đủ, không cần cắt đoạn hay ghép.",
+      "option_explanations": [
+        "Cắt đoạn rồi nối tận–tận là thừa khi chỉ rách nhỏ thành bên và khâu trực tiếp được.",
+        "Ghép đoạn là thừa khi vết rách nhỏ và khâu bên không gây hẹp lòng.",
+        "Đúng: rách nhỏ thành bên thì khâu bên trực tiếp, không hẹp lòng mạch.",
+        "Động mạch cánh tay là động mạch chính duy nhất của chi trên, không bao giờ thắt."
+      ]
+    },
+    {
+      "id": "VTMM-49",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Nối tận–tận khi không căng; kỹ thuật parachute",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 27 tuổi bị đứt hoàn toàn động mạch quay do tai nạn lao động. Sau khi cắt bỏ đoạn dập nát, hai đầu động mạch còn lại khép được với nhau mà không căng, gấp nhẹ cổ tay giúp giảm căng thêm.\nKỹ thuật nào sau đây là phù hợp nhất?",
+      "options": [
+        "Ghép đoạn tĩnh mạch hiển khi hai đầu không khép được mà không căng",
+        "Nối tận–tận hai đầu mạch khi khép được mà không căng",
+        "Nối tận–tận hai đầu mạch khi kéo căng mới khép được",
+        "Đặt stent-graft nội mạch khi tổn thương khu trú, mổ mở khó tiếp cận"
+      ],
+      "correct": 1,
+      "explanation": "Đứt hoàn toàn thì cắt bỏ đoạn dập nát rồi nối tận–tận (end-to-end anastomosis) khi hai đầu khép được không căng; có thể gấp khớp để giảm căng, kỹ thuật parachute giúp tránh căng dồn vào một điểm.",
+      "option_explanations": [
+        "Ghép đoạn dành cho mất đoạn dài, khi hai đầu không khép được; ở đây hai đầu khép được không căng nên ghép là thừa.",
+        "Đúng: nối tận–tận không căng, kỹ thuật parachute tránh căng một điểm.",
+        "Nối tận–tận trong tình trạng căng sẽ làm hẹp hoặc bục chỗ nối; luật là chỉ nối khi không căng, dù đoạn mất ngắn và nối nhanh nghe có lý.",
+        "Stent-graft dành cho tổn thương khu trú ở bệnh nhân ổn định mà mổ mở khó tiếp cận, không phải chỗ đứt động mạch quay nối trực tiếp được."
+      ]
+    },
+    {
+      "id": "VTMM-50",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Ghép đoạn mạch khi mất đoạn dài",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 38 tuổi bị tai nạn giao thông, mất một đoạn động mạch đùi dài khoảng 6 cm. Sau khi cắt lọc, hai đầu động mạch còn lại cách xa nhau và không thể kéo lại gần mà không căng.\nXử trí nào sau đây là đúng nhất?",
+      "options": [
+        "Nối tận–tận hai đầu mạch sau khi cắt lọc và gấp khớp để giảm căng",
+        "Đặt stent-graft bắc cầu qua đoạn động mạch đã mất",
+        "Đặt ống shunt tạm thời vào hai đầu động mạch đứt để chờ nối dứt điểm",
+        "Ghép đoạn mạch bắc cầu qua đoạn động mạch đã mất"
+      ],
+      "correct": 3,
+      "explanation": "Mất đoạn dài, nối tận–tận sẽ căng thì phải ghép đoạn mạch (interposition graft) bắc cầu qua đoạn đã mất.",
+      "option_explanations": [
+        "Gấp khớp giảm căng chỉ đủ khi đoạn mất ngắn; mất đoạn dài 6 cm thì nối tận–tận vẫn căng, hẹp hoặc bục.",
+        "Stent-graft không thay thế ghép đoạn mổ mở khi mất một đoạn động mạch dài sau chấn thương.",
+        "Shunt chỉ là cầu nối tạm thời khi chưa nối dứt điểm được ngay; ở đây cần ghép đoạn dứt điểm.",
+        "Đúng: mất đoạn dài thì ghép đoạn mạch bắc cầu qua đoạn đã mất."
+      ]
+    },
+    {
+      "id": "VTMM-51",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Tĩnh mạch hiển là vật liệu graft chọn lựa; PTFE chỉ khi không có tĩnh mạch thích hợp hoặc nhiễm khuẩn nặng",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 50 tuổi cần ghép đoạn động mạch đùi dài 8 cm sau chấn thương. Tĩnh mạch hiển ở chân lành còn tốt, vết thương sạch, không có dấu hiệu nhiễm khuẩn.\nVật liệu ghép nào sau đây là chọn lựa đúng nhất?",
+      "options": [
+        "Tĩnh mạch hiển tự thân lấy từ chân lành, vết thương sạch không nhiễm khuẩn",
+        "Ống mạch nhân tạo PTFE bắc cầu qua chỗ đứt, dù tĩnh mạch hiển còn tốt",
+        "Ống PTFE vì tĩnh mạch hiển không còn tốt để lấy làm graft",
+        "Stent-graft nội mạch vì tổn thương khu trú và mổ mở khó tiếp cận"
+      ],
+      "correct": 0,
+      "explanation": "Tĩnh mạch hiển (saphenous vein) tự thân là vật liệu graft chọn lựa; PTFE chỉ khi không có tĩnh mạch thích hợp hoặc nhiễm khuẩn nặng, vì tĩnh mạch tự thân kháng nhiễm khuẩn tốt hơn. Stent-graft là can thiệp nội mạch cho tổn thương khu trú, không phải vật liệu ghép đoạn mổ mở ở đây.",
+      "option_explanations": [
+        "Đúng: tĩnh mạch hiển tự thân còn tốt, vết thương sạch — là vật liệu chọn lựa.",
+        "PTFE chỉ dùng khi không có tĩnh mạch thích hợp hoặc nhiễm khuẩn nặng; ở đây tĩnh mạch hiển còn tốt.",
+        "PTFE đúng là chỉ dùng khi không có tĩnh mạch thích hợp — nhưng ở đây tĩnh mạch hiển còn tốt nên điều kiện đó không xảy ra, PTFE không phải chọn lựa.",
+        "Stent-graft là can thiệp nội mạch cho tổn thương khu trú ở bệnh nhân ổn định mà mổ mở khó tiếp cận, không phải vật liệu ghép đoạn mổ mở cho đoạn động mạch đùi mất dài sau chấn thương."
+      ]
+    },
+    {
+      "id": "VTMM-52",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Thắt mạch chỉ với mạch có thể hy sinh",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 29 tuổi bị dao đâm rách nát động mạch quay ở cẳng tay, không thể khâu hay nối lại được. Động mạch trụ cùng bên vẫn thông tốt, bàn tay còn ấm, mạch ở cổ tay phía trụ bắt được rõ.\nXử trí nào sau đây là phù hợp nhất?",
+      "options": [
+        "Ghép đoạn tĩnh mạch hiển nối động mạch quay, giữ nguyên động mạch trụ",
+        "Đặt stent-graft vào lòng động mạch quay, giữ nguyên động mạch trụ",
+        "Thắt động mạch quay rách nát, giữ động mạch trụ còn thông tốt",
+        "Khâu bên chỗ rách rộng và nát của động mạch quay, giữ nguyên động mạch trụ"
+      ],
+      "correct": 2,
+      "explanation": "Chỉ thắt mạch có thể hy sinh: một trong hai động mạch cẳng tay khi động mạch còn lại thông — ở đây động mạch trụ thông tốt nên thắt động mạch quay tổn thương được.",
+      "option_explanations": [
+        "Ghép đoạn là không cần thiết khi có thể hy sinh một trong hai động mạch cẳng tay.",
+        "Stent-graft không đặt cho động mạch cẳng tay rách nát không nối được.",
+        "Đúng: thắt được khi một trong hai động mạch cẳng tay còn thông tốt.",
+        "Vết rách rộng và nát không thể khâu bên được."
+      ]
+    },
+    {
+      "id": "VTMM-53",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Không bao giờ thắt động mạch đùi chung, khoeo, cánh tay",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 33 tuổi bị đứt hoàn toàn động mạch cánh tay do tai nạn lao động, đoạn dập nát dài, không thể nối tận–tận trực tiếp. Bệnh nhân huyết động ổn định, không có tổn thương nào khác cần mổ gấp.\nXử trí nào sau đây là đúng nhất?",
+      "options": [
+        "Thắt động mạch cánh tay rồi cầm máu dứt điểm",
+        "Ghép đoạn tĩnh mạch hiển bắc cầu qua chỗ đứt",
+        "Thắt động mạch cánh tay rồi theo dõi mạch quay ở cổ tay",
+        "Nối tận–tận hai đầu mạch sau khi cắt bỏ đoạn dập nát"
+      ],
+      "correct": 1,
+      "explanation": "Động mạch cánh tay là động mạch chính duy nhất của chi trên — không bao giờ thắt; phải phục hồi lưu thông, ở đây bằng ghép đoạn tĩnh mạch hiển vì mất đoạn dài.",
+      "option_explanations": [
+        "Thắt động mạch cánh tay sẽ làm chi trên mất máu nuôi vì chỉ có một động mạch chính; thắt chỉ đúng với mạch có thể hy sinh.",
+        "Đúng: không thắt động mạch cánh tay, ghép đoạn tĩnh mạch hiển phục hồi lưu thông.",
+        "Thắt rồi theo dõi mạch quay là sai: mạch sẽ mất vì không còn động mạch chính nuôi chi.",
+        "Nối tận–tận chỉ khi hai đầu khép được không căng; ở đây đoạn dập nát dài nên không nối trực tiếp được, phải ghép đoạn."
+      ]
+    },
+    {
+      "id": "VTMM-54",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Khâu nối lại tĩnh mạch lớn kèm tổn thương động mạch",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 41 tuổi bị đạn bắn vào đùi, rách cả động mạch đùi và tĩnh mạch đùi. Động mạch đã được nối tận–tận, tĩnh mạch đùi rách một đoạn dài nhưng hai đầu còn khâu nối được.\nXử trí tĩnh mạch nào sau đây là đúng nhất?",
+      "options": [
+        "Thắt tĩnh mạch đùi cầm máu, nối động mạch sau đó",
+        "Nối động mạch, để tĩnh mạch đùi tự liền sau mổ",
+        "Thắt tĩnh mạch đùi, nối động mạch, cắt cân dự phòng",
+        "Khâu nối lại tĩnh mạch đùi lớn, nối động mạch cùng lúc"
+      ],
+      "correct": 3,
+      "explanation": "Cố gắng khâu nối lại tĩnh mạch lớn, nhất khi kèm tổn thương động mạch — thắt tĩnh mạch làm tăng phù nề, tăng nguy cơ hội chứng khoang và huyết khối.",
+      "option_explanations": [
+        "Thắt tĩnh mạch đùi dù nối được động mạch vẫn làm tăng phù nề và nguy cơ hội chứng khoang.",
+        "Để tĩnh mạch tự liền khi nó khâu nối được là sai: bỏ qua tĩnh mạch kèm tổn thương động mạch gây phù nề và nguy cơ khoang.",
+        "Thắt tĩnh mạch rồi cắt cân, dù có nối động mạch, không thay thế được việc khâu nối tĩnh mạch.",
+        "Đúng: khâu nối lại tĩnh mạch lớn cùng với động mạch."
+      ]
+    },
+    {
+      "id": "VTMM-55",
+      "type": "vignette",
+      "topic": "Kỹ thuật nối mạch",
+      "subtopic": "Stent-graft nội mạch: bệnh nhân ổn định, tổn thương khu trú, mổ mở khó tiếp cận",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / EAST 2012 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 55 tuổi bị tai nạn giao thông, rách khu trú động mạch dưới đòn trái, huyết động ổn định, không có tổn thương nào khác. Vị trí tổn thương nằm sâu sau xương đòn nên mổ mở tiếp cận rất khó khăn.\nPhương pháp nào sau đây là chọn lựa đúng nhất?",
+      "options": [
+        "Đặt stent-graft nội mạch qua đường động mạch đùi",
+        "Mổ mở nối mạch nếu mở rộng đường mổ tiếp cận được",
+        "Thắt động mạch dưới đòn để cầm máu dứt điểm",
+        "Theo dõi sát bằng Doppler, can thiệp nếu diễn tiến"
+      ],
+      "correct": 0,
+      "explanation": "Stent-graft là chọn lựa ở bệnh nhân ổn định, tổn thương khu trú (dưới đòn, nách, chậu) hoặc khi mổ mở khó tiếp cận — đúng cả ba điều kiện ở đây.",
+      "option_explanations": [
+        "Đúng: bệnh nhân ổn định, tổn thương khu trú dưới đòn, mổ mở khó tiếp cận.",
+        "Mổ mở vẫn khó tiếp cận dù mở rộng đường mổ; stent-graft là chọn lựa tối ưu hơn.",
+        "Động mạch dưới đòn không phải mạch có thể hy sinh để thắt.",
+        "Rách động mạch cần phục hồi chủ động; chờ diễn tiến mới can thiệp sẽ để mất thời gian."
+      ]
+    },
+    {
+      "id": "VTMM-56",
+      "type": "vignette",
+      "topic": "Shunt tạm thời",
+      "subtopic": "Shunt khi không nối dứt điểm được ngay",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 36 tuổi bị tai nạn giao thông, sốc nặng do vỡ lách, đồng thời đứt động mạch đùi phải. Bệnh nhân cần mổ bụng cấp cứu trước, chưa thể nối mạch đùi dứt điểm ngay.\nXử trí mạch máu nào sau đây là đúng nhất trong lúc chờ mổ bụng?",
+      "options": [
+        "Nối tận–tận động mạch đùi bằng kỹ thuật parachute, mổ bụng sau đó",
+        "Đặt garô đùi tạm thời và ghi giờ đặt garô, mổ bụng cấp cứu sau đó",
+        "Đặt ống shunt tạm thời nuôi chi, mổ bụng cấp cứu sau đó",
+        "Ghép đoạn tĩnh mạch hiển tự thân, mổ bụng cấp cứu sau đó"
+      ],
+      "correct": 2,
+      "explanation": "Khi không nối mạch dứt điểm được ngay (sốc nặng, cần mổ bụng/ngực trước, cần cố định xương trước) thì luồn ống shunt tạm thời (temporary intravascular shunt) vào hai đầu động mạch đứt để máu nuôi chi trong lúc xử trí các thương tổn khác.",
+      "option_explanations": [
+        "Nối dứt điểm bằng kỹ thuật parachute vẫn làm chậm cầm máu vỡ lách trong lúc sốc nặng và tăng nguy cơ thất bại chỗ nối.",
+        "Garô chỉ cầm máu chứ không nuôi chi; shunt mới giữ tưới máu chi trong lúc mổ bụng xong.",
+        "Đúng: shunt tạm thời nuôi chi trong lúc mổ bụng cấp cứu.",
+        "Ghép đoạn dứt điểm trước khi mổ bụng cũng vi phạm damage control như nối tận–tận ngay trong lúc sốc."
+      ]
+    },
+    {
+      "id": "VTMM-57",
+      "type": "vignette",
+      "topic": "Shunt tạm thời",
+      "subtopic": "Shunt không để quá 6 giờ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 30 tuổi được đặt ống shunt tạm thời vào động mạch khoeo lúc 08:00 vì sốc nặng và cần cố định xương chày trước. Hiện tại là 13:00, bệnh nhân đã ổn định hơn sau hồi sức, chi vẫn ấm nhờ shunt.\nQuyết định nào sau đây là đúng nhất về thời gian để shunt?",
+      "options": [
+        "Thay ống shunt mới khi đủ 6 giờ, chờ nối mạch sau",
+        "Nối mạch dứt điểm ngay trước khi shunt quá 6 giờ",
+        "Để shunt thêm 24 giờ nữa, nối mạch dứt điểm sau",
+        "Thiếu máu 5 giờ, cắt cân dự phòng cùng lúc nối mạch"
+      ],
+      "correct": 1,
+      "explanation": "Không để shunt quá 6 giờ — shunt tắc thì chi thiếu máu trở lại; phải chuẩn bị sẵn phòng mổ cho nối mạch dứt điểm trước khi hết thời gian thiếu máu.",
+      "option_explanations": [
+        "Thay ống shunt mới không giải quyết được giới hạn 6 giờ; phải nối mạch dứt điểm trước khi shunt quá 6 giờ.",
+        "Đúng: nối mạch dứt điểm trước khi shunt quá 6 giờ.",
+        "Để shunt 24 giờ vượt xa giới hạn 6 giờ, chi sẽ thiếu máu trở lại.",
+        "Chi vẫn ấm nhờ shunt nên 5 giờ qua chi được tưới máu qua shunt, không phải 5 giờ thiếu máu; cắt cân dự phòng dành cho ca thiếu máu thật trên 4–6 giờ kèm năng lượng cao và tổn thương động–tĩnh mạch, không phải ca shunt này — quyết định cần là nối mạch dứt điểm trước 6 giờ."
+      ]
+    },
+    {
+      "id": "VTMM-58",
+      "type": "vignette",
+      "topic": "Shunt tạm thời",
+      "subtopic": "Thứ tự: shunt → cố định xương → nối mạch dứt điểm",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 26 tuổi bị tai nạn giao thông, gãy hở xương đùi kèm đứt động mạch đùi, sốc vừa phải. Cả cố định xương và nối mạch đều cần làm, nhưng không thể nối mạch dứt điểm ngay.\nThứ tự xử trí nào sau đây là đúng nhất?",
+      "options": [
+        "Cố định xương trước, đặt shunt rồi nối mạch dứt điểm",
+        "Đặt shunt, nối mạch dứt điểm rồi cố định xương",
+        "Cố định xương trước, nối mạch dứt điểm rồi cắt cân",
+        "Đặt shunt nuôi chi, cố định xương rồi nối mạch dứt điểm"
+      ],
+      "correct": 3,
+      "explanation": "Nhờ shunt mà tranh cãi 'xương trước hay mạch trước' được giải quyết: shunt → cố định xương → nối mạch dứt điểm.",
+      "option_explanations": [
+        "Đặt shunt sau khi cố định xương thì chi thiếu máu trong suốt lúc cố định xương.",
+        "Nối mạch dứt điểm trước khi cố định xương thì cử động xương có thể làm hỏng chỗ nối; phải cố định xương trước rồi mới nối dứt điểm.",
+        "Không đặt shunt thì chi thiếu máu trong lúc chờ cố định xương xong mới nối mạch; cắt cân dự phòng không thay thế shunt.",
+        "Đúng: shunt nuôi chi, rồi cố định xương, rồi nối mạch dứt điểm."
+      ]
+    },
+    {
+      "id": "VTMM-59",
+      "type": "vignette",
+      "topic": "Cắt cân giải áp",
+      "subtopic": "Chỉ định cắt cân dự phòng",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 34 tuổi bị tai nạn giao thông, gãy nát xương chày kèm rách cả động mạch chày và tĩnh mạch chày. Chi đã thiếu máu 5 giờ trước khi được nối mạch, chấn thương năng lượng cao, nguy cơ tái tưới máu lớn. Sau khi nối mạch xong, chi còn căng nhưng chưa có dấu hiệu hội chứng khoang rõ.\nXử trí nào sau đây là đúng nhất?",
+      "options": [
+        "Chờ hội chứng khoang rõ rồi mới cắt cân, sau khi nối mạch xong",
+        "Cắt cân dự phòng ngay, chỉ giải phóng khoang trước, bên",
+        "Theo dõi thêm 24 giờ rồi mới cắt cân, sau khi nối mạch xong",
+        "Cắt cân giải áp dự phòng ngay cùng lúc với nối mạch"
+      ],
+      "correct": 3,
+      "explanation": "Chỉ định cắt cân dự phòng: thiếu máu >4–6 giờ, chấn thương năng lượng cao, tổn thương động + tĩnh mạch cùng lúc, nguy cơ tái tưới máu cao — bệnh nhân này có đủ các yếu tố, nên cắt cân dự phòng ngay cùng lúc nối mạch, đừng đợi hội chứng khoang rõ.",
+      "option_explanations": [
+        "Chờ hội chứng khoang rõ mới cắt là quá muộn — cắt cân dự phòng rẻ hơn cắt cụt.",
+        "Cắt ngay là đúng thời điểm nhưng chỉ giải phóng khoang trước và bên sẽ bỏ sót khoang sau nông và sau sâu; cắt cân cẳng chân phải giải phóng cả 4 khoang.",
+        "Theo dõi 24 giờ rồi mới cắt sẽ bỏ lỡ thời điểm dự phòng hội chứng khoang.",
+        "Đúng: đủ chỉ định cắt cân dự phòng — thiếu máu 5 giờ, năng lượng cao, tổn thương động + tĩnh mạch."
+      ]
+    },
+    {
+      "id": "VTMM-60",
+      "type": "vignette",
+      "topic": "Cắt cân giải áp",
+      "subtopic": "Cẳng chân: rạch 2 đường, giải phóng 4 khoang",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "WTA 2011 / Bot G 30/11/2026",
+      "text": "Một bệnh nhân nam 31 tuổi sau nối động mạch chày được chỉ định cắt cân giải áp dự phòng ở cẳng chân vì thiếu máu kéo dài 5 giờ. Phẫu thuật viên chuẩn bị rạch da để giải phóng các khoang cẳng chân.\nKỹ thuật cắt cân nào sau đây là đúng?",
+      "options": [
+        "Rạch 1 đường, chỉ giải phóng 2 khoang",
+        "Rạch 1 đường, giải phóng cả 4 khoang",
+        "Rạch 2 đường, giải phóng cả 4 khoang",
+        "Rạch 4 đường, giải phóng cả 4 khoang"
+      ],
+      "correct": 2,
+      "explanation": "Cắt cân giải áp (fasciotomy) cẳng chân: rạch 2 đường, giải phóng cả 4 khoang — trước, bên, sau nông, sau sâu.",
+      "option_explanations": [
+        "Sai cả số đường lẫn số khoang: rạch 1 đường không giải phóng đủ 4 khoang, và chỉ giải phóng 2 khoang sẽ bỏ sót khoang sau nông và sau sâu.",
+        "Rạch 1 đường không giải phóng đủ cả 4 khoang của cẳng chân; cần rạch 2 đường mới giải phóng đủ 4 khoang.",
+        "Đúng: rạch 2 đường, giải phóng cả 4 khoang của cẳng chân.",
+        "Rạch 4 đường là thừa; 2 đường đã đủ giải phóng cả 4 khoang."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Delta-P = 70 − 45 = 25 mmHg, dưới ngưỡng 30 mmHg nên phải cắt cân giải áp. Khi khám không đáng tin (hôn mê/gây mê) thì dựa vào delta-P, không dùng áp lực tuyệt đối 30–45 mmHg cố định vì dễ cắt cân thừa.",
+      "id": "VTMM-61",
+      "option_explanations": [
+        "Delta-P 25 mmHg < 30 mmHg là chỉ định cắt cân theo bài.",
+        "Đo lại sau 2 giờ làm chậm cắt cân khi delta-P đã 25 mmHg, dưới ngưỡng 30 mmHg.",
+        "Nâng cao chi không giải quyết được khoang đã căng chèn ép mạch, và đo lại sau 2 giờ làm chậm cắt cân.",
+        "Khám lâm sàng không đáng tin ở bệnh nhân hôn mê, đang gây mê nên không chờ đau rõ mới cắt."
+      ],
+      "options": [
+        "Cắt cân giải áp ngay vì delta-P đã dưới ngưỡng",
+        "Đo lại delta-P sau 2 giờ, cắt cân nếu vẫn dưới ngưỡng",
+        "Nâng cao chi ngang tim, đo lại delta-P sau 2 giờ",
+        "Chờ đau khoang rõ trên khám lâm sàng rồi mới cắt cân"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Delta-P và chỉ định cắt cân khi khám không đáng tin",
+      "text": "Một bệnh nhân nam 38 tuổi, hôn mê sau tai nạn giao thông, gãy kín xương chày phải, đã được nối động mạch chày sau. Do bệnh nhân hôn mê và đang gây mê nên khám lâm sàng khoang cẳng chân không đáng tin. Huyết áp tâm trương đo được 70 mmHg, áp lực trong khoang trước cẳng chân 45 mmHg.\nDựa vào delta-P (delta-P = huyết áp tâm trương − áp lực trong khoang), xử trí đúng nhất là gì?",
+      "topic": "Cắt cân giải áp",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Phù tăng, nước tiểu sẫm màu do myoglobin niệu, tăng kali máu và creatinin tăng là biểu hiện tổn thương tái tưới máu sau khi máu trở lại chi thiếu máu: gốc tự do, phù tăng, myoglobin từ cơ hoại tử gây suy thận và tăng kali máu. Vì vậy cần theo dõi sát kali máu, myoglobin niệu và creatinin.",
+      "id": "VTMM-62",
+      "option_explanations": [
+        "Bạch cầu, CRP và cấy dịch vết mổ theo dõi nhiễm khuẩn, không phát hiện được myoglobin niệu và tăng kali máu của tái tưới máu.",
+        "Đúng: kali máu, myoglobin niệu và creatinin huyết thanh là các chỉ số cần theo dõi sát của tổn thương tái tưới máu.",
+        "Áp lực khoang, mạch mu chân và cảm giác theo dõi hội chứng khoang và huyết khối tắc lại, không phải tái tưới máu.",
+        "Doppler, ABI và CTA theo dõi tắc lại chỗ nối, không theo dõi được myoglobin niệu và tăng kali máu."
+      ],
+      "options": [
+        "Bạch cầu máu, CRP huyết thanh và cấy dịch vết mổ",
+        "Kali máu, myoglobin niệu và creatinin huyết thanh",
+        "Áp lực khoang, mạch mu chân và cảm giác bàn chân",
+        "Doppler động mạch chi dưới, chỉ số ABI và chụp CTA"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Dấu hiệu tổn thương tái tưới máu sau nối mạch",
+      "text": "Một bệnh nhân nam 50 tuổi, 12 giờ sau nối động mạch đùi bằng tĩnh mạch hiển (saphenous vein), mạch mu chân bắt được tốt. Bệnh nhân bắt đầu phù chi tăng dần, nước tiểu sẫm màu, kali máu tăng lên 5,8 mmol/L, creatinin bắt đầu tăng. Diễn biến này đã được chẩn đoán là tổn thương tái tưới máu sau nối mạch.\nChỉ số nào sau đây cần theo dõi sát nhất tiếp theo?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Sau nối mạch, chống đông bằng heparin toàn thân rồi chuyển sang kháng tiểu cầu theo chỉ định mạch máu để ngừa huyết khối tại chỗ nối; khi nghi tắc lại thì theo dõi bằng Doppler hoặc CTA.",
+      "id": "VTMM-63",
+      "option_explanations": [
+        "Thứ tự ngược: sau nối mạch dùng heparin toàn thân trước rồi mới chuyển sang kháng tiểu cầu, không dùng kháng tiểu cầu trước heparin.",
+        "Heparin toàn thân trước là đúng, nhưng sau đó chuyển sang kháng tiểu cầu, không phải kháng đông uống dài hạn.",
+        "Đúng phác đồ: heparin toàn thân rồi chuyển sang kháng tiểu cầu theo chỉ định mạch máu.",
+        "Sai cả hai: kháng tiểu cầu không dùng trước heparin, và sau heparin thì chuyển sang kháng tiểu cầu chứ không phải kháng đông uống dài hạn."
+      ],
+      "options": [
+        "Kháng tiểu cầu trước, heparin toàn thân sau",
+        "Heparin trước, kháng đông uống dài hạn sau",
+        "Heparin toàn thân trước, kháng tiểu cầu sau",
+        "Kháng tiểu cầu trước, kháng đông uống dài hạn sau"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Chống đông sau mổ nối mạch",
+      "text": "Một bệnh nhân nam 52 tuổi, 6 giờ sau nối động mạch khoeo, mạch mu chân bắt được tốt, không chảy máu thêm ở vết mổ, không có chống chỉ định dùng thuốc chống đông.\nChống đông sau mổ đúng nhất cho bệnh nhân này là gì?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Nhiễm khuẩn là biến chứng đặc biệt cần cảnh giác khi dùng mạch ghép PTFE, vì tĩnh mạch tự thân kháng nhiễm khuẩn tốt hơn PTFE. Sốt kèm vết mổ sưng đỏ chảy mủ sau ghép PTFE phù hợp với nhiễm khuẩn mạch ghép.",
+      "id": "VTMM-64",
+      "option_explanations": [
+        "Giả phình tại chỗ nối PTFE biểu hiện bằng khối phồng đập theo mạch, không gây sốt, sưng đỏ và mủ vết mổ ngày 5 như stem.",
+        "Huyết khối tắc tại chỗ nối PTFE gây mất mạch và chi lạnh trở lại, không gây sốt, sưng đỏ và mủ vết mổ ngày 5 như stem.",
+        "Hội chứng khoang sau ghép PTFE gây đau tăng và căng cứng chi, không gây sốt, sưng đỏ và mủ vết mổ ngày 5 như stem.",
+        "Nhiễm khuẩn mạch ghép là biến chứng đặc hiệu cần cảnh giác với PTFE; sốt và mủ vết mổ phù hợp."
+      ],
+      "options": [
+        "Giả phình mạch tại chỗ nối PTFE ở đùi",
+        "Huyết khối tắc tại chỗ nối PTFE ở đùi",
+        "Hội chứng khoang cẳng chân sau ghép PTFE",
+        "Nhiễm khuẩn mạch ghép PTFE tại chỗ nối"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Biến chứng nhiễm khuẩn khi dùng mạch ghép PTFE",
+      "text": "Một bệnh nhân nam 60 tuổi được ghép đoạn động mạch đùi bằng mạch nhân tạo PTFE (polytetrafluoroethylene) vì không có tĩnh mạch hiển thích hợp. Ngày thứ 5 sau mổ, vết mổ sưng đỏ, chảy dịch mủ, sốt 38,5°C.\nBiến chứng nào sau đây cần nghĩ tới trước tiên ở bệnh nhân dùng mạch ghép PTFE?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Mất chức năng do tổn thương thần kinh đi kèm là một biến chứng sau nối mạch, và thần kinh thường quyết định chức năng chi sau cùng nhiều hơn mạch máu: mạch nối thông tốt mà thần kinh đã hỏng thì chi vẫn mất chức năng.",
+      "id": "VTMM-65",
+      "option_explanations": [
+        "Thần kinh quyết định chức năng chi sau cùng nhiều hơn mạch máu.",
+        "Thời gian thiếu máu ấm quyết định nguy cơ hoại tử và cắt cụt, không phải chức năng vận động cảm giác sau cùng.",
+        "Vật liệu ghép mạch ảnh hưởng nguy cơ tắc lại và nhiễm khuẩn, không quyết định chức năng thần kinh của chi.",
+        "Phù nề sau tái tưới máu là biến chứng cấp tính, không quyết định chức năng chi lâu dài bằng tổn thương thần kinh."
+      ],
+      "options": [
+        "Tổn thương thần kinh nặng đi kèm",
+        "Thời gian thiếu máu ấm trước mổ",
+        "Vật liệu ghép mạch đã dùng trong mổ",
+        "Mức độ phù nề sau tái tưới máu"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Tổn thương thần kinh quyết định chức năng chi sau cùng",
+      "text": "Một bệnh nhân nam 29 tuổi sau nối động mạch khoeo thành công, mạch mu chân bắt được tốt, chi ấm. Tuy nhiên bệnh nhân kèm tổn thương thần kinh chày nặng, mất cảm giác và liệt vận động bàn chân.\nYếu tố nào sau đây quyết định chức năng của chi sau cùng nhiều nhất?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "MESS gồm 4 thành phần: tổn thương xương/mô mềm, mức độ thiếu máu chi, sốc và tuổi. Huyết áp tâm thu lúc vào viện, nhiễm khuẩn vết mổ và giới tính không phải thành phần của MESS.",
+      "id": "VTMM-66",
+      "option_explanations": [
+        "Huyết áp tâm thu lúc vào viện không phải thành phần của MESS; thành phần thứ tư là tuổi.",
+        "Đúng 4 thành phần của MESS: tổn thương xương/mô mềm, thiếu máu chi, sốc, tuổi.",
+        "Nhiễm khuẩn vết mổ và huyết áp tâm thu lúc vào viện không phải thành phần của MESS.",
+        "Giới tính và huyết áp tâm thu lúc vào viện không phải thành phần của MESS."
+      ],
+      "options": [
+        "Tổn thương xương/mô mềm, thiếu máu chi, sốc, huyết áp tâm thu lúc vào viện",
+        "Mức độ tổn thương xương/mô mềm, mức độ thiếu máu chi, mức độ sốc, tuổi",
+        "Tổn thương xương/mô mềm, sốc, huyết áp tâm thu lúc vào viện, nhiễm khuẩn vết mổ",
+        "Tổn thương xương/mô mềm, thiếu máu chi, huyết áp tâm thu lúc vào viện, giới tính"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Bốn thành phần của thang điểm MESS",
+      "text": "Thang điểm MESS (Mangled Extremity Severity Score) được dùng để hỗ trợ quyết định giữ chi hay cắt cụt trong chấn thương chi nặng.\nThang điểm MESS gồm những thành phần nào sau đây?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "MESS ≥7 dự báo cắt cụt, nghĩa là nguy cơ cắt cụt cao, nhưng MESS chỉ là công cụ hỗ trợ dự báo chứ không phải luật bắt buộc cắt cụt ngay; quyết định cuối cùng dựa vào phán đoán lâm sàng và nguyện vọng bệnh nhân.",
+      "id": "VTMM-67",
+      "option_explanations": [
+        "MESS ≥7 dự báo nguy cơ cắt cụt cao là đúng, nhưng chưa phải chỉ định cắt cụt ngay; cắt ngay chỉ khi tổn thương giải phẫu thảm khốc.",
+        "MESS 8 dự báo nguy cơ cắt cụt cao, không phải thấp; giữ chi nếu nối mạch thành công bỏ qua dự báo của MESS.",
+        "Đúng: MESS ≥7 dự báo nguy cơ cắt cụt cao nhưng chưa phải chỉ định cắt cụt ngay.",
+        "Chưa cắt ngay là đúng hướng, nhưng MESS 8 dự báo nguy cơ cắt cụt cao, không phải thấp."
+      ],
+      "options": [
+        "Nguy cơ cắt cụt cao, cắt cụt ngay trong ca mổ này",
+        "Nguy cơ cắt cụt thấp, giữ chi nếu nối mạch thành công",
+        "Nguy cơ cắt cụt cao, chưa phải chỉ định cắt cụt ngay",
+        "Nguy cơ cắt cụt thấp, chưa phải chỉ định cắt cụt ngay"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Ý nghĩa của MESS ≥7",
+      "text": "Một bệnh nhân nam 47 tuổi, chấn thương dập nát cẳng chân, MESS (Mangled Extremity Severity Score) được tính là 8. Tổn thương giải phẫu còn khả năng cứu được, bệnh nhân và gia đình mong muốn giữ chi.\nĐiểm MESS 8 có ý nghĩa như thế nào đối với quyết định giữ chi hay cắt cụt?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "MESS chỉ là công cụ hỗ trợ, không thay phán đoán lâm sàng; quyết định cuối cùng là lâm sàng cộng với nguyện vọng bệnh nhân. MESS ≥7 không đồng nghĩa với cắt cụt ngay, và điểm MESS không tự giảm xuống khi chờ đợi.",
+      "id": "VTMM-68",
+      "option_explanations": [
+        "MESS là công cụ dự báo hỗ trợ, không phải luật bắt buộc cắt cụt; nguyện vọng bệnh nhân là một phần của quyết định, không phải thứ có thể bỏ qua.",
+        "Chờ 48 giờ để điểm MESS giảm là vô nghĩa: MESS không tự giảm và chờ đợi làm mất thời gian cứu chi.",
+        "Giữ chi theo lâm sàng và nguyện vọng là đúng hướng, nhưng MESS 8 dự báo nguy cơ cắt cụt cao, không phải thấp.",
+        "Đúng: MESS chỉ hỗ trợ, quyết định theo lâm sàng và nguyện vọng bệnh nhân."
+      ],
+      "options": [
+        "Cắt cụt ngay vì MESS ≥7, không cần hỏi nguyện vọng bệnh nhân",
+        "Hoãn quyết định 48 giờ, chờ điểm MESS giảm xuống dưới 7",
+        "Giữ chi theo lâm sàng và nguyện vọng vì MESS 8 dự báo nguy cơ thấp",
+        "Giữ chi theo lâm sàng và nguyện vọng bệnh nhân, MESS chỉ hỗ trợ"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "MESS chỉ là công cụ hỗ trợ, không thay phán đoán lâm sàng",
+      "text": "Một bệnh nhân nam 35 tuổi, MESS (Mangled Extremity Severity Score) 8, dập nát cẳng chân nhưng tổn thương giải phẫu còn cứu được, bệnh nhân tha thiết muốn giữ chi. Ê-kíp đang tranh luận có nên cắt cụt ngay vì MESS đã ≥7 hay không.\nQuyết định đúng nhất theo bài học về MESS là gì?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Tổn thương giải phẫu thảm khốc như đứt lìa tại khớp hay mất mô không cứu được thì cắt cụt bất kể MESS là bao nhiêu. MESS thấp không cứu được một chi đã mất mô không thể phục hồi.",
+      "id": "VTMM-69",
+      "option_explanations": [
+        "Đúng: tổn thương giải phẫu thảm khốc thì cắt cụt bất kể MESS.",
+        "MESS dưới 7 không có nghĩa là giữ được chi khi mô đã mất không cứu được.",
+        "Shunt tạm thời chỉ có ý nghĩa khi chi còn khả năng cứu và cần nối mạch dứt điểm sau.",
+        "Theo dõi và tính lại MESS không thay đổi được thực tế mô đã mất không cứu được."
+      ],
+      "options": [
+        "Cắt cụt chi vì tổn thương giải phẫu thảm khốc",
+        "Nối mạch giữ chi vì điểm MESS vẫn còn dưới 7",
+        "Đặt shunt mạch tạm thời rồi nối mạch dứt điểm sau",
+        "Theo dõi chi và tính lại điểm MESS sau 24 giờ"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Tổn thương giải phẫu thảm khốc thì cắt cụt bất kể MESS",
+      "text": "Một bệnh nhân nam 55 tuổi bị máy cắt đứt lìa cẳng chân tại khớp gối, mất mô mềm rộng không còn khả năng cứu được. Điểm MESS (Mangled Extremity Severity Score) tính được là 5.\nQuyết định đúng nhất về giữ chi hay cắt cụt là gì?",
+      "topic": "Quản lý sau mổ và MESS",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Mạch còn bắt được không loại trừ tổn thương mạch: vạt nội mạc (intimal flap) lật vào lòng mạch gây huyết khối và tắc dần sau vài giờ, mạch yếu dần mới là dấu hiệu. Vì vậy phải khám lại nhiều lần, đừng khám một lần rồi thôi.",
+      "id": "VTMM-70",
+      "option_explanations": [
+        "Đứt một phần gây chảy máu nhiều, sẽ thấy khối máu tụ to thêm; ở đây không có chảy máu thêm mà bàn chân lạnh dần, phù hợp tắc dần do vạt nội mạc hơn là mất máu.",
+        "Đúng: vạt nội mạc tắc dần sau vài giờ nên mạch yếu dần theo thời gian.",
+        "Co thắt mạch hiếm, thoáng qua và tự hồi phục, không gây mạch yếu dần kéo dài kèm bàn chân lạnh dần; đừng vội chẩn đoán co thắt khi chi đang đe dọa.",
+        "Phù nề chèn ép mạch gây hội chứng khoang sẽ kèm đau tăng, chi căng cứng; stem không mô tả đau tăng hay căng cứng, mạch yếu dần kèm lạnh dần phù hợp tắc dần do vạt nội mạc."
+      ],
+      "options": [
+        "Đứt một phần thành mạch chảy máu trong, mất máu làm mạch yếu dần",
+        "Vạt nội mạc lật vào lòng mạch gây tắc dần, mạch yếu dần",
+        "Co thắt mạch sau chấn thương, mạch yếu dần rồi tự hồi phục",
+        "Phù nề khoang cân chèn ép mạch, mạch yếu dần do khoang căng"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Mạch còn bắt được không loại trừ tổn thương mạch",
+      "text": "Một bệnh nhân nam 31 tuổi, vết thương đâm vùng đùi trái gần động mạch đùi. Lúc vào viện mạch mu chân bắt được rõ, chi ấm. Bốn giờ sau, mạch mu chân yếu dần, bàn chân lạnh dần, không có chảy máu thêm.\nGiải thích đúng nhất cho diễn biến này là gì?",
+      "topic": "Pitfalls",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Sau nối mạch, chi sưng to dần và đau tăng thì nghĩ hội chứng khoang trước khi nghĩ tắc lại chỗ nối: mạch vẫn bắt được ủng hộ khoang hơn là tắc lại. Cắt cân dự phòng rẻ hơn cắt cụt.",
+      "id": "VTMM-71",
+      "option_explanations": [
+        "Huyết khối tắc lại chỗ nối gây mất mạch, trong khi mạch mu chân vẫn bắt được ở đây.",
+        "Nhiễm khuẩn vết mổ không giải thích được chi sưng to nhanh và đau tăng 8 giờ sau mổ.",
+        "Đúng: sưng to dần kèm đau tăng sau nối mạch thì nghĩ khoang trước, cắt cân giải áp ngay.",
+        "Phù nề sau tái tưới máu không giải thích được đau tăng nhanh kèm sưng to dần; chỉ nâng cao chi là bỏ sót khoang."
+      ],
+      "options": [
+        "Huyết khối tắc lại chỗ nối, cần mổ lại nối mạch ngay",
+        "Nhiễm khuẩn vết mổ, cần đổi kháng sinh phổ rộng ngay",
+        "Hội chứng khoang, cần cắt cân giải áp ngay",
+        "Phù nề sau tái tưới máu, chỉ cần nâng cao chi theo dõi"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Sau nối mạch chi sưng to: nghĩ khoang trước khi nghĩ tắc lại",
+      "text": "Một bệnh nhân nữ 39 tuổi, 8 giờ sau nối động mạch đùi, chi sưng to dần, đau tăng dù đã dùng giảm đau, mạch mu chân vẫn bắt được.\nNhận định và xử trí nào sau đây là đúng nhất?",
+      "topic": "Pitfalls",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Bắt mạch hai bên để so sánh: mạch yếu một bên chỉ có nghĩa khi bên kia mạnh. Người sốc thì mạch hai bên đều yếu nên không kết luận được tổn thương một bên từ khám mạch lúc này; cần hồi sức rồi đánh giá lại.",
+      "id": "VTMM-72",
+      "option_explanations": [
+        "Mạch yếu hai bên trong sốc không chứng tỏ tổn thương động mạch cả hai chi.",
+        "Sai: sốc giải thích được mạch yếu hai bên nhưng không loại trừ tổn thương mạch một bên; kết luận \"do sốc nên loại trừ tổn thương mạch\" là sai — khám lúc này không kết luận được, phải hồi sức rồi đánh giá lại.",
+        "So sánh hai bên chỉ có nghĩa khi bên lành mạnh; trong sốc cả hai bên đều yếu nên không định vị được bên tổn thương.",
+        "Đúng: sốc làm mạch hai bên đều yếu nên khám mạch lúc này không kết luận được; hồi sức rồi đánh giá lại."
+      ],
+      "options": [
+        "Mạch yếu hai bên chứng tỏ cả hai động mạch đều tổn thương, cần mổ cả hai chi",
+        "Mạch yếu hai bên do sốc toàn thân nên loại trừ tổn thương mạch, hồi sức rồi đánh giá lại mạch hai bên",
+        "Nếu bên nào mạch yếu hơn thì động mạch bên đó đã đứt, cần mổ bên yếu hơn ngay",
+        "Chưa kết luận được về tổn thương mạch, hồi sức rồi đánh giá lại mạch hai bên"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Bắt mạch hai bên để so sánh, sốc làm hai bên đều yếu",
+      "text": "Một bệnh nhân nam 48 tuổi vào viện trong tình trạng sốc mất máu, mạch mu chân hai bên đều bắt được yếu như nhau, chi hai bên đều lạnh.\nKết luận nào sau đây đúng nhất về khám mạch ở bệnh nhân này?",
+      "topic": "Mẹo thực hành",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Ghi giờ garô và giờ thiếu máu ngay khi tiếp nhận: con số 6 giờ thiếu máu ấm tính từ lúc tổn thương, không phải từ lúc vào viện. Bệnh nhân này đã thiếu máu 2 giờ 30 phút ngay khi vào viện.",
+      "id": "VTMM-73",
+      "option_explanations": [
+        "Đúng: ghi giờ garô và giờ tổn thương ngay, 6 giờ tính từ lúc tổn thương.",
+        "Sai mốc tính: 6 giờ tính từ lúc tổn thương, không phải từ lúc vào viện.",
+        "Ghi giờ phải làm ngay khi tiếp nhận, không đợi mổ xong; 6 giờ tính từ lúc tổn thương, không phải từ lúc mổ xong.",
+        "Ghi giờ tổn thương là đúng nhưng tính 6 giờ từ lúc vào viện là sai mốc: 6 giờ tính từ lúc bị thương, bệnh nhân này đã thiếu máu 2 giờ 30 phút ngay khi vào viện."
+      ],
+      "options": [
+        "Ghi giờ garô và giờ tổn thương, tính 6 giờ từ lúc bị thương",
+        "Ghi giờ vào viện và giờ đặt garô, tính 6 giờ từ lúc vào viện",
+        "Ghi giờ đặt garô và giờ vào viện ngay, tính 6 giờ từ lúc mổ xong",
+        "Ghi giờ tổn thương và giờ vào viện ngay, tính 6 giờ từ lúc vào viện"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Ghi giờ garô và giờ thiếu máu; 6 giờ tính từ lúc tổn thương",
+      "text": "Một bệnh nhân nam 27 tuổi bị garô cầm máu ở hiện trường lúc 14 giờ 00, vào viện lúc 16 giờ 30 với garô vẫn đang siết. Ê-kíp đang chuẩn bị mổ thám sát.\nViệc ghi nhận thời gian nào sau đây là quan trọng nhất ngay khi tiếp nhận?",
+      "topic": "Mẹo thực hành",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Doppler cầm tay ở cấp cứu: nghe được tiếng động mạch ở bàn chân thì ABI thường ≥0,9; không nghe được cộng với chi lạnh thì đừng chờ CTA, gọi mổ. Không nghe được tiếng động mạch kèm chi lạnh và mất mạch là dấu hiệu cứng, phải mổ ngay.",
+      "id": "VTMM-74",
+      "option_explanations": [
+        "Chờ CTA làm chậm mổ khi chi đang đe dọa và đã có dấu hiệu cứng.",
+        "Đúng: không nghe được tiếng động mạch kèm chi lạnh thì đừng chờ CTA, gọi mổ.",
+        "Đo ABI chính thức làm chậm xử trí khi Doppler cầm tay đã cho đủ thông tin để gọi mổ.",
+        "Hồi sức và làm ấm rồi đo lại chỉ áp dụng khi khó bắt mạch mà chi chưa lạnh; ở đây chi đã lạnh và mất mạch."
+      ],
+      "options": [
+        "Chờ chụp CTA để xác định vị trí tổn thương rồi mới mổ",
+        "Gọi phòng mổ ngay, không chờ chụp CTA hay đo ABI nữa",
+        "Đo ABI chính thức ngay rồi mới quyết định có mổ hay không",
+        "Hồi sức tích cực, làm ấm ngay rồi đo lại Doppler cầm tay"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Doppler cầm tay ở cấp cứu: không nghe được tiếng động mạch + chi lạnh thì gọi mổ",
+      "text": "Một bệnh nhân nam 36 tuổi, vết thương đâm vùng đùi phải, đang ở khoa cấp cứu. Dùng Doppler cầm tay không nghe được tiếng động mạch ở bàn chân phải, bàn chân lạnh, mạch mu chân không bắt được.\nBước tiếp theo đúng nhất là gì?",
+      "topic": "Mẹo thực hành",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Khi mổ mà không tìm thấy chỗ chảy máu thì garô đã cầm máu: nới garô ra từ từ trong mổ mới thấy chỗ rách, nhưng phải chuẩn bị sẵn kẹp mạch và máu truyền trước khi nới.",
+      "id": "VTMM-75",
+      "option_explanations": [
+        "Tháo hẳn garô đột ngột gây chảy máu ồ ạt; dù đã chuẩn bị sẵn kẹp mạch và máu truyền thì vẫn phải nới từ từ mới kiểm soát được.",
+        "Garô đang siết thì mở rộng vết mổ cũng không thấy chỗ rách vì máu đã bị cầm.",
+        "Đúng: nới garô từ từ sau khi đã chuẩn bị sẵn kẹp mạch và máu truyền.",
+        "Máu truyền đã sẵn sàng theo stem; giữ garô thêm để chuẩn bị nữa chỉ kéo dài thiếu máu mà vẫn chưa tìm được chỗ rách — phải nới garô từ từ ngay trong mổ."
+      ],
+      "options": [
+        "Tháo hẳn garô ngay khi đã chuẩn bị sẵn kẹp mạch và máu truyền",
+        "Mở rộng vết mổ tìm chỗ rách khi đã chuẩn bị sẵn kẹp mạch và máu",
+        "Nới garô từ từ trong mổ, đã chuẩn bị sẵn kẹp mạch và máu truyền",
+        "Giữ nguyên garô siết, chuẩn bị thêm máu truyền rồi mới nới garô từ từ"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Mổ không thấy chỗ chảy máu: nới garô từ từ trong mổ",
+      "text": "Trong lúc mổ thám sát vết thương đùi, garô vẫn đang siết, phẫu thuật viên mở rộng vết thương nhưng không tìm thấy chỗ chảy máu nào. Bệnh nhân đã được truyền máu sẵn sàng.\nXử trí đúng nhất lúc này là gì?",
+      "topic": "Mẹo thực hành",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Khâu mạch: kim nhỏ, chỉ mảnh, không kéo căng — một mũi khâu căng làm hẹp lòng mạch còn tệ hơn không khâu.",
+      "id": "VTMM-76",
+      "option_explanations": [
+        "Kim to làm tổn thương thành mạch và khâu căng một bên làm hẹp lòng mạch; chỉ mảnh là đúng nhưng hai yếu tố còn lại sai.",
+        "Sai 2 yếu tố: chỉ to làm tổn thương thành mạch và khâu căng một bên làm hẹp lòng mạch, dù kim nhỏ.",
+        "Khâu căng một bên vẫn làm hẹp lòng mạch ở bên đó; phải khâu không kéo căng cả hai bên.",
+        "Đúng: kim nhỏ, chỉ mảnh, không kéo căng để tránh hẹp lòng mạch."
+      ],
+      "options": [
+        "Kim to, chỉ mảnh, khâu căng một bên lòng mạch",
+        "Kim nhỏ, chỉ to, khâu căng một bên lòng mạch",
+        "Kim nhỏ, chỉ mảnh, khâu căng một bên lòng mạch",
+        "Kim nhỏ, chỉ mảnh, khâu không kéo căng lòng mạch"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Khâu mạch: kim nhỏ, chỉ mảnh, không kéo căng",
+      "text": "Một phẫu thuật viên trẻ đang khâu nối động mạch đùi bị đứt hoàn toàn. Anh băn khoăn chọn kim, chỉ và lực kéo khi khâu để chỗ nối không bị hẹp lòng mạch.\nKỹ thuật khâu mạch đúng nhất theo bài học là gì?",
+      "topic": "Mẹo thực hành",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bệnh nhân có 3 dấu hiệu cứng: chảy máu động mạch theo nhịp, khối máu tụ to nhanh và mất mạch ngoại vi. Một dấu hiệu cứng duy nhất cũng đủ mổ ngay, không chụp CTA vì chụp làm chậm trễ dẫn tới chi hoại tử hoặc chết vì mất máu.",
+      "id": "VTMM-77",
+      "option_explanations": [
+        "Đúng: dấu hiệu cứng thì mổ ngay, không chụp CTA.",
+        "Chụp CTA cho bệnh nhân có dấu hiệu cứng là sai lầm chết người vì làm chậm mổ.",
+        "Băng ép và theo dõi bỏ qua dấu hiệu cứng đang đe dọa tính mạng và chi.",
+        "Đo ABI chỉ dành cho bệnh nhân chỉ có dấu hiệu mềm, không áp dụng khi đã có dấu hiệu cứng."
+      ],
+      "options": [
+        "Mổ thám sát ngay để cầm máu, không chụp CTA hay đo ABI",
+        "Chụp CTA trước để xác định vị trí rồi mới mổ, không đo ABI",
+        "Băng ép cầm máu, theo dõi mạch liên tục 6 giờ, không chụp CTA",
+        "Đo ABI trước, ABI từ 0,9 trở lên thì theo dõi, không chụp CTA"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Case 1 chuyển thể: dấu hiệu cứng thì mổ ngay, không CTA",
+      "text": "Một người đàn ông 45 tuổi bị mảnh chai vỡ đâm vào đùi phải trong lúc ẩu đả. Tại khoa cấp cứu, máu phun thành tia theo nhịp tim, khối máu tụ vùng đùi to nhanh, mạch mu chân phải không bắt được, huyết động đang xấu dần.\nXử trí đúng nhất là gì?",
+      "topic": "Case lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Vết thương gần động mạch lớn và mạch yếu nhưng còn bắt được là dấu hiệu mềm, không có dấu hiệu cứng, bệnh nhân huyết động ổn: bước tiếp theo là đo ABI. ABI <0,9 là bất thường và là chỉ định chụp CTA; ABI ≥0,9 thì khả năng tổn thương mạch lớn rất thấp nên theo dõi.",
+      "id": "VTMM-78",
+      "option_explanations": [
+        "Vết thương gần động mạch khoeo là dấu hiệu mềm, chưa đủ để mổ ngay khi không có dấu hiệu cứng.",
+        "Mạch còn bắt được không loại trừ tổn thương mạch; ước chừng ABI trên 1,0 mà không đo rồi cho ra viện là bỏ sót.",
+        "Đúng: đo ABI, ABI dưới 0,9 thì chụp CTA.",
+        "Ngưỡng 0,9 là đúng, nhưng mạch vẫn bắt được nên không thuộc trường hợp khó bắt mạch cần làm ấm trước; làm ấm rồi mới đo ABI làm chậm quyết định chụp CTA."
+      ],
+      "options": [
+        "Không đo ABI, mổ thám sát ngay mà không chụp CTA",
+        "Cho về theo dõi, ước chừng ABI trên 1,0, không đo",
+        "Đo ABI; ABI dưới 0,9 thì mới chỉ định chụp CTA",
+        "Đo ABI sau khi làm ấm, chụp CTA nếu ABI dưới 0,9"
+      ],
+      "source": "WTA 2011 / EAST 2012 / ATLS / Bot G 30/11/2026",
+      "subtopic": "Case 2 chuyển thể: dấu hiệu mềm thì đo ABI, ABI <0,9 thì chụp CTA",
+      "text": "Một phụ nữ 26 tuổi bị tai nạn xe máy, vết thương vùng sau gối trái gần động mạch khoeo. Mạch mu chân trái yếu nhưng còn bắt được, không có dấu hiệu cứng nào, huyết động ổn định.\nBước tiếp theo đúng nhất là gì?",
+      "topic": "Case lâm sàng",
+      "type": "vignette"
+    }
+  ]
+}
