@@ -1,0 +1,2652 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_vet_thuong_phan_mem",
+  "lesson": "VET-THUONG-PHAN-MEM",
+  "group": "Ngoại khoa",
+  "title": "Vết thương phần mềm",
+  "description": "Bank Vết thương phần mềm: 110 câu (VTPM-01..110), bao phủ 100% ý thi được của bài dạy Bot G 30/11/2026 — 6 hình thái, lành thương, Friedrich, cắt lọc, khâu, kháng sinh, uốn ván CDC 2025, hoại thư, hội chứng khoang.",
+  "updated": "2026-11-30T10:05:00Z",
+  "questions": [
+    {
+      "id": "VTPM-01",
+      "type": "concept",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Định nghĩa vết thương phần mềm",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "SURG-12 Bot G 30/11/2026 — TL;DR + §1",
+      "text": "Một bệnh nhân bị dao cứa rách cẳng tay, tổn thương da, tổ chức dưới da và một phần cơ. Theo định nghĩa trong bài, vết thương phần mềm là tổn thương của những cấu trúc nào?",
+      "options": [
+        "Da, tổ chức dưới da, cân, cơ và mạch máu nhỏ nuôi cơ.",
+        "Da, xương và các khớp nằm ngay dưới vết thương.",
+        "Chỉ lớp biểu bì cùng tuyến mồ hôi và tuyến bã.",
+        "Cơ và gân mà da phía trên còn nguyên vẹn, không rách."
+      ],
+      "correct": 0,
+      "explanation": "Vết thương phần mềm là tổn thương da, tổ chức dưới da, cân, cơ và các mạch máu nhỏ nuôi cơ (TL;DR + §1). Xương và khớp không nằm trong định nghĩa này.",
+      "option_explanations": [
+        "Đúng định nghĩa trong bài: da, tổ chức dưới da, cân, cơ và mạch máu nhỏ nuôi cơ.",
+        "Sai: xương và khớp không nằm trong định nghĩa vết thương phần mềm.",
+        "Sai: chỉ biểu bì thì mới là mài xát, không phải định nghĩa chung.",
+        "Sai: vết thương phần mềm luôn có tổn thương da và tổ chức dưới da."
+      ]
+    },
+    {
+      "id": "VTPM-02",
+      "type": "vignette",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Bẫy chẩn đoán chủ quan",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §1",
+      "text": "Một bệnh nhân đến cấp cứu với vết rách nhỏ ở cẳng tay, trông nhẹ, chảy máu ít. Thầy thuốc kết luận vết thương nhẹ, chỉ băng lại mà không khám sâu thêm. Theo bài, bẫy lớn nhất trong tình huống này là gì?",
+      "options": [
+        "Vết thương nhỏ nên thường không có tổn thương sâu.",
+        "Chẩn đoán thường dễ, nhưng chủ quan bỏ sót tổn thương nặng.",
+        "Chẩn đoán thường khó ngay từ đầu, vết thương nhỏ nào cũng phải mổ thăm dò.",
+        "Chỉ cần băng vô khuẩn là đủ, không cần hỏi thêm tiền sử."
+      ],
+      "correct": 1,
+      "explanation": "Bẫy lớn nhất của bài là chẩn đoán thường dễ, nhưng chủ quan thì bỏ sót tổn thương nặng — mạch, thần kinh, gân có thể nằm sâu dưới một miệng vết thương nhỏ (§1, §16).",
+      "option_explanations": [
+        "Sai: miệng vết thương nhỏ không loại trừ tổn thương sâu bên dưới.",
+        "Đúng: chẩn đoán dễ nhưng chủ quan sẽ bỏ sót tổn thương nặng.",
+        "Sai: chẩn đoán thường dễ, không phải khó ngay từ đầu; bẫy là chủ quan bỏ sót tổn thương nặng, không phải mổ thăm dò mọi vết thương nhỏ.",
+        "Sai: hỏi bệnh và khám sâu là bắt buộc, không thể bỏ qua vì vết thương trông nhẹ."
+      ]
+    },
+    {
+      "id": "VTPM-03",
+      "type": "concept",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Cấu trúc da",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "SURG-12 Bot G 30/11/2026 — §1",
+      "text": "Theo cấu trúc da trình bày trong bài, thứ tự các lớp từ ngoài vào trong là gì?",
+      "options": [
+        "Chân bì, biểu bì và hạ bì, rồi đến cân và cơ.",
+        "Biểu bì, chân bì và hạ bì, rồi đến cân và cơ.",
+        "Biểu bì, cân, chân bì và hạ bì, rồi đến cơ.",
+        "Hạ bì, chân bì, biểu bì, rồi đến cân và cơ."
+      ],
+      "correct": 1,
+      "explanation": "Cấu trúc da từ ngoài vào trong: biểu bì (lớp ngoài cùng) → chân bì và hạ bì (chứa mạch máu, thần kinh, nang lông, tuyến mồ hôi/bã, cơ hang lông) → cân → cơ (§1).",
+      "option_explanations": [
+        "Sai: chân bì nằm dưới biểu bì, không phải ở ngoài cùng.",
+        "Đúng thứ tự: biểu bì → chân bì và hạ bì → cân → cơ.",
+        "Sai: cân nằm dưới hạ bì, không xen giữa biểu bì và chân bì.",
+        "Sai: thứ tự bị đảo ngược hoàn toàn."
+      ]
+    },
+    {
+      "id": "VTPM-04",
+      "type": "vignette",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Mức độ sâu theo loại vết thương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §1",
+      "text": "Một bệnh nhân ngã xe, da cẳng chân trầy một mảng rộng, chỉ rớm máu, đau rát nhiều. Tổn thương này chỉ mất lớp nào của da?",
+      "options": [
+        "Chỉ mất lớp biểu bì (thượng bì) của da.",
+        "Mất tới lớp chân bì và cả lớp hạ bì của da.",
+        "Bóc toàn bộ da khỏi lớp cân ở bên dưới.",
+        "Xuyên qua lớp cân và tổn thương cả cơ bên dưới."
+      ],
+      "correct": 0,
+      "explanation": "Mài xát chỉ mất biểu bì (thượng bì), rớm máu và đau rát nhiều vì lộ đầu mút thần kinh; rách da xuyên tới chân bì–hạ bì, còn lóc da bóc toàn bộ da khỏi cân (§1, §2.2).",
+      "option_explanations": [
+        "Đúng: mài xát chỉ mất lớp biểu bì.",
+        "Sai: đó là mức sâu của vết rách da, không phải mài xát.",
+        "Sai: đó là vết thương lóc da, nặng hơn nhiều.",
+        "Sai: xuyên tới cơ là vết thương sâu qua cân, không phải trầy xước."
+      ]
+    },
+    {
+      "id": "VTPM-05",
+      "type": "concept",
+      "topic": "Nguyên tắc xử trí",
+      "subtopic": "Nguyên tắc 6 chữ",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "SURG-12 Bot G 30/11/2026 — TL;DR + §5",
+      "text": "Nguyên tắc xử trí vết thương phần mềm được gói gọn trong 6 chữ nào?",
+      "options": [
+        "Rửa sạch – Khâu kín – Băng ép.",
+        "Cắt lọc – Tách rộng – Để hở.",
+        "Cầm máu – Kháng sinh – Khâu kín.",
+        "Khâu thưa – Để hở – Vá da mỏng."
+      ],
+      "correct": 1,
+      "explanation": "Nguyên tắc xử trí gói trong 6 chữ: Cắt lọc – Tách rộng – Để hở (TL;DR + §5). Khâu kín ngay từ đầu đi ngược nguyên tắc này.",
+      "option_explanations": [
+        "Sai: khâu kín và băng ép không nằm trong 6 chữ nguyên tắc.",
+        "Đúng: Cắt lọc – Tách rộng – Để hở.",
+        "Sai: kháng sinh không thay được cắt lọc, và khâu kín không phải nguyên tắc chung.",
+        "Sai: khâu thưa và vá da chỉ là lựa chọn ở một số tình huống, không phải nguyên tắc chung."
+      ]
+    },
+    {
+      "id": "VTPM-06",
+      "type": "vignette",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "Đến sớm <6 giờ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Một người khỏe bị dao cứa tay cách đây 2 giờ, vết thương nhỏ, đã sơ cứu kịp thời. Theo phân loại Friedrich, vì sao nguy cơ nhiễm khuẩn ở đây được đánh giá là thấp?",
+      "options": [
+        "Vi khuẩn đã phát triển mạnh từ tổ chức chết trong vết thương.",
+        "Hoại tử đã xâm lấn tổ chức sống quanh vết thương.",
+        "Nhiễm khuẩn đã rõ và có nguy cơ nhiễm trùng máu.",
+        "Vi khuẩn mới hiện diện, chưa kịp phát triển trong vết thương."
+      ],
+      "correct": 3,
+      "explanation": "Đến sớm <6 giờ theo giáo trình VN: vi khuẩn mới hiện diện; thể trạng tốt + vết thương nhỏ + cấp cứu kịp thời → nhiễm khuẩn thấp (§2.1).",
+      "option_explanations": [
+        "Sai: đó là mô tả của giai đoạn đến viễn 6–12 giờ.",
+        "Sai: hoại tử xâm lấn tổ chức sống là giai đoạn đến viễn, không phải đến sớm.",
+        "Sai: nhiễm khuẩn rõ và nhiễm trùng máu là giai đoạn đến muộn >12 giờ.",
+        "Đúng: vi khuẩn mới hiện diện, chưa kịp phát triển nên nhiễm khuẩn thấp."
+      ]
+    },
+    {
+      "id": "VTPM-07",
+      "type": "vignette",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "Đến viễn 6–12 giờ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Một bệnh nhân đến sau 9 giờ bị thương, vết thương có tổ chức chết và bắt đầu có dấu hiệu nhiễm trùng lâm sàng. Giải thích nào đúng về giai đoạn đến viễn 6–12 giờ theo Friedrich?",
+      "options": [
+        "Vi khuẩn mới hiện diện và chưa gây dấu hiệu gì.",
+        "Nhiễm khuẩn đã rõ, có nguy cơ nhiễm trùng máu.",
+        "Vi khuẩn từ tổ chức chết phát triển, hoại tử xâm lấn mô sống.",
+        "Vết thương đã sạch, khâu kín ngay được mà không cần cắt lọc."
+      ],
+      "correct": 2,
+      "explanation": "Đến viễn 6–12 giờ theo giáo trình VN: vi khuẩn đã phát triển từ tổ chức chết, hoại tử bắt đầu xâm lấn tổ chức sống → dấu hiệu nhiễm trùng lâm sàng (§2.1).",
+      "option_explanations": [
+        "Sai: vi khuẩn mới hiện diện là giai đoạn đến sớm <6 giờ.",
+        "Sai: nhiễm khuẩn rõ và nhiễm trùng máu là giai đoạn đến muộn >12 giờ.",
+        "Đúng: vi khuẩn phát triển từ tổ chức chết, hoại tử xâm lấn mô sống.",
+        "Sai: vết thương đang nhiễm trùng, chưa thể nói đã sạch để khâu kín ngay mà không cần cắt lọc."
+      ]
+    },
+    {
+      "id": "VTPM-08",
+      "type": "vignette",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "Đến muộn >12 giờ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Một bệnh nhân đến sau 20 giờ bị thương, vết thương rộng, dập nát nhiều, sốt và có dấu hiệu nhiễm khuẩn rõ. Theo phân loại Friedrich, điều gì có thể xảy ra ở giai đoạn đến muộn này?",
+      "options": [
+        "Nhiễm khuẩn thấp vì vi khuẩn mới hiện diện.",
+        "Nhiễm khuẩn rõ; vết rộng dập nát có thể nhiễm trùng máu.",
+        "Hoại tử mới bắt đầu xâm lấn tổ chức sống xung quanh.",
+        "Vết thương tự sạch và chỉ cần băng vô khuẩn là đủ."
+      ],
+      "correct": 1,
+      "explanation": "Đến muộn >12 giờ theo giáo trình VN: nhiễm khuẩn rõ; vết thương rộng, dập nát nhiều có thể nhiễm trùng máu (§2.1).",
+      "option_explanations": [
+        "Sai: vi khuẩn mới hiện diện và nhiễm khuẩn thấp là giai đoạn đến sớm.",
+        "Đúng: nhiễm khuẩn rõ, vết thương rộng dập nát có thể nhiễm trùng máu.",
+        "Sai: hoại tử bắt đầu xâm lấn mô sống là giai đoạn đến viễn 6–12 giờ.",
+        "Sai: vết thương đang nhiễm khuẩn rõ, không thể chỉ băng lại."
+      ]
+    },
+    {
+      "id": "VTPM-09",
+      "type": "concept",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "Gốc mốc 6 giờ — thí nghiệm Friedrich 1898",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Mốc 6 giờ không còn là luật cứng. Gốc của mốc này là thí nghiệm chuột lang của Friedrich năm 1898. Vì sao gốc thí nghiệm này khiến mốc 6 giờ không thể áp cứng cho người?",
+      "options": [
+        "Thí nghiệm làm trên người khỏe bị rách da sạch.",
+        "Thí nghiệm chứng minh mốc 6 giờ đúng với mọi vết thương.",
+        "Thí nghiệm do CDC thực hiện trên 425 bệnh nhân bị rách da.",
+        "Thí nghiệm làm trên chuột lang, không phải làm trên người."
+      ],
+      "correct": 3,
+      "explanation": "Mốc 6 giờ không còn là luật cứng: gốc của nó là thí nghiệm chuột lang của Friedrich 1898 (rạch da, bôi bùn đất nhiễm khuẩn, cắt lọc trong 6 giờ thì chuột sống, sau 8,5 giờ thì chết hết) — không phải trên người (§2.1).",
+      "option_explanations": [
+        "Sai: thí nghiệm không làm trên người.",
+        "Sai: thí nghiệm trên động vật không chứng minh được mốc cứng cho mọi vết thương người.",
+        "Sai: nghiên cứu 425 bệnh nhân là đoàn hệ Hà Lan 2010, không phải thí nghiệm Friedrich.",
+        "Đúng: thí nghiệm trên chuột lang, không phải trên người, nên không thể áp cứng."
+      ]
+    },
+    {
+      "id": "VTPM-10",
+      "type": "concept",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "Đoàn hệ Hà Lan 2010",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Mốc 6 giờ không còn là luật cứng. Nghiên cứu đoàn hệ Hà Lan 2010 trên 425 bệnh nhân được khâu vết thương bất kể đã qua bao lâu cho kết quả nào?",
+      "options": [
+        "Nhiễm khuẩn sau 6 giờ 6,7%, trước 6 giờ 9,1%, khác biệt không ý nghĩa.",
+        "Nhiễm khuẩn sau 6 giờ 9,1%, trước 6 giờ 6,7%, khác biệt có ý nghĩa thống kê.",
+        "Nhiễm khuẩn sau 6 giờ 6,7%, trước 6 giờ 9,1%, khác biệt có ý nghĩa thống kê.",
+        "Nhiễm khuẩn sau 6 giờ 9,1%, trước 6 giờ 6,7%, khác biệt không ý nghĩa."
+      ],
+      "correct": 0,
+      "explanation": "Mốc 6 giờ không còn là luật cứng: đoàn hệ Hà Lan 2010 (425 bệnh nhân): nhiễm khuẩn vết thương >6 giờ 6,7% so với <6 giờ 9,1% (p = 0,59, không khác biệt) — khâu bất kể đã qua bao lâu (§2.1).",
+      "option_explanations": [
+        "Đúng: 6,7% so với 9,1%, p = 0,59, không khác biệt.",
+        "Sai: các con số bị đảo ngược và kết luận về ý nghĩa thống kê cũng sai.",
+        "Sai: các con số đúng nhưng kết luận về ý nghĩa thống kê sai (p = 0,59, không khác biệt).",
+        "Sai: các con số bị đảo ngược; nhóm sau 6 giờ nhiễm khuẩn thấp hơn, không phải cao hơn."
+      ]
+    },
+    {
+      "id": "VTPM-11",
+      "type": "concept",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "Tổng quan Steen 2014",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Mốc 6 giờ không còn là luật cứng. Tổng quan Steen 2014 rà soát 5 nghiên cứu lâm sàng đã kết luận điều gì về mốc thời gian?",
+      "options": [
+        "Cả 5 nghiên cứu đều khẳng định mốc 6 giờ là bắt buộc.",
+        "Mốc 8 giờ là bắt buộc để tránh nhiễm khuẩn vết thương.",
+        "Không nghiên cứu nào tìm thấy mốc 6–8 giờ bắt buộc.",
+        "Chỉ 1 trong 5 nghiên cứu không tìm thấy mốc 6 giờ bắt buộc."
+      ],
+      "correct": 2,
+      "explanation": "Mốc 6 giờ không còn là luật cứng: tổng quan Steen 2014 — cả 5 nghiên cứu lâm sàng đều không tìm thấy mốc 6–8 giờ bắt buộc để tránh nhiễm khuẩn (§2.1).",
+      "option_explanations": [
+        "Sai: cả 5 nghiên cứu đều không tìm thấy mốc bắt buộc, ngược lại hoàn toàn.",
+        "Sai: không có mốc 8 giờ bắt buộc nào được tìm thấy.",
+        "Đúng: không nghiên cứu nào tìm thấy mốc 6–8 giờ bắt buộc.",
+        "Sai: cả 5 nghiên cứu đều không tìm thấy mốc bắt buộc, không chỉ 1 nghiên cứu."
+      ]
+    },
+    {
+      "id": "VTPM-12",
+      "type": "vignette",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "UpToDate — khâu tới 18 giờ, mặt 24 giờ",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Mốc 6 giờ không còn là luật cứng. Một người khỏe bị rách da sạch ở cánh tay đến sau 14 giờ, và một người khác bị rách da mặt đến sau 20 giờ. Theo UpToDate (tới 01/2024), quyết định khâu nào đúng?",
+      "options": [
+        "Chỉ khâu vết thương ở mặt, không khâu vết rách ở cánh tay đã quá 6 giờ.",
+        "Không khâu vết nào vì cả hai đều đã quá mốc 6 giờ.",
+        "Khâu kỳ đầu cả hai, rách sạch tới 12 giờ, mặt tới 18 giờ.",
+        "Khâu kỳ đầu cả hai, rách sạch tới 18 giờ, mặt tới 24 giờ."
+      ],
+      "correct": 3,
+      "explanation": "Mốc 6 giờ không còn là luật cứng: theo UpToDate (tới 01/2024), vết rách sạch ở người khỏe khâu kỳ đầu tới 18 giờ, vết thương mặt tới 24 giờ mà không tăng nhiễm khuẩn có ý nghĩa (§2.1).",
+      "option_explanations": [
+        "Sai: vết rách sạch ở cánh tay đến sau 14 giờ vẫn trong giới hạn khâu 18 giờ.",
+        "Sai: quá 6 giờ không còn là lý do từ chối khâu khi vết thương sạch.",
+        "Sai: giới hạn khâu không phải 12 giờ cho rách sạch và 18 giờ cho mặt; theo UpToDate, rách sạch tới 18 giờ, mặt tới 24 giờ.",
+        "Đúng: rách sạch khâu tới 18 giờ, vết thương mặt tới 24 giờ."
+      ]
+    },
+    {
+      "id": "VTPM-13",
+      "type": "vignette",
+      "topic": "Phân loại theo thời gian Friedrich",
+      "subtopic": "Gãy xương hở — mốc 6 giờ bị thách thức",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
+      "text": "Mốc 6 giờ không còn là luật cứng. Ở gãy xương hở, trong điều kiện nào thì cắt lọc trong 6 giờ không còn là yếu tố nguy cơ độc lập của nhiễm khuẩn?",
+      "options": [
+        "Khi chưa dùng bất kỳ kháng sinh nào.",
+        "Khi gãy xương kín và không có vết thương hở nào.",
+        "Khi đã dùng kháng sinh sớm cho bệnh nhân.",
+        "Khi không cắt lọc mà chỉ băng vết thương lại cho kín."
+      ],
+      "correct": 2,
+      "explanation": "Mốc 6 giờ không còn là luật cứng: ngay cả gãy xương hở — nơi mốc 6 giờ từng là luật sắt — cũng bị thách thức: nếu đã dùng kháng sinh sớm, cắt lọc trong 6 giờ không còn là yếu tố nguy cơ độc lập (Rozell 2017) (§2.1).",
+      "option_explanations": [
+        "Sai: chưa dùng kháng sinh thì mốc thời gian vẫn còn ý nghĩa.",
+        "Sai: gãy xương kín không nằm trong tình huống gãy xương hở này.",
+        "Đúng: đã dùng kháng sinh sớm thì mốc 6 giờ không còn là yếu tố nguy cơ độc lập.",
+        "Sai: không cắt lọc thì nhiễm khuẩn vẫn xảy ra, bất kể mốc thời gian."
+      ]
+    },
+    {
+      "id": "VTPM-14",
+      "type": "vignette",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương chột",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.2",
+      "text": "Một bệnh nhân bị vật tù đập mạnh vào đùi, chỉ có một lỗ vào, không có lỗ ra, tổ chức quanh ống vết thương bị xé toác và dập nát. Nguy hiểm chính và xử trí quan trọng nhất là gì?",
+      "options": [
+        "Tổn thương chỉ ở miệng vết thương nên khâu kín ngay là hoàn toàn đủ rồi.",
+        "Lỗ vào nhỏ nên thương nhẹ, chỉ cần rửa sạch và băng vô khuẩn.",
+        "Chỉ cần đánh giá tạng sâu trên đường đi của vật nhọn đâm vào.",
+        "Tác nhân còn trong mô: tìm dị vật, cắt lọc rộng, chưa khâu kín."
+      ],
+      "correct": 3,
+      "explanation": "Đây là vết thương chột: có lỗ vào, không có lỗ ra, ống mù, tổ chức xé toác/dập nát; nguy hiểm chính là tác nhân còn nằm trong tổ chức, tổn thương sâu rộng hơn miệng vết thương nhiều → tìm dị vật (X-quang nếu cản quang), cắt lọc rộng, đừng khâu kín vội (§2.2).",
+      "option_explanations": [
+        "Sai: tổn thương sâu rộng hơn miệng vết thương rất nhiều, không chỉ ở miệng.",
+        "Sai: lỗ vào nhỏ không có nghĩa là thương nhẹ ở vết chột.",
+        "Sai: đánh giá đường đi của vật nhọn là xử trí vết xuyên, không phải vết chột.",
+        "Đúng: tác nhân có thể còn trong tổ chức nên phải tìm dị vật, cắt lọc rộng, chưa khâu kín."
+      ]
+    },
+    {
+      "id": "VTPM-15",
+      "type": "vignette",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương xuyên",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.2",
+      "text": "Một bệnh nhân bị vật nhọn đâm xuyên đùi, có lỗ vào và lỗ ra, miệng vào nhỏ. Vì sao không được chỉ nhìn hai cái lỗ mà kết luận vết thương nhẹ?",
+      "options": [
+        "Vì mạch, thần kinh, tạng sâu trên đường đi có thể bị tổn thương.",
+        "Vì ống vết thương thông suốt nên vết thương tự dẫn lưu tốt.",
+        "Vì lỗ ra luôn nhỏ hơn lỗ vào nên vết thương này nhẹ.",
+        "Vì chỉ da bị tổn thương, còn cơ, mạch và thần kinh bên dưới nguyên vẹn."
+      ],
+      "correct": 0,
+      "explanation": "Đây là vết thương xuyên: vật nhọn đâm thủng, có lỗ vào + lỗ ra, ống thông suốt, miệng vào thường nhỏ; nguy hiểm chính là tổn thương mạch, thần kinh, tạng sâu trên đường đi, lỗ ra có thể to hơn lỗ vào (nhất là hỏa khí) → đánh giá toàn bộ đường đi (§2.2).",
+      "option_explanations": [
+        "Đúng: mạch, thần kinh, tạng sâu trên đường đi có thể bị tổn thương.",
+        "Sai: ống thông suốt không có nghĩa là tự dẫn lưu tốt hay thương nhẹ.",
+        "Sai: lỗ ra có thể to hơn lỗ vào, nhất là hỏa khí.",
+        "Sai: không thể khẳng định cơ, mạch, thần kinh bên dưới còn nguyên chỉ bằng nhìn bên ngoài."
+      ]
+    },
+    {
+      "id": "VTPM-16",
+      "type": "concept",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương xượt nông",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.2",
+      "text": "Vết thương xượt nông được mô tả như thế nào trong 6 hình thái của bài?",
+      "options": [
+        "Chỉ mất lớp thượng bì, rớm máu, đau rát nhiều vì lộ đầu mút thần kinh.",
+        "Rách nông, dài, chỉ qua da nông, chảy máu ít, nhẹ nhất.",
+        "Bờ không gọn, dập nát, có cầu mô bắc ngang trong lòng vết thương.",
+        "Ống vết thương mù, không có lỗ ra, tổ chức quanh đó dập nát."
+      ],
+      "correct": 1,
+      "explanation": "Vết thương xượt nông: vật sắc/cứng lướt ngang bề mặt da; rách nông, dài, chỉ qua lớp da nông, chảy máu ít; nhẹ nhất trong 6 loại, chủ yếu nguy cơ nhiễm khuẩn nếu bẩn (§2.2).",
+      "option_explanations": [
+        "Sai: đó là vết mài xát, chỉ mất thượng bì và đau rát nhiều.",
+        "Đúng: rách nông, dài, chỉ qua lớp da nông, chảy máu ít, nhẹ nhất trong 6 loại.",
+        "Sai: đó là vết rách da do lực kéo/xé.",
+        "Sai: đó là vết thương chột, ống mù không có lỗ ra."
+      ]
+    },
+    {
+      "id": "VTPM-17",
+      "type": "vignette",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương mài xát — dị vật và hình xăm chấn thương",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.2",
+      "text": "Một bệnh nhân ngã xe, da cẳng chân trầy rộng, rớm máu, đau rát nhiều, có đất và hạt nhựa đường găm trong da. Bước quan trọng nhất là gì và vì sao?",
+      "options": [
+        "Khâu kín vết trầy ngay để da nhanh liền lại và bớt đau rát nhiều.",
+        "Đổ cồn đậm đặc vào sâu trong vết thương để diệt khuẩn rồi băng kín lại.",
+        "Rửa và chải sạch dị vật ngay, nếu không sẽ thành hình xăm vĩnh viễn.",
+        "Băng khô rồi chờ tự lành, không cần rửa vì vết trầy chỉ mất thượng bì."
+      ],
+      "correct": 2,
+      "explanation": "Đây là vết thương mài xát: chỉ mất lớp thượng bì, rớm máu, đau rát nhiều vì lộ đầu mút thần kinh; nguy hiểm chính là dị vật (đất, nhựa đường, sỏi) găm trong da → hình xăm chấn thương vĩnh viễn nếu không lấy sạch → rửa + chải sạch dị vật là bước quan trọng nhất (§2.2).",
+      "option_explanations": [
+        "Sai: mài xát chỉ mất thượng bì, không khâu kín.",
+        "Sai: không đổ chất sát khuẩn mạnh vào sâu vết thương vì độc tế bào, làm chậm lành.",
+        "Đúng: rửa + chải sạch dị vật ngay, nếu không thành hình xăm chấn thương vĩnh viễn.",
+        "Sai: dù chỉ mất thượng bì, vẫn phải rửa chải sạch dị vật trước khi băng."
+      ]
+    },
+    {
+      "id": "VTPM-18",
+      "type": "vignette",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương rách da — xử trí mép",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.2",
+      "text": "Một bệnh nhân bị lực kéo xé toác da cẳng tay, bờ vết thương nham nhở, dập nát, có cầu mô bắc ngang, đến sau 2 giờ. Xử trí đúng là gì?",
+      "options": [
+        "Khâu kín ngay mà không cần cắt lọc mép dập nát trước.",
+        "Để hở và chờ khâu thì hai dù vết thương mới đến sau 2 giờ.",
+        "Dán keo mô thay chỉ khâu vì bờ vết thương dập nát.",
+        "Cắt lọc mép dập nát rồi khâu thưa vì đến sớm."
+      ],
+      "correct": 3,
+      "explanation": "Vết thương rách da: lực kéo/xé làm da toác ra, bờ không gọn, dập nát, có cầu mô bắc ngang → cắt lọc mép dập nát rồi mới khâu; đến sớm <6 giờ thì khâu thưa được, muộn thì để hở (theo giáo trình VN) (§2.2).",
+      "option_explanations": [
+        "Sai: phải cắt lọc mép dập nát trước khi khâu, không khâu kín ngay.",
+        "Sai: đến sớm <6 giờ thì khâu thưa được, không cần để hở chờ khâu thì hai.",
+        "Sai: keo dán mô chỉ dùng cho vết rách nhỏ, nông, ít căng, không dùng cho vết rách dập nát.",
+        "Đúng: cắt lọc mép dập nát rồi khâu thưa vì đến sớm."
+      ]
+    },
+    {
+      "id": "VTPM-19",
+      "type": "vignette",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương lóc da — định nghĩa và cơ chế",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.2",
+      "text": "Một bệnh nhân bị tai nạn, da cẳng chân bong khỏi cân trên diện rộng quá nửa chu vi chi, gần như lột hết như 'lột bít tất', kèm cuống mạch nuôi. Đây là hình thái nào và cơ chế ra sao?",
+      "options": [
+        "Vết thương chột do vật tù đập vào, chỉ có lỗ vào, không có lỗ ra.",
+        "Vết thương xuyên do vật nhọn đâm thủng, có lỗ ra.",
+        "Vết thương lóc da do lực cắt/xoắn bóc toàn bộ da khỏi cân.",
+        "Vết thương mài xát do da cọ xát mặt thô ráp."
+      ],
+      "correct": 2,
+      "explanation": "Đây là vết thương lóc da: lực cắt/xoắn bóc toàn bộ da khỏi lớp cân; da bong khỏi cân trên diện rộng (quá 1/2 chu vi chi), có thể lột hết như 'lột bít tất', kèm cân, cuống mạch nuôi (§2.2).",
+      "option_explanations": [
+        "Sai: vết chột có lỗ vào mà không có lỗ ra, không phải bong da khỏi cân.",
+        "Sai: vết xuyên có lỗ vào và lỗ ra, không phải bong da khỏi cân.",
+        "Đúng: lóc da do lực cắt/xoắn bóc toàn bộ da khỏi lớp cân.",
+        "Sai: mài xát chỉ mất thượng bì, không bóc toàn bộ da khỏi cân."
+      ]
+    },
+    {
+      "id": "VTPM-20",
+      "type": "concept",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương lóc da — vì sao vạt chết",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "SURG-12 Bot G 30/11/2026 — §2.2/§2.5",
+      "text": "Một vạt da lóc rách thành hình sao, góc nhọn, cuống quay xuống dưới, lóc ngầm trên diện rộng. Vì sao vạt da này rất dễ hoại tử?",
+      "options": [
+        "Vì vạt mất mạch nuôi; góc nhọn, cuống quay xuống dưới dễ chết.",
+        "Vì vạt da quá dày nên máu nuôi không thấm tới được vạt da ở phía dưới.",
+        "Vì nhiễm khuẩn lan nhanh đã phá hủy toàn bộ vạt da lóc này.",
+        "Vì da bị lóc khỏi lớp cân nên vạt không còn cảm giác đau, dễ bỏ sót."
+      ],
+      "correct": 0,
+      "explanation": "Vạt da lóc sẽ hoại tử vì mất mạch nuôi; góc nhọn, cuống quay xuống dưới càng dễ chết; da rách thành hình sao hoặc thành vạt bong lóc: các góc nhọn rất dễ hoại tử; vạt có cuống quay xuống dưới, lóc ngầm trên diện rộng có đầu tự phía dưới sẽ không thuận lợi cho nuôi dưỡng (§2.2, §2.5).",
+      "option_explanations": [
+        "Đúng: vạt mất mạch nuôi; góc nhọn và cuống quay xuống dưới càng dễ chết.",
+        "Sai: nguyên nhân không phải độ dày của vạt da.",
+        "Sai: nhiễm khuẩn không phải lý do chính khiến vạt lóc hoại tử.",
+        "Sai: mất cảm giác không phải cơ chế khiến vạt hoại tử."
+      ]
+    },
+    {
+      "id": "VTPM-21",
+      "type": "vignette",
+      "topic": "Vá da và vạt",
+      "subtopic": "Vạt da lóc xử trí như vá da mỏng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §2.5",
+      "text": "Một bệnh nhân bị lóc da rộng ở cẳng chân sau tai nạn giao thông. Vạt da bong khỏi cân, mất mạch nuôi nên không thể khâu lại như da lành.\nTheo bài dạy, xử trí vạt da này như thế nào là đúng nhất?",
+      "options": [
+        "Khâu vạt da lại đúng vị trí cũ, khâu kín mép rồi băng ép chặt.",
+        "Lạng hết trung bì, hạ bì, đặt vạt lên nền cơ làm ghép da mỏng.",
+        "Để hở vạt da, băng vô khuẩn và chờ tổ chức hạt tự lấp đầy vết thương.",
+        "Cắt bỏ hết vạt da, cắt lọc thêm rồi khâu kín mép da còn lại."
+      ],
+      "correct": 1,
+      "explanation": "Vạt da lóc đã mất mạch nuôi nên không sống được nếu khâu lại như da lành; phải xử trí như vá da mỏng: lạng hết tổ chức trung bì và hạ bì, đặt lên nền cơ để nuôi dưỡng vạt nhờ thẩm thấu; thường cần tạo hình. (§2.5)",
+      "option_explanations": [
+        "Sai: khâu lại như da lành sẽ làm hoại tử cả vạt vì vạt đã mất mạch nuôi.",
+        "Đúng: lạng hết trung bì và hạ bì, đặt lên nền cơ, nuôi bằng thẩm thấu.",
+        "Sai: để hở chờ tổ chức hạt không cứu được vạt da đã mất mạch nuôi.",
+        "Sai: cắt bỏ hết vạt là lãng phí mô có thể dùng làm ghép da mỏng."
+      ]
+    },
+    {
+      "id": "VTPM-22",
+      "type": "concept",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Phân biệt chột với xuyên",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, §2.2",
+      "text": "Hai bệnh nhân bị vật đâm vào đùi: người thứ nhất chỉ có một lỗ vào, người thứ hai có cả lỗ vào và lỗ ra.\nDựa vào đặc điểm nào để phân biệt vết thương chột với vết thương xuyên?",
+      "options": [
+        "Mức độ chảy máu tại miệng vết thương bên ngoài sau chấn thương.",
+        "Kích thước của miệng vết thương nhìn thấy từ bên ngoài.",
+        "Mức độ dập nát của tổ chức xung quanh miệng vết thương.",
+        "Có lỗ ra hay không và tác nhân còn trong người."
+      ],
+      "correct": 3,
+      "explanation": "Chỉ khác ở có lỗ ra hay không: vết thương chột không có lỗ ra, tác nhân có thể còn nằm trong tổ chức; vết thương xuyên có cả lỗ vào và lỗ ra. (§2.2)",
+      "option_explanations": [
+        "Sai: Chảy máu không phân biệt được chột với xuyên.",
+        "Sai: Kích thước miệng vết thương không phải dấu hiệu phân biệt.",
+        "Sai: Mức độ dập nát gặp ở nhiều hình thái, không phân biệt hai loại này.",
+        "Đúng: chột không có lỗ ra, tác nhân có thể còn trong người."
+      ]
+    },
+    {
+      "id": "VTPM-23",
+      "type": "concept",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Phân biệt rách da với vết cắt",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, §2.2",
+      "text": "Một vết thương ở cẳng tay có bờ nham nhở, dập nát, trong lòng vết thương có cầu mô bắc ngang.\nĐây là vết rách da hay vết cắt, và dấu hiệu nào quyết định?",
+      "options": [
+        "Vết rách da, vì bờ nham nhở và có cầu mô bắc ngang.",
+        "Vết cắt, vì bờ nham nhở, dập nát và có cầu mô bắc ngang.",
+        "Vết cắt, vì bờ gọn sạch và không có cầu mô bắc ngang.",
+        "Vết rách da, vì bờ gọn sạch và không có cầu mô bắc ngang."
+      ],
+      "correct": 0,
+      "explanation": "Vết rách da do lực kéo/xé nên bờ nham nhở, dập nát, có cầu mô bắc ngang; vết cắt (vết chém) bờ gọn, sạch, không có cầu mô. (§2.2)",
+      "option_explanations": [
+        "Đúng: bờ nham nhở, dập nát kèm cầu mô là vết rách da.",
+        "Sai loại: bờ nham nhở kèm cầu mô là vết rách, không phải vết cắt.",
+        "Sai cả loại lẫn dấu hiệu: bờ gọn sạch không cầu mô mới là vết cắt.",
+        "Sai dấu hiệu: vết rách có bờ nham nhở và cầu mô, không phải bờ gọn."
+      ]
+    },
+    {
+      "id": "VTPM-24",
+      "type": "concept",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Vết thương lấm tấm",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, §2.2",
+      "text": "Một bệnh nhân bị thương do mảnh vụn của lựu đạn, da có nhiều vết nhỏ lấm tấm.\nTheo bài dạy, vết thương lấm tấm được xếp vào nhóm nào?",
+      "options": [
+        "Một trong sáu hình thái vết thương cốt lõi.",
+        "Một dạng của vết thương mài xát nông trên da.",
+        "Biến thể của hỏa khí, ngoài sáu hình thái cốt lõi.",
+        "Một dạng của vết thương chột do vật tù gây ra."
+      ],
+      "correct": 2,
+      "explanation": "Vết thương lấm tấm do mảnh vụn mìn, lựu đạn là biến thể của hỏa khí, không nằm trong 6 hình thái cốt lõi. (§2.2)",
+      "option_explanations": [
+        "Sai: vết lấm tấm không nằm trong 6 hình thái cốt lõi.",
+        "Sai: mài xát là da cọ mặt thô ráp, mất lớp thượng bì.",
+        "Đúng: vết lấm tấm là biến thể của hỏa khí.",
+        "Sai: vết chột do vật tù đập/xuyên vào, có lỗ vào không lỗ ra."
+      ]
+    },
+    {
+      "id": "VTPM-25",
+      "type": "vignette",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Chọc nông",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §2.3",
+      "text": "Một trẻ ngã xe, vết thương chỉ qua lớp thượng bì, trên lớp tế bào đáy, rớm máu và đau rát.\nTheo bài dạy, xử trí nào sau đây là đủ cho vết thương này?",
+      "options": [
+        "Khâu kín da ngay để giảm đau và cầm máu nhanh.",
+        "Rửa sạch bằng xà phòng và nước ấm, băng vô khuẩn.",
+        "Cắt lọc rộng mép da rồi khâu thưa từng lớp.",
+        "Để hở và dùng kháng sinh dự phòng toàn thân."
+      ],
+      "correct": 1,
+      "explanation": "Chọc nông chỉ tổn thương thượng bì, trên lớp tế bào đáy nên tự lành; chỉ cần rửa sạch bằng xà phòng và nước ấm, băng vô khuẩn. (§2.3)",
+      "option_explanations": [
+        "Sai: Khâu kín là thừa với vết thương chỉ qua thượng bì.",
+        "Đúng: chọc nông tự lành, chỉ cần rửa sạch và băng vô khuẩn.",
+        "Sai: Cắt lọc rộng và khâu thưa dành cho rách da sâu hơn.",
+        "Sai: Kháng sinh dự phòng không cần cho vết thương nông đơn thuần."
+      ]
+    },
+    {
+      "id": "VTPM-26",
+      "type": "vignette",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Rách da đơn thuần đến sớm",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §2.3",
+      "text": "Một bệnh nhân bị dao cứa rách da cẳng tay, khám thấy cân và cơ không tổn thương, đến viện sau 3 giờ.\nSau khi cắt lọc, xử trí nào sau đây là phù hợp nhất?",
+      "options": [
+        "Để hở hoàn toàn, thay băng hàng ngày và chờ tổ chức hạt tự đầy.",
+        "Băng kín và hẹn tái khám sau 8-15 ngày mới xử trí.",
+        "Khâu kín kỳ đầu muộn sau 4-5 ngày để hở, thay băng theo dõi.",
+        "Khâu da thưa sau cắt lọc vì đến sớm, cân cơ lành."
+      ],
+      "correct": 3,
+      "explanation": "Rách da đơn thuần, cân-cơ không tổn thương; đến sớm dưới 6 giờ sau cắt lọc có thể khâu da thưa. Đến muộn thì cắt lọc và để hở, khâu thì hai. Mốc 6 giờ này là theo giáo trình VN. (§2.3)",
+      "option_explanations": [
+        "Sai: Để hở chờ tổ chức hạt là cách xử trí khi đến muộn, không phải ca này.",
+        "Sai: Hẹn 8-15 ngày là mốc của khâu thì hai, không áp cho ca đến sớm này.",
+        "Sai: Khâu kỳ đầu muộn sau 4-5 ngày để hở dành cho vết thương chưa khâu được ngay.",
+        "Đúng: đến sớm dưới 6 giờ, cân cơ lành, khâu da thưa sau cắt lọc."
+      ]
+    },
+    {
+      "id": "VTPM-27",
+      "type": "vignette",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Tổn thương cơ nhẹ do vật sắc",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §2.3",
+      "text": "Một bệnh nhân bị dao đâm vào đùi, vết thương xuyên qua cân tới cơ nhưng tổ chức cơ chỉ tổn thương nhẹ dọc đường đi của dao, không lan rộng.\nTheo phân loại theo độ sâu, đây thuộc nhóm nào?",
+      "options": [
+        "Tổn thương cơ nhẹ do vật sắc nhọn theo đường đi của dao.",
+        "Tổn thương cơ nặng do tai nạn giao thông gây ra ở đùi.",
+        "Tổn thương cơ nặng do đạn bắn kèm mạch máu.",
+        "Rách da đơn thuần, cân và cơ không tổn thương."
+      ],
+      "correct": 0,
+      "explanation": "Tổn thương cơ nhẹ do vật sắc nhọn (dao, kiếm) theo đường đi của vật nhọn, không lan rộng — khác nhóm nặng do tai nạn giao thông/đạn bắn với dập nát cơ nặng kèm mạch máu, thần kinh. (§2.3)",
+      "option_explanations": [
+        "Đúng: vật sắc nhọn, tổn thương cơ nhẹ theo đường đi, không lan rộng.",
+        "Sai cơ chế: nhóm nặng do tai nạn giao thông, không phải dao đâm.",
+        "Sai cơ chế: nhóm nặng do đạn bắn, dập nát kèm mạch máu, thần kinh.",
+        "Sai: vết thương đã xuyên qua cân tới cơ, không còn đơn thuần."
+      ]
+    },
+    {
+      "id": "VTPM-28",
+      "type": "vignette",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Tổn thương phần mềm nặng",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, §2.3",
+      "text": "Một bệnh nhân bị tai nạn giao thông, dập nát cơ đùi nặng kèm tổn thương mạch máu và thần kinh.\nĐiều nào sau đây phản ánh đúng nhất mức độ nặng và tiên lượng của tổn thương này?",
+      "options": [
+        "Tổn thương nhẹ, thường tự lành không để lại di chứng.",
+        "Tổn thương khu trú, chỉ cần rửa sạch rồi băng lại là đủ.",
+        "Tổn thương phần mềm nặng, tỉ lệ cắt cụt chi cao.",
+        "Tổn thương nông, chỉ cần rửa sạch và khâu da thưa là đủ."
+      ],
+      "correct": 2,
+      "explanation": "Tổn thương phần mềm nặng do tai nạn giao thông/đạn bắn: dập nát cơ nặng kèm mạch máu và thần kinh, tỉ lệ cắt cụt chi cao. (§2.3)",
+      "option_explanations": [
+        "Sai: dập nát cơ nặng kèm mạch máu, thần kinh không phải tổn thương nhẹ.",
+        "Sai: tổn thương lan rộng kèm mạch máu, thần kinh, không chỉ rửa và băng.",
+        "Đúng: nhóm nặng do tai nạn giao thông/đạn bắn, tỉ lệ cắt cụt chi cao.",
+        "Sai: tổn thương đã sâu qua cân tới cơ, không phải nông để khâu da thưa."
+      ]
+    },
+    {
+      "id": "VTPM-29",
+      "type": "concept",
+      "topic": "Đại cương vết thương phần mềm",
+      "subtopic": "Phân loại theo mức độ ô nhiễm",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §2.4",
+      "text": "Bốn vết thương được phân loại theo NAS-NRC: sạch, sạch-nhiễm, nhiễm và bẩn.\nHỏi định tính: vết thương nào có nguy cơ nhiễm khuẩn cao nhất?",
+      "options": [
+        "Vết thương sạch, vì ít vi khuẩn xâm nhập nhất.",
+        "Vết thương bẩn, vì còn mô chết và chất bẩn.",
+        "Vết thương sạch-nhiễm, vì mức ô nhiễm ở giữa hai đầu.",
+        "Vết thương nhiễm, vì vi khuẩn đã xâm nhập vào mô."
+      ],
+      "correct": 1,
+      "explanation": "Tỉ lệ nhiễm khuẩn tăng dần từ sạch đến bẩn; vết thương bẩn (mô chết còn sót, phân, mủ) có nguy cơ nhiễm khuẩn cao nhất. Chỉ hỏi định tính: các tỉ lệ phần trăm cụ thể trong bài chưa đối chiếu toàn văn nên không hỏi số. (§2.4)",
+      "option_explanations": [
+        "Sai hướng: vết thương sạch có nguy cơ nhiễm khuẩn thấp nhất.",
+        "Đúng: nguy cơ nhiễm khuẩn tăng dần, vết bẩn cao nhất.",
+        "Sai: sạch-nhiễm chỉ ở mức giữa, thấp hơn vết nhiễm và vết bẩn.",
+        "Sai: vết nhiễm có nguy cơ cao nhưng vẫn thấp hơn vết bẩn."
+      ]
+    },
+    {
+      "id": "VTPM-30",
+      "type": "vignette",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Bong lóc da mở rộng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §2.5",
+      "text": "Một bệnh nhân bị tai nạn, da cẳng chân bong khỏi cân trên diện rộng quá một nửa chu vi chi, gần như lột hết như lột bít tất.\nVì sao phần da bong lóc này sẽ bị hoại tử?",
+      "options": [
+        "Vì da bị nhiễm khuẩn nặng ngay từ lúc chấn thương.",
+        "Vì lớp mỡ dưới da chống nhiễm khuẩn rất kém.",
+        "Vì vết thương quá nông nên không được nuôi dưỡng.",
+        "Vì da bong khỏi cân nên mất hoàn toàn mạch nuôi."
+      ],
+      "correct": 3,
+      "explanation": "Bong lóc da mở rộng: toàn bộ cấu trúc lớp da bong khỏi lớp cân trên diện rộng quá 1/2 chu vi chi; phần da bong lóc sẽ bị hoại tử vì không có mạch nuôi. (§2.5)",
+      "option_explanations": [
+        "Sai cơ chế: hoại tử ở đây do mất mạch nuôi, không phải do nhiễm khuẩn.",
+        "Sai: mỡ chống nhiễm khuẩn kém là lý do cắt lọc rộng, không phải cơ chế hoại tử này.",
+        "Sai hướng: vết lóc da bong toàn bộ lớp da khỏi cân, không phải nông.",
+        "Đúng: da bong khỏi cân nên mất mạch nuôi và sẽ hoại tử."
+      ]
+    },
+    {
+      "id": "VTPM-31",
+      "type": "vignette",
+      "topic": "6 hình thái vết thương",
+      "subtopic": "Morel-Lavallée",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, §2.5",
+      "text": "Một bệnh nhân sau ngã xe, da đùi không rách nhưng sờ thấy một khối mềm bập bềnh dưới da vùng đùi.\nChẩn đoán nào sau đây phù hợp nhất với tổn thương này?",
+      "options": [
+        "Morel-Lavallée: lóc kín, tụ dịch và máu dưới da.",
+        "Áp xe dưới da: ổ mủ khu trú gây sưng nóng đỏ.",
+        "Máu tụ nông: máu tụ ngay dưới lớp thượng bì.",
+        "Phù nề chấn thương: dịch thoát mạch lan tỏa đều khắp đùi."
+      ],
+      "correct": 0,
+      "explanation": "Morel-Lavallée là lóc kín (không rách da): tụ dịch/máu giữa tổ chức dưới da và cân, sờ thấy khối mềm bập bềnh sau chấn thương. (§2.5)",
+      "option_explanations": [
+        "Đúng: lóc kín không rách da, tụ dịch/máu dưới da, khối mềm bập bềnh.",
+        "Sai: áp xe là ổ mủ với sưng nóng đỏ đau, không phải khối bập bềnh sau ngã.",
+        "Sai: máu tụ nông không tạo khối mềm bập bềnh giữa dưới da và cân.",
+        "Sai: phù nề lan tỏa đều, không tạo thành khối bập bềnh khu trú."
+      ]
+    },
+    {
+      "id": "VTPM-32",
+      "type": "concept",
+      "topic": "Sinh lý lành thương",
+      "subtopic": "Bốn giai đoạn lành thương",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Theo sinh lý lành thương, thứ tự đúng của bốn giai đoạn chồng lên nhau là gì?",
+      "options": [
+        "Viêm rồi cầm máu, tăng sinh, tái tạo.",
+        "Tăng sinh rồi viêm, cầm máu, tái tạo.",
+        "Cầm máu rồi viêm, tăng sinh, tái tạo.",
+        "Cầm máu rồi tăng sinh, viêm, tái tạo."
+      ],
+      "correct": 2,
+      "explanation": "Bốn giai đoạn chồng lên nhau, không nối tiếp rạch ròi: cầm máu (vài phút) rồi viêm (ngày 1-4), tăng sinh (ngày 3-21), tái tạo/trưởng thành (tuần 3 - 1 năm). (§3)",
+      "option_explanations": [
+        "Sai thứ tự: cầm máu diễn ra trước viêm, trong vài phút đầu.",
+        "Sai thứ tự: tăng sinh bắt đầu từ ngày 3, sau giai đoạn viêm.",
+        "Đúng: cầm máu, viêm, tăng sinh, tái tạo, chồng lên nhau.",
+        "Sai thứ tự: viêm diễn ra trước tăng sinh, không đảo ngược."
+      ]
+    },
+    {
+      "id": "VTPM-33",
+      "type": "concept",
+      "topic": "Sinh lý lành thương",
+      "subtopic": "Giai đoạn cầm máu",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Vài phút sau khi bị thương, vết thương ngừng chảy máu và hình thành một khung nền cho các tế bào tới sau.\nCơ chế nào sau đây giải thích hiện tượng này?",
+      "options": [
+        "Bạch cầu trung tính dọn vi khuẩn và mô chết.",
+        "Co mạch, tiểu cầu kết tập, cục fibrin làm khung nền.",
+        "Nguyên bào sợi tổng hợp collagen III rồi tới collagen I.",
+        "Đại thực bào tiết cytokine gọi nguyên bào sợi tới."
+      ],
+      "correct": 1,
+      "explanation": "Giai đoạn cầm máu (vài phút): co mạch, tiểu cầu kết tập, cục fibrin làm khung nền cho tế bào tới sau. (§3)",
+      "option_explanations": [
+        "Sai giai đoạn: bạch cầu trung tính chiếm ưu thế ở giai đoạn viêm, lúc 24 giờ.",
+        "Đúng: co mạch, tiểu cầu kết tập, cục fibrin làm khung nền.",
+        "Sai giai đoạn: nguyên bào sợi tổng hợp collagen ở giai đoạn tăng sinh.",
+        "Sai giai đoạn: đại thực bào tiết cytokine ở giai đoạn viêm, ngày 2-3."
+      ]
+    },
+    {
+      "id": "VTPM-34",
+      "type": "vignette",
+      "topic": "Sinh lý lành thương",
+      "subtopic": "Đại thực bào trong giai đoạn viêm",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Một vết thương ngày thứ 2, xét nghiệm mô học cho thấy đại thực bào chiếm ưu thế và tiết nhiều yếu tố tăng trưởng.\nVai trò quan trọng nhất của đại thực bào ở giai đoạn này là gì?",
+      "options": [
+        "Trực tiếp tổng hợp collagen để lấp đầy vết thương.",
+        "Co kéo mép vết thương nhờ nguyên bào sợi cơ gây co.",
+        "Di chuyển phủ biểu mô để che kín bề mặt vết thương.",
+        "Tiết cytokine và yếu tố tăng trưởng gọi nguyên bào sợi tới."
+      ],
+      "correct": 3,
+      "explanation": "Giai đoạn viêm (ngày 1-4): bạch cầu trung tính chiếm ưu thế lúc 24 giờ; đại thực bào chiếm ưu thế ngày 2-3, quan trọng nhất — tiết cytokine và yếu tố tăng trưởng (PDGF, TGF-beta) gọi nguyên bào sợi tới. (§3)",
+      "option_explanations": [
+        "Sai tế bào: collagen do nguyên bào sợi tổng hợp, không phải đại thực bào.",
+        "Sai tế bào: co kéo vết thương do nguyên bào sợi cơ, từ nguyên bào sợi.",
+        "Sai tế bào: phủ biểu mô do tế bào sừng di chuyển, ở giai đoạn tăng sinh.",
+        "Đúng: đại thực bào tiết cytokine và yếu tố tăng trưởng gọi nguyên bào sợi."
+      ]
+    },
+    {
+      "id": "VTPM-35",
+      "type": "vignette",
+      "topic": "Sinh lý lành thương",
+      "subtopic": "Giai đoạn tăng sinh",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Một vết thương ngày thứ 10 có tổ chức hạt đỏ tươi, mép vết thương đang co kéo lại.\nNhững quá trình nào sau đây đang diễn ra trong giai đoạn tăng sinh?",
+      "options": [
+        "Nguyên bào sợi tạo collagen, tân tạo mạch, biểu mô phủ dần.",
+        "Cục fibrin hình thành khung nền cho tế bào tới sau và cầm máu.",
+        "Collagen tái sắp xếp và liên kết chéo thành sẹo chắc.",
+        "Bạch cầu trung tính dọn vi khuẩn và mô chết lúc 24 giờ."
+      ],
+      "correct": 0,
+      "explanation": "Giai đoạn tăng sinh (ngày 3-21): nguyên bào sợi (ngày 3-5) tổng hợp collagen III rồi I (ngày 5-21), biến thành nguyên bào sợi cơ gây co kéo vết thương; tân tạo mạch (VEGF); tế bào sừng di chuyển phủ biểu mô; tổ chức hạt đỏ tươi. (§3)",
+      "option_explanations": [
+        "Đúng: tạo collagen, tân tạo mạch, tế bào sừng phủ biểu mô, tổ chức hạt đỏ tươi.",
+        "Sai giai đoạn: cục fibrin và cầm máu thuộc vài phút đầu, không phải ngày 10.",
+        "Sai giai đoạn: collagen tái sắp xếp, liên kết chéo thuộc giai đoạn tái tạo.",
+        "Sai giai đoạn: bạch cầu trung tính chiếm ưu thế ở giai đoạn viêm, lúc 24 giờ."
+      ]
+    },
+    {
+      "id": "VTPM-36",
+      "type": "concept",
+      "topic": "Sinh lý lành thương",
+      "subtopic": "Giai đoạn tái tạo",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Trong giai đoạn tái tạo của lành thương, collagen trong vết thương thay đổi như thế nào?",
+      "options": [
+        "Collagen I chuyển dần thành collagen III yếu hơn.",
+        "Collagen ngừng tổng hợp và bị tiêu hủy hoàn toàn.",
+        "Collagen tái sắp xếp, liên kết chéo, III chuyển thành I.",
+        "Collagen III tăng mãi và không bao giờ chuyển thành collagen I."
+      ],
+      "correct": 2,
+      "explanation": "Giai đoạn tái tạo/trưởng thành (tuần 3 - 1 năm): collagen tái sắp xếp, liên kết chéo, III chuyển thành I. (§3)",
+      "option_explanations": [
+        "Sai hướng: collagen chuyển từ III thành I, không phải ngược lại.",
+        "Sai: collagen không bị tiêu hủy hoàn toàn mà tái sắp xếp và liên kết chéo.",
+        "Đúng: collagen tái sắp xếp, liên kết chéo, III chuyển thành I.",
+        "Sai: collagen III chuyển dần thành collagen I trong giai đoạn tái tạo."
+      ]
+    },
+    {
+      "id": "VTPM-37",
+      "type": "vignette",
+      "topic": "Sinh lý lành thương",
+      "subtopic": "Sức bền kéo của vết thương",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Một bệnh nhân hỏi sau khi khâu vết thương được 4 tuần thì vết thương đã chắc được bao nhiêu so với da lành.\nTheo bài dạy, câu trả lời đúng nhất là gì?",
+      "options": [
+        "Vết thương đã chắc gần bằng da lành, khoảng 100% sức bền kéo.",
+        "Vết thương mới đạt khoảng 50% sức bền kéo của da lành.",
+        "Vết thương mới đạt khoảng 5% sức bền kéo của da lành.",
+        "Vết thương đã đạt khoảng 80% sức bền kéo của da lành."
+      ],
+      "correct": 1,
+      "explanation": "Sức bền kéo: 5% lúc 1 tuần, 20% lúc 3 tuần, 50% lúc 4 tuần, tối đa khoảng 80% sau 6 tuần - 1 năm, và không bao giờ đạt 100% như da lành. (§3)",
+      "option_explanations": [
+        "Sai: sức bền kéo không bao giờ đạt 100% như da lành.",
+        "Đúng: 50% lúc 4 tuần, tối đa khoảng 80%, không bao giờ đạt 100%.",
+        "Sai: 5% là sức bền lúc 1 tuần, không phải lúc 4 tuần.",
+        "Sai: khoảng 80% là mức tối đa sau 6 tuần - 1 năm, không phải lúc 4 tuần."
+      ]
+    },
+    {
+      "id": "VTPM-38",
+      "type": "vignette",
+      "topic": "Yếu tố chậm lành",
+      "subtopic": "Yếu tố tại chỗ và toàn thân",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Hai bệnh nhân có vết thương tương tự: một người đái tháo đường, hút thuốc và đang dùng corticoid; người còn lại khỏe mạnh.\nYếu tố nào sau đây giải thích vì sao vết thương của người thứ nhất lành chậm hơn?",
+      "options": [
+        "Chỉ căng mép vết thương và kỹ thuật khâu kém gây chậm lành.",
+        "Đái tháo đường, suy dinh dưỡng và hóa trị đều làm chậm lành.",
+        "Chỉ nhiễm khuẩn tại chỗ gây chậm lành, không do yếu tố toàn thân.",
+        "Đái tháo đường, corticoid và hút thuốc đều làm chậm lành."
+      ],
+      "correct": 3,
+      "explanation": "Yếu tố làm chậm lành gồm tại chỗ (thiếu máu nuôi, nhiễm khuẩn, máu tụ, căng mép, kỹ thuật khâu) và toàn thân (đái tháo đường, suy dinh dưỡng, corticoid, hút thuốc, tuổi cao, hóa trị). (§3)",
+      "option_explanations": [
+        "Sai: căng mép và kỹ thuật khâu chỉ là yếu tố tại chỗ, chưa đủ.",
+        "Sai: suy dinh dưỡng và hóa trị cũng làm chậm lành, nhưng bệnh nhân này không có hai yếu tố đó.",
+        "Sai: nhiễm khuẩn chỉ là một yếu tố tại chỗ trong nhiều yếu tố.",
+        "Đúng: đái tháo đường, corticoid và hút thuốc đều làm chậm lành."
+      ]
+    },
+    {
+      "id": "VTPM-39",
+      "type": "vignette",
+      "topic": "Kiểu liền thương",
+      "subtopic": "Liền kỳ đầu",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, §3",
+      "text": "Một vết thương được khâu kín ngay sau cắt lọc, liền nhanh và để lại sẹo mảnh.\nĐây là kiểu liền thương nào?",
+      "options": [
+        "Liền kỳ đầu: khâu kín ngay sau cắt lọc, liền nhanh, sẹo mảnh.",
+        "Liền kỳ hai: để hở, tự đầy tổ chức hạt rồi biểu mô hóa.",
+        "Liền kỳ đầu muộn: để hở vài ngày rồi khâu lại khi sạch.",
+        "Liền thì hai: để hở lâu rồi vá da mỏng tự thân."
+      ],
+      "correct": 0,
+      "explanation": "Ba kiểu liền thương: kỳ đầu (khâu kín ngay, liền nhanh, sẹo mảnh), kỳ hai (để hở, tự đầy tổ chức hạt rồi biểu mô hóa — chậm, sẹo rộng), kỳ đầu muộn (để hở vài ngày rồi khâu lại khi đã sạch). (§3)",
+      "option_explanations": [
+        "Đúng: khâu kín ngay, liền nhanh, sẹo mảnh là liền kỳ đầu.",
+        "Sai: liền kỳ hai là để hở, tự đầy tổ chức hạt, chậm và sẹo rộng.",
+        "Sai: liền kỳ đầu muộn là để hở vài ngày rồi khâu lại khi đã sạch.",
+        "Sai: khâu thì hai là khâu kín sau 8-15 ngày khi tổ chức hạt tốt, không phải vá da."
+      ]
+    },
+    {
+      "id": "VTPM-40",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Hỏi bệnh đầy đủ",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, §4",
+      "text": "Một bệnh nhân vào viện vì vết rách da cẳng tay do dao.\nKhi hỏi bệnh, tổ hợp thông tin nào sau đây cần khai thác đầy đủ nhất theo bài dạy?",
+      "options": [
+        "Cơ chế, thời gian, dị vật nghi ngờ, tiền sử bệnh và thuốc, nhóm máu.",
+        "Cơ chế, thời gian, tiền sử bệnh và thuốc, tình trạng tiêm phòng uốn ván, chiều cao và cân nặng.",
+        "Cơ chế, thời gian, dị vật, tiền sử, tình trạng tiêm phòng uốn ván.",
+        "Cơ chế, dị vật nghi ngờ, tiền sử bệnh và thuốc, tình trạng tiêm phòng uốn ván, tiền sử gia đình."
+      ],
+      "correct": 2,
+      "explanation": "Hỏi bệnh gồm: cơ chế (vật gì, lực thế nào, hướng nào), thời gian bị thương, dị vật nghi ngờ, tiền sử (đái tháo đường, thuốc chống đông, dị ứng), tình trạng tiêm phòng uốn ván. (§4)",
+      "option_explanations": [
+        "Sai: thiếu tình trạng tiêm phòng uốn ván, thừa nhóm máu không nằm trong danh mục hỏi bệnh.",
+        "Sai: thiếu dị vật nghi ngờ, thừa chiều cao và cân nặng không nằm trong danh mục hỏi bệnh.",
+        "Đúng: đủ cơ chế, thời gian, dị vật, tiền sử và tình trạng tiêm phòng uốn ván.",
+        "Sai: thiếu thời gian bị thương, thừa tiền sử gia đình không nằm trong danh mục hỏi bệnh."
+      ]
+    },
+    {
+      "id": "VTPM-41",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Khám toàn thân: sốc và mất máu",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §4 — Lâm sàng",
+      "text": "Một bệnh nhân bị vết thương dập nát rộng ở đùi sau tai nạn giao thông, da xanh tái, mạch nhanh, huyết áp tụt.\nKhi khám toàn thân, điều cần đánh giá trước tiên là gì?",
+      "options": [
+        "Chỉ ghi nhận vị trí và kích thước của vết thương.",
+        "Chờ chụp X-quang xong rồi mới khám toàn thân.",
+        "Ưu tiên khâu kín vết thương ngay trước khi khám toàn thân.",
+        "Đánh giá sốc và mất máu trước khi xử trí tại chỗ."
+      ],
+      "correct": 3,
+      "explanation": "Vết thương lớn, dập nát nhiều có thể gây sốc do mất máu; khám toàn thân phải đánh giá sốc và mất máu trước, rồi mới xử trí tại chỗ (§4).",
+      "option_explanations": [
+        "Sai: chỉ ghi vị trí và kích thước là khám tại chỗ, bỏ qua toàn thân.",
+        "Sai: khám toàn thân không chờ X-quang.",
+        "Sai: khâu kín không phải biện pháp cầm máu cấp cứu ban đầu, lại bỏ qua đánh giá sốc.",
+        "Đúng: sốc và mất máu là nguy cơ toàn thân phải phát hiện trước."
+      ]
+    },
+    {
+      "id": "VTPM-42",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Khám tại chỗ: mô tả vết thương",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "SURG-12 §4 — Lâm sàng",
+      "text": "Hồ sơ một vết thương cẳng tay đã ghi vị trí và kích thước, nhưng chưa mô tả độ sâu, bờ, đáy, dị vật và dấu hiệu nhiễm khuẩn.\nPhần khám tại chỗ còn thiếu những nội dung nào?",
+      "options": [
+        "Không cần ghi thêm gì vì hồ sơ đã đủ thông tin.",
+        "Chỉ cần chụp X-quang là đủ, không cần khám thêm.",
+        "Ghi độ sâu, bờ, đáy, dị vật và dấu hiệu nhiễm khuẩn.",
+        "Hỏi lại cơ chế chấn thương và thời gian bị thương."
+      ],
+      "correct": 2,
+      "explanation": "Khám tại chỗ phải ghi vị trí, kích thước, độ sâu, bờ, đáy, dị vật, chảy máu và dấu hiệu nhiễm khuẩn (đỏ, nóng, sưng, đau, mủ, sốt) (§4).",
+      "option_explanations": [
+        "Sai: hồ sơ còn thiếu nhiều nội dung khám tại chỗ.",
+        "Sai: X-quang không thay được mô tả vết thương khi khám.",
+        "Đúng: đây là các nội dung bắt buộc của khám tại chỗ.",
+        "Sai: cơ chế và thời gian thuộc phần hỏi bệnh, không thay cho khám tại chỗ."
+      ]
+    },
+    {
+      "id": "VTPM-43",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Đánh giá mạch, thần kinh, gân–cơ, xương khớp",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 §4 — Lâm sàng",
+      "text": "Bệnh nhân bị vết thương sâu mặt trước cẳng tay do dao, chảy máu nhiều, bàn tay tê bì, không duỗi được cổ tay.\nTrước khi xử trí vết thương, cần đánh giá đầy đủ những gì?",
+      "options": [
+        "Đánh giá mạch ngoại vi, cảm giác, vận động, gân–cơ và xương khớp.",
+        "Đánh giá mạch ngoại vi, cảm giác, vận động và xương khớp, không cần khám gân–cơ.",
+        "Chỉ kiểm tra vận động các ngón tay rồi khâu kín vết thương ngay.",
+        "Đánh giá mạch ngoại vi, cảm giác, gân–cơ và xương khớp, không cần kiểm tra vận động."
+      ],
+      "correct": 0,
+      "explanation": "Vết thương sâu cẳng tay có thể tổn thương mạch, thần kinh, gân–cơ và xương khớp cùng lúc; phải đánh giá mạch ngoại vi (kèm Doppler khi cần), cảm giác + vận động, gân–cơ (vận động chủ động và thụ động từng ngón) và xương khớp (§4).",
+      "option_explanations": [
+        "Đúng: đánh giá đầy đủ cả bốn hệ trước khi xử trí.",
+        "Sai: bỏ khám gân–cơ sẽ bỏ sót đứt gân — bệnh nhân không duỗi được cổ tay.",
+        "Sai: chỉ kiểm tra vận động ngón tay là chưa đủ, lại khâu vội.",
+        "Sai: bỏ kiểm tra vận động sẽ bỏ sót tổn thương thần kinh vận động."
+      ]
+    },
+    {
+      "id": "VTPM-44",
+      "type": "vignette",
+      "topic": "Cận lâm sàng và dị vật",
+      "subtopic": "X-quang tìm dị vật cản quang",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §4 — Lâm sàng",
+      "text": "Bệnh nhân bị mảnh thủy tinh đâm sâu vào bàn tay, nghi còn dị vật trong vết thương.\nCận lâm sàng nào sau đây là phù hợp nhất?",
+      "options": [
+        "Chỉ xét nghiệm Hb và đường máu, không chụp X-quang.",
+        "Chờ vết thương có dấu hiệu nhiễm khuẩn rồi mới chụp.",
+        "Dùng kẹp gắp mù trong vết thương để tìm dị vật.",
+        "Chụp X-quang tìm dị vật cản quang và gãy xương."
+      ],
+      "correct": 3,
+      "explanation": "X-quang tìm dị vật cản quang (kim loại, thủy tinh) và gãy xương kèm theo; xét nghiệm Hb, đường máu chỉ làm khi cần (§4). Lưu ý: dị vật gỗ không thấy trên X-quang — nghi ngờ thì siêu âm (§15).",
+      "option_explanations": [
+        "Sai: Hb và đường máu không tìm được dị vật.",
+        "Sai: không chờ nhiễm khuẩn mới tìm dị vật.",
+        "Sai: gắp mù trong vết thương gây thêm tổn thương và bỏ sót dị vật.",
+        "Đúng: X-quang là cận lâm sàng tìm dị vật cản quang và gãy xương."
+      ]
+    },
+    {
+      "id": "VTPM-45",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Cờ đỏ: mất mạch ngoại vi",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §4 — Lâm sàng",
+      "text": "Bệnh nhân bị vết thương sâu ở đùi, bàn chân cùng bên lạnh, không bắt được mạch mu chân.\nDấu hiệu mất mạch ngoại vi này gợi ý tổn thương gì?",
+      "options": [
+        "Nhiễm khuẩn vết thương — chỉ cần dùng kháng sinh theo dõi.",
+        "Tổn thương mạch máu — cần đánh giá mạch máu cấp cứu.",
+        "Đứt gân chi dưới — cần đánh giá vận động các ngón chân.",
+        "Hội chứng khoang — cần nâng cao chi và theo dõi tới khi đỡ đau."
+      ],
+      "correct": 1,
+      "explanation": "Mất mạch ngoại vi là cờ đỏ của tổn thương mạch máu (§4); cần đánh giá mạch máu (mạch ngoại vi, Doppler) ngay, không trì hoãn bằng kháng sinh hay bất động đơn thuần.",
+      "option_explanations": [
+        "Sai: nhiễm khuẩn không gây mất mạch ngoại vi cấp tính kiểu này.",
+        "Đúng: mất mạch ngoại vi là cờ đỏ của tổn thương mạch máu.",
+        "Sai: đứt gân gây mất vận động ngón, không gây mất mạch.",
+        "Sai: hội chứng khoang gây đau tăng và căng cứng chi, mạch muộn mới mất."
+      ]
+    },
+    {
+      "id": "VTPM-46",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Cờ đỏ: mất cảm giác và vận động",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §4 — Lâm sàng",
+      "text": "Bệnh nhân bị vết thương sâu cánh tay, mất cảm giác mặt ngoài cẳng tay và không duỗi được cổ tay.\nKết hợp mất cảm giác và mất vận động này gợi ý tổn thương gì?",
+      "options": [
+        "Đứt gân đơn thuần — cần đánh giá thần kinh thêm.",
+        "Nhiễm khuẩn nông — cần điều trị bằng kháng sinh.",
+        "Tổn thương mạch–thần kinh cần đánh giá cấp cứu.",
+        "Chỉ bầm dập phần mềm, không cần đánh giá thêm."
+      ],
+      "correct": 2,
+      "explanation": "Mất cảm giác kèm mất vận động là cờ đỏ của tổn thương mạch–thần kinh (§4); phải đánh giá cảm giác + vận động đầy đủ trước khi xử trí.",
+      "option_explanations": [
+        "Sai: đứt gân đơn thuần không gây mất cảm giác.",
+        "Sai: nhiễm khuẩn nông không gây mất cảm giác và vận động.",
+        "Đúng: mất cảm giác và vận động là cờ đỏ của tổn thương mạch–thần kinh.",
+        "Sai: bầm dập phần mềm không giải thích được mất cảm giác và vận động."
+      ]
+    },
+    {
+      "id": "VTPM-47",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Cờ đỏ: không gấp hoặc duỗi được ngón",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §4 — Lâm sàng",
+      "text": "Bệnh nhân bị mảnh kính cứa lòng bàn tay, không gấp chủ động được ngón giữa nhưng gấp thụ động vẫn được.\nDấu hiệu không gấp được ngón này gợi ý tổn thương gì?",
+      "options": [
+        "Đứt gân gấp — cần khám gân kỹ từng ngón.",
+        "Tổn thương mạch máu — cần bắt mạch quay và mạch trụ.",
+        "Gãy xương bàn tay — chỉ cần chụp X-quang.",
+        "Nhiễm khuẩn vết thương — chỉ cần kháng sinh."
+      ],
+      "correct": 0,
+      "explanation": "Không gấp/duỗi được ngón là cờ đỏ của đứt gân (§4); vết thương bàn tay, cẳng tay phải khám gân–cơ bằng vận động chủ động và thụ động từng ngón, vì đứt gân rất dễ bỏ sót (§14).",
+      "option_explanations": [
+        "Đúng: mất gấp chủ động mà gấp thụ động còn được là dấu hiệu đứt gân.",
+        "Sai: tổn thương mạch máu gây mất mạch, không gây mất gấp ngón.",
+        "Sai: gãy xương không giải thích được mất gấp chủ động đơn độc.",
+        "Sai: nhiễm khuẩn không gây mất gấp ngón cấp tính kiểu này."
+      ]
+    },
+    {
+      "id": "VTPM-48",
+      "type": "vignette",
+      "topic": "Hội chứng khoang",
+      "subtopic": "Cờ đỏ: đau tăng nhanh và căng cứng chi",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 §4 và §13 — Lâm sàng, Biến chứng",
+      "text": "Bệnh nhân bị dập nát cẳng chân, đau tăng nhanh, cẳng chân căng cứng, đau chói khi kéo giãn thụ động các ngón chân, nhưng mạch mu chân vẫn bắt được.\nChẩn đoán và xử trí nào sau đây là đúng?",
+      "options": [
+        "Nhiễm khuẩn vết thương — chỉ dùng kháng sinh và theo dõi sát.",
+        "Tắc mạch cấp — chỉ cần dùng thuốc chống đông và nằm nghỉ.",
+        "Gãy xương cẳng chân — chỉ cần bó bột bất động và nâng cao chi.",
+        "Hội chứng khoang — cắt cân giải áp sớm, mạch còn không loại trừ."
+      ],
+      "correct": 3,
+      "explanation": "Đau tăng nhanh + căng cứng chi là cờ đỏ của hội chứng khoang (§4); cơ chế là dập nát + phù nề trong khoang kín làm áp lực khoang tăng, gây thiếu máu cơ–thần kinh, cần cắt cân giải áp sớm; mạch ngoại vi muộn mới mất nên mạch còn không loại trừ hội chứng khoang (§13).",
+      "option_explanations": [
+        "Sai: nhiễm khuẩn không gây đau tăng nhanh kèm căng cứng chi kiểu này.",
+        "Sai: tắc mạch cấp gây mất mạch, còn ở đây mạch vẫn bắt được.",
+        "Sai: bó bột không giải quyết được áp lực khoang tăng.",
+        "Đúng: đau tăng nhanh và căng cứng chi là hội chứng khoang, cần giải áp sớm."
+      ]
+    },
+    {
+      "id": "VTPM-49",
+      "type": "concept",
+      "topic": "Nguyên tắc xử trí",
+      "subtopic": "Xử trí càng sớm càng tốt",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "SURG-12 §5 — Nguyên tắc xử trí",
+      "text": "Theo giáo trình Ngoại khoa VN, nguyên tắc về thời gian xử trí vết thương phần mềm là gì? Lưu ý: bằng chứng hiện đại cho thấy mốc 6 giờ không còn là luật cứng.\nPhát biểu nào sau đây đúng?",
+      "options": [
+        "Chờ vết thương tự cầm máu rồi mới xử trí sau 24 giờ.",
+        "Xử trí càng sớm càng tốt, tốt nhất trong 6 giờ đầu.",
+        "Chỉ xử trí khi vết thương đã có dấu hiệu nhiễm khuẩn.",
+        "Trì hoãn cắt lọc tới 8–15 ngày khi tổ chức hạt mọc đầy."
+      ],
+      "correct": 1,
+      "explanation": "Theo giáo trình VN, xử trí càng sớm càng tốt, tốt nhất trong 6 giờ đầu (§5). Tuy nhiên mốc 6 giờ không còn là luật cứng: vết rách sạch ở người khỏe khâu kỳ đầu tới 18 giờ, vết thương mặt tới 24 giờ mà không tăng nhiễm khuẩn có ý nghĩa (§2.1); quyết định khâu hay để hở dựa vào mức độ ô nhiễm/dập nát và chất lượng cắt lọc, không dựa vào mốc thời gian.",
+      "option_explanations": [
+        "Sai: chờ 24 giờ làm mất thời gian vàng xử trí.",
+        "Đúng: nguyên tắc của giáo trình VN là xử trí càng sớm càng tốt.",
+        "Sai: chờ nhiễm khuẩn mới xử trí là đi ngược nguyên tắc.",
+        "Sai: tổ chức hạt mọc đầy là mốc của khâu thì hai, không phải lúc cắt lọc."
+      ]
+    },
+    {
+      "id": "VTPM-50",
+      "type": "vignette",
+      "topic": "Nguyên tắc xử trí",
+      "subtopic": "Loại bỏ mô hoại tử, máu tụ, dị vật",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §5 — Nguyên tắc xử trí",
+      "text": "Bệnh nhân bị vết thương dập nát rộng ở cẳng chân, nhiều mô chết, máu tụ, đất cát và ngóc ngách sâu.\nMục tiêu xử trí tại chỗ trong bước cắt lọc là gì?",
+      "options": [
+        "Giữ lại toàn bộ mô dập nát, máu tụ để vết thương tự lành.",
+        "Chỉ băng kín vết thương mà không cần làm sạch bên trong.",
+        "Loại bỏ tối đa mô hoại tử, máu tụ, dị vật và ngóc ngách.",
+        "Khâu kín ngay để che phủ mô hoại tử và máu tụ bên dưới."
+      ],
+      "correct": 2,
+      "explanation": "Nguyên tắc xử trí là loại bỏ tối đa tổ chức hoại tử, máu tụ, dị vật và ngóc ngách (§5); giữ mô chết lại sẽ làm ổ nhiễm khuẩn, còn khâu kín lên trên chỉ giam nhiễm khuẩn bên trong.",
+      "option_explanations": [
+        "Sai: giữ mô dập nát lại sẽ làm ổ nhiễm khuẩn.",
+        "Sai: băng kín mà không làm sạch là bỏ qua bước cắt lọc.",
+        "Đúng: cắt lọc phải lấy tối đa mô chết, máu tụ, dị vật và ngóc ngách.",
+        "Sai: khâu kín lên mô hoại tử sẽ giam nhiễm khuẩn bên trong."
+      ]
+    },
+    {
+      "id": "VTPM-51",
+      "type": "vignette",
+      "topic": "Nguyên tắc xử trí",
+      "subtopic": "Không làm tổn thương thêm tổ chức lành",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "SURG-12 §5 — Nguyên tắc xử trí",
+      "text": "Một học viên định đổ oxy già đậm đặc vào sâu vết thương và đốt điện cầm máu nhiều chỗ để 'làm sạch triệt để'.\nVì sao cách làm này vi phạm nguyên tắc xử trí?",
+      "options": [
+        "Vì chúng độc tế bào và làm chậm lành thương.",
+        "Vì chúng làm vết thương khô quá nhanh và lành sớm.",
+        "Vì chúng gây chảy máu nhiều hơn khi tiếp xúc mô.",
+        "Vì chúng làm tăng sinh collagen quá mức gây sẹo lồi."
+      ],
+      "correct": 0,
+      "explanation": "Sát khuẩn mạnh đổ vào sâu vết thương độc tế bào và làm chậm lành; đốt điện nhiều và cắt lọc quá mức làm tổn thương thêm tổ chức lành — cả hai đều vi phạm nguyên tắc 'không làm tổn thương thêm tổ chức lành' (§5).",
+      "option_explanations": [
+        "Đúng: sát khuẩn mạnh đổ vào sâu vết thương độc tế bào và làm chậm lành.",
+        "Sai: sát khuẩn mạnh không làm vết thương lành sớm.",
+        "Sai: vấn đề chính là độc tế bào, không phải gây chảy máu.",
+        "Sai: sát khuẩn mạnh làm chậm lành, không gây tăng sinh collagen."
+      ]
+    },
+    {
+      "id": "VTPM-52",
+      "type": "concept",
+      "topic": "Nguyên tắc xử trí",
+      "subtopic": "Phục hồi hình thể, cơ năng, thẩm mỹ",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "SURG-12 §5 — Nguyên tắc xử trí",
+      "text": "Theo nguyên tắc xử trí vết thương phần mềm, việc phục hồi hình thể, cơ năng và thẩm mỹ được đặt ra như thế nào?\nPhát biểu nào sau đây đúng?",
+      "options": [
+        "Phục hồi tối đa ngay từ lần xử trí đầu tiên.",
+        "Phục hồi tùy điều kiện, không tối ưu hóa ngay từ đầu.",
+        "Chỉ phục hồi thẩm mỹ, bỏ qua cơ năng và hình thể.",
+        "Hoãn phục hồi cho tới khi sẹo đã ổn định hoàn toàn."
+      ],
+      "correct": 1,
+      "explanation": "Phục hồi hình thể, cơ năng, thẩm mỹ tùy điều kiện — không tối ưu hóa ngay từ đầu (§5); ưu tiên trước hết là cắt lọc sạch, kiểm soát nhiễm khuẩn và giữ tổ chức sống.",
+      "option_explanations": [
+        "Sai: tối ưu hóa ngay từ đầu sẽ làm tổn thương thêm tổ chức lành.",
+        "Đúng: phục hồi tùy điều kiện, không tối ưu hóa ngay từ đầu.",
+        "Sai: cơ năng và thẩm mỹ đều cần phục hồi, không bỏ qua mặt nào.",
+        "Sai: không hoãn phục hồi tới khi sẹo ổn định hoàn toàn."
+      ]
+    },
+    {
+      "id": "VTPM-53",
+      "type": "vignette",
+      "topic": "Nguyên tắc xử trí",
+      "subtopic": "Cấp cứu ban đầu",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §5 — Nguyên tắc xử trí",
+      "text": "Bệnh nhân bị vết thương lớn ở cẳng chân sau tai nạn giao thông vừa vào cấp cứu, chảy máu, đau nhiều, chưa rõ tiền sử tiêm uốn ván.\nTổ hợp cấp cứu ban đầu nào sau đây đúng theo bài?",
+      "options": [
+        "Băng vô khuẩn – bất động nẹp – đề phòng sốc – rửa oxy già đậm đặc vào sâu",
+        "Băng vô khuẩn – bất động nẹp – đề phòng sốc – kháng sinh, giảm đau, phòng uốn ván",
+        "Băng vô khuẩn – khâu kín ngay – đề phòng sốc – rửa oxy già đậm đặc vào sâu",
+        "Băng vô khuẩn – bất động nẹp – gây tê tại chỗ – kháng sinh, giảm đau, phòng uốn ván"
+      ],
+      "correct": 1,
+      "explanation": "Cấp cứu ban đầu: băng vô khuẩn sau sát trùng rộng xung quanh, bất động bằng nẹp (vết thương lớn), đề phòng sốc, kháng sinh toàn thân + giảm đau + tiêm phòng uốn ván (§5). Không đổ oxy già đậm đặc vào sâu vết thương (độc tế bào), không khâu kín ngay và không gây tê tại chỗ cho vết thương lớn.",
+      "option_explanations": [
+        "Sai: rửa oxy già đậm đặc vào sâu vết thương là độc tế bào.",
+        "Đúng: đủ bốn thành phần của cấp cứu ban đầu, không có thành phần sai.",
+        "Sai: khâu kín ngay và rửa oxy già đậm đặc vào sâu đều sai.",
+        "Sai: gây tê tại chỗ cho vết thương lớn có nguy cơ sốc, lại thiếu đề phòng sốc."
+      ]
+    },
+    {
+      "id": "VTPM-54",
+      "type": "concept",
+      "topic": "Rửa vết thương",
+      "subtopic": "Nước máy sạch so với nước muối sinh lý",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "SURG-12 §6 — Rửa vết thương",
+      "text": "Khi rửa vết thương rách đơn thuần, dùng nước máy sạch so với nước muối sinh lý vô khuẩn cho kết quả ra sao?\nPhát biểu nào sau đây đúng?",
+      "options": [
+        "Nước máy làm tăng nhiễm khuẩn nên không được dùng.",
+        "Nước máy làm chậm lành nên chỉ dùng nước muối.",
+        "Nước máy sạch cho kết quả tương đương nước muối sinh lý.",
+        "Nước máy dùng được khi pha thêm sát khuẩn."
+      ],
+      "correct": 2,
+      "explanation": "Nước máy sạch = nước muối sinh lý khi rửa vết thương: không tăng nhiễm khuẩn hay chậm lành (Cochrane 2022, 13 RCT) (§6).",
+      "option_explanations": [
+        "Sai: nước máy sạch không làm tăng nhiễm khuẩn.",
+        "Sai: nước máy sạch không làm chậm lành.",
+        "Đúng: nước máy sạch cho kết quả tương đương nước muối sinh lý.",
+        "Sai: nước máy sạch dùng được mà không cần pha thêm sát khuẩn."
+      ]
+    },
+    {
+      "id": "VTPM-55",
+      "type": "calc",
+      "topic": "Rửa vết thương",
+      "subtopic": "Lượng nước rửa và áp lực rửa",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 §6 — Rửa vết thương",
+      "text": "Một vết rách dài 10 cm cần được rửa đủ lượng theo bài.\nThể tích nước rửa cần dùng khoảng bao nhiêu?",
+      "options": [
+        "50–100 ml nước rửa.",
+        "500–1000 ml nước rửa.",
+        "5000–10000 ml nước rửa.",
+        "50000–100000 ml nước rửa."
+      ],
+      "correct": 1,
+      "explanation": "Rửa đủ lượng là 50–100 ml cho mỗi 1 cm chiều dài vết thương, nên vết rách 10 cm cần 500–1000 ml; áp lực tối ưu 5–8 psi (kim 19G + bơm 35 ml, hoặc để dưới vòi nước chảy) để pha loãng vi khuẩn xuống dưới 10⁵/ml (§6). Các phương án còn lại quên nhân với chiều dài vết thương hoặc nhân thừa 10–100 lần.",
+      "option_explanations": [
+        "Sai: quên nhân với chiều dài 10 cm, đây là lượng cho 1 cm.",
+        "Đúng: 50–100 ml/cm × 10 cm = 500–1000 ml.",
+        "Sai: nhân thừa 10 lần so với lượng cần dùng.",
+        "Sai: nhân thừa 100 lần so với lượng cần dùng."
+      ]
+    },
+    {
+      "id": "VTPM-56",
+      "type": "concept",
+      "topic": "Rửa vết thương",
+      "subtopic": "Găng sạch so với găng vô khuẩn",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "SURG-12 §6 — Rửa vết thương",
+      "text": "Khi rửa và khâu vết rách đơn thuần, dùng găng sạch (không vô khuẩn) so với găng vô khuẩn thì tỉ lệ nhiễm khuẩn ra sao?\nPhát biểu nào sau đây đúng?",
+      "options": [
+        "Găng sạch không làm tăng nhiễm khuẩn so với găng vô khuẩn.",
+        "Găng sạch làm tăng nhiễm khuẩn nên cần găng vô khuẩn.",
+        "Găng sạch dùng được khi có thêm kháng sinh dự phòng.",
+        "Găng sạch làm chậm lành nên chỉ dùng găng vô khuẩn."
+      ],
+      "correct": 0,
+      "explanation": "Găng sạch (không vô khuẩn) không làm tăng nhiễm khuẩn so với găng vô khuẩn (2 RCT, 493 và 816 bệnh nhân) (§6).",
+      "option_explanations": [
+        "Đúng: găng sạch không làm tăng nhiễm khuẩn so với găng vô khuẩn.",
+        "Sai: găng sạch không làm tăng nhiễm khuẩn.",
+        "Sai: găng sạch dùng được mà không cần thêm kháng sinh dự phòng.",
+        "Sai: găng sạch không làm chậm lành."
+      ]
+    },
+    {
+      "id": "VTPM-57",
+      "type": "vignette",
+      "topic": "Cắt lọc",
+      "subtopic": "Vô cảm khi cắt lọc",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 §7 — Cắt lọc",
+      "text": "Bệnh nhân bị vết thương dập nát rộng ở đùi, cần cắt lọc.\nLựa chọn vô cảm nào sau đây đúng theo giáo trình VN?",
+      "options": [
+        "Gây tê tại chỗ quanh vết thương là đủ cho vết lớn.",
+        "Không cần vô cảm vì cắt lọc mô chết không đau.",
+        "Gây tê vùng hoặc gây mê nội khí quản sau khi cắt lọc xong.",
+        "Gây mê nội khí quản hoặc gây tê vùng."
+      ],
+      "correct": 3,
+      "explanation": "Vô cảm khi cắt lọc: gây mê nội khí quản hoặc gây tê vùng; vết thương lớn không gây tê tại chỗ vì nguy cơ sốc — theo giáo trình VN (§7).",
+      "option_explanations": [
+        "Sai: vết thương lớn không gây tê tại chỗ vì nguy cơ sốc.",
+        "Sai: cắt lọc cần vô cảm đầy đủ, mô chết vẫn đi kèm mô sống đau.",
+        "Sai: vô cảm phải có trước khi cắt lọc, không phải sau khi cắt lọc xong.",
+        "Đúng: cắt lọc vết thương lớn cần gây mê nội khí quản hoặc gây tê vùng."
+      ]
+    },
+    {
+      "id": "VTPM-58",
+      "type": "concept",
+      "topic": "Cắt lọc",
+      "subtopic": "Garô hơi khi cắt lọc vết thương chi",
+      "bloom": "Remember",
+      "difficulty": 2,
+      "source": "SURG-12 §7 — Cắt lọc",
+      "text": "Theo giáo trình VN, garô hơi khi cắt lọc vết thương chi được đặt ở mức bao nhiêu?\nMức nào sau đây là đúng?",
+      "options": [
+        "150 mmHg.",
+        "200 mmHg.",
+        "250 mmHg.",
+        "300 mmHg."
+      ],
+      "correct": 2,
+      "explanation": "Garô hơi 250 mmHg ở gốc chi khi cắt lọc vết thương chi — theo giáo trình VN (§7); con số này chưa đối chiếu toàn văn guideline quốc tế, dạy theo sách để thi.",
+      "option_explanations": [
+        "Sai: 150 mmHg thấp hơn mức giáo trình VN quy định.",
+        "Sai: 200 mmHg thấp hơn mức giáo trình VN quy định.",
+        "Đúng: garô hơi 250 mmHg ở gốc chi, theo giáo trình VN.",
+        "Sai: 300 mmHg cao hơn mức giáo trình VN quy định."
+      ]
+    },
+    {
+      "id": "VTPM-59",
+      "type": "vignette",
+      "topic": "Cắt lọc",
+      "subtopic": "Vệ sinh vùng xung quanh vết thương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §7 — Cắt lọc",
+      "text": "Trước khi cắt lọc, cần vệ sinh vùng xung quanh vết thương.\nThứ tự sát khuẩn và che phủ nào sau đây đúng?",
+      "options": [
+        "Sát khuẩn từ trong ra ngoài, che phủ bằng khăn mổ vô khuẩn.",
+        "Sát khuẩn từ ngoài vào trong rồi che phủ bằng khăn mổ sạch.",
+        "Đổ chất sát khuẩn đậm đặc vào sâu vết thương rồi băng kín lại.",
+        "Chỉ rửa bằng nước ấm, không cần sát khuẩn hay che phủ gì thêm."
+      ],
+      "correct": 0,
+      "explanation": "Vệ sinh xung quanh: xà phòng sát khuẩn + nước ấm, sát khuẩn từ trong ra ngoài, che phủ vùng xung quanh bằng khăn mổ vô khuẩn (§7). Không đổ chất sát khuẩn mạnh vào sâu vết thương vì độc tế bào (§5).",
+      "option_explanations": [
+        "Đúng: sát khuẩn từ trong ra ngoài và che phủ bằng khăn mổ vô khuẩn.",
+        "Sai: sát khuẩn từ ngoài vào trong sẽ đưa vi khuẩn vào vết thương.",
+        "Sai: không đổ chất sát khuẩn đậm đặc vào sâu vết thương.",
+        "Sai: chỉ rửa nước ấm là chưa đủ vệ sinh vùng xung quanh."
+      ]
+    },
+    {
+      "id": "VTPM-60",
+      "type": "vignette",
+      "topic": "Cắt lọc",
+      "subtopic": "Cắt lọc mép; tiết kiệm ở đầu mặt và bàn tay",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 §7 — Cắt lọc",
+      "text": "Bệnh nhân bị vết rách ở má, bờ dập nát nhẹ, đến sớm.\nCách cắt lọc mép nào sau đây đúng theo giáo trình VN?",
+      "options": [
+        "Cắt lọc rộng 10 mm quanh mép để chắc chắn sạch hoàn toàn.",
+        "Không cắt lọc mép vì vết thương ở mặt tự lành.",
+        "Cắt lọc 5–10 mm và khâu căng mép da cho kín.",
+        "Cắt lọc tiết kiệm, chỉ lấy mô dập nát, cách mép 2–3 mm."
+      ],
+      "correct": 3,
+      "explanation": "Cắt lọc mép: dùng dao mổ cắt da quanh vết thương, cách mép 2–3 mm theo giáo trình VN; đầu mặt và bàn tay cắt lọc tiết kiệm vì giàu mạch máu, chống nhiễm khuẩn tốt, dễ khâu, ít ảnh hưởng thẩm mỹ (§7). Mép da khâu không được căng.",
+      "option_explanations": [
+        "Sai: cắt lọc rộng 10 mm ở mặt gây mất mô lành không cần thiết.",
+        "Sai: bờ dập nát vẫn cần cắt lọc mép trước khi khâu.",
+        "Sai: cắt lọc 5–10 mm là quá mức ở mặt, lại khâu căng mép da.",
+        "Đúng: đầu mặt cắt lọc tiết kiệm, mép cắt cách 2–3 mm theo giáo trình VN."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Vạt hình sao, cuống quay xuống dưới nuôi dưỡng kém nên dễ hoại tử; cắt lọc thành lớp da mỏng, rạch thoát dịch và băng bất động là xử trí theo giáo trình VN (§7). Khâu kín vạt như da lành sẽ làm hoại tử cả vạt vì vạt không còn mạch nuôi.",
+      "id": "VTPM-61",
+      "option_explanations": [
+        "Đúng: vạt nguy cơ hoại tử cao được cắt lọc thành lớp da mỏng, rạch thoát dịch, băng bất động.",
+        "Sai: khâu vạt da lóc lại như da lành sẽ làm hoại tử cả vạt vì vạt không có mạch nuôi.",
+        "Sai: để nguyên vạt nguy cơ hoại tử mà không cắt lọc và dẫn lưu dịch sẽ làm vạt chết.",
+        "Sai: không cần cắt bỏ toàn bộ vạt; xử trí là cắt lọc thành lớp da mỏng, không phải khâu kín kỳ đầu."
+      ],
+      "options": [
+        "Cắt lọc vạt thành lớp da mỏng, rạch thoát dịch, băng bất động.",
+        "Khâu kín vạt da lại như da lành để che phủ kín vết thương ngay.",
+        "Để nguyên vạt da, chỉ băng ép chặt rồi theo dõi, không rạch thoát dịch.",
+        "Cắt bỏ toàn bộ vạt da rồi khâu kín kỳ đầu ngay để che phủ."
+      ],
+      "source": "§7 Cắt lọc — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Vạt hình sao, cuống quay xuống dưới",
+      "text": "Một bệnh nhân có vết thương cẳng tay rách thành hình sao, vạt da có cuống quay xuống dưới. Vạt da này có nguy cơ hoại tử cao vì mất mạch nuôi.\nXử trí cắt lọc nào sau đây là đúng nhất?",
+      "topic": "Cắt lọc",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Lớp mỡ chống nhiễm khuẩn kém, hoại tử nhanh và cản trở tổ chức hạt nên cắt lọc rộng; lớp cân–cơ lấy hết dị vật, cắt bỏ mô dập nát, hoại tử, ngấm máu tới tổ chức lành, không làm tổn thương bó mạch thần kinh; sau đó thay dụng cụ, thay găng, sát khuẩn, che phủ lại rồi chuyển sang thì sạch (§7).",
+      "id": "VTPM-62",
+      "option_explanations": [
+        "Sai: giữ mô dập nát, hoại tử lại sẽ làm nhiễm khuẩn tiếp diễn; phải cắt bỏ tới mô lành.",
+        "Đúng: cắt mỡ rộng, lấy hết dị vật, cắt mô dập nát tới mô lành, tránh bó mạch thần kinh.",
+        "Sai: không được cắt lọc bó mạch thần kinh; phải bảo vệ các bó mạch thần kinh khi cắt lọc.",
+        "Sai: phải thay dụng cụ, thay găng, sát khuẩn và che phủ lại trước khi chuyển sang thì sạch."
+      ],
+      "options": [
+        "Chỉ gắp dị vật rồi khâu kín, giữ nguyên mô dập nát, hoại tử để mô tự lành.",
+        "Cắt mỡ rộng, lấy dị vật, cắt mô dập nát tới mô lành, tránh bó mạch thần kinh.",
+        "Cắt lọc luôn cả bó mạch thần kinh quanh vết thương để làm sạch hoàn toàn.",
+        "Dùng chung dụng cụ và găng từ thì bẩn sang thì sạch để tiết kiệm thời gian."
+      ],
+      "source": "§7 Cắt lọc — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Cắt lọc thành và đáy",
+      "text": "Một bệnh nhân có vết thương dập nát ở đùi, lớp mỡ dưới da hoại tử, có dị vật và mô cơ ngấm máu. Khi cắt lọc thành và đáy vết thương, bước nào sau đây là đúng nhất?",
+      "topic": "Cắt lọc",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Phải mở rộng miệng vết thương và phá hủy các ngóc ngách rồi rửa bằng nước muối 0,9% (§7). Không đổ chất sát khuẩn mạnh (oxy già đậm đặc, cồn, povidone đậm đặc) vào sâu vết thương vì độc tế bào, làm chậm lành — giáo trình ghi oxy già 1–2% nhưng lưu ý EBM trong bài là không đổ chất sát khuẩn mạnh vào sâu vết thương.",
+      "id": "VTPM-63",
+      "option_explanations": [
+        "Sai: miệng hẹp và ngóc ngách phải được mở và phá hủy; oxy già đậm đặc độc tế bào.",
+        "Sai: cồn đậm đặc đổ vào sâu vết thương độc tế bào, làm chậm lành; không khâu kín vết thương bẩn.",
+        "Đúng: mở rộng miệng vết thương, phá ngóc ngách, rửa nước muối 0,9%.",
+        "Sai: giữ nguyên ngóc ngách sẽ để sót đất cát, dị vật và ổ nhiễm khuẩn trong vết thương."
+      ],
+      "options": [
+        "Giữ nguyên miệng vết thương hẹp, rửa bằng oxy già đậm đặc nhiều lần.",
+        "Đổ cồn đậm đặc vào sâu vết thương rồi khâu kín ngay lập tức cho nhanh.",
+        "Mở rộng miệng vết thương, phá ngóc ngách, rửa nước muối 0,9%.",
+        "Rửa bằng nước muối 0,9% nhưng giữ nguyên các ngóc ngách chứa đất cát."
+      ],
+      "source": "§7 Cắt lọc — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Mở rộng miệng vết thương và rửa",
+      "text": "Một bệnh nhân có vết thương sâu, miệng hẹp, nhiều ngóc ngách chứa đất cát. Xử trí mở vết thương và rửa nào sau đây là đúng nhất?",
+      "topic": "Cắt lọc",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Dẫn lưu đặt từ đáy vết thương ra ngoài, ở nơi thấp nhất, bằng ống thông hoặc lam cao su (§7) để dịch thoát ra ngoài theo trọng lực, không ứ đọng trong khoang.",
+      "id": "VTPM-64",
+      "option_explanations": [
+        "Sai: dẫn lưu phải đi từ đáy vết thương, không phải từ mép, và ở nơi thấp nhất.",
+        "Sai: dẫn lưu phải đi từ đáy vết thương ra ngoài, không đặt ngang mặt da.",
+        "Sai: đầu ống phải dẫn ra ngoài, không giữ trong khoang kín vì dịch sẽ ứ đọng.",
+        "Đúng: dẫn lưu từ đáy vết thương ra ngoài, ở nơi thấp nhất."
+      ],
+      "options": [
+        "Từ mép vết thương ra ngoài, ở nơi cao nhất của khoang vết thương.",
+        "Từ giữa vết thương, đặt ngang với mặt da, không xuống tới đáy.",
+        "Từ đáy vết thương nhưng giữ đầu ống trong khoang kín.",
+        "Từ đáy vết thương ra ngoài, ở nơi thấp nhất của vết thương."
+      ],
+      "source": "§7 Cắt lọc — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Dẫn lưu vết thương",
+      "text": "Theo bài, dẫn lưu sau cắt lọc vết thương phần mềm phải được đặt như thế nào?",
+      "topic": "Cắt lọc",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Vết thương đến muộn sưng nề, viêm tấy chưa có mủ: xử trí như vết thương mới, dẫn lưu rộng rãi, để hở — nhưng tránh tổn thương tổ chức lành vì gây chảy máu tràn lan, phá vỡ hàng rào bảo vệ làm nhiễm trùng lan rộng (§8).",
+      "id": "VTPM-65",
+      "option_explanations": [
+        "Đúng: tổn thương mô lành gây chảy máu tràn lan, phá hàng rào bảo vệ, làm nhiễm trùng lan rộng.",
+        "Sai: tổn thương mô lành không làm vết thương liền nhanh hơn; nó làm nhiễm trùng lan rộng.",
+        "Sai: lý do không phải là giảm đau hay bệnh nhân bỏ tái khám.",
+        "Sai: tổn thương mô lành không gây tăng sinh tổ chức hạt quá mức hay sẹo lồi."
+      ],
+      "options": [
+        "Gây chảy máu tràn lan, phá hàng rào bảo vệ, làm nhiễm trùng lan rộng.",
+        "Làm vết thương liền kỳ đầu nhanh hơn nên khó theo dõi diễn biến thêm.",
+        "Làm giảm đau nên bệnh nhân chủ quan và bỏ tái khám sau đó, không quay lại kiểm tra.",
+        "Làm tăng sinh tổ chức hạt quá mức, gây sẹo lồi xấu về sau, khó sửa chữa."
+      ],
+      "source": "§8 Xử trí vết thương đến muộn — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Đến muộn chưa có mủ",
+      "text": "Một bệnh nhân đến muộn sau 2 ngày với vết thương cẳng chân sưng nề, viêm tấy nhưng chưa có mủ. Bác sĩ cắt lọc, dẫn lưu rộng rãi và để hở.\nVì sao khi xử trí vết thương đến muộn này phải tránh làm tổn thương tổ chức lành?",
+      "topic": "Xử trí đến muộn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Ổ mủ đã thông ra ngoài, ít tổ chức hoại tử và dị vật: thay băng hàng ngày bằng gạc thấm dung dịch ưu trương (huyết thanh mặn 10%) đến khi sạch thì xử trí tiếp (cắt lọc thì hai) (§8).",
+      "id": "VTPM-66",
+      "option_explanations": [
+        "Sai: không khâu kín kỳ đầu khi vết thương đến muộn còn ổ mủ; phải để hở và làm sạch trước.",
+        "Đúng: thay băng hàng ngày bằng gạc thấm huyết thanh mặn 10% tới khi sạch.",
+        "Sai: ngâm nước muối loãng và băng kín không thay được thay băng hàng ngày bằng dung dịch ưu trương.",
+        "Sai: không cắt bỏ rộng mô lành; chỉ xử trí ổ mủ đã thông bằng thay băng tới khi sạch rồi mới cắt lọc thì hai."
+      ],
+      "options": [
+        "Khâu kín kỳ đầu ngay để ổ mủ không lan rộng thêm nữa, không cần thay băng.",
+        "Thay băng hàng ngày bằng gạc thấm huyết thanh mặn 10% tới khi sạch.",
+        "Ngâm vết thương trong nước muối loãng rồi băng kín liên tục nhiều ngày.",
+        "Cắt bỏ rộng mô lành quanh ổ mủ rồi khâu thì hai ngay lập tức."
+      ],
+      "source": "§8 Xử trí vết thương đến muộn — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Đến muộn có mủ đã thông",
+      "text": "Một bệnh nhân đến muộn với ổ mủ ở vết thương cẳng tay đã thông ra ngoài, chỉ còn ít tổ chức hoại tử và dị vật. Xử trí nào sau đây là đúng nhất?",
+      "topic": "Xử trí đến muộn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Ổ mủ khó thông, nhiều tổ chức hoại tử và dị vật: xử trí tối thiểu — cắt bỏ tổ chức hoại tử, lấy dị vật, rạch dẫn lưu thật tốt, thay băng hoặc nhỏ giọt rửa hàng ngày (§8). Không khâu kín ổ mủ chưa dẫn lưu tốt, và kháng sinh không thay được dẫn lưu.",
+      "id": "VTPM-67",
+      "option_explanations": [
+        "Sai: khâu kín ổ mủ khó thông sẽ giữ mủ và nhiễm khuẩn bên trong, làm bệnh nặng thêm.",
+        "Sai: kháng sinh không thay được dẫn lưu và cắt lọc mô hoại tử, dị vật.",
+        "Đúng: cắt mô hoại tử, lấy dị vật, rạch dẫn lưu tốt, thay băng hàng ngày.",
+        "Sai: xử trí là tối thiểu, không cắt lọc triệt để cả mô lành hay vá da ngay trong một thì."
+      ],
+      "options": [
+        "Khâu kín kỳ đầu để bịt ổ mủ lại, ngăn nhiễm khuẩn lan ra ngoài.",
+        "Chỉ dùng kháng sinh liều cao, không chạm vào ổ mủ nữa, để mủ tự tiêu dần.",
+        "Cắt mô hoại tử, lấy dị vật, rạch dẫn lưu tốt, thay băng hàng ngày.",
+        "Cắt lọc triệt để cả mô lành rồi vá da ngay trong một thì duy nhất."
+      ],
+      "source": "§8 Xử trí vết thương đến muộn — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Đến muộn ổ mủ khó thông",
+      "text": "Một bệnh nhân đến muộn với ổ mủ khó thông, nhiều tổ chức hoại tử và dị vật trong vết thương đùi. Xử trí nào sau đây là đúng nhất?",
+      "topic": "Xử trí đến muộn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Khâu kín kỳ đầu cần: đến sớm <6 giờ (kéo dài tới 12 giờ nếu sơ cứu tốt + kháng sinh dự phòng — theo giáo trình VN); môi trường không ô nhiễm nặng; da đủ che phủ, khâu không căng; không nghi ngờ nhiễm khuẩn yếm khí/hoại thư (§9). EBM: vết rách sạch ở người khỏe khâu tới 18 giờ, mặt tới 24 giờ vẫn được — xem §2.1.",
+      "id": "VTPM-68",
+      "option_explanations": [
+        "Sai: vết thương bẩn, dập nát, nghi ngờ nhiễm khuẩn yếm khí không đủ điều kiện khâu kín kỳ đầu.",
+        "Sai: da thiếu che phủ và khâu căng thì không khâu kín kỳ đầu được.",
+        "Sai: vết thương đến muộn, ô nhiễm nặng, nghi ngờ hoại thư không đủ điều kiện khâu kín kỳ đầu.",
+        "Đúng: vết rách sạch, đến sớm, da đủ che phủ, khâu không căng là đủ điều kiện khâu kín kỳ đầu."
+      ],
+      "options": [
+        "Vết thương bẩn, dập nát nặng, nghi ngờ nhiễm khuẩn yếm khí.",
+        "Vết rách sạch nhưng da thiếu che phủ, khâu rất căng và khó khép mép.",
+        "Vết thương đến muộn, ô nhiễm nặng, nghi ngờ hoại thư lan rộng.",
+        "Vết rách sạch, đến sớm, da đủ che phủ, khâu không căng."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Điều kiện khâu kín kỳ đầu",
+      "text": "Bốn bệnh nhân có vết rách da sau đây, ai đủ điều kiện khâu kín kỳ đầu theo bài?",
+      "topic": "Khâu kín kỳ đầu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Hai nơi được khâu kín kỳ đầu là đầu mặt và bàn tay vì giàu mạch máu, chống nhiễm khuẩn tốt, dễ khâu (§9). Nhưng vết cắn, máy nông nghiệp, hỏa khí thì luôn để hở, kể cả ở hai nơi này.",
+      "id": "VTPM-69",
+      "option_explanations": [
+        "Đúng: đầu mặt và bàn tay giàu mạch máu nhất nên được khâu kín kỳ đầu.",
+        "Sai: cẳng chân và bàn chân không phải hai nơi được khâu kín kỳ đầu.",
+        "Sai: thân mình và lưng không phải hai nơi được khâu kín kỳ đầu.",
+        "Sai: cẳng tay và cánh tay không phải hai nơi được khâu kín kỳ đầu."
+      ],
+      "options": [
+        "Đầu mặt và bàn tay vì giàu mạch máu nhất.",
+        "Cẳng chân và bàn chân vì giàu mạch máu, da dày.",
+        "Thân mình và lưng vì giàu mạch máu, da dày.",
+        "Cẳng tay và cánh tay vì giàu mạch máu, cơ nhiều."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Hai nơi được khâu kín kỳ đầu",
+      "text": "Theo bài, hai nơi nào được khâu kín kỳ đầu vì giàu mạch máu, chống nhiễm khuẩn tốt?",
+      "topic": "Khâu kín kỳ đầu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Vết cắn (người/súc vật), máy nông nghiệp, hỏa khí là ngoại lệ tuyệt đối của khâu kín kỳ đầu: luôn để hở, kể cả ở đầu mặt và bàn tay, dù đến sớm (§9/§14/§16). Vết cắn còn cần kháng sinh (xem §10).",
+      "id": "VTPM-70",
+      "option_explanations": [
+        "Sai: vết cắn luôn để hở, kể cả ở mặt và đến sớm; đến sớm không xóa được ngoại lệ này.",
+        "Đúng: để hở, không khâu kín kỳ đầu dù vết thương ở mặt và đến sớm.",
+        "Sai: không có kiểu khâu kín 'một nửa' cho vết cắn; vết cắn phải để hở hoàn toàn.",
+        "Sai: vá da mỏng ngay không phải xử trí cho vết cắn mới; vết cắn phải để hở và dùng kháng sinh."
+      ],
+      "options": [
+        "Khâu kín kỳ đầu vì vết thương ở mặt, đến sớm.",
+        "Để hở, không khâu kín kỳ đầu dù ở mặt và đến sớm.",
+        "Khâu kín kỳ đầu nhưng chừa một đầu hở để dẫn lưu.",
+        "Vá da mỏng ngay để che phủ vết thương ở mặt cho đẹp."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Vết cắn luôn để hở",
+      "text": "Theo bài dạy, một bé trai bị chó cắn rách mặt, đến sớm sau 2 giờ, vết thương sạch. Gia đình xin khâu kín cho đẹp. Quyết định nào sau đây là đúng nhất?",
+      "topic": "Khâu kín kỳ đầu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Khâu kỳ đầu muộn: sau cắt lọc để hở, 4–5 ngày không dấu hiệu nhiễm trùng thì khâu kín lại hoặc khâu đính da kéo mép lại gần, tạo điều kiện khâu thì hai — theo giáo trình VN (§9). Mốc 8–15 ngày là của khâu thì hai, không phải khâu kỳ đầu muộn.",
+      "id": "VTPM-71",
+      "option_explanations": [
+        "Sai: 2–3 ngày là quá sớm; khâu kỳ đầu muộn cần 4–5 ngày không dấu hiệu nhiễm trùng.",
+        "Sai: 3–4 ngày chưa đủ mốc 4–5 ngày của khâu kỳ đầu muộn theo giáo trình VN.",
+        "Đúng: sau 4–5 ngày không dấu hiệu nhiễm trùng thì khâu kín lại (khâu kỳ đầu muộn).",
+        "Sai: 8–15 ngày là mốc của khâu thì hai, không phải khâu kỳ đầu muộn."
+      ],
+      "options": [
+        "2–3 ngày",
+        "3–4 ngày",
+        "4–5 ngày",
+        "8–15 ngày"
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Khâu kỳ đầu muộn 4–5 ngày",
+      "text": "Sau cắt lọc và để hở, sau bao lâu không có dấu hiệu nhiễm trùng thì có thể khâu kín lại (khâu kỳ đầu muộn, theo giáo trình VN)?",
+      "topic": "Khâu kỳ đầu muộn và thì hai",
+      "type": "concept"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Khâu thì hai: sau 8–15 ngày, tổ chức hạt mọc tốt, không còn ngóc ngách chứa dịch/mủ/tổ chức hoại tử thì cắt lọc tới đáy, lấy hết tổ chức xấu, cầm máu tốt hoặc đặt dẫn lưu từ đáy rồi khâu kín — theo giáo trình VN (§9).",
+      "id": "VTPM-72",
+      "option_explanations": [
+        "Sai: không khâu thì hai ngay sau cắt lọc khi vết thương còn dập nát và ô nhiễm.",
+        "Sai: sau 2–3 ngày vết thương còn mủ và mô hoại tử thì chưa đủ điều kiện khâu thì hai.",
+        "Sai: 4–5 ngày là mốc khâu kỳ đầu muộn; khâu thì hai cần 8–15 ngày và tổ chức hạt mọc tốt.",
+        "Đúng: sau 8–15 ngày, cắt lọc tới đáy, lấy hết tổ chức xấu rồi khâu kín."
+      ],
+      "options": [
+        "Ngay sau cắt lọc, khi vết thương còn dập nát và ô nhiễm nhiều.",
+        "Sau 2–3 ngày, khi vết thương còn nhiều mủ và mô hoại tử.",
+        "Sau 4–5 ngày, khi tổ chức hạt chưa mọc, còn ngóc ngách chứa dịch.",
+        "Sau 8–15 ngày, cắt lọc tới đáy, lấy hết tổ chức xấu rồi khâu kín."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Khâu thì hai 8–15 ngày",
+      "text": "Một vết thương đã để hở sau cắt lọc, nay tổ chức hạt mọc tốt, không còn ngóc ngách chứa dịch, mủ hay tổ chức hoại tử. Theo giáo trình VN, khi nào thì khâu kín (khâu thì hai) và cần làm gì trước khi khâu?",
+      "topic": "Khâu kỳ đầu muộn và thì hai",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Khuyết nhỏ, nông, tổ chức hạt tốt thì vá da mỏng tự thân; khuyết lớn, sâu mới chuyển vạt cuống liền bằng kỹ thuật vi phẫu (§9).",
+      "id": "VTPM-73",
+      "option_explanations": [
+        "Đúng: khuyết nhỏ, nông, tổ chức hạt tốt thì vá da mỏng tự thân.",
+        "Sai: chuyển vạt cuống liền bằng vi phẫu dành cho khuyết lớn, sâu, không phải khuyết nhỏ, nông.",
+        "Sai: khuyết da đã mất tổ chức thì không thể khâu kín kỳ đầu bằng cách ép hai mép da.",
+        "Sai: khuyết nhỏ, nông, tổ chức hạt tốt thì vá da mỏng, không để hở tự liền kỳ hai."
+      ],
+      "options": [
+        "Vá da mỏng tự thân lên nền tổ chức hạt tốt.",
+        "Chuyển vạt cuống liền bằng kỹ thuật vi phẫu ngay.",
+        "Khâu kín kỳ đầu, ép hai mép da lại với nhau cho kín.",
+        "Để hở cho tự liền kỳ hai, không cần vá da che phủ."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Vá da mỏng vs chuyển vạt",
+      "text": "Một bệnh nhân có khuyết da nhỏ, nông ở cẳng chân sau cắt lọc, nền tổ chức hạt mọc tốt. Xử trí che phủ nào sau đây là đúng nhất?",
+      "topic": "Vá da và vạt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Khâu phải lấy đến đáy vết thương, tránh để lại khoảng trống — khoảng chết ứ dịch, máu sẽ thành ổ nhiễm khuẩn; khâu từng lớp từ sâu ra nông, mép da không được căng — nếu căng thì bóc tách, rạch đối chiếu hay chuyển vạt (§9). Lưu ý: giáo trình ghi 'từ nông đến sâu' nhưng thực hành chuẩn là từng lớp từ sâu lên nông, tránh khoảng chết.",
+      "id": "VTPM-74",
+      "option_explanations": [
+        "Sai: chỉ khâu lớp da nông sẽ để lại khoảng chết sâu, nơi ứ dịch, máu và nhiễm khuẩn.",
+        "Đúng: khâu từng lớp từ sâu ra nông, lấy chỉ tới đáy vết thương, tránh khoảng chết.",
+        "Sai: khâu căng làm mép da thiếu máu, hoại tử; mép căng phải bóc tách, rạch đối chiếu hay chuyển vạt.",
+        "Sai: khâu một lớp duy nhất qua da sẽ để lại khoảng chết ở các lớp sâu."
+      ],
+      "options": [
+        "Chỉ khâu lớp da nông, để khoảng trống sâu tự đầy dịch dần.",
+        "Khâu từng lớp từ sâu ra nông, lấy chỉ tới đáy vết thương.",
+        "Khâu thật căng hai mép da để mép khít chặt, không bóc tách.",
+        "Khâu một lớp duy nhất qua da, không cần khâu các lớp sâu."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Kỹ thuật khâu tránh khoảng chết",
+      "text": "Một vết thương sâu đã cắt lọc sạch, mép da hơi căng đã được bóc tách giải phóng. Kỹ thuật khâu nào sau đây tránh để lại khoảng chết (dead space) dưới vết khâu?",
+      "topic": "Khâu kín kỳ đầu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Keo dán mô cho kết quả thẩm mỹ tương đương chỉ khâu, ít đau hơn, nhanh hơn ~6 phút, nhưng tỉ lệ bung vết thương cao hơn một chút (thêm 1 ca trên 25 bệnh nhân); nhiễm khuẩn ~1% ở cả hai nhóm (§9, tổng quan Cochrane).",
+      "id": "VTPM-75",
+      "option_explanations": [
+        "Sai: keo cho thẩm mỹ tương đương chỉ khâu, và bung vết thương nhiều hơn chứ không ít hơn.",
+        "Sai: nhiễm khuẩn ~1% ở cả hai nhóm, và thẩm mỹ của keo tương đương chỉ khâu.",
+        "Đúng: thẩm mỹ tương đương chỉ khâu, ít đau hơn, bung vết thương nhiều hơn một chút.",
+        "Sai: keo ít đau hơn và nhanh hơn chỉ khâu, không phải đau hơn và chậm hơn."
+      ],
+      "options": [
+        "Thẩm mỹ kém hơn hẳn chỉ khâu nhưng bung vết thương ít hơn nhiều.",
+        "Nhiễm khuẩn cao hơn hẳn chỉ khâu, thẩm mỹ cũng kém hơn hẳn.",
+        "Thẩm mỹ tương đương chỉ khâu, ít đau, bung nhiều hơn một chút.",
+        "Đau hơn và chậm hơn hẳn chỉ khâu, nhưng sẹo lại đẹp hơn nhiều."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Keo dán mô vs chỉ khâu",
+      "text": "Theo bài, so với chỉ khâu, keo dán mô có đặc điểm nào sau đây?",
+      "topic": "Keo dán mô",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Keo dán mô chỉ dùng cho vết rách nhỏ, nông, ít căng; không dùng cho vết thương căng, qua khớp, sâu (§9).",
+      "id": "VTPM-76",
+      "option_explanations": [
+        "Sai: vết thương căng, qua khớp là chống chỉ định của keo dán mô.",
+        "Sai: vết thương sâu tới cân, cơ không dùng keo dán mô.",
+        "Sai: vết rách dài, bờ dập nát, căng nhiều không dùng keo dán mô.",
+        "Đúng: vết rách nhỏ, nông, ít căng ở trán phù hợp với keo dán mô."
+      ],
+      "options": [
+        "Vết thương căng, qua khớp gối, cử động nhiều.",
+        "Vết thương sâu tới cân, cơ ở cẳng chân.",
+        "Vết rách dài, bờ dập nát, căng nhiều ở đùi.",
+        "Vết rách nhỏ, nông, ít căng ở trán."
+      ],
+      "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Chỉ định keo dán mô",
+      "text": "Bốn vết rách sau đây, vết nào phù hợp nhất để dùng keo dán mô thay cho chỉ khâu?",
+      "topic": "Keo dán mô",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Không kháng sinh dự phòng thường quy cho vết rách đơn thuần ở người khỏe — cắt lọc + rửa kỹ mới là thứ ngừa nhiễm khuẩn (§10, UpToDate). Kháng sinh không thay được cắt lọc.",
+      "id": "VTPM-77",
+      "option_explanations": [
+        "Đúng: không kháng sinh dự phòng thường quy; cắt lọc và rửa kỹ mới ngừa nhiễm khuẩn.",
+        "Sai: không dùng kháng sinh dự phòng thường quy cho vết rách đơn thuần ở người khỏe.",
+        "Sai: kháng sinh không thay được cắt lọc; cho kháng sinh mà không cắt lọc mô chết thì nhiễm khuẩn vẫn xảy ra.",
+        "Sai: đảo ngược chỉ định — vết rách sạch không cần kháng sinh dự phòng thường quy, còn vết thương ô nhiễm rõ thì cần."
+      ],
+      "options": [
+        "Không kháng sinh dự phòng thường quy; cắt lọc, rửa kỹ mới ngừa được nhiễm khuẩn.",
+        "Dùng kháng sinh dự phòng thường quy cho mọi vết rách đơn thuần ở người khỏe, không cần chờ.",
+        "Kháng sinh dự phòng thay thế được cắt lọc và rửa kỹ, dù còn mô chết.",
+        "Dùng kháng sinh dự phòng thường quy cho vết rách sạch, nhưng không cần cho vết thương ô nhiễm rõ."
+      ],
+      "source": "§10 Kháng sinh — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Không kháng sinh dự phòng thường quy",
+      "text": "Theo bài, vì sao không dùng kháng sinh dự phòng thường quy cho vết rách đơn thuần ở người khỏe?",
+      "topic": "Kháng sinh dự phòng",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Chỉ dùng kháng sinh khi: vết cắn, nhiễm khuẩn đang diễn tiến, ô nhiễm rõ, tiếp xúc nước chưa xử lý, vết đâm xuyên bàn chân qua giày (§10). Vết rách sạch đơn thuần ở người khỏe không cần kháng sinh dự phòng. Tiếp xúc nước máy sạch không thuộc nhóm chỉ định §10 — chỉ định là tiếp xúc nước chưa xử lý; nước máy sạch rửa vết thương được (§6).",
+      "id": "VTPM-78",
+      "option_explanations": [
+        "Sai: vết rách sạch đơn thuần không cần kháng sinh; hai trường hợp còn lại thì cần.",
+        "Đúng: vết cắn, ô nhiễm rõ và vết đâm xuyên bàn chân qua giày đều cần kháng sinh.",
+        "Sai: vết rách sạch đơn thuần không cần kháng sinh; hai trường hợp còn lại thì cần.",
+        "Sai: tiếp xúc nước máy sạch không phải chỉ định dùng kháng sinh theo §10 — chỉ định là tiếp xúc nước chưa xử lý; hai trường hợp còn lại thì cần."
+      ],
+      "options": [
+        "Vết rách sạch đơn thuần; ô nhiễm rõ; đâm xuyên bàn chân qua giày.",
+        "Vết cắn; ô nhiễm rõ; vết đâm xuyên bàn chân qua giày.",
+        "Vết rách sạch đơn thuần; nhiễm khuẩn diễn tiến; đâm xuyên bàn chân qua giày.",
+        "Tiếp xúc nước máy sạch; nhiễm khuẩn diễn tiến; đâm xuyên bàn chân qua giày."
+      ],
+      "source": "§10 Kháng sinh — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Chỉ định dùng kháng sinh",
+      "text": "Nhóm trường hợp nào sau đây đều cần dùng kháng sinh theo bài?",
+      "topic": "Kháng sinh dự phòng",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Tiền sử không rõ hoặc <3 liều, mọi vết thương khác (không phải sạch nhỏ): vắc-xin Có, TIG Có (§11, bảng CDC 10/06/2025). Vết thương bẩn do đất thuộc nhóm 'mọi vết thương khác'.",
+      "id": "VTPM-79",
+      "option_explanations": [
+        "Sai: tiền sử không rõ + vết thương bẩn thì cần cả vắc-xin và TIG, không phải chỉ vắc-xin.",
+        "Sai: tiền sử không rõ + vết thương bẩn thì cần cả vắc-xin và TIG, không phải chỉ TIG.",
+        "Đúng: tiêm vắc-xin uốn ván và tiêm TIG.",
+        "Sai: tiền sử không rõ + vết thương bẩn thì cần cả vắc-xin và TIG."
+      ],
+      "options": [
+        "Chỉ tiêm vắc-xin, không cần tiêm TIG.",
+        "Chỉ tiêm TIG, không cần tiêm vắc-xin.",
+        "Tiêm vắc-xin uốn ván và tiêm TIG.",
+        "Không tiêm vắc-xin cũng không tiêm TIG."
+      ],
+      "source": "§11 Phòng uốn ván — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Bảng CDC — chưa đủ liều",
+      "text": "Một bệnh nhân bị vết thương bẩn do đất, không rõ tiền sử tiêm uốn ván. Theo bảng CDC cập nhật 10/06/2025, xử trí uốn ván nào sau đây là đúng?",
+      "topic": "Phòng uốn ván",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Tiền sử ≥3 liều, mọi vết thương khác: vắc-xin chỉ khi ≥5 năm từ liều cuối, TIG Không (§11, bảng CDC 10/06/2025). Mốc 10 năm chỉ áp dụng cho vết thương sạch, nhỏ; vết thương dập nát bẩn này đã 7 năm nên cần nhắc vắc-xin, không cần TIG.",
+      "id": "VTPM-80",
+      "option_explanations": [
+        "Sai: tiền sử ≥3 liều + vết thương khác thì không cần TIG, chỉ cần nhắc vắc-xin khi ≥5 năm.",
+        "Sai: mốc 10 năm chỉ áp dụng cho vết thương sạch, nhỏ; vết thương bẩn này áp mốc 5 năm.",
+        "Sai: tiền sử ≥3 liều + vết thương khác thì không cần TIG; cần nhắc vắc-xin vì đã quá 5 năm.",
+        "Đúng: tiêm vắc-xin nhắc lại vì đã quá 5 năm, không cần TIG."
+      ],
+      "options": [
+        "Tiêm vắc-xin nhắc lại và tiêm TIG cùng lúc ngay hôm nay.",
+        "Không cần tiêm vắc-xin vì chưa đủ 10 năm từ liều cuối.",
+        "Chỉ tiêm TIG, không cần vắc-xin nhắc lại vì đã đủ 3 liều.",
+        "Tiêm vắc-xin nhắc lại vì đã quá 5 năm, không cần TIG."
+      ],
+      "source": "§11 Phòng uốn ván — SURG-12 (bài dạy Bot G 30/11/2026)",
+      "subtopic": "Bảng CDC — đủ liều",
+      "text": "Một bệnh nhân đã tiêm đủ ≥3 liều uốn ván, liều cuối cách đây 7 năm, nay bị vết thương dập nát bẩn. Theo bảng CDC cập nhật 10/06/2025, xử trí uốn ván nào sau đây là đúng?",
+      "topic": "Phòng uốn ván",
+      "type": "vignette"
+    },
+    {
+      "id": "VTPM-81",
+      "type": "vignette",
+      "topic": "Phòng uốn ván",
+      "subtopic": "Vết thương khác trong bảng uốn ván",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §11",
+      "text": "Một bệnh nhân bị đinh đâm xuyên sâu vào cẳng chân, vết thương dập nát và dính đất cát. Theo bảng phòng uốn ván CDC, vết thương này được xếp vào loại nào?",
+      "options": [
+        "Vết thương khác (bẩn) vì bệnh nhân đến muộn sau nhiều giờ.",
+        "Vết thương khác (bẩn) vì đâm xuyên, dập nát và dính đất cát.",
+        "Vết thương sạch, nhỏ vì bệnh nhân đến sớm trong giờ đầu.",
+        "Vết thương sạch, nhỏ vì chưa có dấu hiệu nhiễm khuẩn."
+      ],
+      "correct": 1,
+      "explanation": "§11 ghi chú thích: 'mọi vết thương khác' = bẩn (đất, phân, nước bọt), vết đâm xuyên, dập nát, gãy hở, lóc da, hoại tử/hoại thư, bỏng, bỏng lạnh. Vết đâm xuyên dập nát dính đất cát thuộc nhóm này, nên xử trí uốn ván theo cột 'mọi vết thương khác'.",
+      "option_explanations": [
+        "Sai: đến muộn không phải tiêu chí phân loại của bảng CDC; loại vết thương xác định theo cơ chế và mức độ bẩn (đâm xuyên, dập nát, dính đất cát).",
+        "Đúng: đâm xuyên + dập nát + đất cát thuộc định nghĩa 'mọi vết thương khác' trong bảng uốn ván §11.",
+        "Sai: đến sớm không đổi bản chất ô nhiễm: vết đâm xuyên dính đất cát vẫn là vết thương bẩn.",
+        "Sai: chưa có dấu hiệu nhiễm khuẩn không làm vết thương thành sạch, nhỏ; phân loại dựa vào cơ chế và mức độ bẩn."
+      ]
+    },
+    {
+      "id": "VTPM-82",
+      "type": "vignette",
+      "topic": "Phòng uốn ván",
+      "subtopic": "TIG ở người suy giảm miễn dịch",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §11",
+      "text": "Một bệnh nhân nhiễm HIV, bị vết thương bẩn do ngã xuống ruộng, đã tiêm đủ 3 liều uốn ván, liều cuối cách đây 2 năm. Xử trí globulin miễn dịch uốn ván (TIG) nào sau đây là đúng?",
+      "options": [
+        "Không cho TIG vì bệnh nhân đã tiêm đủ 3 liều uốn ván trước đây và liều cuối mới 2 năm.",
+        "Chỉ tiêm vắc-xin nhắc lại vì liều cuối đã quá 5 năm và không cần thêm TIG.",
+        "Cho TIG 250 đơn vị tiêm bắp ngay, bất kể tiền sử tiêm chủng.",
+        "Hoãn TIG cho tới khi có kết quả xét nghiệm miễn dịch mới nhất rồi mới quyết định."
+      ],
+      "correct": 2,
+      "explanation": "§11: TIG 250 đơn vị IM; người nhiễm HIV/suy giảm miễn dịch nặng + vết thương bẩn thì cho TIG bất kể tiền sử tiêm. Bệnh nhân này có cả hai yếu tố (HIV + vết thương bẩn) nên cho TIG dù đã tiêm đủ và liều cuối mới 2 năm.",
+      "option_explanations": [
+        "Sai: quy tắc 'bất kể tiền sử tiêm' áp dụng cho người suy giảm miễn dịch nặng + vết thương bẩn.",
+        "Sai về số: liều cuối mới cách 2 năm, chưa qua 5 năm; hơn nữa đây không phải lý do để bỏ TIG ở người này.",
+        "Đúng: HIV + vết thương bẩn là chỉ định cho TIG 250 đơn vị IM bất kể tiền sử tiêm, theo §11.",
+        "Sai: không có bước chờ kết quả xét nghiệm miễn dịch trước khi cho TIG trong tình huống này."
+      ]
+    },
+    {
+      "id": "VTPM-83",
+      "type": "concept",
+      "topic": "Phòng uốn ván",
+      "subtopic": "Cơ chế phòng uốn ván: cắt lọc mô chết",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §11",
+      "text": "Vì sao cắt lọc hết mô hoại tử được coi là biện pháp phòng uốn ván tốt nhất, hơn cả việc chỉ tiêm vắc-xin?",
+      "options": [
+        "Vì C. tetani cần mô hoại tử yếm khí để phát triển, nên cắt lọc loại bỏ tận gốc môi trường đó.",
+        "Vì cắt lọc làm vết thương liền nhanh hơn nên vi khuẩn không kịp xâm nhập vào mô lành.",
+        "Vì cắt lọc có thể thay thế được vắc-xin uốn ván trong mọi trường hợp.",
+        "Vì mô hoại tử tiết ra kháng thể chống lại độc tố uốn ván."
+      ],
+      "correct": 0,
+      "explanation": "§11: Clostridium tetani cần mô hoại tử yếm khí để phát triển — cắt lọc hết mô chết là phòng uốn ván tốt nhất, vắc-xin chỉ là phần thứ hai. Cắt lọc loại bỏ chính môi trường yếm khí mà vi khuẩn cần.",
+      "option_explanations": [
+        "Đúng: mô hoại tử yếm khí là môi trường sống của C. tetani; cắt lọc loại bỏ nó tận gốc.",
+        "Sai cơ chế: liền nhanh không phải lý do; điểm cốt lõi là loại bỏ môi trường yếm khí.",
+        "Sai: vắc-xin vẫn là phần thứ hai không thể bỏ; cắt lọc không thay thế vắc-xin.",
+        "Sai: mô hoại tử không tiết kháng thể; nó là môi trường cho vi khuẩn phát triển."
+      ]
+    },
+    {
+      "id": "VTPM-84",
+      "type": "concept",
+      "topic": "Hoại thư",
+      "subtopic": "Hoại thư là một dạng của hoại tử",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Phát biểu nào sau đây đúng về mối quan hệ giữa hoại tử và hoại thư?",
+      "options": [
+        "Mọi trường hợp hoại tử đều được gọi là hoại thư, hai từ chỉ khác nhau ở tên gọi.",
+        "Hoại tử và hoại thư là hai bệnh riêng biệt, không liên quan gì tới nhau về cơ chế.",
+        "Hoại thư chỉ xảy ra ở da, còn hoại tử thì chỉ xảy ra ở cơ và các tạng sâu bên trong.",
+        "Hoại thư là một dạng của hoại tử, không phải một bệnh hoàn toàn khác."
+      ],
+      "correct": 3,
+      "explanation": "§12: hoại thư LÀ một dạng của hoại tử, không phải thứ khác hẳn. Hoại tử là khái niệm bệnh học chung (tế bào/mô chết); hoại thư là tên lâm sàng khi một khối mô lớn (thường là chi) chết do thiếu máu nuôi, có hoặc không kèm nhiễm khuẩn thối rữa.",
+      "option_explanations": [
+        "Sai: không phải mọi hoại tử đều là hoại thư; hoại thư là một dạng cụ thể.",
+        "Sai: hai khái niệm liên quan chặt chẽ, hoại thư nằm trong hoại tử.",
+        "Sai: hoại thư không giới hạn ở da, hoại tử không giới hạn ở cơ.",
+        "Đúng: hoại thư là một dạng của hoại tử, phân biệt ở quy mô khối mô và cơ chế thiếu máu nuôi."
+      ]
+    },
+    {
+      "id": "VTPM-85",
+      "type": "concept",
+      "topic": "Hoại thư",
+      "subtopic": "Robbins xếp hoại thư trong 6 kiểu hoại tử",
+      "bloom": "Remember",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Theo Robbins, hoại thư được xếp như thế nào trong phân loại hoại tử?",
+      "options": [
+        "Hoại thư là một kiểu mô học riêng biệt, đứng ngoài 6 kiểu hoại tử của Robbins.",
+        "Hoại thư là một trong 6 kiểu hoại tử, dùng như thuật ngữ lâm sàng.",
+        "Hoại thư không thuộc phân loại hoại tử vì chỉ là tên gọi dân gian ngoài 6 kiểu của Robbins.",
+        "Hoại thư là kiểu hoại tử duy nhất trong 6 kiểu luôn kèm nhiễm khuẩn thối rữa."
+      ],
+      "correct": 1,
+      "explanation": "§12: Robbins xếp hoại thư là 1 trong 6 kiểu hoại tử (đông, hóa lỏng, bã đậu, mỡ, fibrin, hoại thư) — hoại thư là thuật ngữ lâm sàng của ngoại khoa, không phải kiểu mô học riêng.",
+      "option_explanations": [
+        "Sai: hoại thư nằm trong 6 kiểu, không đứng ngoài phân loại.",
+        "Đúng: 1 trong 6 kiểu hoại tử theo Robbins, là thuật ngữ lâm sàng chứ không phải kiểu mô học riêng.",
+        "Sai: hoại thư có vị trí trong phân loại Robbins, không phải tên gọi dân gian ngoài phân loại.",
+        "Sai: hoại thư có thể vô khuẩn (dạng khô); không phải lúc nào cũng kèm nhiễm khuẩn thối rữa."
+      ]
+    },
+    {
+      "id": "VTPM-86",
+      "type": "vignette",
+      "topic": "Hoại thư",
+      "subtopic": "Chuỗi cơ chế hoại thư: hoại tử đông",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Một bệnh nhân bị tắc động mạch chi, vùng mô chết vẫn giữ nguyên hình dạng sau vài ngày. Kiểu hoại tử nào sau đây giải thích đúng hình ảnh này?",
+      "options": [
+        "Hoại tử đông, vì mô thiếu máu chết nhưng vẫn giữ nguyên hình dạng vài ngày.",
+        "Hoại tử hóa lỏng, vì mô chết do thiếu máu nhanh chóng tan ra thành dịch lỏng.",
+        "Hoại tử bã đậu, vì mô chết biến thành khối bã trắng như phô mai sau vài ngày.",
+        "Hoại tử mỡ, vì mô chết giải phóng acid béo gây viêm xung quanh trong vài ngày."
+      ],
+      "correct": 0,
+      "explanation": "§12, chuỗi cơ chế hoại thư: tắc động mạch → thiếu máu → hoại tử đông (mô giữ nguyên hình dạng vài ngày) → rẽ 2 nhánh khô/ướt. Mô chết vẫn giữ hình dạng là đặc điểm của hoại tử đông.",
+      "option_explanations": [
+        "Đúng: thiếu máu sau tắc động mạch gây hoại tử đông, mô giữ hình dạng vài ngày.",
+        "Sai: hóa lỏng là mô tan ra thành dịch, xuất hiện khi nhiễm khuẩn chồng lên (nhánh ướt), không phải hình ảnh này.",
+        "Sai: bã đậu là khối bã trắng, không phải đặc điểm của hoại tử do thiếu máu ở đây.",
+        "Sai: hoại tử mỡ liên quan giải phóng acid béo, không phải cơ chế tắc động mạch này."
+      ]
+    },
+    {
+      "id": "VTPM-87",
+      "type": "vignette",
+      "topic": "Hoại thư",
+      "subtopic": "Hoại thư khô: đặc điểm và xử trí",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Một bệnh nhân đái tháo đường có ngón chân đen, khô quắt, teo lại, ranh giới rõ với mô lành, không hôi, không sưng. Xử trí nào sau đây phù hợp nhất?",
+      "options": [
+        "Mổ cấp cứu trong giờ vì cho rằng hoại thư này lan rất nhanh, dễ gây sốc nặng.",
+        "Cắt cụt ngay trong ngày mà không cần đánh giá mạch máu trước, vì để lâu sẽ lan rộng.",
+        "Có thời gian lên kế hoạch: đánh giá tái tưới máu rồi cắt cụt có kế hoạch.",
+        "Chỉ băng ẩm rồi chờ ngón chân tự rụng, không cần can thiệp gì thêm hay đánh giá mạch máu."
+      ],
+      "correct": 2,
+      "explanation": "§12: đây là hoại thư khô (vô khuẩn, mô khô quắt đen, teo lại như xác ướp, ranh giới rõ, không hôi, không sưng) — có thời gian để lên kế hoạch (tái tưới máu rồi cắt cụt có kế hoạch). Gặp ở bệnh động mạch ngoại biên, xơ vữa, đái tháo đường, bỏng lạnh.",
+      "option_explanations": [
+        "Sai: lan nhanh, mổ trong giờ là hoại thư ướt, không phải hoại thư khô này.",
+        "Sai: hoại thư khô có thời gian lên kế hoạch; cắt cụt ngay mà không đánh giá tái tưới máu là vội vã.",
+        "Đúng: hoại thư khô vô khuẩn, ranh giới rõ, không hôi không sưng — lên kế hoạch tái tưới máu rồi cắt cụt có kế hoạch.",
+        "Sai: băng ẩm chờ tự rụng bỏ qua đánh giá mạch máu và kế hoạch cắt cụt; không phải xử trí của hoại thư khô."
+      ]
+    },
+    {
+      "id": "VTPM-88",
+      "type": "vignette",
+      "topic": "Hoại thư",
+      "subtopic": "Hoại thư ướt: cấp cứu mổ trong giờ",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Một bệnh nhân đái tháo đường có bàn chân sưng phồng, ướt, phồng rộp, hôi thối, ranh giới mờ với mô lành. Xử trí nào sau đây là đúng nhất?",
+      "options": [
+        "Theo dõi và băng ẩm, chờ ranh giới rõ ràng rồi mới quyết định mổ.",
+        "Mổ cấp cứu trong giờ vì hoại thư ướt lan nhanh, dễ nhiễm khuẩn huyết.",
+        "Chỉ dùng kháng sinh đường uống rồi hẹn tái khám sau một tuần nữa để đánh giá lại.",
+        "Cắt lọc tiết kiệm rồi khâu kín kỳ đầu ngay trong ngày để che phủ vết thương."
+      ],
+      "correct": 1,
+      "explanation": "§12: đây là hoại thư ướt — nhiễm khuẩn chồng lên biến hoại tử đông thành hoại tử hóa lỏng: mô sưng phồng, ướt, phồng rộp, hôi thối, ranh giới mờ, lan nhanh, nhiễm khuẩn huyết; gặp ở bàn chân đái tháo đường, ruột thắt nghẹt. Cấp cứu — mổ trong giờ.",
+      "option_explanations": [
+        "Sai: chờ ranh giới rõ là cách xử trí hoại thư khô; hoại thư ướt lan nhanh không cho phép chờ đợi.",
+        "Đúng: hoại thư ướt sưng ướt hôi thối, ranh giới mờ, lan nhanh — cấp cứu mổ trong giờ.",
+        "Sai: kháng sinh uống và hẹn một tuần bỏ qua tính cấp cứu lan nhanh và nguy cơ nhiễm khuẩn huyết.",
+        "Sai: khâu kín kỳ đầu trên nền hoại thư ướt nhiễm khuẩn là sai chỉ định; cần mổ cấp cứu, không phải che phủ."
+      ]
+    },
+    {
+      "id": "VTPM-89",
+      "type": "vignette",
+      "topic": "Hoại thư",
+      "subtopic": "Hoại thư sinh hơi: cấp cứu tối khẩn",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Một bệnh nhân vết thương dập nát có da căng màu đồng/tím, rộp nước, dịch nâu loãng mùi ngọt, sờ có lạo xạo hơi dưới da. Xử trí khẩn nhất nào sau đây là đúng?",
+      "options": [
+        "Chờ kết quả cấy vi khuẩn rồi mới quyết định có cần mổ hay không.",
+        "Cắt lọc triệt để ngay vì hoại thư sinh hơi lan cực nhanh.",
+        "Băng ép chặt vết thương để ngăn hơi lan sang mô lành xung quanh, rồi theo dõi sát.",
+        "Chỉ truyền dịch và kháng sinh, hoãn mổ tới khi bệnh nhân ổn định hẳn rồi mới tính tiếp."
+      ],
+      "correct": 1,
+      "explanation": "§12: đây là hoại thư sinh hơi (gas gangrene) — hoại thư ướt do Clostridium (thường C. perfringens), hoại tử cơ sinh hơi: da căng màu đồng/tím, rộp nước, dịch nâu loãng mùi ngọt, sờ có lạo xạo hơi (crepitus), lan cực nhanh, độc tố gây sốc. Cấp cứu tối khẩn — cắt lọc triệt để ngay.",
+      "option_explanations": [
+        "Sai: chờ kết quả cấy làm mất thời gian vàng; hoại thư sinh hơi lan cực nhanh, phải mổ ngay.",
+        "Đúng: hoại thư sinh hơi do Clostridium, lan cực nhanh, độc tố gây sốc — cắt lọc triệt để ngay.",
+        "Sai: băng ép không ngăn được hơi và không thay thế cắt lọc triệt để.",
+        "Sai: truyền dịch và kháng sinh mà hoãn mổ bỏ qua tính tối khẩn của hoại thư sinh hơi."
+      ]
+    },
+    {
+      "id": "VTPM-90",
+      "type": "vignette",
+      "topic": "Hoại thư",
+      "subtopic": "Phân biệt viêm cân mạc hoại tử với hoại thư",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Một bệnh nhân đau dữ dội không tương xứng với vẻ ngoài, da lúc đầu trông bình thường, sau sạm da, rộp, mất cảm giác. Chẩn đoán nào sau đây phù hợp nhất, và tổn thương chính nằm ở đâu?",
+      "options": [
+        "Viêm cân mạc hoại tử: nhiễm khuẩn lan dọc mặt phẳng cân, cần mổ ngay.",
+        "Hoại thư khô do tắc động mạch, mô chết khô quắt có ranh giới rõ.",
+        "Viêm mô tế bào lan rộng: đỏ, nóng, sưng, đau khu trú, đáp ứng kháng sinh.",
+        "Hoại thư sinh hơi do Clostridium, da căng màu đồng và lạo xạo hơi."
+      ],
+      "correct": 0,
+      "explanation": "§12: viêm cân mạc hoại tử (necrotizing fasciitis) — nhiễm khuẩn lan dọc mặt phẳng cân, đau dữ dội không tương xứng với vẻ ngoài (da lúc đầu trông bình thường), rồi mới sạm da, rộp, mất cảm giác. Cũng là cấp cứu mổ ngay, nhưng tổn thương chính ở cân chứ không phải khối mô thiếu máu.",
+      "option_explanations": [
+        "Đúng: đau không tương xứng + da ban đầu bình thường là viêm cân mạc hoại tử, tổn thương chính ở mặt phẳng cân.",
+        "Sai: hoại thư khô có mô khô quắt, ranh giới rõ, không hôi không sưng — không khớp hình ảnh này.",
+        "Sai: viêm mô tế bào có đỏ, nóng, sưng, đau khu trú và đáp ứng kháng sinh — không có đau dữ dội không tương xứng với vẻ ngoài hay da lúc đầu trông bình thường, và tổn thương không nằm ở mặt phẳng cân.",
+        "Sai: hoại thư sinh hơi có da căng màu đồng/tím và lạo xạo hơi, không phải đau không tương xứng với da bình thường."
+      ]
+    },
+    {
+      "id": "VTPM-91",
+      "type": "concept",
+      "topic": "Hoại thư",
+      "subtopic": "Hoại thư không chỉ ở chi",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
+      "text": "Ngoài chi, cơ quan nào sau đây cũng có thể được gọi là hoại thư theo cùng cơ chế tắc mạch nuôi gây mô chết?",
+      "options": [
+        "Tuyến giáp phì đại, lách to và hạch viêm mạn tính kéo dài.",
+        "Phổi bị viêm, gan nhiễm mỡ và thận bị ứ nước kéo dài.",
+        "Dạ dày bị loét thủng, đại tràng bị viêm và bàng quang tăng hoạt.",
+        "Ruột thừa hoại tử, túi mật hoại tử và ruột thắt nghẹt."
+      ],
+      "correct": 3,
+      "explanation": "§12: hoại thư không chỉ ở chi — ruột thừa hoại tử, túi mật hoại tử, ruột thắt nghẹt cũng gọi là hoại thư; cơ chế giống nhau: tắc mạch nuôi → mô chết.",
+      "option_explanations": [
+        "Sai: phì đại tuyến giáp, lách to, hạch viêm không phải hoại thư do tắc mạch nuôi.",
+        "Sai: viêm phổi, gan nhiễm mỡ, thận ứ nước không phải hoại thư do tắc mạch nuôi.",
+        "Sai: loét dạ dày, viêm đại tràng, bàng quang tăng hoạt không phải hoại thư.",
+        "Đúng: ruột thừa, túi mật, ruột thắt nghẹt đều có thể hoại tử do tắc mạch nuôi."
+      ]
+    },
+    {
+      "id": "VTPM-92",
+      "type": "concept",
+      "topic": "Biến chứng",
+      "subtopic": "Biến chứng nhiễm khuẩn: viêm mô tế bào, áp xe, nhiễm khuẩn huyết",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §13",
+      "text": "Một bệnh nhân vết thương phần mềm bị nhiễm khuẩn có thể gặp nhóm biến chứng nào sau đây?",
+      "options": [
+        "Viêm mô tế bào, uốn ván và nhiễm khuẩn huyết.",
+        "Áp xe, nhiễm khuẩn huyết và sẹo lồi co rút.",
+        "Viêm mô tế bào, áp xe và chảy máu kéo dài.",
+        "Viêm mô tế bào, áp xe và nhiễm khuẩn huyết."
+      ],
+      "correct": 3,
+      "explanation": "§13: biến chứng nhiễm khuẩn của vết thương phần mềm gồm viêm mô tế bào, áp xe, nhiễm khuẩn huyết. Uốn ván, hoại thư và hội chứng khoang được xếp riêng trong §13; sẹo lồi co rút và chảy máu thuộc nhóm biến chứng khác.",
+      "option_explanations": [
+        "Sai: uốn ván là biến chứng riêng trong §13, không nằm trong nhóm biến chứng nhiễm khuẩn này.",
+        "Sai: sẹo lồi co rút thuộc nhóm biến chứng khác, không thuộc nhóm biến chứng nhiễm khuẩn trong §13.",
+        "Sai: chảy máu thuộc nhóm biến chứng khác, không thuộc nhóm biến chứng nhiễm khuẩn trong §13.",
+        "Đúng: viêm mô tế bào, áp xe, nhiễm khuẩn huyết là ba biến chứng nhiễm khuẩn trong §13."
+      ]
+    },
+    {
+      "id": "VTPM-93",
+      "type": "vignette",
+      "topic": "Hội chứng khoang",
+      "subtopic": "Hội chứng khoang: mạch còn không loại trừ",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §13",
+      "text": "Một bệnh nhân dập nát cẳng chân, đau tăng nhanh, căng cứng chi, đau khi kéo giãn thụ động, mất cảm giác, nhưng mạch mu chân vẫn bắt được. Mạch ngoại vi còn bắt được có loại trừ hội chứng khoang không, và xử trí nào đúng nhất?",
+      "options": [
+        "Có loại trừ, vì mạch còn bắt được nghĩa là cơ vẫn được tưới máu.",
+        "Không loại trừ; cần cắt cân giải áp sớm vì mạch ngoại vi muộn mới mất.",
+        "Có loại trừ, chỉ cần giảm đau và nâng cao chi rồi theo dõi tiếp.",
+        "Không loại trừ, nhưng chỉ cần băng ép chặt để giảm phù nề."
+      ],
+      "correct": 1,
+      "explanation": "§13: hội chứng khoang — dập nát + phù nề trong khoang kín → áp lực khoang tăng → thiếu máu cơ–thần kinh → cắt cân giải áp sớm; dấu hiệu: đau tăng nhanh, căng cứng chi, đau khi kéo giãn thụ động, mất cảm giác, mạch ngoại vi muộn mới mất (mạch còn không loại trừ hội chứng khoang).",
+      "option_explanations": [
+        "Sai: mạch còn bắt được không có nghĩa là cơ đủ tưới máu; mạch muộn mới mất trong hội chứng khoang.",
+        "Đúng: mạch còn không loại trừ hội chứng khoang; đau tăng nhanh + căng cứng + đau kéo giãn + mất cảm giác là đủ để cắt cân giải áp sớm.",
+        "Sai: giảm đau và nâng cao chi không thay thế giải áp khi hội chứng khoang đang diễn ra.",
+        "Sai: băng ép chặt làm tăng áp lực khoang, ngược với nguyên tắc giải áp."
+      ]
+    },
+    {
+      "id": "VTPM-94",
+      "type": "concept",
+      "topic": "Biến chứng",
+      "subtopic": "Biến chứng khác: chảy máu, sẹo xấu, cắt cụt",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §13",
+      "text": "Nhóm biến chứng nào sau đây gồm toàn biến chứng ngoài nhiễm khuẩn, uốn ván, hoại thư và hội chứng khoang của vết thương phần mềm?",
+      "options": [
+        "Chảy máu, sẹo xấu co rút và cắt cụt chi.",
+        "Viêm mô tế bào, sẹo xấu co rút và cắt cụt chi.",
+        "Chảy máu, áp xe và cắt cụt chi.",
+        "Chảy máu, sẹo xấu co rút và nhiễm khuẩn huyết."
+      ],
+      "correct": 0,
+      "explanation": "§13: ngoài nhiễm khuẩn, uốn ván, hoại thư và hội chứng khoang, vết thương phần mềm còn có biến chứng chảy máu; sẹo xấu, sẹo lồi, co rút, mất chức năng; cắt cụt (tổn thương nặng do tai nạn giao thông/đạn bắn).",
+      "option_explanations": [
+        "Đúng: chảy máu, sẹo xấu co rút và cắt cụt là nhóm biến chứng khác trong §13.",
+        "Sai: viêm mô tế bào thuộc nhóm biến chứng nhiễm khuẩn, không thuộc nhóm này.",
+        "Sai: áp xe thuộc nhóm biến chứng nhiễm khuẩn, không thuộc nhóm biến chứng khác.",
+        "Sai: nhiễm khuẩn huyết thuộc nhóm biến chứng nhiễm khuẩn, không thuộc nhóm biến chứng khác."
+      ]
+    },
+    {
+      "id": "VTPM-95",
+      "type": "vignette",
+      "topic": "Khâu kín kỳ đầu",
+      "subtopic": "Vết thương hỏa khí: luôn để hở",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §14",
+      "text": "Một bệnh nhân vết thương hỏa khí ở đùi: đường vào nhỏ, đường ra to, X-quang thấy dị vật kim loại. Xử trí nào sau đây là đúng nhất?",
+      "options": [
+        "Khâu kín kỳ đầu ngay vì miệng vết thương vào rất nhỏ, dù đường ra to.",
+        "Băng kín rồi hẹn tái khám sau một tuần mới xử trí tiếp để theo dõi.",
+        "Để hở, xác định dị vật trên X-quang và cắt lọc rộng.",
+        "Chỉ rửa bằng nước muối rồi khâu thưa để vết thương tự lành trong vài ngày."
+      ],
+      "correct": 2,
+      "explanation": "§14: vết thương hỏa khí — đường vào nhỏ, đường ra to, tổn thương rộng kèm dị vật, cần xác định trên phim X-quang; luôn để hở.",
+      "option_explanations": [
+        "Sai: đường vào nhỏ không có nghĩa là thương nhẹ; vết hỏa khí luôn để hở, không khâu kín kỳ đầu.",
+        "Sai: băng kín và hẹn một tuần bỏ qua dị vật và tổn thương rộng cần cắt lọc.",
+        "Đúng: hỏa khí đường vào nhỏ đường ra to, tổn thương rộng kèm dị vật — xác định dị vật trên X-quang và luôn để hở.",
+        "Sai: rửa rồi khâu thưa không xử trí được dị vật và tổn thương rộng của vết hỏa khí."
+      ]
+    },
+    {
+      "id": "VTPM-96",
+      "type": "vignette",
+      "topic": "Hỏi bệnh và khám",
+      "subtopic": "Vết thương bàn tay: khám gân/thần kinh kỹ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §14",
+      "text": "Một bệnh nhân bị rách mu bàn tay do dao, đến khám. Khám nào sau đây quan trọng nhất để không bỏ sót đứt gân?",
+      "options": [
+        "Sờ mạch quay và mạch trụ ở cổ tay để đánh giá tưới máu.",
+        "Đo huyết áp hai tay để so sánh tưới máu hai bên rồi khám cảm giác.",
+        "Cho gấp và duỗi chủ động rồi thụ động từng ngón.",
+        "Chụp X-quang bàn tay để tìm gãy xương kèm theo và dị vật cản quang."
+      ],
+      "correct": 2,
+      "explanation": "§14: vết thương bàn tay — khám gân/thần kinh kỹ (vận động chủ động/thụ động từng ngón); dễ bỏ sót đứt gân.",
+      "option_explanations": [
+        "Sai: sờ mạch đánh giá tưới máu, không phát hiện đứt gân.",
+        "Sai: đo huyết áp hai tay không đánh giá được gân từng ngón.",
+        "Đúng: vận động chủ động rồi thụ động từng ngón là cách khám gân ở bàn tay, tránh bỏ sót đứt gân.",
+        "Sai: X-quang tìm gãy xương và dị vật cản quang, không thấy được đứt gân."
+      ]
+    },
+    {
+      "id": "VTPM-97",
+      "type": "vignette",
+      "topic": "Khâu kín kỳ đầu",
+      "subtopic": "Vết thương máy nông nghiệp: luôn để hở",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §14",
+      "text": "Một bệnh nhân vết thương cẳng chân do máy nông nghiệp, ô nhiễm nặng, đến sớm sau 2 giờ. Có khâu kín kỳ đầu được không?",
+      "options": [
+        "Không khâu kín, luôn để hở vì vết thương máy nông nghiệp ô nhiễm nặng.",
+        "Khâu kín kỳ đầu vì bệnh nhân đến sớm, mới trong 2 giờ đầu sau chấn thương.",
+        "Khâu kín kỳ đầu vì vết thương ở chi dưới nên dễ chăm sóc và theo dõi.",
+        "Không khâu kín, luôn để hở vì vết thương ở chi dưới nên khó chăm sóc."
+      ],
+      "correct": 0,
+      "explanation": "§14: vết thương máy nông nghiệp — ô nhiễm nặng, luôn để hở. §9 cũng xếp vết máy nông nghiệp vào ngoại lệ tuyệt đối của khâu kín kỳ đầu, kể cả ở đầu mặt và bàn tay.",
+      "option_explanations": [
+        "Đúng: máy nông nghiệp ô nhiễm nặng nên luôn để hở, dù đến sớm 2 giờ.",
+        "Sai: đến sớm không làm vết ô nhiễm nặng thành đủ điều kiện khâu kín.",
+        "Sai: vị trí ở chi dưới không phải lý do để khâu kín vết ô nhiễm nặng.",
+        "Sai: vị trí ở chi dưới không phải lý do để hở; vết máy nông nghiệp luôn để hở vì ô nhiễm nặng."
+      ]
+    },
+    {
+      "id": "VTPM-98",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Khám mạch-thần kinh-gân TRƯỚC khi gây tê",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §15",
+      "text": "Một bác sĩ chuẩn bị gây tê tại chỗ vết thương bàn tay trước khi khám gân và thần kinh. Sai sót ở đây là gì, và thứ tự đúng là gì?",
+      "options": [
+        "Gây tê trước rồi khám sau cũng được vì thuốc tê không ảnh hưởng cảm giác.",
+        "Nên khám mạch máu trước, còn gân thì khám sau gây tê cũng được vì thuốc tê không ảnh hưởng gân.",
+        "Nên chụp X-quang trước gây tê vì phim sẽ mờ sau khi tiêm thuốc tê vào mô.",
+        "Khám mạch–thần kinh–gân trước gây tê, vì tê xong khám không còn chính xác."
+      ],
+      "correct": 3,
+      "explanation": "§15 [MẸO THỰC HÀNH]: khám mạch–thần kinh–gân TRƯỚC khi gây tê — gây tê xong khám không còn chính xác nữa, mà hồ sơ thì cần kết quả khám trước tê.",
+      "option_explanations": [
+        "Sai: thuốc tê làm mất cảm giác và vận động, khám sau tê không còn chính xác.",
+        "Sai: gân cũng phải khám trước tê; thuốc tê làm mất vận động chủ động nên khám sau tê không đánh giá được gân.",
+        "Sai: thuốc tê không làm mờ phim X-quang; vấn đề là khám lâm sàng phải làm trước tê.",
+        "Đúng: khám mạch–thần kinh–gân trước gây tê, vì tê xong khám không còn chính xác và hồ sơ cần kết quả trước tê."
+      ]
+    },
+    {
+      "id": "VTPM-99",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Không đổ oxy già/cồn vào sâu vết thương",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §15",
+      "text": "Một điều dưỡng định đổ oxy già đậm đặc vào sâu vết thương để sát khuẩn. Xử trí nào sau đây là đúng?",
+      "options": [
+        "Đồng ý đổ oxy già vì bọt sủi giúp làm sạch sâu bên trong vết thương.",
+        "Đổ povidone đậm đặc vào sâu vết thương rồi băng kín để giữ thuốc tiếp xúc lâu.",
+        "Chỉ rửa bằng nước muối hoặc nước sạch, rồi để vết thương tự khô mà không băng vô khuẩn hay khám lại.",
+        "Chỉ rửa bằng nước muối hoặc nước sạch; oxy già, cồn độc tế bào và làm chậm lành."
+      ],
+      "correct": 3,
+      "explanation": "§15 [MẸO THỰC HÀNH]: rửa bằng nước muối/nước sạch là đủ — đừng đổ oxy già, cồn, povidone đậm đặc vào sâu vết thương, chúng độc tế bào và làm chậm lành. §5 cũng cấm đổ chất sát khuẩn mạnh vào sâu vết thương.",
+      "option_explanations": [
+        "Sai: bọt sủi không bù lại tác hại độc tế bào của oxy già đổ vào sâu vết thương.",
+        "Sai: povidone đậm đặc đổ vào sâu vết thương độc tế bào; băng kín không làm nó an toàn hơn.",
+        "Sai: rửa bằng nước muối/nước sạch là đủ, nhưng §5 yêu cầu cấp cứu ban đầu phải băng vô khuẩn sau sát trùng rộng xung quanh; để vết thương tự khô mà không băng vô khuẩn bỏ qua bước này.",
+        "Đúng: nước muối/nước sạch là đủ; oxy già, cồn, povidone đậm đặc độc tế bào và làm chậm lành."
+      ]
+    },
+    {
+      "id": "VTPM-100",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Hỏi tiền sử tiêm uốn ván bắt buộc; bẩn + chưa tiêm đủ thì vừa SAT vừa vắc-xin",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §15",
+      "text": "Một bệnh nhân vết thương bẩn dính phân, không nhớ đã tiêm uốn ván bao giờ chưa. Bước xử trí uốn ván nào sau đây là đúng nhất?",
+      "options": [
+        "Bỏ qua tiền sử tiêm uốn ván vì vết thương đã được cắt lọc sạch sẽ và không còn mô chết.",
+        "Chỉ tiêm vắc-xin vì huyết thanh kháng uốn ván nay không còn được dùng nữa trong phòng uốn ván.",
+        "Hỏi tiền sử tiêm uốn ván, rồi vừa tiêm huyết thanh kháng uốn ván vừa tiêm vắc-xin.",
+        "Chỉ tiêm huyết thanh kháng uốn ván vì vắc-xin cần nhiều tuần mới có tác dụng bảo vệ."
+      ],
+      "correct": 2,
+      "explanation": "§15 [MẸO THỰC HÀNH]: hỏi tiền sử tiêm uốn ván là bắt buộc với mọi vết thương; vết thương bẩn + chưa tiêm đủ thì vừa SAT vừa vắc-xin. §11 (bảng CDC): tiền sử không rõ + vết thương bẩn thì vắc-xin Có, TIG Có (TIG 250 đơn vị IM).",
+      "option_explanations": [
+        "Sai: hỏi tiền sử tiêm uốn ván là bắt buộc với mọi vết thương; cắt lọc sạch không thay thế bước hỏi này.",
+        "Sai: huyết thanh kháng uốn ván vẫn được dùng; vết bẩn + chưa tiêm đủ cần cả huyết thanh lẫn vắc-xin.",
+        "Đúng: hỏi tiền sử là bắt buộc; vết bẩn + không rõ/chưa tiêm đủ thì vừa huyết thanh kháng uốn ván vừa vắc-xin.",
+        "Sai: chỉ tiêm huyết thanh bỏ qua vắc-xin; vết bẩn + chưa tiêm đủ cần cả hai theo §15 và bảng CDC §11."
+      ]
+    },
+    {
+      "id": "VTPM-101",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Dị vật gỗ và X-quang",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "SURG-12 §15 — Mẹo thực hành (bài dạy Bot G 30/11/2026)",
+      "text": "Một người đàn ông 35 tuổi ngã xe, vết rách cẳng tay có nghi ngờ dị vật gỗ găm trong vết thương. Chụp X-quang cẳng tay không thấy dị vật cản quang.\nBước tiếp theo nào phù hợp nhất để tìm dị vật gỗ còn sót?",
+      "options": [
+        "Khâu kín vết thương rồi hẹn tái khám sau một tuần.",
+        "Siêu âm vùng vết thương để tìm dị vật gỗ còn sót.",
+        "Chụp lại X-quang với liều tia cao hơn lần trước để tìm dị vật gỗ.",
+        "Cho kháng sinh rồi cho về, không cần tìm thêm dị vật vì X-quang âm tính."
+      ],
+      "correct": 1,
+      "explanation": "Dị vật gỗ không cản quang nên X-quang thường không thấy; khi nghi ngờ dị vật gỗ thì siêu âm là bước tìm dị vật phù hợp, còn dị vật kim loại và thủy tinh mới thấy trên X-quang (§15).",
+      "option_explanations": [
+        "Sai: khâu kín khi chưa loại trừ dị vật sẽ giữ dị vật trong vết thương gây nhiễm khuẩn.",
+        "Đúng: dị vật gỗ không thấy trên X-quang, nghi ngờ thì siêu âm.",
+        "Sai: chụp lại X-quang không giúp vì gỗ không cản quang.",
+        "Sai: bỏ qua dị vật còn sót sẽ gây nhiễm khuẩn và chậm lành dù đã cho kháng sinh."
+      ]
+    },
+    {
+      "id": "VTPM-102",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Mài xát và hình xăm chấn thương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §15 — Mẹo thực hành; §2.2 — Mài xát (bài dạy Bot G 30/11/2026)",
+      "text": "Một thiếu niên ngã xe, mài xát rộng ở đầu gối, nhiều hạt nhựa đường đen găm trong da, đến ngay sau tai nạn.\nXử trí nào quan trọng nhất trong lần xử trí đầu tiên này?",
+      "options": [
+        "Băng kín vết thương để hạt đen tự bong ra sau vài ngày rồi chải sạch.",
+        "Bôi thuốc mỡ kháng sinh rồi hẹn tái khám sau một tuần để chải hạt đen.",
+        "Rửa và chải sạch hết hạt đen găm trong da ngay lúc đầu.",
+        "Để nguyên hạt đen trong da vì chúng sẽ tự tiêu biến sau vài tuần."
+      ],
+      "correct": 2,
+      "explanation": "Mài xát có hạt đen găm trong da phải rửa và chải kỹ ngay lúc đầu; để qua ngày các hạt sẽ thành hình xăm chấn thương vĩnh viễn, lúc đó chỉ có laser mới xóa được (§15, §2.2).",
+      "option_explanations": [
+        "Sai: Băng kín mà không lấy hạt đen sẽ giữ dị vật trong da thành hình xăm vĩnh viễn.",
+        "Sai: Thuốc mỡ không lấy được hạt đen găm trong da; trì hoãn làm mất cửa sổ xử trí.",
+        "Đúng: rửa chải kỹ ngay lúc đầu là bước quan trọng nhất với mài xát có dị vật găm.",
+        "Sai: Hạt nhựa đường găm trong da không tự tiêu biến; để lại sẽ thành hình xăm vĩnh viễn."
+      ]
+    },
+    {
+      "id": "VTPM-103",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Vạt da lóc",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §15 — Mẹo thực hành; §2.5 — Bong lóc da (bài dạy Bot G 30/11/2026)",
+      "text": "Một công nhân bị máy cuốn lóc da cẳng chân trên diện rộng, vạt da bong khỏi cân nhưng còn dính một cuống hẹp.\nXử trí nào đúng nhất đối với vạt da lóc này?",
+      "options": [
+        "Khâu vạt da lóc lại như da lành để giữ nguyên hình dạng.",
+        "Cắt bỏ toàn bộ vạt da rồi để hở chờ tổ chức hạt đầy rồi khâu thì hai.",
+        "Băng ép chặt vạt da vào nền bằng gạc ẩm rồi chờ vạt tự sống lại.",
+        "Lạng mỏng vạt da rồi đặt lên nền cơ làm ghép da mỏng."
+      ],
+      "correct": 3,
+      "explanation": "Vạt da lóc đã mất mạch nuôi nên khâu lại như da lành sẽ hoại tử cả vạt; xử trí đúng là lạng hết tổ chức trung bì và hạ bì rồi đặt vạt lên nền cơ như vá da mỏng, nuôi dưỡng nhờ thẩm thấu (§15, §2.5).",
+      "option_explanations": [
+        "Sai: Khâu vạt lóc như da lành sẽ làm hoại tử cả vạt vì vạt không còn mạch nuôi.",
+        "Sai: Cắt bỏ toàn bộ vạt là phí mô có thể dùng làm ghép da mỏng.",
+        "Sai: Băng ép không phục hồi được mạch nuôi đã đứt của vạt lóc.",
+        "Đúng: lạng mỏng vạt rồi đặt lên nền cơ làm ghép da, nuôi bằng thẩm thấu."
+      ]
+    },
+    {
+      "id": "VTPM-104",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Vết thương bẩn và khâu kín",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §15 — Mẹo thực hành; §9 — Khâu vết thương (bài dạy Bot G 30/11/2026)",
+      "text": "Một bệnh nhân có vết thương cẳng chân bẩn, nhiều đất cát, dập nát, yêu cầu bác sĩ khâu kín ngay cho đẹp.\nQuyết định nào đúng nhất trong tình huống này?",
+      "options": [
+        "Để hở, cắt lọc và chăm sóc tới khi sạch rồi khâu thì hai.",
+        "Khâu kín ngay để vết thương đẹp rồi cho kháng sinh phổ rộng liều cao.",
+        "Khâu thưa vài mũi cho đẹp rồi thay băng hàng ngày và theo dõi nhiễm khuẩn.",
+        "Băng kín vết thương rồi hẹn khâu lại sau một tháng khi vết thương đã lành."
+      ],
+      "correct": 0,
+      "explanation": "Đừng khâu kín vết thương bẩn chỉ vì trông đẹp: nhiễm khuẩn sẽ phá hết kết quả khâu; thà để hở, cắt lọc và chăm sóc tới khi sạch rồi khâu thì hai (§15, §9).",
+      "option_explanations": [
+        "Đúng: để hở rồi khâu thì hai khi vết thương đã sạch.",
+        "Sai: Khâu kín vết bẩn thì nhiễm khuẩn sẽ phá hết, kháng sinh không cứu được.",
+        "Sai: Khâu thưa vẫn là khâu kín một vết thương bẩn, nhiễm khuẩn vẫn xảy ra.",
+        "Sai: Băng kín mà không cắt lọc và dẫn lưu sẽ giữ ổ nhiễm khuẩn trong vết thương."
+      ]
+    },
+    {
+      "id": "VTPM-105",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Vết chột/xuyên lỗ vào nhỏ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §15 — Mẹo thực hành; §2.2 — Vết chột/xuyên (bài dạy Bot G 30/11/2026)",
+      "text": "Một thanh niên bị vật nhọn đâm vào đùi, lỗ vào chỉ rộng khoảng 1 cm, chảy máu ít, than đau nhẹ.\nĐánh giá nào đúng nhất trước một lỗ vào nhỏ như vậy?",
+      "options": [
+        "Rửa nhẹ lỗ vào rồi băng lại vì thương tích rõ ràng là nhẹ.",
+        "Khâu kín lỗ vào ngay để cầm máu rồi cho bệnh nhân về theo dõi tại nhà.",
+        "Hỏi kỹ cơ chế chấn thương, sờ nắn, chụp X-quang tìm dị vật.",
+        "Cho giảm đau rồi hẹn tái khám nếu vết thương sưng đau thêm hoặc chảy máu lại."
+      ],
+      "correct": 2,
+      "explanation": "Với vết chột và vết xuyên, lỗ vào nhỏ không có nghĩa là thương nhẹ: tổn thương sâu và dị vật có thể rộng hơn miệng vết thương rất nhiều, nên phải hỏi kỹ cơ chế chấn thương, sờ nắn và chụp X-quang tìm dị vật (§15, §2.2).",
+      "option_explanations": [
+        "Sai: Lỗ vào nhỏ không cho phép kết luận thương nhẹ; cần đánh giá tổn thương sâu.",
+        "Sai: Khâu kín lỗ vào mà chưa đánh giá đường đi sẽ bỏ sót tổn thương sâu và dị vật.",
+        "Đúng: hỏi kỹ cơ chế, sờ nắn và chụp X-quang tìm dị vật.",
+        "Sai: Cho về chờ triệu chứng sẽ bỏ lỡ tổn thương mạch, thần kinh và tạng sâu."
+      ]
+    },
+    {
+      "id": "VTPM-106",
+      "type": "vignette",
+      "topic": "Mẹo thực hành",
+      "subtopic": "Mốc 6 giờ Friedrich",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-12 §16 — Pitfalls; §2.1 — Mốc Friedrich (bài dạy Bot G 30/11/2026)",
+      "text": "Một bệnh nhân có vết rách sạch ở cẳng tay, đến sau 9 giờ, vết thương được cắt lọc tốt, không ô nhiễm nặng. Theo bài dạy, mốc 6 giờ Friedrich không còn là luật cứng.\nQuyết định nào đúng nhất đối với vết thương này?",
+      "options": [
+        "Từ chối khâu vì đã quá 6 giờ, chỉ băng rồi để hở chờ liền.",
+        "Vẫn có thể khâu kín kỳ đầu vì vết thương sạch và cắt lọc tốt.",
+        "Chỉ khâu kín nếu cho kháng sinh liều cao trước khi khâu.",
+        "Khâu kín nhưng phải cắt lọc rộng thêm 5 cm mỗi bên mép."
+      ],
+      "correct": 1,
+      "explanation": "Mốc 6 giờ Friedrich là dogma, không phải luật: đừng từ chối khâu chỉ vì quá 6 giờ khi vết thương sạch và cắt lọc tốt; quyết định dựa vào độ sạch, mức độ dập nát và chất lượng cắt lọc, không dựa vào mốc thời gian. Ngược lại, vết thương bẩn dập nát thì dù mới 2 giờ cũng không nên khâu kín (§16, §2.1).",
+      "option_explanations": [
+        "Sai: Từ chối khâu chỉ vì quá 6 giờ là áp dụng dogma Friedrich, không dựa vào tình trạng vết thương.",
+        "Đúng: vết rách sạch, cắt lọc tốt thì vẫn khâu kín kỳ đầu được dù đã quá 6 giờ.",
+        "Sai: Kháng sinh không phải điều kiện để khâu kín; yếu tố quyết định là độ sạch và cắt lọc.",
+        "Sai: Cắt lọc quá mức làm tổn thương thêm tổ chức lành, bài dạy cấm cắt lọc quá mức."
+      ]
+    },
+    {
+      "id": "VTPM-107",
+      "type": "concept",
+      "topic": "Rửa vết thương",
+      "subtopic": "Nước máy sạch và nước muối sinh lý",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "SURG-12 §6 — Rửa vết thương; §16 — Pitfalls (bài dạy Bot G 30/11/2026)",
+      "text": "Khi rửa một vết rách đơn thuần ở người khỏe, bài dạy dựa trên Cochrane 2022 cho biết điều nào sau đây về dung dịch rửa?\nPhát biểu nào sau đây đúng nhất về dung dịch rửa vết rách đơn thuần?",
+      "options": [
+        "Nước muối sinh lý bắt buộc vì nước máy gây nhiễm khuẩn nhiều hơn.",
+        "Nước máy chỉ dùng được khi pha thêm chất sát khuẩn mạnh vào để diệt hết vi khuẩn.",
+        "Vết rách đơn thuần không cần rửa, chỉ cần băng vô khuẩn rồi thay băng hàng ngày là đủ.",
+        "Nước máy sạch tương đương nước muối sinh lý khi rửa vết rách."
+      ],
+      "correct": 3,
+      "explanation": "Nước muối sinh lý không bắt buộc: Cochrane 2022 (13 thử nghiệm ngẫu nhiên) cho thấy rửa bằng nước máy sạch không tăng nhiễm khuẩn hay chậm lành so với nước muối vô khuẩn (§6, §16).",
+      "option_explanations": [
+        "Sai: nước máy sạch không gây nhiễm khuẩn nhiều hơn nước muối sinh lý.",
+        "Sai: không cần pha chất sát khuẩn mạnh; chất sát khuẩn mạnh còn độc tế bào.",
+        "Sai: vết rách đơn thuần vẫn cần rửa sạch trước khi băng.",
+        "Đúng: nước máy sạch tương đương nước muối sinh lý khi rửa vết rách đơn thuần."
+      ]
+    },
+    {
+      "id": "VTPM-108",
+      "type": "vignette",
+      "topic": "Cắt lọc",
+      "subtopic": "Kháng sinh không thay được cắt lọc",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-12 §16 — Pitfalls; §10 — Kháng sinh (bài dạy Bot G 30/11/2026)",
+      "text": "Một bệnh nhân có vết thương dập nát ở cẳng chân, còn nhiều mô chết trong vết thương, đã được cho kháng sinh liều cao từ lúc vào viện.\nBước nào quyết định nhất để ngừa nhiễm khuẩn trong tình huống này?",
+      "options": [
+        "Cắt lọc hết mô chết, lấy dị vật và rửa kỹ vết thương.",
+        "Tăng liều kháng sinh và kéo dài thêm nhiều ngày nữa cho tới khi hết sưng đau.",
+        "Đổi sang kháng sinh phổ rộng hơn rồi theo dõi thêm vài ngày.",
+        "Băng kín vết thương và nâng cao chi, chờ mô chết tự bong ra rồi thay băng hàng ngày."
+      ],
+      "correct": 0,
+      "explanation": "Kháng sinh không thay được cắt lọc: cho kháng sinh mà không cắt lọc mô chết thì nhiễm khuẩn vẫn xảy ra; cắt lọc hết mô chết, lấy dị vật và rửa kỹ mới là thứ ngừa nhiễm khuẩn (§16, §10).",
+      "option_explanations": [
+        "Đúng: cắt lọc mô chết và rửa kỹ là bước quyết định ngừa nhiễm khuẩn.",
+        "Sai: Tăng liều kháng sinh không thay được việc loại bỏ mô chết.",
+        "Sai: Đổi kháng sinh phổ rộng hơn vẫn không loại bỏ được mô chết trong vết thương.",
+        "Sai: băng kín và chờ mô chết tự bong sẽ giữ mô chết và ổ nhiễm khuẩn trong vết thương; phải cắt lọc mô chết thì mới ngừa được nhiễm khuẩn."
+      ]
+    },
+    {
+      "id": "VTPM-109",
+      "type": "vignette",
+      "topic": "Xử trí đến muộn",
+      "subtopic": "Case 1 — vết thương đến muộn, dập nát, ô nhiễm",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "SURG-12 §17 case 1 (chuyển thể); §16 — Pitfalls (bài dạy Bot G 30/11/2026)",
+      "text": "Một nam thanh niên 28 tuổi bị xe máy quệt ngã, vết thương cẳng chân phải dập nát rộng, lẫn nhiều đất cát, đến viện sau 10 giờ. Vết thương đã được băng ép tạm ở tuyến dưới, toàn trạng ổn định.\nXử trí nào đúng nhất đối với vết thương này, và quyết định đó dựa vào điều gì?",
+      "options": [
+        "Khâu kín kỳ đầu ngay vì đã quá 6 giờ nên phải khâu trước khi muộn hơn.",
+        "Để hở sau cắt lọc vì vết thương bẩn và dập nát, không dựa vào mốc 6 giờ.",
+        "Khâu kín kỳ đầu vì vết thương đến sau 10 giờ vẫn trong giới hạn cho phép.",
+        "Chỉ rửa nhẹ rồi băng kín, chờ tổ chức hạt tự đầy rồi mới cắt lọc khi vết thương đã sạch."
+      ],
+      "correct": 1,
+      "explanation": "Không khâu kín kỳ đầu: vết thương bẩn, dập nát rộng, nhiều đất cát thì để hở sau cắt lọc; quyết định dựa vào mức độ ô nhiễm và dập nát cùng chất lượng cắt lọc, không dựa vào mốc thời gian 6 giờ (§17 case 1, §16).",
+      "option_explanations": [
+        "Sai: quá 6 giờ không phải lý do để khâu vội; vết bẩn dập nát thì phải để hở.",
+        "Đúng: để hở sau cắt lọc; quyết định dựa vào ô nhiễm và dập nát, không dựa vào mốc 6 giờ.",
+        "Sai: không có giới hạn 10 giờ cho phép khâu kín một vết thương bẩn dập nát.",
+        "Sai: rửa nhẹ rồi băng kín mà không cắt lọc sẽ giữ ổ nhiễm khuẩn trong vết thương."
+      ]
+    },
+    {
+      "id": "VTPM-110",
+      "type": "vignette",
+      "topic": "Khâu kín kỳ đầu",
+      "subtopic": "Case 2 — vết cắn ở mặt",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "SURG-12 §17 case 2 (chuyển thể); §9, §10, §11 (bài dạy Bot G 30/11/2026)",
+      "text": "Một bé trai 8 tuổi bị chó nhà cắn rách má trái, vết rách dài, chảy máu đã cầm, đến viện sau 2 giờ. Tiền sử tiêm phòng uốn ván của cháu chưa rõ.\nTheo bài dạy, xử trí nào đúng nhất đối với vết thương này?",
+      "options": [
+        "Để hở, cho kháng sinh và xử trí uốn ván theo tiền sử tiêm.",
+        "Khâu kín kỳ đầu, cho kháng sinh và xử trí uốn ván theo tiền sử tiêm.",
+        "Để hở, không cho kháng sinh, chỉ xử trí uốn ván và thay băng hàng ngày.",
+        "Khâu kín kỳ đầu, không cho kháng sinh, chỉ theo dõi tại nhà và hẹn tái khám sau một tuần."
+      ],
+      "correct": 0,
+      "explanation": "Vết cắn luôn để hở kèm kháng sinh, kể cả ở mặt và dù đến sớm 2 giờ — đây là ngoại lệ tuyệt đối của khâu kín kỳ đầu, kể cả ở đầu mặt. Uốn ván xử trí theo bảng CDC §11 tùy tiền sử tiêm; với tiền sử chưa rõ, vết cắn thuộc nhóm mọi vết thương khác nên cần cả vắc-xin và globulin miễn dịch uốn ván (§17 case 2, §9, §10, §11).",
+      "option_explanations": [
+        "Đúng: vết cắn luôn để hở kèm kháng sinh; uốn ván xử trí theo bảng CDC tùy tiền sử tiêm.",
+        "Sai: vết cắn không được khâu kín kỳ đầu, kể cả ở mặt và đến sớm.",
+        "Sai: vết cắn là chỉ định dùng kháng sinh, không được bỏ kháng sinh.",
+        "Sai: khâu kín vết cắn và bỏ kháng sinh, chỉ theo dõi tại nhà."
+      ]
+    }
+  ]
+}
