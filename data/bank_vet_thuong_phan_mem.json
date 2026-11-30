@@ -5,8 +5,8 @@
   "lesson": "VET-THUONG-PHAN-MEM",
   "group": "Ngoại khoa",
   "title": "Vết thương phần mềm",
-  "description": "Bank Vết thương phần mềm: 110 câu (VTPM-01..110), bao phủ 100% ý thi được của bài dạy Bot G 30/11/2026 — 6 hình thái, lành thương, Friedrich, cắt lọc, khâu, kháng sinh, uốn ván CDC 2025, hoại thư, hội chứng khoang.",
-  "updated": "2026-11-30T10:05:00Z",
+  "description": "Bank Vết thương phần mềm: 109 câu (VTPM-01..110 trừ VTPM-09 đã xóa), bao phủ 100% ý thi được của bài dạy Bot G 30/11/2026 — 6 hình thái, lành thương, Friedrich, cắt lọc, khâu, kháng sinh, uốn ván CDC 2025, hoại thư, hội chứng khoang.",
+  "updated": "2026-11-30T15:19:18Z",
   "questions": [
     {
       "id": "VTPM-01",
@@ -18,18 +18,18 @@
       "source": "SURG-12 Bot G 30/11/2026 — TL;DR + §1",
       "text": "Một bệnh nhân bị dao cứa rách cẳng tay, tổn thương da, tổ chức dưới da và một phần cơ. Theo định nghĩa trong bài, vết thương phần mềm là tổn thương của những cấu trúc nào?",
       "options": [
-        "Da, tổ chức dưới da, cân, cơ và mạch máu nhỏ nuôi cơ.",
+        "Cơ và gân mà da phía trên còn nguyên vẹn, không rách.",
         "Da, xương và các khớp nằm ngay dưới vết thương.",
         "Chỉ lớp biểu bì cùng tuyến mồ hôi và tuyến bã.",
-        "Cơ và gân mà da phía trên còn nguyên vẹn, không rách."
+        "Da, tổ chức dưới da, cân, cơ và mạch máu nhỏ nuôi cơ."
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": "Vết thương phần mềm là tổn thương da, tổ chức dưới da, cân, cơ và các mạch máu nhỏ nuôi cơ (TL;DR + §1). Xương và khớp không nằm trong định nghĩa này.",
       "option_explanations": [
-        "Đúng định nghĩa trong bài: da, tổ chức dưới da, cân, cơ và mạch máu nhỏ nuôi cơ.",
+        "Sai: vết thương phần mềm luôn có tổn thương da và tổ chức dưới da.",
         "Sai: xương và khớp không nằm trong định nghĩa vết thương phần mềm.",
         "Sai: chỉ biểu bì thì mới là mài xát, không phải định nghĩa chung.",
-        "Sai: vết thương phần mềm luôn có tổn thương da và tổ chức dưới da."
+        "Đúng định nghĩa trong bài: da, tổ chức dưới da, cân, cơ và mạch máu nhỏ nuôi cơ."
       ]
     },
     {
@@ -201,86 +201,62 @@
       ]
     },
     {
-      "id": "VTPM-09",
-      "type": "concept",
-      "topic": "Phân loại theo thời gian Friedrich",
-      "subtopic": "Gốc mốc 6 giờ — thí nghiệm Friedrich 1898",
-      "bloom": "Analyze",
-      "difficulty": 3,
-      "source": "SURG-12 Bot G 30/11/2026 — §2.1",
-      "text": "Mốc 6 giờ không còn là luật cứng. Gốc của mốc này là thí nghiệm chuột lang của Friedrich năm 1898. Vì sao gốc thí nghiệm này khiến mốc 6 giờ không thể áp cứng cho người?",
-      "options": [
-        "Thí nghiệm làm trên người khỏe bị rách da sạch.",
-        "Thí nghiệm chứng minh mốc 6 giờ đúng với mọi vết thương.",
-        "Thí nghiệm do CDC thực hiện trên 425 bệnh nhân bị rách da.",
-        "Thí nghiệm làm trên chuột lang, không phải làm trên người."
-      ],
-      "correct": 3,
-      "explanation": "Mốc 6 giờ không còn là luật cứng: gốc của nó là thí nghiệm chuột lang của Friedrich 1898 (rạch da, bôi bùn đất nhiễm khuẩn, cắt lọc trong 6 giờ thì chuột sống, sau 8,5 giờ thì chết hết) — không phải trên người (§2.1).",
-      "option_explanations": [
-        "Sai: thí nghiệm không làm trên người.",
-        "Sai: thí nghiệm trên động vật không chứng minh được mốc cứng cho mọi vết thương người.",
-        "Sai: nghiên cứu 425 bệnh nhân là đoàn hệ Hà Lan 2010, không phải thí nghiệm Friedrich.",
-        "Đúng: thí nghiệm trên chuột lang, không phải trên người, nên không thể áp cứng."
-      ]
-    },
-    {
       "id": "VTPM-10",
       "type": "concept",
       "topic": "Phân loại theo thời gian Friedrich",
-      "subtopic": "Đoàn hệ Hà Lan 2010",
+      "subtopic": "Vết thương quá 6 giờ — nhiễm khuẩn có cao hơn không",
       "bloom": "Analyze",
       "difficulty": 3,
       "source": "SURG-12 Bot G 30/11/2026 — §2.1",
-      "text": "Mốc 6 giờ không còn là luật cứng. Nghiên cứu đoàn hệ Hà Lan 2010 trên 425 bệnh nhân được khâu vết thương bất kể đã qua bao lâu cho kết quả nào?",
+      "text": "Mốc 6 giờ không còn là luật cứng. Một người khỏe bị rách da sạch ở cánh tay, đến sau 8 giờ, vết thương đã được cắt lọc tốt và không ô nhiễm nặng. Về nguy cơ nhiễm khuẩn so với vết thương được khâu trước 6 giờ, kết luận nào sau đây là đúng?",
       "options": [
-        "Nhiễm khuẩn sau 6 giờ 6,7%, trước 6 giờ 9,1%, khác biệt không ý nghĩa.",
-        "Nhiễm khuẩn sau 6 giờ 9,1%, trước 6 giờ 6,7%, khác biệt có ý nghĩa thống kê.",
-        "Nhiễm khuẩn sau 6 giờ 6,7%, trước 6 giờ 9,1%, khác biệt có ý nghĩa thống kê.",
-        "Nhiễm khuẩn sau 6 giờ 9,1%, trước 6 giờ 6,7%, khác biệt không ý nghĩa."
+        "Nhiễm khuẩn sau 6 giờ không cao hơn trước 6 giờ; khác biệt không có ý nghĩa.",
+        "Nhiễm khuẩn sau 6 giờ cao hơn hẳn trước 6 giờ, nên phải từ chối khâu.",
+        "Nhiễm khuẩn sau 6 giờ thấp hơn hẳn trước 6 giờ, nên càng muộn càng an toàn.",
+        "Chưa có bằng chứng nào so sánh nhiễm khuẩn trước và sau mốc 6 giờ."
       ],
       "correct": 0,
-      "explanation": "Mốc 6 giờ không còn là luật cứng: đoàn hệ Hà Lan 2010 (425 bệnh nhân): nhiễm khuẩn vết thương >6 giờ 6,7% so với <6 giờ 9,1% (p = 0,59, không khác biệt) — khâu bất kể đã qua bao lâu (§2.1).",
+      "explanation": "Mốc 6 giờ không còn là luật cứng: đoàn hệ Hà Lan 2010 (425 bệnh nhân): nhiễm khuẩn vết thương >6 giờ 6,7% so với <6 giờ 9,1% (p = 0,59, không khác biệt) — khâu bất kể đã qua bao lâu (§2.1). Quyết định khâu dựa vào độ sạch, mức độ dập nát và chất lượng cắt lọc, không dựa vào mốc 6 giờ.",
       "option_explanations": [
-        "Đúng: 6,7% so với 9,1%, p = 0,59, không khác biệt.",
-        "Sai: các con số bị đảo ngược và kết luận về ý nghĩa thống kê cũng sai.",
-        "Sai: các con số đúng nhưng kết luận về ý nghĩa thống kê sai (p = 0,59, không khác biệt).",
-        "Sai: các con số bị đảo ngược; nhóm sau 6 giờ nhiễm khuẩn thấp hơn, không phải cao hơn."
+        "Đúng: đoàn hệ Hà Lan 2010 (425 bệnh nhân, PMID 20584955): nhiễm khuẩn vết thương >6 giờ 6,7% so với <6 giờ 9,1% (p = 0,59, không khác biệt).",
+        "Sai: nhiễm khuẩn sau 6 giờ không cao hơn trước 6 giờ; quá 6 giờ không phải lý do từ chối khâu khi vết thương sạch và cắt lọc tốt.",
+        "Sai: nhiễm khuẩn sau 6 giờ không thấp hơn hẳn; muộn không an toàn hơn — quyết định dựa vào độ sạch và cắt lọc, không dựa vào mốc thời gian.",
+        "Sai: đã có bằng chứng so sánh trực tiếp (đoàn hệ Hà Lan 2010) và không tìm thấy khác biệt có ý nghĩa."
       ]
     },
     {
       "id": "VTPM-11",
       "type": "concept",
       "topic": "Phân loại theo thời gian Friedrich",
-      "subtopic": "Tổng quan Steen 2014",
+      "subtopic": "Mốc 6–8 giờ — có bắt buộc không",
       "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-12 Bot G 30/11/2026 — §2.1",
-      "text": "Mốc 6 giờ không còn là luật cứng. Tổng quan Steen 2014 rà soát 5 nghiên cứu lâm sàng đã kết luận điều gì về mốc thời gian?",
+      "text": "Mốc 6 giờ không còn là luật cứng. Một thầy thuốc băn khoăn có nên lấy mốc 6–8 giờ làm luật bắt buộc khi quyết định khâu vết rách sạch. Kết luận nào sau đây là đúng?",
       "options": [
-        "Cả 5 nghiên cứu đều khẳng định mốc 6 giờ là bắt buộc.",
-        "Mốc 8 giờ là bắt buộc để tránh nhiễm khuẩn vết thương.",
-        "Không nghiên cứu nào tìm thấy mốc 6–8 giờ bắt buộc.",
-        "Chỉ 1 trong 5 nghiên cứu không tìm thấy mốc 6 giờ bắt buộc."
+        "Nên lấy mốc 6 giờ làm luật bắt buộc, vì mốc này đã được khẳng định chắc chắn.",
+        "Nên lấy mốc 8 giờ làm luật bắt buộc, vì mốc 6 giờ đã bị bác bỏ hoàn toàn.",
+        "Không nên lấy mốc 6–8 giờ làm luật bắt buộc, vì chưa có bằng chứng nào bắt buộc mốc này.",
+        "Nên lấy mốc 6 giờ làm luật bắt buộc, nhưng chỉ áp dụng cho vết thương bẩn dập nát."
       ],
       "correct": 2,
-      "explanation": "Mốc 6 giờ không còn là luật cứng: tổng quan Steen 2014 — cả 5 nghiên cứu lâm sàng đều không tìm thấy mốc 6–8 giờ bắt buộc để tránh nhiễm khuẩn (§2.1).",
+      "explanation": "Mốc 6 giờ không còn là luật cứng: tổng quan Steen 2014 — cả 5 nghiên cứu lâm sàng đều không tìm thấy mốc 6–8 giờ bắt buộc để tránh nhiễm khuẩn (§2.1). Quyết định khâu dựa vào độ sạch và chất lượng cắt lọc, không dựa vào mốc thời gian.",
       "option_explanations": [
-        "Sai: cả 5 nghiên cứu đều không tìm thấy mốc bắt buộc, ngược lại hoàn toàn.",
-        "Sai: không có mốc 8 giờ bắt buộc nào được tìm thấy.",
-        "Đúng: không nghiên cứu nào tìm thấy mốc 6–8 giờ bắt buộc.",
-        "Sai: cả 5 nghiên cứu đều không tìm thấy mốc bắt buộc, không chỉ 1 nghiên cứu."
+        "Sai: mốc 6 giờ không được khẳng định chắc chắn; tổng quan Steen 2014 cho thấy không có mốc bắt buộc nào được tìm thấy.",
+        "Sai: không có mốc 8 giờ bắt buộc nào; vấn đề không phải đổi mốc 6 giờ thành mốc 8 giờ.",
+        "Đúng: tổng quan Steen 2014 — cả 5 nghiên cứu lâm sàng đều không tìm thấy mốc 6–8 giờ bắt buộc để tránh nhiễm khuẩn.",
+        "Sai: vết thương bẩn dập nát thì dù mới 2 giờ cũng không nên khâu kín; mốc 6 giờ không phải luật bắt buộc cho bất kỳ loại vết thương nào — quyết định khâu dựa vào độ sạch, mức độ dập nát và chất lượng cắt lọc, không dựa vào mốc thời gian."
       ]
     },
     {
       "id": "VTPM-12",
       "type": "vignette",
       "topic": "Phân loại theo thời gian Friedrich",
-      "subtopic": "UpToDate — khâu tới 18 giờ, mặt 24 giờ",
+      "subtopic": "Khâu tới 18 giờ, mặt 24 giờ",
       "bloom": "Apply",
       "difficulty": 3,
       "source": "SURG-12 Bot G 30/11/2026 — §2.1",
-      "text": "Mốc 6 giờ không còn là luật cứng. Một người khỏe bị rách da sạch ở cánh tay đến sau 14 giờ, và một người khác bị rách da mặt đến sau 20 giờ. Theo UpToDate (tới 01/2024), quyết định khâu nào đúng?",
+      "text": "Mốc 6 giờ không còn là luật cứng. Một người khỏe bị rách da sạch ở cánh tay đến sau 14 giờ, và một người khác bị rách da mặt đến sau 20 giờ. Quyết định khâu nào sau đây là đúng?",
       "options": [
         "Chỉ khâu vết thương ở mặt, không khâu vết rách ở cánh tay đã quá 6 giờ.",
         "Không khâu vết nào vì cả hai đều đã quá mốc 6 giờ.",
@@ -304,20 +280,20 @@
       "bloom": "Apply",
       "difficulty": 3,
       "source": "SURG-12 Bot G 30/11/2026 — §2.1",
-      "text": "Mốc 6 giờ không còn là luật cứng. Ở gãy xương hở, trong điều kiện nào thì cắt lọc trong 6 giờ không còn là yếu tố nguy cơ độc lập của nhiễm khuẩn?",
+      "text": "Mốc 6 giờ không còn là luật cứng. Một bệnh nhân gãy xương hở đang chờ cắt lọc sau chấn thương. Yếu tố nào sau đây làm cho việc cắt lọc trong 6 giờ không còn là yếu tố nguy cơ độc lập của nhiễm khuẩn?",
       "options": [
-        "Khi chưa dùng bất kỳ kháng sinh nào.",
-        "Khi gãy xương kín và không có vết thương hở nào.",
-        "Khi đã dùng kháng sinh sớm cho bệnh nhân.",
-        "Khi không cắt lọc mà chỉ băng vết thương lại cho kín."
+        "Cắt lọc kỹ, lấy hết mô hoại tử.",
+        "Vết thương sạch, ít bị ô nhiễm.",
+        "Đã dùng kháng sinh sớm ngay từ đầu.",
+        "Thời gian chờ cắt lọc rất ngắn."
       ],
       "correct": 2,
       "explanation": "Mốc 6 giờ không còn là luật cứng: ngay cả gãy xương hở — nơi mốc 6 giờ từng là luật sắt — cũng bị thách thức: nếu đã dùng kháng sinh sớm, cắt lọc trong 6 giờ không còn là yếu tố nguy cơ độc lập (Rozell 2017) (§2.1).",
       "option_explanations": [
-        "Sai: chưa dùng kháng sinh thì mốc thời gian vẫn còn ý nghĩa.",
-        "Sai: gãy xương kín không nằm trong tình huống gãy xương hở này.",
-        "Đúng: đã dùng kháng sinh sớm thì mốc 6 giờ không còn là yếu tố nguy cơ độc lập.",
-        "Sai: không cắt lọc thì nhiễm khuẩn vẫn xảy ra, bất kể mốc thời gian."
+        "Sai: cắt lọc kỹ là nguyên tắc quan trọng, nhưng yếu tố được nêu trong bài làm mốc 6 giờ mất ý nghĩa độc lập là kháng sinh sớm, không phải chất lượng cắt lọc.",
+        "Sai: gãy xương hở là vết thương ô nhiễm, không phải vết thương sạch; yếu tố được nêu trong bài là kháng sinh sớm.",
+        "Đúng: đã dùng kháng sinh sớm thì cắt lọc trong 6 giờ không còn là yếu tố nguy cơ độc lập.",
+        "Sai: thời gian chờ ngắn không phải yếu tố được nêu; mốc 6 giờ mất ý nghĩa độc lập khi đã dùng kháng sinh sớm."
       ]
     },
     {
@@ -1336,7 +1312,7 @@
       "bloom": "Understand",
       "difficulty": 1,
       "source": "SURG-12 §6 — Rửa vết thương",
-      "text": "Khi rửa và khâu vết rách đơn thuần, dùng găng sạch (không vô khuẩn) so với găng vô khuẩn thì tỉ lệ nhiễm khuẩn ra sao?\nPhát biểu nào sau đây đúng?",
+      "text": "Một trạm y tế xã chỉ có găng sạch (không vô khuẩn) để rửa và khâu vết rách đơn thuần. Có được dùng găng sạch thay cho găng vô khuẩn không, và vì sao?",
       "options": [
         "Găng sạch không làm tăng nhiễm khuẩn so với găng vô khuẩn.",
         "Găng sạch làm tăng nhiễm khuẩn nên cần găng vô khuẩn.",
@@ -1384,7 +1360,7 @@
       "bloom": "Remember",
       "difficulty": 2,
       "source": "SURG-12 §7 — Cắt lọc",
-      "text": "Theo giáo trình VN, garô hơi khi cắt lọc vết thương chi được đặt ở mức bao nhiêu?\nMức nào sau đây là đúng?",
+      "text": "Một bệnh nhân bị vết thương dập nát ở cẳng chân, cần cắt lọc, thầy thuốc đặt garo hơi ở gốc chi để cầm máu trong lúc cắt lọc. Mức garo hơi nào sau đây là đúng theo giáo trình VN?",
       "options": [
         "150 mmHg.",
         "200 mmHg.",
@@ -1797,14 +1773,14 @@
         "Sai: keo ít đau hơn và nhanh hơn chỉ khâu, không phải đau hơn và chậm hơn."
       ],
       "options": [
-        "Thẩm mỹ kém hơn hẳn chỉ khâu nhưng bung vết thương ít hơn nhiều.",
-        "Nhiễm khuẩn cao hơn hẳn chỉ khâu, thẩm mỹ cũng kém hơn hẳn.",
+        "Thẩm mỹ kém hơn chỉ khâu nhưng bung vết thương ít hơn.",
+        "Nhiễm khuẩn cao hơn chỉ khâu, thẩm mỹ cũng kém hơn.",
         "Thẩm mỹ tương đương chỉ khâu, ít đau, bung nhiều hơn một chút.",
-        "Đau hơn và chậm hơn hẳn chỉ khâu, nhưng sẹo lại đẹp hơn nhiều."
+        "Đau hơn và chậm hơn chỉ khâu, nhưng sẹo lại đẹp hơn."
       ],
       "source": "§9 Khâu vết thương — SURG-12 (bài dạy Bot G 30/11/2026)",
       "subtopic": "Keo dán mô vs chỉ khâu",
-      "text": "Theo bài, so với chỉ khâu, keo dán mô có đặc điểm nào sau đây?",
+      "text": "Một bệnh nhân bị rách nhỏ, nông, ít căng ở trán, sợ đau khi khâu bằng chỉ. Thầy thuốc tư vấn dùng keo dán mô thay cho chỉ khâu. So với chỉ khâu, keo dán mô có đặc điểm nào sau đây?",
       "topic": "Keo dán mô",
       "type": "concept"
     },
@@ -1899,8 +1875,8 @@
         "Không tiêm vắc-xin cũng không tiêm TIG."
       ],
       "source": "§11 Phòng uốn ván — SURG-12 (bài dạy Bot G 30/11/2026)",
-      "subtopic": "Bảng CDC — chưa đủ liều",
-      "text": "Một bệnh nhân bị vết thương bẩn do đất, không rõ tiền sử tiêm uốn ván. Theo bảng CDC cập nhật 10/06/2025, xử trí uốn ván nào sau đây là đúng?",
+      "subtopic": "Bảng uốn ván — chưa đủ liều",
+      "text": "Một bệnh nhân bị vết thương bẩn do đất, không rõ tiền sử tiêm uốn ván. Xử trí uốn ván nào sau đây là đúng?",
       "topic": "Phòng uốn ván",
       "type": "vignette"
     },
@@ -1923,8 +1899,8 @@
         "Tiêm vắc-xin nhắc lại vì đã quá 5 năm, không cần TIG."
       ],
       "source": "§11 Phòng uốn ván — SURG-12 (bài dạy Bot G 30/11/2026)",
-      "subtopic": "Bảng CDC — đủ liều",
-      "text": "Một bệnh nhân đã tiêm đủ ≥3 liều uốn ván, liều cuối cách đây 7 năm, nay bị vết thương dập nát bẩn. Theo bảng CDC cập nhật 10/06/2025, xử trí uốn ván nào sau đây là đúng?",
+      "subtopic": "Bảng uốn ván — đủ liều",
+      "text": "Một bệnh nhân đã tiêm đủ ≥3 liều uốn ván, liều cuối cách đây 7 năm, nay bị vết thương dập nát bẩn. Xử trí uốn ván nào sau đây là đúng?",
       "topic": "Phòng uốn ván",
       "type": "vignette"
     },
@@ -1936,7 +1912,7 @@
       "bloom": "Apply",
       "difficulty": 2,
       "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §11",
-      "text": "Một bệnh nhân bị đinh đâm xuyên sâu vào cẳng chân, vết thương dập nát và dính đất cát. Theo bảng phòng uốn ván CDC, vết thương này được xếp vào loại nào?",
+      "text": "Một bệnh nhân bị đinh đâm xuyên sâu vào cẳng chân, vết thương dập nát và dính đất cát. Để quyết định phòng uốn ván, vết thương này được xếp vào loại nào?",
       "options": [
         "Vết thương khác (bẩn) vì bệnh nhân đến muộn sau nhiều giờ.",
         "Vết thương khác (bẩn) vì đâm xuyên, dập nát và dính đất cát.",
@@ -2028,15 +2004,15 @@
       "id": "VTPM-85",
       "type": "concept",
       "topic": "Hoại thư",
-      "subtopic": "Robbins xếp hoại thư trong 6 kiểu hoại tử",
+      "subtopic": "Hoại thư trong 6 kiểu hoại tử",
       "bloom": "Remember",
       "difficulty": 2,
       "source": "Bài dạy Bot G 30/11/2026, ~/workspace/mcq-sources/SURG-12_vet-thuong-phan-mem.md, §12",
-      "text": "Theo Robbins, hoại thư được xếp như thế nào trong phân loại hoại tử?",
+      "text": "Một sinh viên thắc mắc: hoại thư có phải là một kiểu mô học riêng biệt, đứng ngoài các kiểu hoại tử khác không? Giải thích nào sau đây là đúng?",
       "options": [
-        "Hoại thư là một kiểu mô học riêng biệt, đứng ngoài 6 kiểu hoại tử của Robbins.",
+        "Hoại thư là một kiểu mô học riêng biệt, đứng ngoài 6 kiểu hoại tử.",
         "Hoại thư là một trong 6 kiểu hoại tử, dùng như thuật ngữ lâm sàng.",
-        "Hoại thư không thuộc phân loại hoại tử vì chỉ là tên gọi dân gian ngoài 6 kiểu của Robbins.",
+        "Hoại thư không thuộc phân loại hoại tử vì chỉ là tên gọi dân gian.",
         "Hoại thư là kiểu hoại tử duy nhất trong 6 kiểu luôn kèm nhiễm khuẩn thối rữa."
       ],
       "correct": 1,
@@ -2044,7 +2020,7 @@
       "option_explanations": [
         "Sai: hoại thư nằm trong 6 kiểu, không đứng ngoài phân loại.",
         "Đúng: 1 trong 6 kiểu hoại tử theo Robbins, là thuật ngữ lâm sàng chứ không phải kiểu mô học riêng.",
-        "Sai: hoại thư có vị trí trong phân loại Robbins, không phải tên gọi dân gian ngoài phân loại.",
+        "Sai: hoại thư có vị trí trong phân loại hoại tử, không phải tên gọi dân gian ngoài phân loại.",
         "Sai: hoại thư có thể vô khuẩn (dạng khô); không phải lúc nào cũng kèm nhiễm khuẩn thối rữa."
       ]
     },
@@ -2532,11 +2508,11 @@
       "id": "VTPM-106",
       "type": "vignette",
       "topic": "Mẹo thực hành",
-      "subtopic": "Mốc 6 giờ Friedrich",
+      "subtopic": "Mốc 6 giờ — dogma hay luật cứng",
       "bloom": "Apply",
       "difficulty": 3,
       "source": "SURG-12 §16 — Pitfalls; §2.1 — Mốc Friedrich (bài dạy Bot G 30/11/2026)",
-      "text": "Một bệnh nhân có vết rách sạch ở cẳng tay, đến sau 9 giờ, vết thương được cắt lọc tốt, không ô nhiễm nặng. Theo bài dạy, mốc 6 giờ Friedrich không còn là luật cứng.\nQuyết định nào đúng nhất đối với vết thương này?",
+      "text": "Một bệnh nhân có vết rách sạch ở cẳng tay, đến sau 9 giờ, vết thương được cắt lọc tốt, không ô nhiễm nặng. Mốc 6 giờ không còn là luật cứng — quyết định nào đúng nhất đối với vết thương này?",
       "options": [
         "Từ chối khâu vì đã quá 6 giờ, chỉ băng rồi để hở chờ liền.",
         "Vẫn có thể khâu kín kỳ đầu vì vết thương sạch và cắt lọc tốt.",
@@ -2560,7 +2536,7 @@
       "bloom": "Understand",
       "difficulty": 1,
       "source": "SURG-12 §6 — Rửa vết thương; §16 — Pitfalls (bài dạy Bot G 30/11/2026)",
-      "text": "Khi rửa một vết rách đơn thuần ở người khỏe, bài dạy dựa trên Cochrane 2022 cho biết điều nào sau đây về dung dịch rửa?\nPhát biểu nào sau đây đúng nhất về dung dịch rửa vết rách đơn thuần?",
+      "text": "Khi rửa một vết rách đơn thuần ở người khỏe, điều nào sau đây là đúng nhất về dung dịch rửa?",
       "options": [
         "Nước muối sinh lý bắt buộc vì nước máy gây nhiễm khuẩn nhiều hơn.",
         "Nước máy chỉ dùng được khi pha thêm chất sát khuẩn mạnh vào để diệt hết vi khuẩn.",

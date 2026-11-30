@@ -1,12 +1,9 @@
 {
-  "description": "Bank Thoát vị bẹn và thoát vị đùi (mở rộng 30/11/2026): 213 câu (HERN-02..218), bao phủ 100% ý thi được của bài SURG-26 + phụ lục Bot G 29/11 — giải phẫu, phân loại Nyhus/EHS, cơ chế, khám, chẩn đoán phân biệt, biến chứng, điều trị theo HerniaSurge; audit 30/11: giữ 30 câu nguyên văn + sửa 5 câu, loại 5 câu, thêm 178 câu mới.",
+  "description": "Bank Thoát vị bẹn và thoát vị đùi (mở rộng 30/11/2026, dọn câu hỏi nghiên cứu 30/11/2026): 196 câu (HERN-02..218, trừ 17 câu đã xóa), bao phủ 100% ý lâm sàng/giải phẫu/bệnh học của bài SURG-26 + phụ lục Bot G 29/11 (203/203 ý) — giải phẫu, phân loại Nyhus/EHS, cơ chế, khám, chẩn đoán phân biệt, biến chứng, điều trị; purge 30/11: giữ 158 câu, viết lại 38 câu (bỏ tên nghiên cứu/guideline khỏi stem và options), xóa 17 câu chỉ hỏi nghiên cứu.",
   "format": "medmcq-bank",
   "group": "Ngoại khoa",
   "id": "bank_surg26_thoat_vi_ben_dui",
   "lesson": "SURG-26",
-  "title": "SURG-26: Thoát vị bẹn và thoát vị đùi",
-  "updated": "2026-11-30T10:20:00Z",
-  "version": 1,
   "questions": [
     {
       "bloom": "Apply",
@@ -273,45 +270,21 @@
       "type": "vignette"
     },
     {
-      "bloom": "Analyze",
-      "correct": 0,
-      "difficulty": 3,
-      "explanation": "Thoát vị đùi mổ cấp cứu chiếm 36–39% so với chỉ khoảng 5% ở thoát vị bẹn, và nguy cơ nghẹt của thoát vị đùi cao gấp nhiều lần thoát vị bẹn (xác suất tích lũy nghẹt 22% sau 3 tháng và 45% sau 21 tháng, so với 2,8% sau 3 tháng và 4,5% sau 2 năm ở thoát vị bẹn), vì lỗ đùi hẹp và vòng xơ cứng không giãn được. Mổ cấp cứu thoát vị đùi làm tăng nguy cơ tử vong 10 lần, trong khi mổ chương trình thì không vượt dân số chung — vì vậy HerniaSurge quy định thoát vị đùi phải mổ kịp thời, không bao giờ theo dõi chờ.",
-      "id": "HERN-15",
-      "option_explanations": [
-        "Đúng: mổ cấp cứu 36–39%, nghẹt tích lũy 22% sau 3 tháng và 45% sau 21 tháng, cao gấp nhiều lần thoát vị bẹn.",
-        "Sai: cặp số này mô tả thoát vị bẹn, không phải thoát vị đùi; dùng nó để cho thoát vị đùi theo dõi chờ là sai.",
-        "Sai: mổ cấp cứu ~5% là số của thoát vị bẹn; nguy cơ nghẹt của thoát vị đùi là xác suất tích lũy 22% sau 3 tháng và 45% sau 21 tháng, không phải một con số 39% duy nhất.",
-        "Sai: mổ cấp cứu 36–39% là đúng cho thoát vị đùi, nhưng nguy cơ nghẹt ~5% là số của thoát vị bẹn, không phải của thoát vị đùi."
-      ],
-      "options": [
-        "Mổ cấp cứu 36–39%, nghẹt tích lũy 22% sau 3 tháng và 45% sau 21 tháng, cao gấp nhiều lần thoát vị bẹn",
-        "Mổ cấp cứu khoảng 5% và nguy cơ nghẹt khoảng 5%, tương đương với thoát vị bẹn",
-        "Mổ cấp cứu chỉ khoảng 5% nhưng nguy cơ nghẹt lại khoảng 39%, cao hơn hẳn thoát vị bẹn",
-        "Mổ cấp cứu 36–39% nhưng nguy cơ nghẹt lại chỉ khoảng 5%, tương đương thoát vị bẹn"
-      ],
-      "source": "SURG-26 §1.5 và §4.6 (Gallegos 1991); Phụ lục G: mổ cấp cứu đùi 36–39% vs bẹn ~5%",
-      "subtopic": "Vì sao thoát vị đùi phải mổ kịp thời — số liệu",
-      "text": "Một phụ nữ 70 tuổi có thoát vị đùi nhỏ bên phải, không đau, khối đẩy lên được. Bà hỏi vì sao bác sĩ khuyên mổ kịp thời thay vì theo dõi chờ như thoát vị bẹn không triệu chứng ở nam giới. Cặp số liệu nào sau đây giải thích đúng nhất quyết định này?",
-      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
-      "type": "vignette"
-    },
-    {
       "bloom": "Apply",
-      "correct": 2,
+      "correct": 1,
       "difficulty": 2,
       "explanation": "Tam giác đùi (tam giác Scarpa) có đáy là dây chằng bẹn, bờ ngoài là bờ trong của cơ may (sartorius), bờ trong là bờ ngoài của cơ khép dài (adductor longus); đỉnh là chỗ cơ may bắt chéo cơ khép dài, tiếp nối xuống ống khép. Mào chậu, cơ chậu–thắt lưng và cơ lược thuộc về sàn tam giác, còn động mạch và tĩnh mạch đùi là nội dung bên trong tam giác, không phải bờ của nó.",
       "id": "HERN-16",
       "option_explanations": [
         "Sai: bờ trong của tam giác là bờ ngoài của cơ khép dài, không phải bờ trong của cơ khép dài.",
-        "Sai: bờ ngoài là bờ trong của cơ may và bờ trong là bờ ngoài của cơ khép dài — phương án này đã đổi bên hai bờ.",
         "Đúng: trên là dây chằng bẹn, ngoài là bờ trong cơ may, trong là bờ ngoài cơ khép dài.",
+        "Sai: bờ ngoài là bờ trong của cơ may và bờ trong là bờ ngoài của cơ khép dài — phương án này đã đổi bên hai bờ.",
         "Sai: bờ ngoài của tam giác là bờ trong của cơ may, không phải bờ ngoài của cơ may."
       ],
       "options": [
         "Trên: dây chằng bẹn; ngoài: bờ trong cơ may; trong: bờ trong của cơ khép dài",
-        "Trên: dây chằng bẹn; ngoài: bờ ngoài của cơ may; trong: bờ trong của cơ khép dài",
         "Trên: dây chằng bẹn; ngoài: bờ trong cơ may; trong: bờ ngoài cơ khép dài",
+        "Trên: dây chằng bẹn; ngoài: bờ ngoài của cơ may; trong: bờ trong của cơ khép dài",
         "Trên: dây chằng bẹn; ngoài: bờ ngoài của cơ may; trong: bờ ngoài cơ khép dài"
       ],
       "source": "Giải phẫu vùng bẹn–đùi kinh điển (tam giác Scarpa); SURG-26 §1.5 (khối đùi trong tam giác Scarpa)",
@@ -391,30 +364,6 @@
       "text": "Một phụ nữ 68 tuổi được mổ cấp cứu thoát vị đùi nghẹt. Trong mổ, phẫu thuật viên thao tác sát dây chằng khuyết (lacunar ligament) ở bờ trong vòng đùi. Mạch máu nào nằm ngay sau dây chằng khuyết và có thể gây chảy máu ồ ạt nếu bị cắt phải?",
       "topic": "Corona mortis",
       "type": "vignette"
-    },
-    {
-      "bloom": "Analyze",
-      "correct": 3,
-      "difficulty": 3,
-      "explanation": "Theo tổng quan hệ thống, corona mortis gặp ở khoảng 46% nửa khung chậu; loại tĩnh mạch gặp nhiều hơn loại động mạch (tĩnh mạch khoảng 42%, động mạch khoảng 25%). Vì loại tĩnh mạch gặp nhiều hơn nên nguy cơ chảy máu tĩnh mạch khi cắt dây chằng khuyết cũng là điều phải lường trước, không chỉ mạch động mạch.",
-      "id": "HERN-20",
-      "option_explanations": [
-        "Sai: loại tĩnh mạch gặp nhiều hơn là đúng, nhưng tỉ lệ gặp chung là khoảng 46%, không phải 25%.",
-        "Sai: 25% là tỉ lệ của loại động mạch, không phải tỉ lệ gặp chung; và loại động mạch không gặp nhiều hơn loại tĩnh mạch.",
-        "Sai: tỉ lệ gặp chung khoảng 46% là đúng, nhưng loại gặp nhiều hơn là tĩnh mạch, không phải động mạch.",
-        "Đúng: khoảng 46% nửa khung chậu; tĩnh mạch (~42%) gặp nhiều hơn động mạch (~25%)."
-      ],
-      "options": [
-        "Khoảng 25% nửa khung chậu; loại tĩnh mạch gặp nhiều hơn loại động mạch",
-        "Khoảng 25% nửa khung chậu; loại động mạch gặp nhiều hơn loại tĩnh mạch",
-        "Khoảng 46% nửa khung chậu; loại động mạch gặp nhiều hơn loại tĩnh mạch",
-        "Khoảng 46% nửa khung chậu; loại tĩnh mạch gặp nhiều hơn loại động mạch"
-      ],
-      "source": "Corona mortis — tổng quan hệ thống (PMC7011932): ~46% nửa khung chậu; tĩnh mạch ~42% > động mạch ~25%",
-      "subtopic": "Corona mortis — tỉ lệ gặp và loại mạch",
-      "text": "Theo tổng quan hệ thống về giải phẫu corona mortis, vòng nối mạch máu này gặp ở khoảng bao nhiêu nửa khung chậu, và loại mạch nào gặp nhiều hơn?",
-      "topic": "Corona mortis",
-      "type": "concept"
     },
     {
       "bloom": "Apply",
@@ -657,30 +606,6 @@
       "type": "vignette"
     },
     {
-      "bloom": "Apply",
-      "correct": 2,
-      "difficulty": 3,
-      "explanation": "Theo Gallegos 1991, xác suất tích lũy nghẹt của thoát vị đùi là 22% sau 3 tháng và 45% sau 21 tháng, trong khi thoát vị bẹn chỉ là 2,8% sau 3 tháng và 4,5% sau 2 năm. Tốc độ tăng nguy cơ nghẹt nhanh nhất trong 3 tháng đầu ở cả hai loại, vì vậy trì hoãn mổ thoát vị đùi là nguy hiểm.",
-      "id": "HERN-31",
-      "option_explanations": [
-        "Sai: 2,8% là xác suất tích lũy nghẹt sau 3 tháng của thoát vị bẹn, không phải thoát vị đùi.",
-        "Sai: 4,5% là xác suất tích lũy nghẹt sau 2 năm của thoát vị bẹn, không phải sau 3 tháng của thoát vị đùi.",
-        "Đúng: xác suất tích lũy nghẹt sau 3 tháng của thoát vị đùi là 22% theo Gallegos 1991.",
-        "Sai: 45% là xác suất tích lũy nghẹt sau 21 tháng của thoát vị đùi, không phải sau 3 tháng."
-      ],
-      "options": [
-        "2,8%",
-        "4,5%",
-        "22%",
-        "45%"
-      ],
-      "source": "SURG-26 §4.6 (Gallegos 1991)",
-      "subtopic": "Xác suất tích lũy nghẹt — Gallegos 1991",
-      "text": "Một phụ nữ 70 tuổi có thoát vị đùi không triệu chứng hỏi về nguy cơ nghẹt nếu trì hoãn mổ.\nTheo nghiên cứu Gallegos 1991, xác suất tích lũy nghẹt sau 3 tháng của thoát vị đùi là bao nhiêu?",
-      "topic": "Biến chứng thoát vị",
-      "type": "vignette"
-    },
-    {
       "bloom": "Analyze",
       "correct": 0,
       "difficulty": 2,
@@ -849,484 +774,484 @@
       "type": "vignette"
     },
     {
-      "id": "HERN-41",
-      "type": "concept",
-      "topic": "Điều trị thoát vị",
-      "subtopic": "Gánh nặng bệnh tật toàn cầu",
       "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-26 §0",
-      "text": "Một bác sĩ nội trú mới hỏi vì sao mổ thoát vị vùng bẹn được coi là một kỹ thuật ngoại khoa cốt lõi mà mọi phẫu thuật viên đều phải thành thạo. Bài học ghi mỗi năm toàn thế giới có hơn 20 triệu ca mổ thoát vị vùng bẹn.\nCon số này ủng hộ kết luận nào sau đây nhất?",
+      "explanation": "Bài học §0 ghi hơn 20 triệu ca mổ thoát vị vùng bẹn mỗi năm trên toàn thế giới, nên đây là bệnh ngoại khoa thường gặp nhất và kỹ thuật mổ là kỹ năng nền tảng của phẫu thuật viên.",
+      "id": "HERN-41",
+      "option_explanations": [
+        "Sai: hơn 20 triệu ca mổ mỗi năm nghĩa là bệnh rất thường gặp, không phải hiếm.",
+        "Sai: ca thường gặp nhưng mỗi ca khác nhau về loại thoát vị, nguy cơ nghẹt và cách mổ.",
+        "Đúng: gánh nặng toàn cầu rất lớn nên mọi phẫu thuật viên đều phải thành thạo kỹ thuật này.",
+        "Sai: bài học khẳng định thoát vị bẹn không tự khỏi."
+      ],
       "options": [
         "Thoát vị vùng bẹn là bệnh hiếm, chỉ gặp ở các trung tâm chuyên sâu.",
         "Mổ thoát vị vùng bẹn chỉ cần học qua loa vì ca nào cũng giống nhau.",
         "Thoát vị vùng bẹn là bệnh ngoại khoa rất thường gặp, kỹ thuật mổ là kỹ năng nền tảng.",
         "Thoát vị vùng bẹn thường tự khỏi nên ít khi cần phẫu thuật viên."
       ],
-      "correct": 2,
-      "explanation": "Bài học §0 ghi hơn 20 triệu ca mổ thoát vị vùng bẹn mỗi năm trên toàn thế giới, nên đây là bệnh ngoại khoa thường gặp nhất và kỹ thuật mổ là kỹ năng nền tảng của phẫu thuật viên.",
-      "option_explanations": [
-        "Sai: hơn 20 triệu ca mổ mỗi năm nghĩa là bệnh rất thường gặp, không phải hiếm.",
-        "Sai: ca thường gặp nhưng mỗi ca khác nhau về loại thoát vị, nguy cơ nghẹt và cách mổ.",
-        "Đúng: gánh nặng toàn cầu rất lớn nên mọi phẫu thuật viên đều phải thành thạo kỹ thuật này.",
-        "Sai: bài học khẳng định thoát vị bẹn không tự khỏi."
-      ]
+      "source": "SURG-26 §0",
+      "subtopic": "Gánh nặng bệnh tật toàn cầu",
+      "text": "Một bác sĩ nội trú mới hỏi vì sao mổ thoát vị vùng bẹn được coi là một kỹ thuật ngoại khoa cốt lõi mà mọi phẫu thuật viên đều phải thành thạo. Bài học ghi mỗi năm toàn thế giới có hơn 20 triệu ca mổ thoát vị vùng bẹn.\nCon số này ủng hộ kết luận nào sau đây nhất?",
+      "topic": "Điều trị thoát vị",
+      "type": "concept"
     },
     {
-      "id": "HERN-42",
-      "type": "vignette",
-      "topic": "Thoát vị theo giới và tuổi",
-      "subtopic": "Nguy cơ suốt đời ở nam",
       "bloom": "Remember",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-26 §0",
-      "text": "Một bác sĩ tư vấn cho một nhóm 100 nam giới khỏe mạnh về nguy cơ thoát vị bẹn trong suốt đời. Bài học ghi nguy cơ này ở nam là 27%, tức cứ khoảng 4 nam thì 1 người bị.\nTrong nhóm 100 nam này, khoảng bao nhiêu người được dự kiến sẽ bị thoát vị bẹn trong đời?",
+      "explanation": "Bài học §0 ghi nguy cơ thoát vị bẹn suốt đời ở nam là 27%, tức cứ khoảng 4 nam thì 1 người; trong 100 nam, khoảng 27 người sẽ bị. Chỉ có 27% là con số của bài học; các con số còn lại chỉ là số gần đúng để làm nhiễu, không phải số liệu nghiên cứu.",
+      "id": "HERN-42",
+      "option_explanations": [
+        "Sai: 24% thấp hơn nguy cơ 27% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu, không phải số liệu của bài.",
+        "Đúng: 27% là nguy cơ suốt đời ở nam theo bài học.",
+        "Sai: 31% cao hơn nguy cơ 27% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu.",
+        "Sai: 38% cao hơn nhiều so với nguy cơ 27% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu."
+      ],
       "options": [
         "24%",
         "27%",
         "31%",
         "38%"
       ],
-      "correct": 1,
-      "explanation": "Bài học §0 ghi nguy cơ thoát vị bẹn suốt đời ở nam là 27%, tức cứ khoảng 4 nam thì 1 người; trong 100 nam, khoảng 27 người sẽ bị. Chỉ có 27% là con số của bài học; các con số còn lại chỉ là số gần đúng để làm nhiễu, không phải số liệu nghiên cứu.",
-      "option_explanations": [
-        "Sai: 24% thấp hơn nguy cơ 27% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu, không phải số liệu của bài.",
-        "Đúng: 27% là nguy cơ suốt đời ở nam theo bài học.",
-        "Sai: 31% cao hơn nguy cơ 27% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu.",
-        "Sai: 38% cao hơn nhiều so với nguy cơ 27% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu."
-      ]
+      "source": "SURG-26 §0",
+      "subtopic": "Nguy cơ suốt đời ở nam",
+      "text": "Một bác sĩ tư vấn cho một nhóm 100 nam giới khỏe mạnh về nguy cơ thoát vị bẹn trong suốt đời. Bài học ghi nguy cơ này ở nam là 27%, tức cứ khoảng 4 nam thì 1 người bị.\nTrong nhóm 100 nam này, khoảng bao nhiêu người được dự kiến sẽ bị thoát vị bẹn trong đời?",
+      "topic": "Thoát vị theo giới và tuổi",
+      "type": "vignette"
     },
     {
-      "id": "HERN-43",
-      "type": "concept",
-      "topic": "Thoát vị theo giới và tuổi",
-      "subtopic": "Nguy cơ phải mổ suốt đời theo giới",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §0",
-      "text": "Một sinh viên hỏi vì sao thoát vị bẹn được coi là bệnh chủ yếu của nam giới khi xét nguy cơ phải mổ trong suốt đời. Bài học ghi nguy cơ phải mổ thoát vị bẹn suốt đời là 27% ở nam và 3% ở nữ.\nCặp số liệu nào sau đây đúng với bài học?",
+      "explanation": "Bài học §0 ghi nguy cơ phải mổ thoát vị bẹn suốt đời là 27% ở nam và 3% ở nữ, chênh lệch 9 lần, nên đây là bệnh chủ yếu gặp ở nam.",
+      "id": "HERN-43",
+      "option_explanations": [
+        "Đúng: 27% ở nam và 3% ở nữ theo bài học.",
+        "Sai: đã đảo ngược hai con số giữa nam và nữ.",
+        "Sai: nguy cơ ở nữ chỉ 3%, không bằng nam.",
+        "Sai: nguy cơ ở nam là 27%, không phải 3%."
+      ],
       "options": [
         "Nam 27%, nữ 3%.",
         "Nam 3%, nữ 27%.",
         "Nam 27%, nữ 27%.",
         "Nam 3%, nữ 3%."
       ],
-      "correct": 0,
-      "explanation": "Bài học §0 ghi nguy cơ phải mổ thoát vị bẹn suốt đời là 27% ở nam và 3% ở nữ, chênh lệch 9 lần, nên đây là bệnh chủ yếu gặp ở nam.",
-      "option_explanations": [
-        "Đúng: 27% ở nam và 3% ở nữ theo bài học.",
-        "Sai: đã đảo ngược hai con số giữa nam và nữ.",
-        "Sai: nguy cơ ở nữ chỉ 3%, không bằng nam.",
-        "Sai: nguy cơ ở nam là 27%, không phải 3%."
-      ]
+      "source": "SURG-26 §0",
+      "subtopic": "Nguy cơ phải mổ suốt đời theo giới",
+      "text": "Một sinh viên hỏi vì sao thoát vị bẹn được coi là bệnh chủ yếu của nam giới khi xét nguy cơ phải mổ trong suốt đời. Bài học ghi nguy cơ phải mổ thoát vị bẹn suốt đời là 27% ở nam và 3% ở nữ.\nCặp số liệu nào sau đây đúng với bài học?",
+      "topic": "Thoát vị theo giới và tuổi",
+      "type": "concept"
     },
     {
-      "id": "HERN-44",
-      "type": "vignette",
-      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
-      "subtopic": "Tỉ lệ bẹn so với đùi",
       "bloom": "Remember",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-26 §0",
-      "text": "Một phòng khám ghi nhận 100 bệnh nhân thoát vị vùng bẹn mới trong một năm. Bài học ghi thoát vị bẹn chiếm 96% và thoát vị đùi chiếm 4% số thoát vị vùng bẹn.\nTrong 100 bệnh nhân này, khoảng bao nhiêu người được dự kiến là thoát vị đùi?",
+      "explanation": "Bài học §0 ghi thoát vị đùi chiếm 4% số thoát vị vùng bẹn, nên trong 100 ca có khoảng 4 ca là thoát vị đùi; con số nhỏ này không có nghĩa là ít nguy hiểm. Chỉ có 4% là con số của bài học; các con số còn lại chỉ là số gần đúng để làm nhiễu, không phải số liệu nghiên cứu.",
+      "id": "HERN-44",
+      "option_explanations": [
+        "Sai: 3 ca tương ứng 3%, thấp hơn tỉ lệ 4% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu.",
+        "Đúng: 4% của 100 ca là khoảng 4 ca thoát vị đùi.",
+        "Sai: 7 ca tương ứng 7%, cao hơn tỉ lệ 4% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu.",
+        "Sai: 9 ca tương ứng 9%, cao hơn gấp đôi tỉ lệ 4% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu."
+      ],
       "options": [
         "3 người",
         "4 người",
         "7 người",
         "9 người"
       ],
-      "correct": 1,
-      "explanation": "Bài học §0 ghi thoát vị đùi chiếm 4% số thoát vị vùng bẹn, nên trong 100 ca có khoảng 4 ca là thoát vị đùi; con số nhỏ này không có nghĩa là ít nguy hiểm. Chỉ có 4% là con số của bài học; các con số còn lại chỉ là số gần đúng để làm nhiễu, không phải số liệu nghiên cứu.",
-      "option_explanations": [
-        "Sai: 3 ca tương ứng 3%, thấp hơn tỉ lệ 4% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu.",
-        "Đúng: 4% của 100 ca là khoảng 4 ca thoát vị đùi.",
-        "Sai: 7 ca tương ứng 7%, cao hơn tỉ lệ 4% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu.",
-        "Sai: 9 ca tương ứng 9%, cao hơn gấp đôi tỉ lệ 4% mà bài học ghi; đây chỉ là số gần đúng làm nhiễu."
-      ]
+      "source": "SURG-26 §0",
+      "subtopic": "Tỉ lệ bẹn so với đùi",
+      "text": "Một phòng khám ghi nhận 100 bệnh nhân thoát vị vùng bẹn mới trong một năm. Bài học ghi thoát vị bẹn chiếm 96% và thoát vị đùi chiếm 4% số thoát vị vùng bẹn.\nTrong 100 bệnh nhân này, khoảng bao nhiêu người được dự kiến là thoát vị đùi?",
+      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
+      "type": "vignette"
     },
     {
-      "id": "HERN-45",
-      "type": "vignette",
-      "topic": "Cấp cứu thoát vị",
-      "subtopic": "Tử vong mổ cấp cứu so với mổ chương trình ở thoát vị đùi",
       "bloom": "Analyze",
+      "correct": 3,
       "difficulty": 3,
-      "source": "SURG-26 §0",
-      "text": "Một phụ nữ 68 tuổi có thoát vị đùi nhỏ, không đau, được phát hiện tình cờ. Bà chần chừ mổ vì chưa có triệu chứng. Bài học ghi mổ cấp cứu thoát vị đùi làm tăng nguy cơ tử vong 10 lần so với dân số chung, trong khi mổ chương trình thì nguy cơ tử vong không vượt dân số chung.\nLập luận nào sau đây giải thích đúng nhất vì sao nên mổ chương trình ngay thay vì chờ đợi?",
+      "explanation": "Bài học §0: mổ chương trình thoát vị đùi không làm tăng tử vong so với dân số chung, còn mổ cấp cứu tăng nguy cơ tử vong 10 lần; vì vậy mổ chương trình sớm là cách tránh rơi vào tình huống cấp cứu nguy hiểm.",
+      "id": "HERN-45",
+      "option_explanations": [
+        "Sai: hai loại mổ chênh lệch tử vong rất lớn, mổ cấp cứu nguy hiểm hơn nhiều.",
+        "Sai: mổ chương trình không làm tăng tử vong so với dân số chung.",
+        "Sai: mổ cấp cứu nguy hiểm hơn hẳn, không an toàn hơn mổ chương trình.",
+        "Đúng: mổ sớm khi còn chương trình giữ nguy cơ tử vong ở mức dân số chung, tránh mức tăng 10 lần của mổ cấp cứu."
+      ],
       "options": [
         "Mổ chương trình và mổ cấp cứu có nguy cơ tử vong như nhau nên chờ cũng được.",
         "Chờ đến khi có triệu chứng mới mổ vì mổ chương trình làm tăng tử vong.",
         "Mổ cấp cứu an toàn hơn mổ chương trình vì được mổ ngay trong ngày.",
         "Mổ chương trình không tăng tử vong so với dân số chung; mổ cấp cứu tăng 10 lần."
       ],
-      "correct": 3,
-      "explanation": "Bài học §0: mổ chương trình thoát vị đùi không làm tăng tử vong so với dân số chung, còn mổ cấp cứu tăng nguy cơ tử vong 10 lần; vì vậy mổ chương trình sớm là cách tránh rơi vào tình huống cấp cứu nguy hiểm.",
-      "option_explanations": [
-        "Sai: hai loại mổ chênh lệch tử vong rất lớn, mổ cấp cứu nguy hiểm hơn nhiều.",
-        "Sai: mổ chương trình không làm tăng tử vong so với dân số chung.",
-        "Sai: mổ cấp cứu nguy hiểm hơn hẳn, không an toàn hơn mổ chương trình.",
-        "Đúng: mổ sớm khi còn chương trình giữ nguy cơ tử vong ở mức dân số chung, tránh mức tăng 10 lần của mổ cấp cứu."
-      ]
+      "source": "SURG-26 §0",
+      "subtopic": "Tử vong mổ cấp cứu so với mổ chương trình ở thoát vị đùi",
+      "text": "Một phụ nữ 68 tuổi có thoát vị đùi nhỏ, không đau, được phát hiện tình cờ. Bà chần chừ mổ vì chưa có triệu chứng. Bài học ghi mổ cấp cứu thoát vị đùi làm tăng nguy cơ tử vong 10 lần so với dân số chung, trong khi mổ chương trình thì nguy cơ tử vong không vượt dân số chung.\nLập luận nào sau đây giải thích đúng nhất vì sao nên mổ chương trình ngay thay vì chờ đợi?",
+      "topic": "Cấp cứu thoát vị",
+      "type": "vignette"
     },
     {
-      "id": "HERN-46",
-      "type": "vignette",
-      "topic": "Giải phẫu ống bẹn",
-      "subtopic": "Cổ bao thoát vị và nguy cơ kẹt",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §0.1",
-      "text": "Hai bệnh nhân đều có thoát vị bẹn nắn được. Bệnh nhân A có cổ bao thoát vị hẹp, bệnh nhân B có cổ bao rộng. Bài học ghi bao thoát vị có 3 phần là cổ, thân và đáy, và cổ bao càng hẹp thì tạng càng dễ kẹt.\nBệnh nhân nào có nguy cơ cấp cứu cao hơn và vì sao?",
+      "explanation": "Bài học §0.1: cổ bao là chỗ hẹp nhất của bao thoát vị, cổ càng hẹp thì tạng càng dễ kẹt, và kích thước cổ bao quyết định phần lớn nguy cơ cấp cứu; vì vậy bệnh nhân A nguy cơ cao hơn.",
+      "id": "HERN-46",
+      "option_explanations": [
+        "Đúng: cổ bao hẹp siết chặt tạng, dễ kẹt và là yếu tố quyết định nguy cơ cấp cứu.",
+        "Sai: cổ bao rộng cho tạng trượt ra vào dễ hơn, ít kẹt hơn.",
+        "Sai: bài học khẳng định kích thước cổ bao quyết định phần lớn nguy cơ cấp cứu.",
+        "Sai: cổ bao rộng không làm tăng nguy cơ kẹt; nguy cơ kẹt gắn với cổ bao hẹp."
+      ],
       "options": [
         "Bệnh nhân A, vì cổ bao hẹp siết chặt tạng nên tạng dễ kẹt lại.",
         "Bệnh nhân B, vì cổ bao rộng nên ruột chui vào nhiều hơn.",
         "Hai bệnh nhân có nguy cơ như nhau vì kích thước cổ bao không quan trọng.",
         "Bệnh nhân B, vì cổ bao rộng làm bao thoát vị to nhanh hơn."
       ],
-      "correct": 0,
-      "explanation": "Bài học §0.1: cổ bao là chỗ hẹp nhất của bao thoát vị, cổ càng hẹp thì tạng càng dễ kẹt, và kích thước cổ bao quyết định phần lớn nguy cơ cấp cứu; vì vậy bệnh nhân A nguy cơ cao hơn.",
-      "option_explanations": [
-        "Đúng: cổ bao hẹp siết chặt tạng, dễ kẹt và là yếu tố quyết định nguy cơ cấp cứu.",
-        "Sai: cổ bao rộng cho tạng trượt ra vào dễ hơn, ít kẹt hơn.",
-        "Sai: bài học khẳng định kích thước cổ bao quyết định phần lớn nguy cơ cấp cứu.",
-        "Sai: cổ bao rộng không làm tăng nguy cơ kẹt; nguy cơ kẹt gắn với cổ bao hẹp."
-      ]
+      "source": "SURG-26 §0.1",
+      "subtopic": "Cổ bao thoát vị và nguy cơ kẹt",
+      "text": "Hai bệnh nhân đều có thoát vị bẹn nắn được. Bệnh nhân A có cổ bao thoát vị hẹp, bệnh nhân B có cổ bao rộng. Bài học ghi bao thoát vị có 3 phần là cổ, thân và đáy, và cổ bao càng hẹp thì tạng càng dễ kẹt.\nBệnh nhân nào có nguy cơ cấp cứu cao hơn và vì sao?",
+      "topic": "Giải phẫu ống bẹn",
+      "type": "vignette"
     },
     {
-      "id": "HERN-47",
-      "type": "vignette",
-      "topic": "Giải phẫu ống bẹn",
-      "subtopic": "Ống bẹn và cấu trúc đi qua",
       "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-26 §0.1",
-      "text": "Một nữ bệnh nhân 35 tuổi được mô tả giải phẫu ống bẹn trước mổ: ống dài khoảng 4 cm, từ lỗ bẹn sâu phía trong-bụng tới lỗ bẹn nông phía ngoài-da. Ở nam ống này chứa thừng tinh.\nỞ nữ, ống bẹn chứa cấu trúc nào sau đây?",
+      "explanation": "Bài học §0.1: ống bẹn dài khoảng 4 cm, từ lỗ bẹn sâu tới lỗ bẹn nông; ở nam chứa thừng tinh, ở nữ chứa dây chằng tròn đi xuống môi lớn.",
+      "id": "HERN-47",
+      "option_explanations": [
+        "Sai: thừng tinh chỉ có ở nam, không có ở nữ.",
+        "Sai: mạch máu và thần kinh đùi nằm dưới dây chằng bẹn, không đi trong ống bẹn.",
+        "Đúng: ở nữ, ống bẹn chứa dây chằng tròn đi xuống môi lớn.",
+        "Sai: dây chằng lược là bờ sau của lỗ đùi, không đi trong ống bẹn."
+      ],
       "options": [
         "Thừng tinh (spermatic cord).",
         "Mạch máu đùi và thần kinh đùi.",
         "Dây chằng tròn (round ligament).",
         "Dây chằng lược (pectineal ligament)."
       ],
-      "correct": 2,
-      "explanation": "Bài học §0.1: ống bẹn dài khoảng 4 cm, từ lỗ bẹn sâu tới lỗ bẹn nông; ở nam chứa thừng tinh, ở nữ chứa dây chằng tròn đi xuống môi lớn.",
-      "option_explanations": [
-        "Sai: thừng tinh chỉ có ở nam, không có ở nữ.",
-        "Sai: mạch máu và thần kinh đùi nằm dưới dây chằng bẹn, không đi trong ống bẹn.",
-        "Đúng: ở nữ, ống bẹn chứa dây chằng tròn đi xuống môi lớn.",
-        "Sai: dây chằng lược là bờ sau của lỗ đùi, không đi trong ống bẹn."
-      ]
+      "source": "SURG-26 §0.1",
+      "subtopic": "Ống bẹn và cấu trúc đi qua",
+      "text": "Một nữ bệnh nhân 35 tuổi được mô tả giải phẫu ống bẹn trước mổ: ống dài khoảng 4 cm, từ lỗ bẹn sâu phía trong-bụng tới lỗ bẹn nông phía ngoài-da. Ở nam ống này chứa thừng tinh.\nỞ nữ, ống bẹn chứa cấu trúc nào sau đây?",
+      "topic": "Giải phẫu ống bẹn",
+      "type": "vignette"
     },
     {
-      "id": "HERN-48",
-      "type": "vignette",
-      "topic": "Giải phẫu ống bẹn",
-      "subtopic": "Dây chằng bẹn và ống đùi",
       "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-26 §0.1",
-      "text": "Một phẫu thuật viên sờ thấy dây chằng bẹn chạy từ gai chậu trước trên tới củ mu, tạo ranh giới giữa bụng và đùi. Ngay dưới dây chằng này, phía trong mạch đùi, có một khoảng hẹp.\nKhoảng hẹp đó là gì và thoát vị nào chui qua đó?",
+      "explanation": "Bài học §0.1: dây chằng bẹn chạy từ gai chậu trước trên tới củ mu; ngay dưới nó, phía trong mạch đùi, là ống đùi, nơi thoát vị đùi chui qua.",
+      "id": "HERN-48",
+      "option_explanations": [
+        "Sai: ống bẹn nằm trên dây chằng bẹn, không nằm dưới nó.",
+        "Sai: tam giác Hesselbach nằm trên thành sau ống bẹn, phía trên dây chằng bẹn.",
+        "Sai: lỗ bẹn sâu nằm phía trong ổ bụng, ở đầu trong của ống bẹn.",
+        "Đúng: ống đùi nằm ngay dưới dây chằng bẹn, phía trong mạch đùi, là đường đi của thoát vị đùi."
+      ],
       "options": [
         "Ống bẹn, nơi thoát vị bẹn gián tiếp chui qua.",
         "Tam giác Hesselbach, nơi thoát vị trực tiếp chui qua.",
         "Lỗ bẹn sâu, nơi thừng tinh đi vào ống bẹn.",
         "Ống đùi, nơi thoát vị đùi chui qua."
       ],
-      "correct": 3,
-      "explanation": "Bài học §0.1: dây chằng bẹn chạy từ gai chậu trước trên tới củ mu; ngay dưới nó, phía trong mạch đùi, là ống đùi, nơi thoát vị đùi chui qua.",
-      "option_explanations": [
-        "Sai: ống bẹn nằm trên dây chằng bẹn, không nằm dưới nó.",
-        "Sai: tam giác Hesselbach nằm trên thành sau ống bẹn, phía trên dây chằng bẹn.",
-        "Sai: lỗ bẹn sâu nằm phía trong ổ bụng, ở đầu trong của ống bẹn.",
-        "Đúng: ống đùi nằm ngay dưới dây chằng bẹn, phía trong mạch đùi, là đường đi của thoát vị đùi."
-      ]
+      "source": "SURG-26 §0.1",
+      "subtopic": "Dây chằng bẹn và ống đùi",
+      "text": "Một phẫu thuật viên sờ thấy dây chằng bẹn chạy từ gai chậu trước trên tới củ mu, tạo ranh giới giữa bụng và đùi. Ngay dưới dây chằng này, phía trong mạch đùi, có một khoảng hẹp.\nKhoảng hẹp đó là gì và thoát vị nào chui qua đó?",
+      "topic": "Giải phẫu ống bẹn",
+      "type": "vignette"
     },
     {
-      "id": "HERN-49",
-      "type": "vignette",
-      "topic": "Giải phẫu ống bẹn",
-      "subtopic": "Động mạch thượng vị dưới làm mốc phân biệt",
       "bloom": "Analyze",
+      "correct": 3,
       "difficulty": 3,
-      "source": "SURG-26 §0.1",
-      "text": "Trong mổ thoát vị bẹn, phẫu thuật viên thấy bao thoát vị nằm phía ngoài (lateral) so với động mạch thượng vị dưới, đi theo thừng tinh. Bài học ghi động mạch thượng vị dưới chạy lên phía trong lỗ bẹn sâu, và vị trí bao thoát vị so với động mạch này phân biệt hai loại thoát vị bẹn.\nBao thoát vị này thuộc loại nào?",
+      "explanation": "Bài học §0.1 và §1.4: động mạch thượng vị dưới là mốc phân biệt; bao thoát vị nằm phía ngoài động mạch, đi qua lỗ bẹn sâu theo thừng tinh, là thoát vị bẹn gián tiếp, còn thoát vị trực tiếp nằm phía trong động mạch.",
+      "id": "HERN-49",
+      "option_explanations": [
+        "Sai: thoát vị trực tiếp nằm phía trong động mạch thượng vị dưới, chui qua tam giác Hesselbach.",
+        "Sai: thoát vị trượt được định nghĩa theo tạng tạo thành bao, không theo vị trí so với động mạch này.",
+        "Sai: thoát vị đùi chui qua ống đùi dưới dây chằng bẹn, không theo thừng tinh.",
+        "Đúng: bao phía ngoài động mạch thượng vị dưới, qua lỗ bẹn sâu theo thừng tinh, là thoát vị gián tiếp."
+      ],
       "options": [
         "Thoát vị bẹn trực tiếp, vì bao nằm ngoài động mạch thượng vị dưới.",
         "Thoát vị trượt, vì bao nằm ngoài động mạch thượng vị dưới.",
         "Thoát vị đùi, vì bao nằm ngoài động mạch thượng vị dưới.",
         "Thoát vị bẹn gián tiếp, vì bao nằm ngoài động mạch thượng vị dưới."
       ],
-      "correct": 3,
-      "explanation": "Bài học §0.1 và §1.4: động mạch thượng vị dưới là mốc phân biệt; bao thoát vị nằm phía ngoài động mạch, đi qua lỗ bẹn sâu theo thừng tinh, là thoát vị bẹn gián tiếp, còn thoát vị trực tiếp nằm phía trong động mạch.",
-      "option_explanations": [
-        "Sai: thoát vị trực tiếp nằm phía trong động mạch thượng vị dưới, chui qua tam giác Hesselbach.",
-        "Sai: thoát vị trượt được định nghĩa theo tạng tạo thành bao, không theo vị trí so với động mạch này.",
-        "Sai: thoát vị đùi chui qua ống đùi dưới dây chằng bẹn, không theo thừng tinh.",
-        "Đúng: bao phía ngoài động mạch thượng vị dưới, qua lỗ bẹn sâu theo thừng tinh, là thoát vị gián tiếp."
-      ]
+      "source": "SURG-26 §0.1",
+      "subtopic": "Động mạch thượng vị dưới làm mốc phân biệt",
+      "text": "Trong mổ thoát vị bẹn, phẫu thuật viên thấy bao thoát vị nằm phía ngoài (lateral) so với động mạch thượng vị dưới, đi theo thừng tinh. Bài học ghi động mạch thượng vị dưới chạy lên phía trong lỗ bẹn sâu, và vị trí bao thoát vị so với động mạch này phân biệt hai loại thoát vị bẹn.\nBao thoát vị này thuộc loại nào?",
+      "topic": "Giải phẫu ống bẹn",
+      "type": "vignette"
     },
     {
-      "id": "HERN-50",
-      "type": "vignette",
-      "topic": "Cơ chế bảo vệ ống bẹn",
-      "subtopic": "Tăng áp lực ổ bụng làm nặng thoát vị",
       "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-26 §0.1",
-      "text": "Một nam bệnh nhân 68 tuổi có thoát vị bẹn nhỏ. Ông có ho mạn do bệnh phổi tắc nghẽn mạn tính, táo bón phải rặn nhiều mỗi ngày và phì đại tiền liệt tuyến gây bí tiểu phải rặn. Bài học liệt kê các tình huống làm tăng áp lực ổ bụng tạo ra và làm nặng thêm thoát vị.\nYếu tố nào sau đây ở bệnh nhân này KHÔNG thuộc nhóm làm tăng áp lực ổ bụng theo bài học?",
+      "explanation": "Bài học §0.1 liệt kê ho mạn, táo bón rặn nhiều, bí tiểu rặn, mang vác nặng, béo phì và có thai là các tình huống tăng áp lực ổ bụng; nằm nghỉ không làm tăng áp lực ổ bụng mà còn giảm lực đẩy lên thành bụng.",
+      "id": "HERN-50",
+      "option_explanations": [
+        "Sai: ho mạn là một tình huống tăng áp lực ổ bụng điển hình trong bài học.",
+        "Sai: táo bón phải rặn nhiều làm tăng áp lực ổ bụng lặp lại mỗi ngày.",
+        "Sai: bí tiểu phải rặn cũng làm tăng áp lực ổ bụng theo bài học.",
+        "Đúng: nằm nghỉ không tăng áp lực ổ bụng, trái với ho, rặn do táo bón và bí tiểu."
+      ],
       "options": [
         "Ho mạn tính kéo dài nhiều năm.",
         "Táo bón phải rặn nhiều mỗi ngày.",
         "Bí tiểu phải rặn do phì đại tiền liệt tuyến.",
         "Nằm nghỉ trên giường và hạn chế vận động."
       ],
-      "correct": 3,
-      "explanation": "Bài học §0.1 liệt kê ho mạn, táo bón rặn nhiều, bí tiểu rặn, mang vác nặng, béo phì và có thai là các tình huống tăng áp lực ổ bụng; nằm nghỉ không làm tăng áp lực ổ bụng mà còn giảm lực đẩy lên thành bụng.",
-      "option_explanations": [
-        "Sai: ho mạn là một tình huống tăng áp lực ổ bụng điển hình trong bài học.",
-        "Sai: táo bón phải rặn nhiều làm tăng áp lực ổ bụng lặp lại mỗi ngày.",
-        "Sai: bí tiểu phải rặn cũng làm tăng áp lực ổ bụng theo bài học.",
-        "Đúng: nằm nghỉ không tăng áp lực ổ bụng, trái với ho, rặn do táo bón và bí tiểu."
-      ]
+      "source": "SURG-26 §0.1",
+      "subtopic": "Tăng áp lực ổ bụng làm nặng thoát vị",
+      "text": "Một nam bệnh nhân 68 tuổi có thoát vị bẹn nhỏ. Ông có ho mạn do bệnh phổi tắc nghẽn mạn tính, táo bón phải rặn nhiều mỗi ngày và phì đại tiền liệt tuyến gây bí tiểu phải rặn. Bài học liệt kê các tình huống làm tăng áp lực ổ bụng tạo ra và làm nặng thêm thoát vị.\nYếu tố nào sau đây ở bệnh nhân này KHÔNG thuộc nhóm làm tăng áp lực ổ bụng theo bài học?",
+      "topic": "Cơ chế bảo vệ ống bẹn",
+      "type": "vignette"
     },
     {
-      "id": "HERN-51",
-      "type": "vignette",
-      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
-      "subtopic": "Định nghĩa và ranh giới bẹn–đùi",
       "bloom": "Analyze",
+      "correct": 2,
       "difficulty": 3,
-      "source": "SURG-26 §1.1",
-      "text": "Một bệnh nhân có khối phồng vùng bẹn nằm dưới dây chằng bẹn. Một học viên nói rằng khối này cũng là thoát vị bẹn, chỉ khác vị trí một chút. Bài học khẳng định thoát vị bẹn qua ống bẹn nằm trên dây chằng bẹn, thoát vị đùi qua ống đùi nằm dưới dây chằng bẹn, và hai loại không được gộp chung.\nVì sao không được gộp hai loại này thành một bệnh duy nhất?",
+      "explanation": "Bài học §1.1: thoát vị bẹn và thoát vị đùi khác nhau về giải phẫu, đối tượng hay gặp, nguy cơ nghẹt và cách mổ, nên không được gộp chung thành một bệnh duy nhất; gộp chung sẽ dẫn tới bỏ sót thoát vị đùi nguy hiểm.",
+      "id": "HERN-51",
+      "option_explanations": [
+        "Sai: nguy cơ nghẹt của thoát vị đùi cao hơn hẳn và cách mổ khác thoát vị bẹn.",
+        "Sai: thoát vị bẹn không tự khỏi, và thoát vị đùi cũng không tự khỏi.",
+        "Đúng: đây chính là 4 điểm khác biệt mà bài học nêu để cấm gộp hai loại.",
+        "Sai: thoát vị đùi hay gặp ở nữ lớn tuổi, không phải chỉ ở trẻ em."
+      ],
       "options": [
         "Vì hai loại có cùng nguy cơ nghẹt và cùng một cách mổ duy nhất.",
         "Vì thoát vị đùi luôn tự khỏi còn thoát vị bẹn thì không bao giờ tự khỏi.",
         "Vì hai loại khác nhau về giải phẫu, đối tượng hay gặp, nguy cơ nghẹt và cách mổ.",
         "Vì thoát vị đùi chỉ gặp ở trẻ em còn thoát vị bẹn chỉ gặp ở người lớn."
       ],
-      "correct": 2,
-      "explanation": "Bài học §1.1: thoát vị bẹn và thoát vị đùi khác nhau về giải phẫu, đối tượng hay gặp, nguy cơ nghẹt và cách mổ, nên không được gộp chung thành một bệnh duy nhất; gộp chung sẽ dẫn tới bỏ sót thoát vị đùi nguy hiểm.",
-      "option_explanations": [
-        "Sai: nguy cơ nghẹt của thoát vị đùi cao hơn hẳn và cách mổ khác thoát vị bẹn.",
-        "Sai: thoát vị bẹn không tự khỏi, và thoát vị đùi cũng không tự khỏi.",
-        "Đúng: đây chính là 4 điểm khác biệt mà bài học nêu để cấm gộp hai loại.",
-        "Sai: thoát vị đùi hay gặp ở nữ lớn tuổi, không phải chỉ ở trẻ em."
-      ]
+      "source": "SURG-26 §1.1",
+      "subtopic": "Định nghĩa và ranh giới bẹn–đùi",
+      "text": "Một bệnh nhân có khối phồng vùng bẹn nằm dưới dây chằng bẹn. Một học viên nói rằng khối này cũng là thoát vị bẹn, chỉ khác vị trí một chút. Bài học khẳng định thoát vị bẹn qua ống bẹn nằm trên dây chằng bẹn, thoát vị đùi qua ống đùi nằm dưới dây chằng bẹn, và hai loại không được gộp chung.\nVì sao không được gộp hai loại này thành một bệnh duy nhất?",
+      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
+      "type": "vignette"
     },
     {
-      "id": "HERN-52",
-      "type": "vignette",
-      "topic": "Chuỗi cơ chế kẹt–nghẹt–hoại tử",
-      "subtopic": "Ba trạng thái nắn được – kẹt – nghẹt",
       "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-26 §1.1",
-      "text": "Một bệnh nhân có khối thoát vị bẹn căng, ấn không xẹp, đẩy lên không được, nhưng chưa có dấu hiệu thiếu máu ruột: khối chưa căng cứng, da trên khối chưa đỏ và nóng, bệnh nhân chưa sốt. Bài học chia 3 trạng thái nắn được, kẹt và nghẹt là 3 nấc của cùng một quá trình.\nTrạng thái này là gì và điểm mấu chốt phân biệt nó với nghẹt là gì?",
+      "explanation": "Bài học §1.1: kẹt là tạng không đẩy trở lại được nhưng máu nuôi vẫn còn; nghẹt là mạch máu bị chèn tới thiếu máu và hoại tử. Khối này không đẩy lên được nhưng chưa có dấu hiệu thiếu máu nên là kẹt, chưa phải nghẹt.",
+      "id": "HERN-52",
+      "option_explanations": [
+        "Sai: khối đã không đẩy lên được nên không còn là nắn được.",
+        "Sai: chỉ căng chưa đủ kết luận nghẹt; nghẹt cần mạch máu bị chèn tới thiếu máu và hoại tử.",
+        "Đúng: kẹt là không đẩy lên được nhưng máu nuôi còn, khác nghẹt ở chỗ mạch máu chưa bị chèn tới thiếu máu.",
+        "Sai: không đẩy lên được chưa có nghĩa là ruột đã hoại tử; hoại tử chỉ xảy ra khi mạch máu bị chèn."
+      ],
       "options": [
         "Nắn được, vì khối vẫn đẩy trở lại được vào ổ bụng.",
         "Nghẹt, vì khối căng nghĩa là mạch máu đã bị chèn hoàn toàn.",
         "Kẹt, vì tạng không đẩy lên được nhưng máu nuôi tạng vẫn còn.",
         "Hoại tử, vì khối không đẩy lên được nghĩa là ruột đã chết."
       ],
-      "correct": 2,
-      "explanation": "Bài học §1.1: kẹt là tạng không đẩy trở lại được nhưng máu nuôi vẫn còn; nghẹt là mạch máu bị chèn tới thiếu máu và hoại tử. Khối này không đẩy lên được nhưng chưa có dấu hiệu thiếu máu nên là kẹt, chưa phải nghẹt.",
-      "option_explanations": [
-        "Sai: khối đã không đẩy lên được nên không còn là nắn được.",
-        "Sai: chỉ căng chưa đủ kết luận nghẹt; nghẹt cần mạch máu bị chèn tới thiếu máu và hoại tử.",
-        "Đúng: kẹt là không đẩy lên được nhưng máu nuôi còn, khác nghẹt ở chỗ mạch máu chưa bị chèn tới thiếu máu.",
-        "Sai: không đẩy lên được chưa có nghĩa là ruột đã hoại tử; hoại tử chỉ xảy ra khi mạch máu bị chèn."
-      ]
+      "source": "SURG-26 §1.1",
+      "subtopic": "Ba trạng thái nắn được – kẹt – nghẹt",
+      "text": "Một bệnh nhân có khối thoát vị bẹn căng, ấn không xẹp, đẩy lên không được, nhưng chưa có dấu hiệu thiếu máu ruột: khối chưa căng cứng, da trên khối chưa đỏ và nóng, bệnh nhân chưa sốt. Bài học chia 3 trạng thái nắn được, kẹt và nghẹt là 3 nấc của cùng một quá trình.\nTrạng thái này là gì và điểm mấu chốt phân biệt nó với nghẹt là gì?",
+      "topic": "Chuỗi cơ chế kẹt–nghẹt–hoại tử",
+      "type": "vignette"
     },
     {
-      "id": "HERN-53",
-      "type": "vignette",
-      "topic": "Thăm khám thoát vị",
-      "subtopic": "Thoát vị ẩn",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §1.1",
-      "text": "Một nam bệnh nhân 45 tuổi đau vùng bẹn phải nhiều tuần, đau tăng khi đứng lâu và mang vác, nhưng khám không sờ thấy khối phồng rõ ràng nào. Bài học mô tả một loại thoát vị gây đau vùng bẹn nhưng khám không sờ thấy khối phồng rõ.\nChẩn đoán cần nghĩ tới nhất và bước xác nhận là gì?",
+      "explanation": "Bài học §1.1: thoát vị ẩn gây đau vùng bẹn nhưng khám không sờ thấy khối phồng rõ, cần chẩn đoán hình ảnh để xác nhận; không có khối sờ được không có nghĩa là không có thoát vị.",
+      "id": "HERN-53",
+      "option_explanations": [
+        "Đúng: đau bẹn kéo dài mà khám không thấy khối là hình ảnh của thoát vị ẩn, cần hình ảnh xác nhận.",
+        "Sai: thoát vị kẹt có khối căng không đẩy lên được, còn ở đây khám không thấy khối rõ.",
+        "Sai: u mỡ dây tinh là một khối sờ được, không giải thích được đau bẹn mà không có khối.",
+        "Sai: hạch bẹn to sờ thấy khối chắc, không phù hợp với khám không thấy khối rõ."
+      ],
       "options": [
         "Thoát vị ẩn, cần chẩn đoán hình ảnh để xác nhận.",
         "Thoát vị kẹt, xác nhận bằng cách nắn mạnh khối thoát vị.",
         "U mỡ dây tinh, xác nhận bằng cách chờ khối tự xẹp khi nằm.",
         "Hạch bẹn to, xác nhận bằng cách sờ thấy hạch chắc không đau."
       ],
-      "correct": 0,
-      "explanation": "Bài học §1.1: thoát vị ẩn gây đau vùng bẹn nhưng khám không sờ thấy khối phồng rõ, cần chẩn đoán hình ảnh để xác nhận; không có khối sờ được không có nghĩa là không có thoát vị.",
-      "option_explanations": [
-        "Đúng: đau bẹn kéo dài mà khám không thấy khối là hình ảnh của thoát vị ẩn, cần hình ảnh xác nhận.",
-        "Sai: thoát vị kẹt có khối căng không đẩy lên được, còn ở đây khám không thấy khối rõ.",
-        "Sai: u mỡ dây tinh là một khối sờ được, không giải thích được đau bẹn mà không có khối.",
-        "Sai: hạch bẹn to sờ thấy khối chắc, không phù hợp với khám không thấy khối rõ."
-      ]
+      "source": "SURG-26 §1.1",
+      "subtopic": "Thoát vị ẩn",
+      "text": "Một nam bệnh nhân 45 tuổi đau vùng bẹn phải nhiều tuần, đau tăng khi đứng lâu và mang vác, nhưng khám không sờ thấy khối phồng rõ ràng nào. Bài học mô tả một loại thoát vị gây đau vùng bẹn nhưng khám không sờ thấy khối phồng rõ.\nChẩn đoán cần nghĩ tới nhất và bước xác nhận là gì?",
+      "topic": "Thăm khám thoát vị",
+      "type": "vignette"
     },
     {
-      "id": "HERN-54",
-      "type": "concept",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Hạn chế của phân loại Nyhus",
       "bloom": "Analyze",
+      "correct": 3,
       "difficulty": 3,
-      "source": "SURG-26 §1.2",
-      "text": "Một phẫu thuật viên ghi mã Nyhus cho một thoát vị nhưng đồng nghiệp phàn nàn rằng mã này không cho biết khiếm khuyết rộng bao nhiêu và đây là thoát vị nguyên phát hay tái phát. Bài học ghi đây chính là hạn chế của phân loại Nyhus.\nVì hạn chế này, HerniaSurge khuyên làm gì thêm?",
+      "explanation": "Bài học §1.2: Nyhus không ghi kích thước khiếm khuyết và không phân biệt nguyên phát với tái phát một cách hệ thống, nên HerniaSurge khuyên dùng thêm phân loại EHS, vốn ghi cả vị trí, kích thước và nguyên phát hay tái phát.",
+      "id": "HERN-54",
+      "option_explanations": [
+        "Sai: ghi chú tự do không phải một phân loại có hệ thống; kích thước và nguyên phát hay tái phát vẫn không được ghi chuẩn hoá để phân tầng và kiểm toán.",
+        "Sai: chỉ ghi vị trí thì EHS mất đúng hai trường bổ sung so với Nyhus là kích thước khiếm khuyết và nguyên phát hay tái phát.",
+        "Sai: chỉ ghi kích thước mà bỏ vị trí thì vẫn thiếu thông tin phân tầng; EHS ghi cả vị trí, kích thước và nguyên phát hay tái phát.",
+        "Đúng: EHS bổ sung đúng hai điểm Nyhus thiếu là kích thước khiếm khuyết và nguyên phát hay tái phát."
+      ],
       "options": [
-        "Bỏ hẳn phân loại Nyhus và chỉ dùng khám lâm sàng để mô tả thoát vị.",
-        "Dùng thêm siêu âm để thay thế hoàn toàn mọi phân loại thoát vị.",
-        "Chỉ ghi tên bệnh nhân và ngày mổ thay cho mọi phân loại thoát vị.",
+        "Chỉ dùng phân loại Nyhus nhưng ghi thêm kích thước khiếm khuyết vào phần ghi chú tự do.",
+        "Dùng thêm phân loại EHS nhưng chỉ ghi vị trí thoát vị, bỏ qua kích thước và nguyên phát hay tái phát.",
+        "Dùng thêm phân loại chỉ theo kích thước bao thoát vị (nhỏ/vừa/lớn), không ghi vị trí hay nguyên phát/tái phát.",
         "Dùng thêm EHS: EHS ghi kích thước khiếm khuyết và phân biệt nguyên phát với tái phát."
       ],
-      "correct": 3,
-      "explanation": "Bài học §1.2: Nyhus không ghi kích thước khiếm khuyết và không phân biệt nguyên phát với tái phát một cách hệ thống, nên HerniaSurge khuyên dùng thêm phân loại EHS, vốn ghi cả vị trí, kích thước và nguyên phát hay tái phát.",
-      "option_explanations": [
-        "Sai: bài học không khuyên bỏ Nyhus; Nyhus vẫn dùng trong thi và giao tiếp lâm sàng.",
-        "Sai: siêu âm là xét nghiệm hình ảnh, không thay thế phân loại mô tả thoát vị.",
-        "Sai: tên bệnh nhân và ngày mổ không mô tả được đặc điểm của thoát vị.",
-        "Đúng: EHS bổ sung đúng hai điểm Nyhus thiếu là kích thước khiếm khuyết và nguyên phát hay tái phát."
-      ]
+      "source": "SURG-26 §1.2",
+      "subtopic": "Hạn chế của phân loại Nyhus",
+      "text": "Một phẫu thuật viên ghi mã Nyhus cho một thoát vị nhưng đồng nghiệp phàn nàn rằng mã này không cho biết khiếm khuyết rộng bao nhiêu và đây là thoát vị nguyên phát hay tái phát. Bài học ghi đây chính là hạn chế của phân loại Nyhus.\nVì hạn chế này, nên dùng thêm phân loại nào?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "concept"
     },
     {
-      "id": "HERN-55",
-      "type": "vignette",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Nyhus type 1",
       "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-26 §1.2",
-      "text": "Trong mổ một thoát vị bẹn gián tiếp ở một thanh niên 20 tuổi, phẫu thuật viên ghi nhận lỗ bẹn trong (deep inguinal ring) còn bình thường, không giãn, bao thoát vị đi theo thừng tinh. Bài học mô tả Nyhus type 1 là thoát vị gián tiếp với lỗ bẹn trong bình thường, thường gặp ở trẻ em và thanh niên do ống phúc mạc–tinh mạc còn mở.\nTheo phân loại Nyhus, đây là type nào?",
+      "explanation": "Bài học §1.2: Nyhus type 1 là thoát vị gián tiếp, lỗ bẹn trong bình thường, thường gặp ở trẻ em và thanh niên do ống phúc mạc–tinh mạc còn mở; đúng với mô tả lỗ bẹn trong bình thường trong mổ này.",
+      "id": "HERN-55",
+      "option_explanations": [
+        "Sai: type 3A là thoát vị trực tiếp qua thành sau, không phải gián tiếp theo thừng tinh.",
+        "Sai: type 2 cũng là gián tiếp nhưng lỗ bẹn trong đã giãn, trái với mô tả.",
+        "Đúng: gián tiếp với lỗ bẹn trong bình thường là định nghĩa của Nyhus type 1.",
+        "Sai: type 3C là thoát vị đùi, không phải thoát vị bẹn gián tiếp."
+      ],
       "options": [
         "Nyhus type 3A: trực tiếp, khiếm khuyết thành sau ống bẹn.",
         "Nyhus type 2: gián tiếp, lỗ bẹn trong giãn rộng.",
         "Nyhus type 1: gián tiếp, lỗ bẹn trong bình thường.",
         "Nyhus type 3C: thoát vị đùi qua ống đùi."
       ],
-      "correct": 2,
-      "explanation": "Bài học §1.2: Nyhus type 1 là thoát vị gián tiếp, lỗ bẹn trong bình thường, thường gặp ở trẻ em và thanh niên do ống phúc mạc–tinh mạc còn mở; đúng với mô tả lỗ bẹn trong bình thường trong mổ này.",
-      "option_explanations": [
-        "Sai: type 3A là thoát vị trực tiếp qua thành sau, không phải gián tiếp theo thừng tinh.",
-        "Sai: type 2 cũng là gián tiếp nhưng lỗ bẹn trong đã giãn, trái với mô tả.",
-        "Đúng: gián tiếp với lỗ bẹn trong bình thường là định nghĩa của Nyhus type 1.",
-        "Sai: type 3C là thoát vị đùi, không phải thoát vị bẹn gián tiếp."
-      ]
+      "source": "SURG-26 §1.2",
+      "subtopic": "Nyhus type 1",
+      "text": "Trong mổ một thoát vị bẹn gián tiếp ở một thanh niên 20 tuổi, phẫu thuật viên ghi nhận lỗ bẹn trong (deep inguinal ring) còn bình thường, không giãn, bao thoát vị đi theo thừng tinh. Bài học mô tả Nyhus type 1 là thoát vị gián tiếp với lỗ bẹn trong bình thường, thường gặp ở trẻ em và thanh niên do ống phúc mạc–tinh mạc còn mở.\nTheo phân loại Nyhus, đây là type nào?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "vignette"
     },
     {
-      "id": "HERN-56",
-      "type": "vignette",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Nyhus type 3A",
       "bloom": "Apply",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-26 §1.2",
-      "text": "Trong mổ một cụ ông 74 tuổi, phẫu thuật viên thấy bao thoát vị chui thẳng qua thành sau ống bẹn tại tam giác Hesselbach, bao nằm ngoài thừng tinh. Bài học mô tả Nyhus type 3A là thoát vị trực tiếp với khiếm khuyết thành sau ống bẹn tại tam giác Hesselbach.\nTheo phân loại Nyhus, đây là type nào?",
+      "explanation": "Bài học §1.2: Nyhus type 3A là thoát vị trực tiếp, khiếm khuyết thành sau ống bẹn tại tam giác Hesselbach; đúng với bao chui qua thành sau tại tam giác này và nằm ngoài thừng tinh.",
+      "id": "HERN-56",
+      "option_explanations": [
+        "Sai: type 1 là gián tiếp ở trẻ em, lỗ bẹn trong bình thường, không phải trực tiếp.",
+        "Đúng: trực tiếp với khiếm khuyết thành sau tại tam giác Hesselbach là type 3A.",
+        "Sai: type 2 là gián tiếp với thành sau còn nguyên, trái với khiếm khuyết thành sau ở đây.",
+        "Sai: type 3B là thoát vị quần, vừa có phần gián tiếp vừa có phần trực tiếp."
+      ],
       "options": [
         "Nyhus type 1: gián tiếp, lỗ bẹn trong bình thường.",
         "Nyhus type 3A: trực tiếp, khiếm khuyết thành sau tại tam giác Hesselbach.",
         "Nyhus type 2: gián tiếp, lỗ bẹn trong giãn nhưng thành sau còn nguyên.",
         "Nyhus type 3B: gián tiếp lớn kèm thành sau yếu, thoát vị quần."
       ],
-      "correct": 1,
-      "explanation": "Bài học §1.2: Nyhus type 3A là thoát vị trực tiếp, khiếm khuyết thành sau ống bẹn tại tam giác Hesselbach; đúng với bao chui qua thành sau tại tam giác này và nằm ngoài thừng tinh.",
-      "option_explanations": [
-        "Sai: type 1 là gián tiếp ở trẻ em, lỗ bẹn trong bình thường, không phải trực tiếp.",
-        "Đúng: trực tiếp với khiếm khuyết thành sau tại tam giác Hesselbach là type 3A.",
-        "Sai: type 2 là gián tiếp với thành sau còn nguyên, trái với khiếm khuyết thành sau ở đây.",
-        "Sai: type 3B là thoát vị quần, vừa có phần gián tiếp vừa có phần trực tiếp."
-      ]
+      "source": "SURG-26 §1.2",
+      "subtopic": "Nyhus type 3A",
+      "text": "Trong mổ một cụ ông 74 tuổi, phẫu thuật viên thấy bao thoát vị chui thẳng qua thành sau ống bẹn tại tam giác Hesselbach, bao nằm ngoài thừng tinh. Bài học mô tả Nyhus type 3A là thoát vị trực tiếp với khiếm khuyết thành sau ống bẹn tại tam giác Hesselbach.\nTheo phân loại Nyhus, đây là type nào?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "vignette"
     },
     {
-      "id": "HERN-57",
-      "type": "concept",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Nyhus type 3B — thoát vị quần",
       "bloom": "Analyze",
+      "correct": 2,
       "difficulty": 3,
-      "source": "SURG-26 §1.2",
-      "text": "Một học viên hỏi vì sao một thoát vị được gọi là thoát vị quần (pantaloon). Bài học ghi Nyhus type 3B là thoát vị gián tiếp lớn kèm thành sau yếu, và bao thoát vị vừa có phần gián tiếp vừa có phần trực tiếp, giống như 2 ống quần.\nĐiều nào sau đây giải thích đúng nhất tên gọi thoát vị quần?",
+      "explanation": "Bài học §1.2: Nyhus type 3B là thoát vị gián tiếp lớn kèm thành sau yếu, bao vừa có phần gián tiếp vừa có phần trực tiếp, nên gọi là thoát vị quần vì giống 2 ống quần.",
+      "id": "HERN-57",
+      "option_explanations": [
+        "Sai: chỉ có phần trực tiếp thì là type 3A, không phải thoát vị quần.",
+        "Sai: chỉ có phần gián tiếp thì là type 1 hoặc type 2, không phải type 3B.",
+        "Đúng: bao có cả hai phần gián tiếp và trực tiếp là định nghĩa của thoát vị quần type 3B.",
+        "Sai: thoát vị đùi là type 3C, không phải thoát vị quần."
+      ],
       "options": [
         "Bao thoát vị chỉ có phần trực tiếp chui qua tam giác Hesselbach.",
         "Bao thoát vị chỉ có phần gián tiếp đi theo thừng tinh xuống bìu.",
         "Bao thoát vị vừa có phần gián tiếp vừa có phần trực tiếp, như 2 ống quần.",
         "Bao thoát vị là thoát vị đùi chui qua ống đùi dưới dây chằng bẹn."
       ],
-      "correct": 2,
-      "explanation": "Bài học §1.2: Nyhus type 3B là thoát vị gián tiếp lớn kèm thành sau yếu, bao vừa có phần gián tiếp vừa có phần trực tiếp, nên gọi là thoát vị quần vì giống 2 ống quần.",
-      "option_explanations": [
-        "Sai: chỉ có phần trực tiếp thì là type 3A, không phải thoát vị quần.",
-        "Sai: chỉ có phần gián tiếp thì là type 1 hoặc type 2, không phải type 3B.",
-        "Đúng: bao có cả hai phần gián tiếp và trực tiếp là định nghĩa của thoát vị quần type 3B.",
-        "Sai: thoát vị đùi là type 3C, không phải thoát vị quần."
-      ]
+      "source": "SURG-26 §1.2",
+      "subtopic": "Nyhus type 3B — thoát vị quần",
+      "text": "Một học viên hỏi vì sao một thoát vị được gọi là thoát vị quần (pantaloon). Bài học ghi Nyhus type 3B là thoát vị gián tiếp lớn kèm thành sau yếu, và bao thoát vị vừa có phần gián tiếp vừa có phần trực tiếp, giống như 2 ống quần.\nĐiều nào sau đây giải thích đúng nhất tên gọi thoát vị quần?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "concept"
     },
     {
-      "id": "HERN-58",
-      "type": "vignette",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Nyhus type 3C — thoát vị đùi",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §1.2",
-      "text": "Một phụ nữ 62 tuổi có khối nhỏ nằm dưới dây chằng bẹn, phía trong mạch đùi, được chẩn đoán thoát vị đùi. Bài học ghi trong phân loại Nyhus, thoát vị đùi có một mã riêng.\nTheo phân loại Nyhus, thoát vị đùi là type nào?",
+      "explanation": "Bài học §1.2: Nyhus type 3C là thoát vị đùi; mã này giúp ê-kíp mổ hiểu ngay đây là thoát vị đùi, cần mổ sớm vì nguy cơ nghẹt cao.",
+      "id": "HERN-58",
+      "option_explanations": [
+        "Đúng: thoát vị đùi trong phân loại Nyhus là type 3C.",
+        "Sai: type 3B là thoát vị quần, vừa gián tiếp vừa trực tiếp, không phải thoát vị đùi.",
+        "Sai: type 3A là thoát vị trực tiếp qua tam giác Hesselbach, nằm trên dây chằng bẹn.",
+        "Sai: type 4 là thoát vị tái phát, không phải mã của thoát vị đùi nguyên phát."
+      ],
       "options": [
         "Nyhus type 3C: thoát vị đùi qua ống đùi.",
         "Nyhus type 3B: gián tiếp lớn kèm thành sau yếu.",
         "Nyhus type 3A: trực tiếp qua tam giác Hesselbach.",
         "Nyhus type 4: thoát vị tái phát sau mổ."
       ],
-      "correct": 0,
-      "explanation": "Bài học §1.2: Nyhus type 3C là thoát vị đùi; mã này giúp ê-kíp mổ hiểu ngay đây là thoát vị đùi, cần mổ sớm vì nguy cơ nghẹt cao.",
-      "option_explanations": [
-        "Đúng: thoát vị đùi trong phân loại Nyhus là type 3C.",
-        "Sai: type 3B là thoát vị quần, vừa gián tiếp vừa trực tiếp, không phải thoát vị đùi.",
-        "Sai: type 3A là thoát vị trực tiếp qua tam giác Hesselbach, nằm trên dây chằng bẹn.",
-        "Sai: type 4 là thoát vị tái phát, không phải mã của thoát vị đùi nguyên phát."
-      ]
+      "source": "SURG-26 §1.2",
+      "subtopic": "Nyhus type 3C — thoát vị đùi",
+      "text": "Một phụ nữ 62 tuổi có khối nhỏ nằm dưới dây chằng bẹn, phía trong mạch đùi, được chẩn đoán thoát vị đùi. Bài học ghi trong phân loại Nyhus, thoát vị đùi có một mã riêng.\nTheo phân loại Nyhus, thoát vị đùi là type nào?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "vignette"
     },
     {
-      "id": "HERN-59",
-      "type": "concept",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Nyhus type 4 — tái phát",
       "bloom": "Apply",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-26 §1.2",
-      "text": "Một bệnh nhân đã mổ thoát vị bẹn gián tiếp 2 năm trước, nay khối phồng trở lại cùng bên và trong mổ thấy bao thoát vị đùi. Bài học ghi Nyhus type 4 là thoát vị tái phát, chia thành 4A trực tiếp, 4B gián tiếp, 4C đùi và 4D hỗn hợp.\nTheo phân loại Nyhus, trường hợp tái phát này là type nào?",
+      "explanation": "Bài học §1.2: Nyhus type 4 là thoát vị tái phát, trong đó 4C là tái phát đùi; khối tái phát lần này là thoát vị đùi nên mã là 4C.",
+      "id": "HERN-59",
+      "option_explanations": [
+        "Sai: 4A là tái phát trực tiếp, không phải tái phát đùi.",
+        "Đúng: tái phát mà bao là thoát vị đùi thì mã Nyhus là 4C.",
+        "Sai: 4B là tái phát gián tiếp, không phải tái phát đùi.",
+        "Sai: 4D là tái phát hỗn hợp, không phải tái phát đùi đơn thuần."
+      ],
       "options": [
         "Nyhus type 4A: tái phát trực tiếp.",
         "Nyhus type 4C: tái phát đùi.",
         "Nyhus type 4B: tái phát gián tiếp.",
         "Nyhus type 4D: tái phát hỗn hợp."
       ],
-      "correct": 1,
-      "explanation": "Bài học §1.2: Nyhus type 4 là thoát vị tái phát, trong đó 4C là tái phát đùi; khối tái phát lần này là thoát vị đùi nên mã là 4C.",
-      "option_explanations": [
-        "Sai: 4A là tái phát trực tiếp, không phải tái phát đùi.",
-        "Đúng: tái phát mà bao là thoát vị đùi thì mã Nyhus là 4C.",
-        "Sai: 4B là tái phát gián tiếp, không phải tái phát đùi.",
-        "Sai: 4D là tái phát hỗn hợp, không phải tái phát đùi đơn thuần."
-      ]
+      "source": "SURG-26 §1.2",
+      "subtopic": "Nyhus type 4 — tái phát",
+      "text": "Một bệnh nhân đã mổ thoát vị bẹn gián tiếp 2 năm trước, nay khối phồng trở lại cùng bên và trong mổ thấy bao thoát vị đùi. Bài học ghi Nyhus type 4 là thoát vị tái phát, chia thành 4A trực tiếp, 4B gián tiếp, 4C đùi và 4D hỗn hợp.\nTheo phân loại Nyhus, trường hợp tái phát này là type nào?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "concept"
     },
     {
-      "id": "HERN-60",
-      "type": "concept",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Phân loại EHS — đọc mã",
       "bloom": "Apply",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-26 §1.3",
-      "text": "Một hồ sơ ghi thoát vị của bệnh nhân là L2-P. Bài học ghi phân loại EHS dùng chữ L cho gián tiếp, M cho trực tiếp, F cho đùi; P cho nguyên phát, R cho tái phát; kích thước 1 là dưới 1,5 cm, 2 là 1,5–3 cm, 3 là trên 3 cm.\nMã L2-P có nghĩa là gì?",
+      "explanation": "Bài học §1.3: trong mã EHS, L là gián tiếp, 2 là khiếm khuyết 1,5–3 cm, P là nguyên phát; nên L2-P là thoát vị gián tiếp nguyên phát, khiếm khuyết 1,5–3 cm.",
+      "id": "HERN-60",
+      "option_explanations": [
+        "Sai: trực tiếp là M, tái phát là R, trên 3 cm là 3, tức mã đó là M3-R.",
+        "Đúng: L là gián tiếp, 2 là 1,5–3 cm, P là nguyên phát.",
+        "Sai: đùi là F và dưới 1,5 cm là 1, tức mã đó là F1-P.",
+        "Sai: tái phát là R và dưới 1,5 cm là 1, tức mã đó là L1-R."
+      ],
       "options": [
         "Thoát vị trực tiếp tái phát, khiếm khuyết trên 3 cm.",
         "Thoát vị gián tiếp nguyên phát, khiếm khuyết 1,5–3 cm.",
         "Thoát vị đùi nguyên phát, khiếm khuyết dưới 1,5 cm.",
         "Thoát vị gián tiếp tái phát, khiếm khuyết dưới 1,5 cm."
       ],
-      "correct": 1,
-      "explanation": "Bài học §1.3: trong mã EHS, L là gián tiếp, 2 là khiếm khuyết 1,5–3 cm, P là nguyên phát; nên L2-P là thoát vị gián tiếp nguyên phát, khiếm khuyết 1,5–3 cm.",
-      "option_explanations": [
-        "Sai: trực tiếp là M, tái phát là R, trên 3 cm là 3, tức mã đó là M3-R.",
-        "Đúng: L là gián tiếp, 2 là 1,5–3 cm, P là nguyên phát.",
-        "Sai: đùi là F và dưới 1,5 cm là 1, tức mã đó là F1-P.",
-        "Sai: tái phát là R và dưới 1,5 cm là 1, tức mã đó là L1-R."
-      ]
+      "source": "SURG-26 §1.3",
+      "subtopic": "Phân loại EHS — đọc mã",
+      "text": "Một hồ sơ ghi thoát vị của bệnh nhân là L2-P. Bài học ghi phân loại EHS dùng chữ L cho gián tiếp, M cho trực tiếp, F cho đùi; P cho nguyên phát, R cho tái phát; kích thước 1 là dưới 1,5 cm, 2 là 1,5–3 cm, 3 là trên 3 cm.\nMã L2-P có nghĩa là gì?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "concept"
     },
     {
       "bloom": "Remember",
@@ -1372,7 +1297,7 @@
       ],
       "source": "SURG-26 §1.3 (thoát vị trong lớn M3; cố định lưới trong TEP/TAPP)",
       "subtopic": "M3 — trường hợp duy nhất khuyên cố định lưới khi mổ TEP/TAPP",
-      "text": "Một bệnh nhân nam 68 tuổi có thoát vị bẹn trực tiếp lớn, mã EHS M3, được mổ nội soi TEP. Phẫu thuật viên đang quyết định có cố định tấm lưới hay không.\nTheo HerniaSurge, quyết định nào sau đây là đúng nhất?",
+      "text": "Một bệnh nhân nam 68 tuổi có thoát vị bẹn trực tiếp lớn, mã EHS M3, được mổ nội soi TEP. Phẫu thuật viên đang quyết định có cố định tấm lưới hay không.\nQuyết định nào sau đây là đúng nhất?",
       "topic": "Phân loại Nyhus và EHS",
       "type": "vignette"
     },
@@ -1426,30 +1351,6 @@
     },
     {
       "bloom": "Apply",
-      "correct": 1,
-      "difficulty": 2,
-      "explanation": "Sổ bộ Thụy Điển ghi thoát vị đùi chỉ chiếm 1,1% số ca mổ thoát vị vùng bẹn ở nam nhưng tới 22,4% ở nữ — nói cách khác, ở nữ giới cứ khoảng 5 ca mổ thoát vị vùng bẹn thì có 1 ca là thoát vị đùi, vì vậy bác sĩ khám thoát vị ở nữ luôn phải nghĩ đến thoát vị đùi.",
-      "id": "HERN-65",
-      "option_explanations": [
-        "Sai: 1,1% là tỉ lệ thoát vị đùi trong số ca mổ ở nam, không phải ở nữ.",
-        "Đúng: 22,4% ở nữ nghĩa là khoảng 22 ca trên 100 ca mổ thoát vị vùng bẹn ở nữ là thoát vị đùi.",
-        "Sai: 4% là tỉ lệ thoát vị đùi trong toàn bộ thoát vị vùng bẹn, không phải tỉ lệ ở nữ.",
-        "Sai: 22,4% là khoảng 1 trên 5 ca, không phải một nửa số ca mổ ở nữ."
-      ],
-      "options": [
-        "Khoảng 1 ca trên 100 ca mổ",
-        "Khoảng 22 ca trên 100 ca mổ",
-        "Khoảng 4 ca trên 100 ca mổ",
-        "Khoảng 50 ca trên 100 ca mổ ở nữ"
-      ],
-      "source": "SURG-26 §1.5 (sổ bộ Thụy Điển: đùi 1,1% ở nam, 22,4% ở nữ)",
-      "subtopic": "Sổ bộ Thụy Điển: thoát vị đùi theo giới",
-      "text": "Theo sổ bộ Thụy Điển, trong số các ca mổ thoát vị vùng bẹn, thoát vị đùi chiếm 1,1% ở nam và 22,4% ở nữ.\nTrong 100 ca mổ thoát vị vùng bẹn ở nữ, có khoảng bao nhiêu ca là thoát vị đùi?",
-      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
-      "type": "concept"
-    },
-    {
-      "bloom": "Apply",
       "correct": 0,
       "difficulty": 3,
       "explanation": "Khối thoát vị đùi thường nhỏ, nằm sâu dưới dây chằng bẹn, khó sờ thấy, đặc biệt ở bệnh nhân béo. Nhiều bệnh nhân thoát vị đùi không có khối phồng rõ ràng mà chỉ đau âm ỉ vùng bẹn hoặc đùi trên, dễ bị chẩn đoán nhầm thành đau khớp háng hay đau thần kinh đùi — đây là kịch bản bỏ sót kinh điển của bài học.",
@@ -1482,17 +1383,17 @@
         "Sai: theo dõi chờ chỉ áp dụng cho thoát vị bẹn không triệu chứng ở nam; thoát vị đùi không được theo dõi chờ.",
         "Sai: đảo ngược thứ tự — chính thoát vị đùi mới là loại phải mổ dù không triệu chứng.",
         "Sai: chờ đến khi khối không đẩy lên được nghĩa là đã kẹt, quá muộn đối với thoát vị đùi vì nó nghẹt rất nhanh.",
-        "Đúng: thoát vị đùi không triệu chứng vẫn phải mổ chương trình; đây là khuyến cáo đồng thuận mạnh nhất trong toàn bộ guideline HerniaSurge."
+        "Đúng: thoát vị đùi không triệu chứng vẫn phải mổ chương trình vì nguy cơ nghẹt rất cao; đây là khuyến cáo nhận đồng thuận mạnh nhất trong toàn bộ guideline HerniaSurge."
       ],
       "options": [
         "Theo dõi chờ cả hai loại vì thoát vị không triệu chứng đều hiếm khi nghẹt",
         "Mổ thoát vị bẹn trước, theo dõi chờ thoát vị đùi vì khối đùi thường nhỏ",
         "Chỉ mổ thoát vị đùi khi khối không đẩy lên được, giống như thoát vị bẹn",
-        "Thoát vị đùi không triệu chứng vẫn mổ chương trình, theo khuyến cáo đồng thuận mạnh nhất"
+        "Thoát vị đùi không triệu chứng vẫn mổ chương trình, vì nguy cơ nghẹt rất cao."
       ],
       "source": "SURG-26 §1.5 (HerniaSurge: thoát vị đùi không triệu chứng vẫn mổ chương trình)",
       "subtopic": "Thoát vị đùi không triệu chứng vẫn mổ chương trình — đồng thuận mạnh nhất",
-      "text": "Một phụ nữ 70 tuổi có thoát vị đùi nhỏ bên phải, không đau, khối đẩy lên được. Bà hỏi vì sao thoát vị đùi của bà phải mổ trong khi thoát vị bẹn không triệu chứng ở nam giới có thể theo dõi chờ.\nTheo HerniaSurge, điểm nào sau đây phân biệt xử trí thoát vị đùi không triệu chứng với thoát vị bẹn không triệu chứng ở nam giới?",
+      "text": "Một phụ nữ 70 tuổi có thoát vị đùi nhỏ bên phải, không đau, khối đẩy lên được. Bà hỏi vì sao thoát vị đùi của bà phải mổ trong khi thoát vị bẹn không triệu chứng ở nam giới có thể theo dõi chờ.\nĐiểm nào sau đây phân biệt xử trí thoát vị đùi không triệu chứng với thoát vị bẹn không triệu chứng ở nam giới?",
       "topic": "Thoát vị đùi — vòng đùi và ống đùi",
       "type": "vignette"
     },
@@ -1689,30 +1590,6 @@
       "type": "concept"
     },
     {
-      "bloom": "Apply",
-      "correct": 1,
-      "difficulty": 2,
-      "explanation": "Trong sổ bộ Thụy Điển, tỉ lệ cắt ruột trong mổ cấp cứu thoát vị đùi là 22,7%, trong khi mổ cấp cứu thoát vị bẹn chỉ là 5,4%. Con số này phản ánh 2 điều cùng lúc: thoát vị đùi nghẹt nhanh hơn, và thoát vị đùi được phát hiện muộn hơn vì khối nhỏ và khó khám.",
-      "id": "HERN-76",
-      "option_explanations": [
-        "Sai: hai tỉ lệ bị đảo ngược — tỉ lệ cắt ruột cao là ở thoát vị đùi, không phải thoát vị bẹn.",
-        "Đúng: cắt ruột trong mổ cấp cứu thoát vị đùi 22,7% so với thoát vị bẹn chỉ 5,4%.",
-        "Sai: tỉ lệ cắt ruột ở thoát vị bẹn chỉ 5,4%, không cao bằng thoát vị đùi.",
-        "Sai: tỉ lệ cắt ruột ở thoát vị đùi là 22,7%, cao gấp nhiều lần 5,4% ở thoát vị bẹn."
-      ],
-      "options": [
-        "Đùi 5,4% và bẹn 22,7%",
-        "Đùi 22,7% và bẹn 5,4%",
-        "Đùi 22,7% và bẹn 22,7%",
-        "Đùi 5,4% và bẹn 5,4%"
-      ],
-      "source": "SURG-26 §2.5 (sổ bộ Thụy Điển: cắt ruột trong mổ cấp cứu đùi 22,7%, bẹn 5,4%)",
-      "subtopic": "Tỉ lệ cắt ruột trong mổ cấp cứu: đùi 22,7% so với bẹn 5,4%",
-      "text": "Theo sổ bộ Thụy Điển, tỉ lệ phải cắt ruột trong mổ cấp cứu thoát vị đùi cao gấp nhiều lần so với mổ cấp cứu thoát vị bẹn.\nCặp tỉ lệ nào sau đây là đúng?",
-      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
-      "type": "concept"
-    },
-    {
       "bloom": "Analyze",
       "correct": 2,
       "difficulty": 3,
@@ -1780,7 +1657,7 @@
       ],
       "source": "SURG-26 §2.6 và §4.8 (HerniaSurge 2018: 10–12%; phân tích gộp 2024: 17,01%; nặng 0,5–6%)",
       "subtopic": "Tỉ lệ CPIP: dạy khoảng 10–17% tổng thể, 0,5–6% nặng — không dạy một số duy nhất",
-      "text": "Một bệnh nhân sắp mổ thoát vị bẹn hỏi về nguy cơ đau mạn sau mổ. Bài học dạy rằng HerniaSurge 2018 ghi 10–12% đau mạn có ý nghĩa lâm sàng, còn phân tích gộp 2024 ghi tỉ lệ gộp 17,01%.\nCách tư vấn nào sau đây là đúng nhất?",
+      "text": "Một bệnh nhân sắp mổ thoát vị bẹn hỏi về nguy cơ đau mạn sau mổ.\nCách tư vấn nào sau đây là đúng nhất?",
       "topic": "Đau mạn sau mổ CPIP",
       "type": "concept"
     },
@@ -1797,14 +1674,14 @@
         "Sai: bài học không nói hai nguồn đo ở hai loại mổ khác nhau; sự khác biệt được giải thích bằng định nghĩa và vùng địa lý."
       ],
       "options": [
-        "Chỉ dạy 17,01% vì phân tích gộp 2024 mới hơn nên thay thế hoàn toàn HerniaSurge 2018",
-        "Chỉ dạy 10–12% vì HerniaSurge 2018 là guideline nên đúng hơn phân tích gộp",
+        "Chỉ dạy 17,01% vì đó là con số mới nhất, các con số khác đều đã lỗi thời.",
+        "Chỉ dạy 10–12% vì đó là con số duy nhất cần dạy, các con số khác đều sai.",
         "Định nghĩa đau mạn và quần thể khác nhau nên dạy khoảng 10–17%, không dạy một số duy nhất",
         "Hai nguồn đo ở hai loại mổ khác nhau nên không thể so sánh hay dạy chung"
       ],
       "source": "SURG-26 §4.9 mục 2 (mâu thuẫn đau mạn: dạy khoảng 10–17%, không dạy một số duy nhất)",
       "subtopic": "Mâu thuẫn §4.9 mục 2 — dạy thế nào về tỉ lệ đau mạn",
-      "text": "Mục §4.9 của bài (Mâu thuẫn trong y văn) ghi: HerniaSurge 2018 báo cáo đau mạn 10–12%, phân tích gộp 2024 báo cáo 17,01%; DẠY THẾ NÀO: con số phụ thuộc định nghĩa đau mạn và vùng địa lý (Bắc Mỹ 6,04% so với châu Âu 18,65%); dạy khoảng 10–17% tổng thể và 0,5–6% nặng gây tàn phế, không dạy một con số duy nhất.\nGiải thích nào sau đây đúng nhất với cách dạy này?",
+      "text": "Bài học dạy: khi tư vấn nguy cơ đau mạn sau mổ, dạy khoảng 10–17% tổng thể và 0,5–6% nặng gây tàn phế, không dạy một con số duy nhất, vì con số phụ thuộc định nghĩa đau mạn và vùng địa lý.\nCách tư vấn nào sau đây đúng nhất với cách dạy này?",
       "topic": "Đau mạn sau mổ CPIP",
       "type": "concept"
     },
@@ -1831,30 +1708,6 @@
       "text": "Bốn bệnh nhân sau đây đều được mổ thoát vị bẹn.\nBệnh nhân nào có nguy cơ đau mạn sau mổ (CPIP) cao nhất?",
       "topic": "Đau mạn sau mổ CPIP",
       "type": "vignette"
-    },
-    {
-      "bloom": "Analyze",
-      "correct": 0,
-      "difficulty": 3,
-      "explanation": "Tiền sử mổ thoát vị bẹn cùng bên có OR cao nhất là 2,706; tiếp theo là đau trước mổ 2,321, trẻ tuổi 2,261, nữ 1,885, biến chứng khác sau mổ 1,849, đau sau mổ 1,553 và khiếm khuyết bao dưới 3 cm 1,370.",
-      "id": "HERN-82",
-      "option_explanations": [
-        "Đúng: tiền sử mổ thoát vị bẹn cùng bên có OR 2,706, cao nhất trong các yếu tố được báo cáo.",
-        "Sai: đau nhiều trước mổ có OR 2,321, cao thứ hai nhưng vẫn thấp hơn tiền sử mổ cùng bên.",
-        "Sai: trẻ tuổi có OR 2,261, thấp hơn tiền sử mổ cùng bên và đau trước mổ.",
-        "Sai: nữ giới có OR 1,885, thấp hơn hẳn tiền sử mổ cùng bên."
-      ],
-      "options": [
-        "Tiền sử mổ thoát vị bẹn cùng bên trước đây",
-        "Đau nhiều trước mổ, kéo dài trước khi mổ",
-        "Bệnh nhân trẻ tuổi so với nhóm mổ thoát vị",
-        "Bệnh nhân là nữ giới khi được mổ thoát vị"
-      ],
-      "source": "SURG-26 §2.6 (OR yếu tố nguy cơ đau mạn, phân tích gộp 2024)",
-      "subtopic": "OR các yếu tố nguy cơ đau mạn",
-      "text": "Một phân tích gộp năm 2024 báo cáo tỉ số chênh (OR) của các yếu tố nguy cơ đau mạn sau mổ thoát vị bẹn.\nYếu tố nào sau đây liên quan mạnh nhất với đau mạn sau mổ?",
-      "topic": "Đau mạn sau mổ CPIP",
-      "type": "concept"
     },
     {
       "bloom": "Apply",
@@ -2068,7 +1921,7 @@
       ],
       "source": "SURG-26 §3.1 (chẩn đoán chủ yếu dựa vào khám lâm sàng — HerniaSurge)",
       "subtopic": "Chẩn đoán bằng khám lâm sàng đơn thuần",
-      "text": "Một nam bệnh nhân 50 tuổi có khối phồng bẹn phải điển hình: phồng rõ khi đứng và ho, xẹp hoàn toàn khi nằm, xung động ho rõ.\nTheo HerniaSurge, cách xác nhận chẩn đoán nào sau đây là đúng nhất?",
+      "text": "Một nam bệnh nhân 50 tuổi có khối phồng bẹn phải điển hình: phồng rõ khi đứng và ho, xẹp hoàn toàn khi nằm, xung động ho rõ.\nCách xác nhận chẩn đoán nào sau đây là đúng nhất?",
       "topic": "Thăm khám thoát vị",
       "type": "vignette"
     },
@@ -2411,78 +2264,6 @@
     {
       "bloom": "Apply",
       "correct": 3,
-      "difficulty": 3,
-      "explanation": "Phân tích gộp Robinson 2013 về thoát vị bẹn ẩn chỉ so sánh ba xét nghiệm: siêu âm nhạy 86%, đặc hiệu 77%; CT nhạy 80%, đặc hiệu 65%; chụp bao thoát vị nhạy 91%, đặc hiệu 83% — cao nhất trong ba. MRI không nằm trong phân tích gộp này; cặp 0,91/0,92 của MRI là từ nghiên cứu hồi cứu Miller 2014. Tuy vậy chụp bao thoát vị là kỹ thuật cũ, xâm lấn (tiêm thuốc cản quang vào bao để chụp X-quang) nên nay ít dùng, đã có siêu âm và MRI thay thế.",
-      "id": "HERN-106",
-      "option_explanations": [
-        "Sai: CT nhạy 80%, đặc hiệu 65% là thấp nhất trong ba xét nghiệm của phân tích gộp Robinson 2013.",
-        "Sai: siêu âm nhạy 86%, đặc hiệu 77% là cao hơn CT nhưng vẫn thấp hơn chụp bao thoát vị trong phân tích gộp này.",
-        "Sai: MRI có độ nhạy 0,91 và độ đặc hiệu 0,92 theo nghiên cứu Miller 2014, không nằm trong ba xét nghiệm của phân tích gộp Robinson 2013; cặp 91%/83% trong phân tích gộp này là của chụp bao thoát vị.",
-        "Đúng: chụp bao thoát vị nhạy 91%, đặc hiệu 83%, cao nhất trong ba xét nghiệm của phân tích gộp Robinson 2013."
-      ],
-      "options": [
-        "CT bụng chậu: độ nhạy 80%, độ đặc hiệu 65%, thấp nhất trong ba xét nghiệm này.",
-        "Siêu âm vùng bẹn: độ nhạy 86%, độ đặc hiệu 77%, cao hơn CT bụng chậu một chút.",
-        "MRI vùng bẹn: độ nhạy 0,91, độ đặc hiệu 0,92 (nghiên cứu Miller 2014, không phải Robinson).",
-        "Chụp bao thoát vị (herniography): độ nhạy 91%, độ đặc hiệu 83%, cao nhất trong ba xét nghiệm."
-      ],
-      "source": "SURG-26 §3.2 (phân tích gộp Robinson 2013)",
-      "subtopic": "Robinson 2013 — độ nhạy và độ đặc hiệu",
-      "text": "Theo phân tích gộp Robinson 2013 về chẩn đoán thoát vị bẹn ẩn, trong ba xét nghiệm được so sánh (siêu âm, CT, chụp bao thoát vị), xét nghiệm nào có độ nhạy và độ đặc hiệu cao nhất?",
-      "topic": "Chẩn đoán hình ảnh",
-      "type": "concept"
-    },
-    {
-      "bloom": "Analyze",
-      "correct": 0,
-      "difficulty": 3,
-      "explanation": "Phân tích gộp Kwee 2018 trên 16 nghiên cứu về siêu âm thoát vị ẩn: giá trị dự đoán dương gộp là 85,6% và tỉ lệ phân loại đúng thoát vị bẹn so với thoát vị đùi là 94,4–99,1%. Độ nhạy và độ đặc hiệu không gộp được vì các nghiên cứu còn lại đều có thiên lệch kiểm chứng. Cặp số 86% và 77% là của phân tích gộp Robinson 2013, không phải của Kwee 2018.",
-      "id": "HERN-107",
-      "option_explanations": [
-        "Đúng: Kwee 2018 ghi giá trị dự đoán dương gộp 85,6% và tỉ lệ phân loại đúng bẹn so với đùi 94,4–99,1%.",
-        "Sai: độ nhạy 86% và đặc hiệu 77% là số của phân tích gộp Robinson 2013, và Kwee 2018 kết luận không gộp được độ nhạy và độ đặc hiệu.",
-        "Sai: siêu âm phân loại đúng bẹn so với đùi tới 94,4–99,1% số ca, không phải chưa tới một nửa số ca.",
-        "Sai: giá trị dự đoán dương gộp của siêu âm là 85,6%, không phải chỉ khoảng 50%."
-      ],
-      "options": [
-        "Giá trị dự đoán dương gộp là 85,6% và tỉ lệ phân loại đúng bẹn so với đùi là 94,4–99,1%.",
-        "Độ nhạy và độ đặc hiệu gộp là 86% và 77%, xác định chắc chắn từ 16 nghiên cứu, và không còn thiên lệch kiểm chứng.",
-        "Siêu âm phân loại đúng bẹn so với đùi chưa tới một nửa số ca, và không dùng để phân biệt.",
-        "Giá trị dự đoán dương gộp chỉ khoảng 50%, và siêu âm không giúp xác nhận thoát vị ẩn nào."
-      ],
-      "source": "SURG-26 §3.2 (phân tích gộp Kwee 2018)",
-      "subtopic": "Kwee 2018 — giá trị dự đoán dương và phân loại bẹn/đùi",
-      "text": "Phân tích gộp Kwee 2018 trên 16 nghiên cứu về siêu âm thoát vị ẩn kết luận điều nào sau đây là đúng?",
-      "topic": "Chẩn đoán hình ảnh",
-      "type": "concept"
-    },
-    {
-      "bloom": "Apply",
-      "correct": 1,
-      "difficulty": 2,
-      "explanation": "Kwee 2018 kết luận độ nhạy và độ đặc hiệu của siêu âm không xác định chắc chắn được vì các nghiên cứu còn lại đều có thiên lệch kiểm chứng: chỉ 2/16 nghiên cứu không có thiên lệch kiểm chứng, với độ nhạy 29,4% và 90,9%, độ đặc hiệu 90,0% và 90,6%, nên không gộp được độ nhạy và độ đặc hiệu. Độ chính xác của siêu âm còn phụ thuộc nhiều vào kỹ năng người làm.",
-      "id": "HERN-108",
-      "option_explanations": [
-        "Sai: chỉ 2/16 nghiên cứu không có thiên lệch kiểm chứng, các nghiên cứu còn lại đều thiên lệch nên không gộp được độ nhạy và độ đặc hiệu.",
-        "Đúng: chỉ 2/16 nghiên cứu không có thiên lệch kiểm chứng nên không gộp được độ nhạy và độ đặc hiệu của siêu âm.",
-        "Sai: siêu âm vẫn phát hiện được thoát vị ẩn trong các nghiên cứu; vấn đề là thiên lệch kiểm chứng khiến không gộp được độ nhạy và độ đặc hiệu.",
-        "Sai: các nghiên cứu dùng máy và người làm khác nhau, kết quả không giống nhau; vấn đề là thiên lệch kiểm chứng."
-      ],
-      "options": [
-        "Vì cả 16 nghiên cứu đều không có thiên lệch, và độ nhạy, độ đặc hiệu gộp đã được tính chính xác từ lâu rồi.",
-        "Vì chỉ 2/16 nghiên cứu không có thiên lệch kiểm chứng nên không gộp được độ nhạy, độ đặc hiệu.",
-        "Vì siêu âm không phát hiện được thoát vị ẩn nào trong cả 16 nghiên cứu đã phân tích trên, và độ nhạy cũng không gộp được.",
-        "Vì cả 16 nghiên cứu đều dùng chung một máy siêu âm nên kết quả hoàn toàn giống nhau hết, và không phụ thuộc người làm."
-      ],
-      "source": "SURG-26 §3.2 và §4.7 (Kwee 2018 — thiên lệch kiểm chứng)",
-      "subtopic": "Kwee 2018 — thiên lệch kiểm chứng",
-      "text": "Vì sao phân tích gộp Kwee 2018 kết luận không gộp được độ nhạy và độ đặc hiệu của siêu âm trong thoát vị ẩn?",
-      "topic": "Chẩn đoán hình ảnh",
-      "type": "concept"
-    },
-    {
-      "bloom": "Apply",
-      "correct": 3,
       "difficulty": 2,
       "explanation": "CT bụng chậu có vai trò khi nghi ngờ biến chứng như tắc ruột, hoại tử ruột hoặc viêm phúc mạc, khi cần đánh giá thoát vị ẩn mà siêu âm không rõ, phát hiện thoát vị đùi ở bệnh nhân béo khó khám và lập kế hoạch mổ khi thoát vị lớn hoặc tái phát. CT không phải xét nghiệm đầu tay cho thoát vị không biến chứng vì có bức xạ, tốn kém hơn siêu âm và độ nhạy với thoát vị ẩn không cao hơn siêu âm.",
       "id": "HERN-109",
@@ -2517,7 +2298,7 @@
         "Sai: chụp bao thoát vị là kỹ thuật cũ, xâm lấn, nay ít dùng; xét nghiệm xác định thoát vị ẩn là MRI."
       ],
       "options": [
-        "Chụp MRI vì MRI có độ nhạy 0,91 và độ đặc hiệu 0,92, phát hiện đúng 10/11 ca mà CT đã bỏ sót trước đó.",
+        "Chụp MRI vì MRI là xét nghiệm xác định thoát vị ẩn khi siêu âm âm tính nhưng nghi ngờ lâm sàng vẫn cao.",
         "Kết luận không có thoát vị vì siêu âm âm tính đã loại trừ chắc chắn thoát vị ẩn vùng bẹn này.",
         "Chụp lại CT vì CT có độ nhạy cao hơn MRI trong chẩn đoán thoát vị ẩn vùng bẹn hiện nay.",
         "Chụp bao thoát vị vì đây là xét nghiệm xác định thoát vị ẩn khi siêu âm đã âm tính hoàn toàn."
@@ -2781,14 +2562,14 @@
         "Sai: guideline khẳng định không có một kỹ thuật chuẩn duy nhất; lựa chọn phải cá thể hoá."
       ],
       "options": [
-        "Mọi thoát vị vùng bẹn đều phải mổ ngay sau chẩn đoán, bất kể có triệu chứng hay không.",
-        "Chẩn đoán thoát vị phải dựa vào CT bụng chậu trước, khám lâm sàng chỉ để sàng lọc ban đầu.",
+        "Thoát vị vùng bẹn thường nên mổ sớm sau chẩn đoán, kể cả khi chưa có triệu chứng rõ rệt.",
+        "Chẩn đoán thoát vị nên kết hợp CT bụng chậu với khám lâm sàng ngay từ đầu để chắc chắn hơn.",
         "Thoát vị có triệu chứng thì mổ, mổ lưới là lựa chọn đầu tiên và không có một kỹ thuật chuẩn duy nhất.",
-        "Chỉ dùng một kỹ thuật mổ duy nhất cho mọi bệnh nhân để chuẩn hoá kết quả điều trị."
+        "Nên ưu tiên một kỹ thuật mổ quen thuộc cho phần lớn bệnh nhân để kết quả điều trị đồng đều hơn."
       ],
       "source": "SURG-26 §4.1",
-      "subtopic": "Khuyến cáo nền tảng HerniaSurge 2018",
-      "text": "Một khoa ngoại quyết định áp dụng HerniaSurge 2018 làm khung xử trí thoát vị vùng bẹn. Khi trình bày các khuyến cáo nền tảng của guideline này cho ê-kíp, phát biểu nào sau đây đúng nhất?",
+      "subtopic": "Các khuyến cáo nền tảng của khung xử trí thoát vị vùng bẹn",
+      "text": "Một khoa ngoại xây dựng khung xử trí thoát vị vùng bẹn. Khi trình bày các khuyến cáo nền tảng cho ê-kíp, phát biểu nào sau đây đúng nhất?",
       "topic": "Điều trị thoát vị",
       "type": "vignette"
     },
@@ -2811,8 +2592,8 @@
         "Tái phát sau mổ và tính thẩm mỹ của sẹo mổ."
       ],
       "source": "SURG-26 §4.1",
-      "subtopic": "Mục tiêu của HerniaSurge 2018",
-      "text": "Một khoa ngoại xây dựng bộ chỉ số chất lượng cho chương trình mổ thoát vị vùng bẹn theo HerniaSurge 2018. Hai kết cục nào sau đây là mục tiêu cải thiện mà guideline này đặt ra?",
+      "subtopic": "Mục tiêu cải thiện kết cục sau mổ",
+      "text": "Một khoa ngoại xây dựng bộ chỉ số chất lượng cho chương trình mổ thoát vị vùng bẹn. Hai kết cục nào sau đây là mục tiêu cải thiện chính của chương trình?",
       "topic": "Điều trị thoát vị",
       "type": "concept"
     },
@@ -2831,38 +2612,14 @@
       "options": [
         "Chỉ cung cấp mổ mở Lichtenstein vì đây là kỹ thuật duy nhất được đánh giá tốt nhất.",
         "Cung cấp được cả đường mổ trước và đường mổ sau, trong đó Lichtenstein và mổ nội soi được đánh giá tốt nhất.",
-        "Chỉ cung cấp mổ nội soi vì mổ mở đã lỗi thời và không còn được guideline khuyến cáo nữa.",
+        "Chỉ cung cấp mổ nội soi vì mổ mở đã lỗi thời và không còn được khuyến cáo nữa.",
         "Chỉ cung cấp khâu mô Shouldice vì kỹ thuật này rẻ nhất và dễ triển khai tại mọi bệnh viện."
       ],
       "source": "SURG-26 §4.1",
       "subtopic": "Dịch vụ thoát vị nên cung cấp cả 2 đường mổ",
-      "text": "Một bệnh viện chỉ cung cấp mổ mở Lichtenstein và đang cân nhắc mở rộng dịch vụ thoát vị theo HerniaSurge 2018. Theo guideline, dịch vụ thoát vị nên được tổ chức như thế nào?",
+      "text": "Một bệnh viện chỉ cung cấp mổ mở Lichtenstein và đang cân nhắc mở rộng dịch vụ thoát vị. Dịch vụ thoát vị nên được tổ chức như thế nào?",
       "topic": "Mổ mở so với TAPP/TEP",
       "type": "vignette"
-    },
-    {
-      "bloom": "Analyze",
-      "correct": 3,
-      "difficulty": 3,
-      "explanation": "Bản cập nhật HerniaSurge 2023 chỉ cập nhật 10 chương; các chương không được cập nhật như chỉ định và theo dõi chờ, phụ nữ, thoát vị đùi, chẩn đoán, phân loại và gây mê vẫn giữ nguyên khuyến cáo 2018. Không được viết rằng bản 2023 thay thế toàn bộ bản 2018.",
-      "id": "HERN-124",
-      "option_explanations": [
-        "Sai: bản 2023 không thay thế toàn bộ bản 2018; các chương chưa cập nhật vẫn giữ khuyến cáo 2018.",
-        "Sai: chỉ sửa giấy phép bản quyền là bản corrigendum năm 2024, không phải bản cập nhật 2023.",
-        "Sai: bản 2023 chỉ cập nhật 10 chương, không phải mọi chương.",
-        "Đúng: chỉ 10 chương được cập nhật, các chương còn lại vẫn giữ nguyên khuyến cáo 2018."
-      ],
-      "options": [
-        "Bản 2023 thay thế toàn bộ bản 2018 nên mọi khuyến cáo của bản 2018 đều không còn giá trị áp dụng trong thực hành lâm sàng nữa.",
-        "Bản 2023 chỉ sửa giấy phép bản quyền của bản cũ nên toàn bộ nội dung của hai bản hoàn toàn giống nhau.",
-        "Bản 2023 cập nhật mọi chương của bản 2018 nhưng vẫn giữ nguyên tổng số khuyến cáo như trước đây.",
-        "Bản 2023 chỉ cập nhật 10 chương; các chương chỉ định, theo dõi chờ, phụ nữ, thoát vị đùi, chẩn đoán, phân loại và gây mê vẫn giữ khuyến cáo 2018."
-      ],
-      "source": "SURG-26 §4.2",
-      "subtopic": "Bản cập nhật 2023 chỉ cập nhật 10 chương",
-      "text": "Một bác sĩ nội trú nói: 'Bản cập nhật HerniaSurge 2023 đã thay thế toàn bộ bản 2018, nên chỉ cần đọc bản 2023.' Phát biểu nào sau đây đúng nhất về mối quan hệ giữa hai bản này?",
-      "topic": "Điều trị thoát vị",
-      "type": "concept"
     },
     {
       "bloom": "Apply",
@@ -2884,7 +2641,7 @@
       ],
       "source": "SURG-26 §4.2",
       "subtopic": "Điểm mới 2023: mổ nội soi cho thoát vị một bên nguyên phát",
-      "text": "Một phụ nữ 52 tuổi có thoát vị bẹn một bên nguyên phát, không có chống chỉ định gây mê toàn thân. Phẫu thuật viên của bệnh viện có chuyên môn mổ nội soi và đủ nguồn lực. Theo bản cập nhật HerniaSurge 2023, lựa chọn nào sau đây phù hợp nhất?",
+      "text": "Một phụ nữ 52 tuổi có thoát vị bẹn một bên nguyên phát, không có chống chỉ định gây mê toàn thân. Phẫu thuật viên của bệnh viện có chuyên môn mổ nội soi và đủ nguồn lực. Lựa chọn nào sau đây phù hợp nhất?",
       "topic": "Mổ mở so với TAPP/TEP",
       "type": "vignette"
     },
@@ -2901,14 +2658,14 @@
         "Sai: dị ứng lưới không phải là điều kiện duy nhất; mổ không lưới được đề xuất sau chọn lọc kỹ và quyết định chung."
       ],
       "options": [
-        "Mổ không lưới đã bị loại bỏ hoàn toàn vì mọi bệnh nhân đều phải được mổ lưới.",
+        "Mổ không lưới gần như không còn chỗ đứng vì hầu hết bệnh nhân đều nên được mổ lưới.",
         "Mổ không lưới có thể đề xuất sau khi chọn lọc kỹ bệnh nhân và quyết định chung, nếu có chuyên môn.",
-        "Mổ không lưới là lựa chọn đầu tiên cho mọi thoát vị bẹn nguyên phát ở người trẻ tuổi.",
-        "Mổ không lưới chỉ được phép khi bệnh nhân dị ứng với mọi loại vật liệu lưới hiện có."
+        "Mổ không lưới thường là lựa chọn đầu tiên cho thoát vị bẹn nguyên phát ở người trẻ tuổi.",
+        "Mổ không lưới được cân nhắc chủ yếu khi bệnh nhân dị ứng với vật liệu lưới."
       ],
       "source": "SURG-26 §4.2",
       "subtopic": "Điểm mới 2023: mổ không lưới sau chọn lọc kỹ",
-      "text": "Một bệnh nhân nam 38 tuổi có thoát vị bẹn gián tiếp nguyên phát nhỏ, băn khoăn về việc đặt lưới và hỏi về khả năng mổ không lưới. Theo bản cập nhật HerniaSurge 2023, phát biểu nào sau đây đúng nhất về mổ không lưới?",
+      "text": "Một bệnh nhân nam 38 tuổi có thoát vị bẹn gián tiếp nguyên phát nhỏ, băn khoăn về việc đặt lưới và hỏi về khả năng mổ không lưới. Phát biểu nào sau đây đúng nhất về mổ không lưới?",
       "topic": "Mổ lưới so với khâu mô",
       "type": "vignette"
     },
@@ -2932,7 +2689,7 @@
       ],
       "source": "SURG-26 §4.2",
       "subtopic": "Điểm mới 2023: lưới mở trước phúc mạc tương đương Lichtenstein",
-      "text": "Một trung tâm không triển khai mổ nội soi nhưng phẫu thuật viên có chuyên môn về kỹ thuật lưới mở trước phúc mạc. Một bệnh nhân nam 60 tuổi có thoát vị bẹn một bên nguyên phát cần mổ lưới. Theo bản cập nhật HerniaSurge 2023, nhận định nào sau đây đúng nhất?",
+      "text": "Một trung tâm không triển khai mổ nội soi nhưng phẫu thuật viên có chuyên môn về kỹ thuật lưới mở trước phúc mạc. Một bệnh nhân nam 60 tuổi có thoát vị bẹn một bên nguyên phát cần mổ lưới. Nhận định nào sau đây đúng nhất?",
       "topic": "Mổ lưới so với khâu mô",
       "type": "vignette"
     },
@@ -2961,150 +2718,6 @@
       "type": "vignette"
     },
     {
-      "bloom": "Analyze",
-      "correct": 0,
-      "difficulty": 3,
-      "explanation": "Thử nghiệm Fitzgibbons 2006: đau hạn chế hoạt động sau 2 năm là 5,1% ở nhóm chờ so với 2,2% ở nhóm mổ, với P bằng 0,06, tức khác biệt chưa đạt ý nghĩa thống kê.",
-      "id": "HERN-129",
-      "option_explanations": [
-        "Đúng: P bằng 0,06 nghĩa là khác biệt chưa đạt ý nghĩa thống kê.",
-        "Sai: khác biệt chưa đạt ý nghĩa thống kê nên không thể kết luận nhóm chờ đau nhiều hơn hẳn; thử nghiệm kết luận theo dõi chờ là lựa chọn chấp nhận được.",
-        "Sai: số liệu cho thấy nhóm chờ đau nhiều hơn nhóm mổ về mặt số học, không phải ngược lại.",
-        "Sai: một khác biệt chưa đạt ý nghĩa thống kê không chứng minh mổ luôn tốt hơn ở mọi bệnh nhân."
-      ],
-      "options": [
-        "Khác biệt chưa đạt ý nghĩa thống kê nên không kết luận được nhóm mổ ít đau hơn nhóm chờ.",
-        "Nhóm chờ đau nhiều hơn hẳn nhóm mổ nên theo dõi chờ là lựa chọn không an toàn cho mọi bệnh nhân.",
-        "Nhóm mổ đau nhiều hơn nhóm chờ nên bệnh nhân nên chọn theo dõi chờ thay vì mổ.",
-        "Kết quả này chứng minh mổ luôn tốt hơn chờ ở mọi nam giới có thoát vị bẹn nhẹ."
-      ],
-      "source": "SURG-26 §4.3",
-      "subtopic": "Fitzgibbons 2006: đau hạn chế hoạt động và ý nghĩa thống kê",
-      "text": "Một nam bệnh nhân 65 tuổi có thoát vị bẹn triệu chứng nhẹ đọc được thử nghiệm ngẫu nhiên so sánh theo dõi chờ với mổ ở 720 nam: đau hạn chế hoạt động sau 2 năm là 5,1% ở nhóm chờ so với 2,2% ở nhóm mổ, P bằng 0,06. Cách diễn giải nào sau đây đúng nhất?",
-      "topic": "Theo dõi chờ",
-      "type": "vignette"
-    },
-    {
-      "bloom": "Apply",
-      "correct": 1,
-      "difficulty": 3,
-      "explanation": "Thử nghiệm Fitzgibbons 2006: chỉ 1 bệnh nhân nhóm chờ (0,3%) bị kẹt cấp không nghẹt trong 2 năm, và 1 bệnh nhân nữa bị kẹt cấp kèm tắc ruột ở năm thứ 4, với tần suất kẹt là 1,8 ca trên 1.000 bệnh nhân-năm. Kết luận: theo dõi chờ là lựa chọn chấp nhận được, trì hoãn mổ đến khi triệu chứng tăng là an toàn vì kẹt cấp xảy ra hiếm.",
-      "id": "HERN-130",
-      "option_explanations": [
-        "Sai: kẹt cấp rất hiếm, chỉ 1 bệnh nhân trong 2 năm, không phải gần một nửa.",
-        "Đúng: chỉ 1 ca kẹt cấp trong 2 năm, tần suất kẹt 1,8 ca trên 1.000 bệnh nhân-năm.",
-        "Sai: kẹt vẫn xảy ra, dù hiếm; theo dõi chờ an toàn trước mắt chứ không phải hoàn toàn không có rủi ro.",
-        "Sai: 23% là tỉ lệ nhóm chờ chuyển sang mổ, thường nhất do đau tăng, không phải tỉ lệ kẹt cấp."
-      ],
-      "options": [
-        "Kẹt cấp xảy ra ở gần một nửa số bệnh nhân nhóm chờ trong 2 năm theo dõi của thử nghiệm.",
-        "Chỉ 1 bệnh nhân nhóm chờ bị kẹt cấp trong 2 năm, tần suất kẹt 1,8 ca trên 1.000 bệnh nhân-năm.",
-        "Không có bệnh nhân nào trong nhóm chờ bị kẹt nên theo dõi chờ hoàn toàn không có rủi ro kẹt hay nghẹt.",
-        "Kẹt cấp xảy ra ở 23% nhóm chờ nên trì hoãn mổ đến khi triệu chứng tăng là nguy hiểm."
-      ],
-      "source": "SURG-26 §4.3",
-      "subtopic": "Fitzgibbons 2006: tần suất kẹt và tính an toàn của chờ",
-      "text": "Một nam bệnh nhân 62 tuổi có thoát vị bẹn triệu chứng nhẹ lo sợ thoát vị sẽ kẹt nếu trì hoãn mổ. Khi tư vấn bằng số liệu của thử nghiệm ngẫu nhiên 720 nam theo dõi chờ, phát biểu nào sau đây đúng nhất?",
-      "topic": "Theo dõi chờ",
-      "type": "vignette"
-    },
-    {
-      "bloom": "Analyze",
-      "correct": 2,
-      "difficulty": 3,
-      "explanation": "Theo dõi dài hạn Fitzgibbons 2013: nam trên 65 tuổi chuyển sang mổ nhiều hơn hẳn nam trẻ hơn (79% so với 62%), lý do thường gặp nhất là đau (54,1%); chỉ 3 bệnh nhân cần mổ cấp cứu và không có tử vong.",
-      "id": "HERN-131",
-      "option_explanations": [
-        "Sai: nam trên 65 tuổi mới là nhóm chuyển sang mổ nhiều hơn hẳn, không phải người trẻ hơn.",
-        "Sai: tuổi ảnh hưởng rõ rệt — nhóm trên 65 tuổi chuyển sang mổ 79% so với 62%.",
-        "Đúng: nhóm trên 65 tuổi chuyển sang mổ nhiều hơn hẳn, 79% so với 62%.",
-        "Sai: tỉ lệ tích lũy chuyển sang mổ lên tới 68%, đa số cuối cùng vẫn mổ."
-      ],
-      "options": [
-        "Người 58 tuổi chuyển sang mổ nhiều hơn, vì người trẻ vận động mạnh làm thoát vị to nhanh.",
-        "Cả hai chuyển sang mổ với tỉ lệ như nhau, vì tuổi không ảnh hưởng quyết định mổ.",
-        "Người 72 tuổi chuyển sang mổ nhiều hơn hẳn, 79% so với 62% ở nhóm trẻ hơn.",
-        "Không ai trong hai người cần mổ, vì đa số bệnh nhân chờ đều không bao giờ chuyển sang mổ."
-      ],
-      "source": "SURG-26 §4.3",
-      "subtopic": "Fitzgibbons 2013: tuổi cao chuyển sang mổ nhiều hơn",
-      "text": "Theo dõi dài hạn thử nghiệm theo dõi chờ ở 254 nam (tối đa 11,5 năm) cho thấy tỉ lệ tích lũy chuyển sang mổ là 68%. Khi tư vấn cho hai bệnh nhân nam cùng chọn theo dõi chờ, một người 58 tuổi và một người 72 tuổi, nhận định nào sau đây đúng nhất?",
-      "topic": "Theo dõi chờ",
-      "type": "vignette"
-    },
-    {
-      "bloom": "Apply",
-      "correct": 3,
-      "difficulty": 3,
-      "explanation": "Thử nghiệm INCA 2023: tỉ lệ tích lũy chuyển sang mổ sau 12 năm là 64,2%, cao hơn ở nhóm triệu chứng nhẹ so với nhóm không triệu chứng (71,7% so với 60,4%, HR 1,451); thời gian đến khi chuyển mổ dài hơn ở bệnh nhân không triệu chứng (50% chuyển sau 6,0 năm so với 2,0 năm ở nhóm triệu chứng nhẹ).",
-      "id": "HERN-132",
-      "option_explanations": [
-        "Sai: mức độ triệu chứng ảnh hưởng rõ rệt đến tốc độ chuyển sang mổ, không phải chỉ tuổi và giới.",
-        "Sai: nhóm không triệu chứng chuyển sang mổ chậm hơn, 50% chuyển sau 6,0 năm so với 2,0 năm.",
-        "Sai: nhóm triệu chứng nhẹ chuyển sang mổ nhiều hơn (71,7% so với 60,4%), không phải không bao giờ cần mổ.",
-        "Đúng: nhóm triệu chứng nhẹ chuyển sang mổ sớm hơn, 50% chuyển sau 2,0 năm so với 6,0 năm."
-      ],
-      "options": [
-        "Cả hai chuyển sang mổ nhanh như nhau, vì tuổi và giới là yếu tố quyết định duy nhất.",
-        "Người không triệu chứng chuyển sang mổ sớm hơn, vì khối thoát vị âm thầm to dần và không gây đau.",
-        "Người có triệu chứng nhẹ không bao giờ cần mổ, vì triệu chứng nhẹ sẽ tự hết dần và biến mất theo thời gian.",
-        "Người có triệu chứng nhẹ chuyển sang mổ sớm hơn: 50% chuyển sau 2,0 năm so với 6,0 năm."
-      ],
-      "source": "SURG-26 §4.3",
-      "subtopic": "INCA 2023: triệu chứng nhẹ chuyển sang mổ sớm hơn",
-      "text": "Thử nghiệm INCA theo dõi 12 năm ở 496 nam từ 50 tuổi cho thấy tỉ lệ tích lũy chuyển sang mổ là 64,2%. Một nam bệnh nhân 60 tuổi không triệu chứng và một nam bệnh nhân 60 tuổi có triệu chứng nhẹ cùng chọn theo dõi chờ. Nhận định nào sau đây đúng nhất?",
-      "topic": "Theo dõi chờ",
-      "type": "vignette"
-    },
-    {
-      "bloom": "Analyze",
-      "correct": 0,
-      "difficulty": 2,
-      "explanation": "Thử nghiệm INCA 2023: hối tiếc cao hơn ở nhóm theo dõi chờ (37,7% so với 18,0%, p bằng 0,002), trong khi chất lượng sống không khác biệt (p bằng 0,737); kẹt xảy ra ở 10 trên 255 bệnh nhân nhóm chờ (3,9%).",
-      "id": "HERN-133",
-      "option_explanations": [
-        "Đúng: hối tiếc cao hơn ở nhóm chờ, còn chất lượng sống không khác biệt giữa hai nhóm.",
-        "Sai: hối tiếc cao hơn ở nhóm theo dõi chờ, không phải nhóm mổ.",
-        "Sai: chất lượng sống không khác biệt giữa hai nhóm, nên không thể nói nhóm chờ thấp hơn hẳn.",
-        "Sai: hối tiếc khác biệt rõ rệt giữa hai nhóm (37,7% so với 18,0%), chỉ có chất lượng sống là không khác biệt."
-      ],
-      "options": [
-        "Hối tiếc cao hơn ở nhóm theo dõi chờ, 37,7% so với 18,0%, trong khi chất lượng sống không khác biệt.",
-        "Hối tiếc cao hơn ở nhóm mổ vì mổ gây đau mạn và bệnh nhân thường hối hận đã mổ sớm.",
-        "Chất lượng sống ở nhóm chờ thấp hơn hẳn nhóm mổ nên bệnh nhân nên mổ càng sớm càng tốt.",
-        "Cả mức độ hối tiếc và chất lượng sống đều như nhau ở hai nhóm nên quyết định chờ hay mổ không quan trọng."
-      ],
-      "source": "SURG-26 §4.3",
-      "subtopic": "INCA 2023: hối tiếc cao hơn ở nhóm chờ, chất lượng sống không khác",
-      "text": "Một nam bệnh nhân 60 tuổi phân vân giữa theo dõi chờ và mổ thoát vị bẹn triệu chứng nhẹ, lo rằng chờ đợi sẽ khiến mình hối tiếc về sau. Theo thử nghiệm INCA 2023, phát biểu nào sau đây đúng nhất để tư vấn cho bệnh nhân?",
-      "topic": "Theo dõi chờ",
-      "type": "vignette"
-    },
-    {
-      "bloom": "Analyze",
-      "correct": 1,
-      "difficulty": 3,
-      "explanation": "Thử nghiệm O'Dwyer 2006: sau 12 tháng không có khác biệt có ý nghĩa về điểm đau VAS khi nghỉ (3,7 mm so với 5,2 mm) và khi vận động (7,6 mm so với 5,7 mm); nhóm quan sát có 3 biến cố nặng liên quan thoát vị so với 0 ở nhóm mổ; tác giả kết luận nghiêng về mổ.",
-      "id": "HERN-134",
-      "option_explanations": [
-        "Sai: điểm đau VAS không khác biệt có ý nghĩa sau 12 tháng, nên không thể nói mổ làm giảm đau rõ rệt.",
-        "Đúng: đau không khác biệt nhưng nhóm quan sát có 3 biến cố nặng so với 0, nên kết luận nghiêng về mổ.",
-        "Sai: nhóm quan sát có 3 biến cố nặng, nên theo dõi chờ không phải an toàn tuyệt đối.",
-        "Sai: nhóm quan sát có 3 biến cố nặng so với 0 ở nhóm mổ, nên hai nhóm không hoàn toàn tương đương."
-      ],
-      "options": [
-        "Mổ làm giảm đau rõ rệt sau 12 tháng nên mọi bệnh nhân không triệu chứng đều nên mổ ngay lập tức mà không cần cân nhắc gì thêm.",
-        "Đau không khác biệt có ý nghĩa nhưng nhóm quan sát có 3 biến cố nặng so với 0, nên kết luận nghiêng về mổ.",
-        "Theo dõi chờ an toàn tuyệt đối vì không có khác biệt đau và cũng không có biến cố nào xảy ra.",
-        "Cả hai nhóm đều không có biến cố nặng nào nên theo dõi chờ và mổ là hoàn toàn tương đương."
-      ],
-      "source": "SURG-26 §4.3",
-      "subtopic": "O'Dwyer 2006: đau không khác biệt nhưng 3 biến cố nặng ở nhóm quan sát",
-      "text": "Thử nghiệm O'Dwyer 2006 ở 160 nam từ 55 tuổi có thoát vị bẹn không triệu chứng cho thấy sau 12 tháng điểm đau VAS khi nghỉ và khi vận động không khác biệt có ý nghĩa giữa nhóm quan sát và nhóm mổ, nhưng nhóm quan sát có 3 biến cố nặng liên quan thoát vị so với 0 ở nhóm mổ. Kết luận nào sau đây đúng nhất?",
-      "topic": "Theo dõi chờ",
-      "type": "vignette"
-    },
-    {
       "bloom": "Apply",
       "correct": 2,
       "difficulty": 2,
@@ -3119,12 +2732,12 @@
       "options": [
         "Mổ lưới làm tăng nguy cơ tái phát, và chỉ dùng khi khâu mô đã thất bại trước đó.",
         "Mổ lưới và khâu mô tái phát như nhau, và lựa chọn chỉ tùy thuộc vào sở thích cá nhân.",
-        "Mổ lưới giảm nguy cơ tái phát, RR 0,46 và cứ 46 ca mổ lưới thì ngăn được 1 ca tái phát.",
+        "Mổ lưới giảm nguy cơ tái phát so với khâu mô, vì lưới phân tán áp lực ổ bụng trên diện rộng.",
         "Mổ lưới chỉ giúp vết mổ mau lành hơn, và không làm thay đổi nguy cơ tái phát sau mổ."
       ],
       "source": "SURG-26 §4.4",
-      "subtopic": "Cochrane 2018: lưới giảm tái phát, RR 0,46, NNT 46",
-      "text": "Một bệnh nhân hỏi vì sao bác sĩ khuyên mổ lưới thay vì khâu mô cho thoát vị bẹn của mình. Dựa trên tổng quan Cochrane 2018 về lưới so với không lưới, câu trả lời nào sau đây đúng nhất?",
+      "subtopic": "Mổ lưới giảm tái phát so với khâu mô",
+      "text": "Một bệnh nhân hỏi vì sao bác sĩ khuyên mổ lưới thay vì khâu mô cho thoát vị bẹn của mình. Câu trả lời nào sau đây đúng nhất?",
       "topic": "Mổ lưới so với khâu mô",
       "type": "vignette"
     },
@@ -3144,11 +2757,11 @@
         "Mổ lưới gây đau mạn nhiều hơn hẳn khâu mô nên bệnh nhân trẻ tuổi nên tránh đặt lưới hoàn toàn trong mọi trường hợp.",
         "Mổ lưới làm tăng nguy cơ tử vong sau mổ nên chỉ dùng cho bệnh nhân nguy cơ thấp mà thôi.",
         "Mổ lưới không có tác hại nào đáng kể vì mọi biến chứng đều ít hơn so với khâu mô.",
-        "Nhiễm trùng vết mổ hơi nhiều hơn, RR 1,29, và thanh dịch nhiều hơn, RR 1,63; đau mạn không so sánh được."
+        "Nhiễm trùng vết mổ hơi nhiều hơn và thanh dịch nhiều hơn; đau mạn thì không so sánh được giữa hai nhóm."
       ],
       "source": "SURG-26 §4.4",
-      "subtopic": "Cochrane 2018: tác hại của lưới — nhiễm trùng và thanh dịch",
-      "text": "Khi tư vấn về đánh đổi của mổ lưới so với khâu mô, một bác sĩ nói: 'Mổ lưới tốt hơn về mọi mặt, không có tác hại nào đáng kể.' Phát biểu nào sau đây đúng nhất về tác hại của mổ lưới theo tổng quan Cochrane 2018?",
+      "subtopic": "Tác hại của mổ lưới — nhiễm trùng và thanh dịch",
+      "text": "Khi tư vấn về đánh đổi của mổ lưới so với khâu mô, một bác sĩ nói: 'Mổ lưới tốt hơn về mọi mặt, không có tác hại nào đáng kể.' Phát biểu nào sau đây đúng nhất về tác hại của mổ lưới?",
       "topic": "Mổ lưới so với khâu mô",
       "type": "vignette"
     },
@@ -3165,14 +2778,14 @@
         "Sai: nhiễm trùng vết mổ chỉ hơi nhiều hơn ở nhóm lưới (RR 1,29), không phải nhiễm trùng nặng cần kháng sinh kéo dài."
       ],
       "options": [
-        "Tổn thương thần kinh, mạch máu hoặc tạng ít hơn, RR 0,61, cứ 22 ca thì tránh được 1 tổn thương.",
+        "Tổn thương thần kinh, mạch máu hoặc tạng ít hơn ở nhóm mổ lưới so với khâu mô.",
         "Thời gian nằm viện dài hơn và trở lại sinh hoạt muộn hơn vì lưới cần thời gian cố định.",
         "Bí tiểu sau mổ nhiều hơn hẳn ở nhóm lưới nên bệnh nhân nam lớn tuổi nên tránh lưới.",
         "Mổ lưới làm tăng nguy cơ nhiễm trùng vết mổ nặng nên bệnh nhân phải dùng kháng sinh kéo dài sau mổ."
       ],
       "source": "SURG-26 §4.4",
-      "subtopic": "Cochrane 2018: lợi ích phụ của lưới",
-      "text": "Ngoài việc giảm tái phát, một bệnh nhân hỏi mổ lưới còn có lợi ích nào khác so với khâu mô. Theo tổng quan Cochrane 2018, phát biểu nào sau đây đúng nhất?",
+      "subtopic": "Lợi ích phụ của mổ lưới so với khâu mô",
+      "text": "Ngoài việc giảm tái phát, một bệnh nhân hỏi mổ lưới còn có lợi ích nào khác so với khâu mô. Phát biểu nào sau đây đúng nhất?",
       "topic": "Mổ lưới so với khâu mô",
       "type": "vignette"
     },
@@ -3191,7 +2804,7 @@
       "options": [
         "Bassini được khuyến cáo riêng như Shouldice vì có bằng chứng mức cao tương đương.",
         "Desarda, Marcy, Moloney darn và Bassini không đủ bằng chứng mức cao để được khuyến cáo riêng.",
-        "Desarda là khâu mô tốt nhất sau Shouldice và được HerniaSurge khuyến cáo riêng cho mọi bệnh nhân.",
+        "Desarda là khâu mô tốt nhất sau Shouldice và được khuyến cáo riêng cho mọi bệnh nhân.",
         "Marcy có bằng chứng mức cao tương đương lưới nên là lựa chọn đầu tiên khi không dùng lưới."
       ],
       "source": "SURG-26 §4.4",
@@ -3309,14 +2922,14 @@
         "Sai: hai cách mổ khác nhau về thời gian mổ, hồi phục và đau mạn, dù tái phát tương đương."
       ],
       "options": [
-        "Tái phát tương đương; nội soi mổ lâu hơn ~16 phút nhưng hồi phục sớm hơn ~1 tuần, ít đau mạn hơn.",
+        "Tái phát tương đương; nội soi mổ lâu hơn nhưng hồi phục sớm hơn, ít đau mạn hơn.",
         "Nội soi tái phát ít hơn hẳn mổ mở, nhưng bệnh nhân phải nằm viện lâu hơn nhiều.",
         "Mổ mở hồi phục nhanh hơn nội soi, dù nội soi ít đau sớm sau mổ hơn đôi chút.",
         "Hai cách mổ tương đương mọi mặt, kể cả thời gian mổ và tỉ lệ đau mạn sau mổ."
       ],
       "source": "SURG-26 §4.5 (phân tích gộp 2025: tái phát tương đương, mổ lâu hơn ~16 phút, hồi phục sớm ~1 tuần)",
-      "subtopic": "Phân tích gộp 2025: nội soi so với mổ mở lưới",
-      "text": "Phân tích gộp 2025 (12 thử nghiệm ngẫu nhiên, khoảng 4.000 bệnh nhân) so sánh mổ nội soi với mổ mở lưới. Kết luận nào sau đây đúng nhất về sự đánh đổi giữa hai cách mổ?",
+      "subtopic": "Nội soi so với mổ mở lưới — sự đánh đổi",
+      "text": "Khi so sánh mổ nội soi với mổ mở lưới, kết luận nào sau đây đúng nhất về sự đánh đổi giữa hai cách mổ?",
       "topic": "Mổ mở so với TAPP/TEP",
       "type": "concept"
     },
@@ -3340,7 +2953,7 @@
       ],
       "source": "SURG-26 §4.5 (biến chứng độ 3b chỉ ở nội soi; biến chứng vết mổ độ 1–2 nhiều hơn ở mổ mở)",
       "subtopic": "Biến chứng nặng nội soi so với mổ mở",
-      "text": "Khi tư vấn về biến chứng, bệnh nhân hỏi vì sao mổ nội soi vẫn có rủi ro mà mổ mở không có. Điểm khác biệt về biến chứng nặng giữa hai cách mổ theo phân tích gộp 2025 là gì?",
+      "text": "Khi tư vấn về biến chứng, bệnh nhân hỏi vì sao mổ nội soi vẫn có rủi ro mà mổ mở không có. Điểm khác biệt về biến chứng nặng giữa hai cách mổ là gì?",
       "topic": "Mổ mở so với TAPP/TEP",
       "type": "vignette"
     },
@@ -3353,18 +2966,18 @@
       "option_explanations": [
         "Sai: không có khác biệt về nằm viện, trở lại hoạt động và tái phát dài hạn giữa TAPP và Lichtenstein; thời gian mổ của TAPP dài hơn, không phải ngắn hơn.",
         "Đúng: TAPP ít đau sau mổ hơn, giảm nhiễm trùng, tụ máu, đau mạn và tái phát ngắn hạn.",
-        "Sai: không có khác biệt về trở lại hoạt động thường ngày, nằm viện và tái phát dài hạn giữa hai kỹ thuật; thời gian mổ của TAPP dài hơn.",
-        "Sai: TAPP ít đau sau mổ hơn Lichtenstein; thời gian mổ dài hơn, không có khác biệt về nằm viện và tái phát dài hạn."
+        "Sai: mổ nội soi tốn kém hơn do cần trang thiết bị nội soi, không rẻ hơn Lichtenstein; thời gian nằm viện không khác biệt giữa hai kỹ thuật.",
+        "Sai: TAPP ít đau sau mổ hơn Lichtenstein, không phải đau nhiều hơn; phần giảm nhiễm trùng vị trí mổ, tụ máu và đau mạn là đúng theo phân tích gộp 2026."
       ],
       "options": [
         "TAPP rút ngắn thời gian nằm viện, trở lại hoạt động sớm hơn, mổ nhanh hơn, và giảm hẳn tái phát dài hạn so với Lichtenstein.",
-        "TAPP ít đau sau mổ hơn, giảm nhiễm trùng vị trí mổ, tụ máu, đau mạn, tái phát ngắn hạn.",
-        "TAPP giúp trở lại hoạt động thường ngày sớm hơn, nằm viện ngắn hơn, mổ nhanh hơn, và tái phát dài hạn thấp hơn hẳn so với Lichtenstein.",
-        "TAPP không khác Lichtenstein về đau sau mổ, nhưng mổ nhanh hơn, nằm viện ngắn hơn, và tái phát dài hạn ít hơn hẳn."
+        "TAPP ít đau sau mổ hơn, giảm nhiễm trùng vị trí mổ, tụ máu, đau mạn, tái phát ngắn hạn so với Lichtenstein.",
+        "TAPP rẻ hơn hẳn Lichtenstein, lại giúp bệnh nhân nằm viện ngắn hơn nhờ hồi phục nhanh hơn.",
+        "TAPP đau sau mổ nhiều hơn Lichtenstein, nhưng giảm nhiễm trùng vị trí mổ, tụ máu và đau mạn."
       ],
       "source": "SURG-26 §4.5 (phân tích gộp 2026: TAPP so với Lichtenstein)",
-      "subtopic": "TAPP so với Lichtenstein 2026",
-      "text": "Phân tích gộp 2026 (17 nghiên cứu, thoát vị bẹn một bên nguyên phát) so sánh TAPP với Lichtenstein. Kết quả nào sau đây mô tả đúng nhất lợi thế của TAPP?",
+      "subtopic": "TAPP so với Lichtenstein — lợi thế",
+      "text": "Khi so sánh TAPP với mổ mở Lichtenstein cho thoát vị bẹn một bên nguyên phát, kết quả nào sau đây mô tả đúng nhất lợi thế của TAPP?",
       "topic": "Mổ mở so với TAPP/TEP",
       "type": "concept"
     },
@@ -3382,13 +2995,13 @@
       ],
       "options": [
         "Mổ chương trình làm tăng tử vong so với dân số nền, còn mổ cấp cứu thì không tăng.",
-        "Mổ cấp cứu và mổ chương trình đều làm tăng nguy cơ tử vong gấp 7 lần như nhau.",
-        "Mổ chương trình không tăng tử vong, còn mổ cấp cứu tăng tử vong 7 lần và cắt ruột tăng 20 lần.",
+        "Mổ cấp cứu và mổ chương trình đều làm tăng nguy cơ tử vong như nhau.",
+        "Mổ chương trình không tăng tử vong, còn mổ cấp cứu tăng tử vong nhiều lần và cắt ruột càng làm tử vong tăng cao.",
         "Mổ cấp cứu tăng tử vong chủ yếu do gây mê toàn thân, còn cắt ruột thì không ảnh hưởng tới tử vong."
       ],
       "source": "SURG-26 §4.6 (Nilsson 2007: mổ cấp cứu tăng tử vong 7 lần, cắt ruột tăng 20 lần)",
       "subtopic": "Tử vong mổ cấp cứu so với mổ chương trình",
-      "text": "Theo sổ bộ Thụy Điển (Nilsson 2007, 107.838 ca mổ thoát vị vùng bẹn), vì sao mổ cấp cứu thoát vị lại nguy hiểm hơn nhiều so với mổ chương trình?",
+      "text": "Vì sao mổ cấp cứu thoát vị lại nguy hiểm hơn nhiều so với mổ chương trình?",
       "topic": "Cấp cứu thoát vị",
       "type": "concept"
     },
@@ -3405,14 +3018,14 @@
         "Sai: tử vong cao ở nữ phản ánh tỉ lệ mổ cấp cứu cao hơn, không phải do nữ từ chối mổ lưới hay mổ cấp cứu ít hơn nam."
       ],
       "options": [
-        "Nữ mổ cấp cứu nhiều hơn nam (17,0% so với 5,1%) vì thoát vị đùi hay gặp ở nữ và hay phải mổ cấp cứu.",
+        "Nữ mổ cấp cứu nhiều hơn nam vì thoát vị đùi hay gặp ở nữ và hay phải mổ cấp cứu.",
         "Nữ có tỉ lệ thoát vị đùi thấp hơn nam nên thường được phát hiện muộn hơn khi đã nghẹt, hoại tử, và phải cắt ruột.",
-        "Nam mổ cấp cứu nhiều hơn nữ (17,0% so với 5,1%) nhưng nam chịu đựng gây mê toàn thân kém hơn và tử vong sau mổ cao hơn nữ.",
+        "Nam mổ cấp cứu nhiều hơn nữ nhưng nam chịu đựng gây mê toàn thân kém hơn và tử vong sau mổ cao hơn nữ.",
         "Tử vong sau mổ thoát vị ở nữ cao hơn vì nữ thường từ chối mổ lưới, chọn khâu mô thay vì mổ nội soi, và mổ cấp cứu ít hơn nam."
       ],
       "source": "SURG-26 §4.6 (Nilsson 2007: tử vong chuẩn hoá 1,4 nam và 4,2 nữ; mổ cấp cứu nữ 17,0% so với nam 5,1%)",
       "subtopic": "Tử vong sau mổ: nữ cao hơn nam",
-      "text": "Sổ bộ Thụy Điển ghi tỉ lệ tử vong chuẩn hoá sau 30 ngày là 1,4 ở nam và 4,2 ở nữ. Cơ chế nào sau đây giải thích đúng nhất sự chênh lệch này?",
+      "text": "Tử vong sau mổ thoát vị vùng bẹn ở nữ cao hơn nam. Cơ chế nào sau đây giải thích đúng nhất sự chênh lệch này?",
       "topic": "Thoát vị theo giới và tuổi",
       "type": "concept"
     },
@@ -3435,8 +3048,8 @@
         "Mổ nội soi hoặc lưới mở trước phúc mạc ít phải mổ lại hơn khâu mô."
       ],
       "source": "SURG-26 §4.6 (Dahlstrand 2009: nội soi HR 0,31, lưới mở trước phúc mạc HR 0,28 so với khâu mô)",
-      "subtopic": "Dahlstrand 2009: mổ lại sau sửa thoát vị đùi",
-      "text": "Một phụ nữ 68 tuổi thoát vị đùi không biến chứng được xếp mổ chương trình. Theo Dahlstrand 2009, lựa chọn sửa thoát vị nào sau đây giúp ít phải mổ lại nhất?",
+      "subtopic": "Mổ lại sau sửa thoát vị đùi — lưới so với khâu mô",
+      "text": "Một phụ nữ 68 tuổi thoát vị đùi không biến chứng được xếp mổ chương trình. Lựa chọn sửa thoát vị nào sau đây giúp ít phải mổ lại nhất?",
       "topic": "Điều trị thoát vị",
       "type": "vignette"
     },
@@ -3453,14 +3066,14 @@
         "Sai: bài học không giới hạn nội soi hay mổ mở theo tuổi; lựa chọn dựa trên chuyên môn và bệnh nhân."
       ],
       "options": [
-        "Luôn chọn mổ mở vì VA 2004 đã chứng minh nội soi tái phát gấp đôi mổ mở.",
-        "Chọn theo chuyên môn phẫu thuật viên và đặc điểm bệnh nhân, vì tái phát tương đương khi đủ kinh nghiệm.",
-        "Luôn chọn nội soi vì phân tích gộp 2025 đã bác bỏ hoàn toàn kết quả VA 2004.",
+        "Luôn chọn mổ mở vì nội soi đã được chứng minh tái phát gấp đôi mổ mở.",
+        "Chọn theo chuyên môn và đặc điểm bệnh nhân, vì tái phát tương đương khi đủ kinh nghiệm.",
+        "Luôn chọn nội soi vì kết quả mới đã bác bỏ hoàn toàn kết quả cũ.",
         "Chỉ mổ nội soi cho bệnh nhân trẻ, còn người già thì luôn phải mổ mở Lichtenstein."
       ],
       "source": "SURG-26 §4.9 mục 1 (mâu thuẫn tái phát nội soi: VA 2004 so với phân tích gộp 2025)",
       "subtopic": "Mâu thuẫn 1: tái phát nội soi",
-      "text": "Thử nghiệm VA 2004 ghi tái phát sau nội soi 10,1% so với 4,9% sau mổ mở, còn phân tích gộp 2025 ghi tái phát tương đương. Bài học dạy thế nào: VA 2004 phản ánh đường cong học tập (cần khoảng 100 ca giám sát), với phẫu thuật viên đủ kinh nghiệm và lưới chuẩn thì tái phát nội soi tương đương mổ mở, chọn kỹ thuật theo chuyên môn và đặc điểm bệnh nhân, không theo phe. Vậy quyết định nào sau đây đúng nhất?",
+      "text": "Bài học dạy: tái phát nội soi cao hơn trong giai đoạn đầu phản ánh đường cong học tập (cần khoảng 100 ca giám sát); với phẫu thuật viên đủ kinh nghiệm và lưới chuẩn thì tái phát nội soi tương đương mổ mở — chọn kỹ thuật theo chuyên môn và đặc điểm bệnh nhân, không theo phe. Vậy quyết định nào sau đây đúng nhất?",
       "topic": "Mổ mở so với TAPP/TEP",
       "type": "vignette"
     },
@@ -3484,7 +3097,7 @@
       ],
       "source": "SURG-26 §4.9 mục 3 (mâu thuẫn siêu âm thoát vị ẩn: Robinson 2013 so với JAMA Surgery 2014 so với Kwee 2018)",
       "subtopic": "Mâu thuẫn 3: siêu âm thoát vị ẩn",
-      "text": "Robinson 2013 ghi siêu âm nhạy 86% trong thoát vị ẩn, JAMA Surgery 2014 ghi nhạy 0,33 trên mẫu chỉ 9 vùng bẹn, Kwee 2018 kết luận không gộp được độ nhạy/đặc hiệu. Bài học dạy thế nào: siêu âm là xét nghiệm đầu tay nhưng phụ thuộc người làm, âm tính không loại trừ được thoát vị ẩn, nghi ngờ cao thì chụp MRI với độ nhạy/đặc hiệu khoảng 0,91 và 0,92. Một bệnh nhân đau vùng bẹn dai dẳng, siêu âm âm tính nhưng nghi ngờ lâm sàng vẫn cao thì bước tiếp theo đúng nhất là gì?",
+      "text": "Bài học dạy: siêu âm là xét nghiệm đầu tay nhưng phụ thuộc người làm, âm tính không loại trừ được thoát vị ẩn; nghi ngờ cao thì chụp MRI. Một bệnh nhân đau vùng bẹn dai dẳng, siêu âm âm tính nhưng nghi ngờ lâm sàng vẫn cao thì bước tiếp theo đúng nhất là gì?",
       "topic": "Chẩn đoán hình ảnh",
       "type": "vignette"
     },
@@ -3501,14 +3114,14 @@
         "Sai: không có giới hạn 2 năm; đa số chuyển sang mổ vì đau tăng, không phải vì đều bị kẹt cấp."
       ],
       "options": [
-        "Theo dõi chờ an toàn trước mắt, nhưng ~70,6% sẽ chuyển sang mổ sau 10 năm và kẹt hiếm nhưng có thật.",
+        "Theo dõi chờ an toàn trước mắt, nhưng đa số sẽ chuyển sang mổ sau 10 năm và kẹt hiếm nhưng có thật.",
         "Theo dõi chờ là tuyệt đối an toàn vì kẹt gần như không bao giờ xảy ra ở nam lớn tuổi.",
-        "Phải mổ ngay vì O'Dwyer đã chứng minh theo dõi chờ gây biến cố nặng cho mọi bệnh nhân.",
+        "Phải mổ ngay vì theo dõi chờ đã được chứng minh gây biến cố nặng cho mọi bệnh nhân.",
         "Theo dõi chờ chỉ an toàn trong 2 năm đầu, sau đó mọi bệnh nhân đều sẽ bị kẹt cấp và nghẹt ruột hoại tử."
       ],
       "source": "SURG-26 §4.9 mục 4 (mâu thuẫn theo dõi chờ: Fitzgibbons so với O'Dwyer)",
       "subtopic": "Mâu thuẫn 4: theo dõi chờ",
-      "text": "Fitzgibbons 2006 kết luận theo dõi chờ an toàn (kẹt 1,8 ca/1.000 bệnh nhân-năm), O'Dwyer 2006 ghi 3 biến cố nặng ở nhóm quan sát so với 0 ở nhóm mổ và nghiêng về mổ. Bài học dạy thế nào: cả hai thử nghiệm đều đồng ý theo dõi chờ an toàn trước mắt và đa số cuối cùng vẫn mổ; tư vấn bằng số 70,6% chuyển sang mổ sau 10 năm, kèm cảnh báo kẹt hiếm nhưng có thật. Khi tư vấn cho nam 68 tuổi thoát vị bẹn không triệu chứng, cách tư vấn đúng nhất là gì?",
+      "text": "Bài học dạy: theo dõi chờ an toàn trước mắt và đa số cuối cùng vẫn mổ; khi tư vấn cần nói rõ đa số sẽ chuyển sang mổ sau 10 năm, kèm cảnh báo kẹt hiếm nhưng có thật. Khi tư vấn cho nam 68 tuổi thoát vị bẹn không triệu chứng, cách tư vấn đúng nhất là gì?",
       "topic": "Theo dõi chờ",
       "type": "vignette"
     },
@@ -3532,7 +3145,7 @@
       ],
       "source": "SURG-26 §4.9 mục 5 (mâu thuẫn lưới nhẹ so với lưới nặng)",
       "subtopic": "Mâu thuẫn 5: lưới nhẹ so với lưới nặng",
-      "text": "HerniaSurge 2018 ghi lưới nhẹ có thể giảm đau ngắn hạn và rút ngắn thời gian dưỡng bệnh, nhưng không cải thiện kết cục dài hạn (tái phát, đau mạn) và không nên chọn lưới chỉ dựa trên trọng lượng. Bài học dạy thế nào: chọn lưới theo bằng chứng dài hạn, không theo quảng cáo lưới nhẹ tốt hơn. Một hãng quảng cáo lưới nhẹ giúp bệnh nhân hết đau mạn và không tái phát, phẫu thuật viên nên quyết định ra sao?",
+      "text": "Bài học dạy: chọn lưới theo bằng chứng dài hạn, không chọn lưới chỉ dựa trên trọng lượng. Một hãng quảng cáo lưới nhẹ giúp bệnh nhân hết đau mạn và không tái phát, phẫu thuật viên nên quyết định ra sao?",
       "topic": "Mổ lưới so với khâu mô",
       "type": "vignette"
     },
@@ -3549,14 +3162,14 @@
         "Sai: các kỹ thuật khâu mô khác như Bassini không đủ bằng chứng mức cao để được khuyến cáo riêng."
       ],
       "options": [
-        "Bắt buộc mổ lưới vì Shouldice đã lỗi thời và không còn được khuyến cáo trong guideline này nữa.",
+        "Bắt buộc mổ lưới vì Shouldice đã lỗi thời và không còn được khuyến cáo nữa.",
         "Khâu mô Shouldice là lựa chọn hợp lý có điều kiện, sau khi đã thảo luận đầy đủ với bệnh nhân.",
         "Theo dõi chờ suốt đời vì bệnh nhân từ chối lưới thì không còn cách mổ nào khác.",
         "Mổ khâu mô Bassini vì mọi kỹ thuật khâu mô đều tương đương Shouldice về kết quả."
       ],
       "source": "SURG-26 §4.9 mục 6 (mâu thuẫn Shouldice so với lưới)",
       "subtopic": "Mâu thuẫn 6: Shouldice so với lưới",
-      "text": "Cochrane 2018 cho thấy lưới giảm tái phát (RR 0,46), nhưng Shouldice tương đương ở nhóm chọn lọc (nam trẻ dưới 40 tuổi với thoát vị nhỏ) và là lựa chọn khi nhiễm trùng, khi không có lưới hoặc khi bệnh nhân từ chối lưới. Bài học dạy thế nào: lưới là mặc định, Shouldice là lựa chọn có điều kiện, không phải kỹ thuật lỗi thời. Một nam 28 tuổi thoát vị gián tiếp nhỏ, từ chối đặt lưới sau khi được giải thích đầy đủ, phẫu thuật viên có kinh nghiệm Shouldice thì lựa chọn đúng nhất là gì?",
+      "text": "Bài học dạy: lưới là mặc định, khâu mô Shouldice là lựa chọn có điều kiện (nhóm chọn lọc, nhiễm trùng, không có lưới, hoặc bệnh nhân từ chối lưới), không phải kỹ thuật lỗi thời. Một nam 28 tuổi thoát vị gián tiếp nhỏ, từ chối đặt lưới sau khi được giải thích đầy đủ, phẫu thuật viên có kinh nghiệm Shouldice thì lựa chọn đúng nhất là gì?",
       "topic": "Mổ lưới so với khâu mô",
       "type": "vignette"
     },
@@ -3580,7 +3193,7 @@
       ],
       "source": "SURG-26 §4.9 mục 7 (mâu thuẫn nắn chỉnh bằng tay trong kẹt cấp)",
       "subtopic": "Mâu thuẫn 7: nắn chỉnh bằng tay",
-      "text": "HerniaSurge 2023 khuyên thử nắn chỉnh bằng tay khi chưa nghi ngờ thiếu máu ruột, nhưng cấm nắn mạnh khi nghi ngờ nghẹt. Bài học dạy thế nào: nắn chỉnh bằng tay là thủ thuật có chỉ định và chống chỉ định rõ ràng, thất bại hoặc nghi ngờ nghẹt thì mổ cấp cứu ngay trong vài giờ. Một bệnh nhân đến với khối thoát vị căng cứng, đau liên tục 5 giờ, sốt thì xử trí đúng nhất là gì?",
+      "text": "Bài học dạy: nắn chỉnh bằng tay là thủ thuật có chỉ định và chống chỉ định rõ ràng — chỉ thử nắn nhẹ khi chưa nghi ngờ thiếu máu ruột; thất bại hoặc nghi ngờ nghẹt thì mổ cấp cứu ngay trong vài giờ. Một bệnh nhân đến với khối thoát vị căng cứng, đau liên tục 5 giờ, sốt thì xử trí đúng nhất là gì?",
       "topic": "Cấp cứu thoát vị",
       "type": "vignette"
     },
@@ -3618,17 +3231,17 @@
         "Sai: không có nội soi không có nghĩa là phải chuyển hết bệnh nhân; Lichtenstein vẫn là lựa chọn tốt và phù hợp chuyên môn hiện có.",
         "Sai: guideline 2023 khuyến cáo nội soi có điều kiện chuyên môn và nguồn lực, không phải cho mọi ca.",
         "Sai: kết quả mổ phụ thuộc tay nghề nhiều hơn tên kỹ thuật; không chọn theo tên gọi mới nhất, bất kể tay nghề và nguồn lực.",
-        "Đúng: cá thể hoá theo chuyên môn, đặc điểm bệnh nhân và nguồn lực địa phương."
+        "Đúng: cá thể hoá theo chuyên môn, đặc điểm bệnh nhân và thoát vị, nguồn lực địa phương."
       ],
       "options": [
         "Chuyển mọi bệnh nhân lên tuyến trên vì không có mổ nội soi, và phẫu thuật viên chỉ làm Lichtenstein.",
-        "Mổ nội soi bằng mọi giá vì guideline 2023 khuyến cáo nội soi cho mọi ca, bất kể chuyên môn và nguồn lực.",
+        "Mổ nội soi bằng mọi giá vì nội soi được khuyến cáo cho mọi ca, bất kể chuyên môn và nguồn lực.",
         "Chọn kỹ thuật theo tên gọi mới nhất, bất kể tay nghề và nguồn lực địa phương hiện có.",
-        "Cá thể hoá theo chuyên môn, đặc điểm bệnh nhân và nguồn lực địa phương."
+        "Cá thể hoá theo chuyên môn, đặc điểm bệnh nhân và thoát vị, nguồn lực địa phương."
       ],
       "source": "SURG-26 §5.1 (không có kỹ thuật chuẩn duy nhất; cá thể hoá theo chuyên môn, bệnh nhân, nguồn lực)",
       "subtopic": "Cá thể hoá lựa chọn điều trị",
-      "text": "Một bệnh viện tuyến huyện chỉ có phẫu thuật viên làm Lichtenstein, không có nội soi, bệnh nhân là nam 70 tuổi thoát vị bẹn trực tiếp 2 bên. Theo nguyên tắc cá thể hoá lựa chọn điều trị, quyết định đúng nhất là gì?",
+      "text": "Một bệnh viện tuyến huyện chỉ có phẫu thuật viên làm Lichtenstein, không có nội soi, bệnh nhân là nam 70 tuổi thoát vị bẹn trực tiếp 2 bên. Lựa chọn điều trị cần dựa vào từng bệnh nhân cụ thể — quyết định đúng nhất là gì?",
       "topic": "Điều trị thoát vị",
       "type": "vignette"
     },
@@ -3700,7 +3313,7 @@
       ],
       "source": "SURG-26 §5.1 (mổ trong ngày cho đa số ca; trở lại hoạt động bình thường khi thoải mái)",
       "subtopic": "Mổ trong ngày và hồi phục sau mổ",
-      "text": "Một bệnh nhân 45 tuổi khoẻ mạnh, thoát vị bẹn một bên, được mổ lưới chương trình buổi sáng. Theo khuyến cáo về mổ trong ngày, kế hoạch sau mổ đúng nhất là gì?",
+      "text": "Một bệnh nhân 45 tuổi khoẻ mạnh, thoát vị bẹn một bên, được mổ lưới chương trình buổi sáng. Kế hoạch sau mổ đúng nhất là gì?",
       "topic": "Phác đồ chu phẫu",
       "type": "vignette"
     },
@@ -3748,9 +3361,9 @@
       ],
       "source": "SURG-26 §5.2 (kháng sinh dự phòng)",
       "subtopic": "Kháng sinh dự phòng trong mổ mở và mổ nội soi",
-      "text": "Một nam 58 tuổi được mổ mở Lichtenstein vì thoát vị bẹn phải có triệu chứng. Bệnh nhân nguy cơ trung bình, mổ tại cơ sở nguy cơ nhiễm trùng thấp, không có dấu hiệu nhiễm trùng. Theo HerniaSurge, quyết định nào sau đây về kháng sinh dự phòng là đúng?",
-      "type": "vignette",
-      "topic": "Phác đồ chu phẫu"
+      "text": "Một nam 58 tuổi được mổ mở Lichtenstein vì thoát vị bẹn phải có triệu chứng. Bệnh nhân nguy cơ trung bình, mổ tại cơ sở nguy cơ nhiễm trùng thấp, không có dấu hiệu nhiễm trùng. Quyết định nào sau đây về kháng sinh dự phòng là đúng?",
+      "topic": "Phác đồ chu phẫu",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -3772,9 +3385,9 @@
       ],
       "source": "SURG-26 §5.2 (gây tê tại chỗ trong mổ mở)",
       "subtopic": "Gây tê tại chỗ trong mổ mở",
-      "text": "Một nam 45 tuổi được mổ mở Lichtenstein vì thoát vị bẹn gián tiếp. Phẫu thuật viên có nhiều kinh nghiệm gây tê tại chỗ vùng bẹn. Theo HerniaSurge, lựa chọn gây mê nào sau đây được khuyến cáo cho ca mổ mở này?",
-      "type": "vignette",
-      "topic": "Phác đồ chu phẫu"
+      "text": "Một nam 45 tuổi được mổ mở Lichtenstein vì thoát vị bẹn gián tiếp. Phẫu thuật viên có nhiều kinh nghiệm gây tê tại chỗ vùng bẹn. Lựa chọn gây mê nào sau đây phù hợp nhất cho ca mổ mở này?",
+      "topic": "Phác đồ chu phẫu",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -3796,9 +3409,9 @@
       ],
       "source": "SURG-26 §5.2 (gây mê toàn thân so với gây tê vùng ở người từ 65 tuổi)",
       "subtopic": "Gây mê toàn thân so với gây tê vùng ở người từ 65 tuổi",
-      "text": "Một cụ ông 72 tuổi, thoát vị bẹn phải có triệu chứng, được mổ mở Lichtenstein. Bệnh nhân không có chống chỉ định gây mê toàn thân. Theo HerniaSurge, so sánh nào sau đây về gây mê ở bệnh nhân từ 65 tuổi trở lên là đúng?",
-      "type": "vignette",
-      "topic": "Phác đồ chu phẫu"
+      "text": "Một cụ ông 72 tuổi, thoát vị bẹn phải có triệu chứng, được mổ mở Lichtenstein. Bệnh nhân không có chống chỉ định gây mê toàn thân. So sánh nào sau đây về gây mê ở bệnh nhân từ 65 tuổi trở lên là đúng?",
+      "topic": "Phác đồ chu phẫu",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -3820,9 +3433,9 @@
       ],
       "source": "SURG-26 §5.2 (block tại chỗ và thấm thuốc tê trong mổ mở)",
       "subtopic": "Block tại chỗ và thấm thuốc tê trong mổ mở",
-      "text": "Trong mổ mở thoát vị bẹn, HerniaSurge khuyến cáo giảm đau tại chỗ như thế nào?",
-      "type": "vignette",
-      "topic": "Phác đồ chu phẫu"
+      "text": "Trong mổ mở thoát vị bẹn, giảm đau tại chỗ nên làm như thế nào?",
+      "topic": "Phác đồ chu phẫu",
+      "type": "vignette"
     },
     {
       "bloom": "Analyze",
@@ -3845,8 +3458,8 @@
       "source": "SURG-26 §5.3 Phác đồ 1 (kế hoạch chu phẫu mổ chương trình)",
       "subtopic": "Phác đồ 1 — kế hoạch chu phẫu tổng thể",
       "text": "Một bệnh nhân được xếp mổ chương trình Lichtenstein vì thoát vị bẹn có triệu chứng. Theo Phác đồ 1 trong bài (kế hoạch chu phẫu mổ chương trình), tổ hợp các bước nào sau đây thuộc kế hoạch chu phẫu đúng?",
-      "type": "concept",
-      "topic": "Phác đồ chu phẫu"
+      "topic": "Phác đồ chu phẫu",
+      "type": "concept"
     },
     {
       "bloom": "Apply",
@@ -3869,8 +3482,8 @@
       "source": "SURG-26 §5.3 Phác đồ 2a (đánh giá và hồi sức ban đầu trong mổ cấp cứu)",
       "subtopic": "Phác đồ 2a — đánh giá và hồi sức ban đầu trong mổ cấp cứu",
       "text": "Một nam 60 tuổi đến cấp cứu vì khối thoát vị bẹn phải kẹt 3 giờ: khối căng, không đẩy lên được, đau quặn từng cơn, nôn 1 lần, chưa có dấu hiệu thiếu máu ruột hay viêm phúc mạc. Xử trí ban đầu nào sau đây phù hợp nhất với Phác đồ 2?",
-      "type": "vignette",
-      "topic": "Cấp cứu thoát vị"
+      "topic": "Cấp cứu thoát vị",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -3893,8 +3506,8 @@
       "source": "SURG-26 §5.3 Phác đồ 2b (xử trí trong mổ và sau mổ cấp cứu)",
       "subtopic": "Phác đồ 2b — xử trí trong mổ và sau mổ cấp cứu",
       "text": "Trong mổ cấp cứu thoát vị đùi nghẹt, phẫu thuật viên thấy một đoạn ruột non hoại tử, trường mổ sạch–nhiễm, bệnh nhân bắt đầu có dấu hiệu nhiễm trùng huyết. Theo Phác đồ 2, xử trí trong mổ và sau mổ nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Cấp cứu thoát vị"
+      "topic": "Cấp cứu thoát vị",
+      "type": "vignette"
     },
     {
       "bloom": "Analyze",
@@ -3917,8 +3530,8 @@
       "source": "SURG-26 §5.3 Phác đồ 1 (điều trị ho, táo bón, bí tiểu trước mổ)",
       "subtopic": "Vì sao điều trị ho, táo bón, bí tiểu trước mổ",
       "text": "Vì sao Phác đồ 1 yêu cầu điều trị ho mạn, táo bón và bí tiểu trước mổ thoát vị bẹn chương trình?",
-      "type": "concept",
-      "topic": "Phác đồ chu phẫu"
+      "topic": "Phác đồ chu phẫu",
+      "type": "concept"
     },
     {
       "bloom": "Apply",
@@ -3941,8 +3554,8 @@
       "source": "SURG-26 §5.3 Phác đồ 1 (dặn bệnh nhân sau mổ chương trình)",
       "subtopic": "Dặn bệnh nhân sau mổ chương trình",
       "text": "Một bệnh nhân vừa mổ chương trình Lichtenstein, chuẩn bị xuất viện trong ngày. Lời dặn nào sau đây đúng với Phác đồ 1?",
-      "type": "vignette",
-      "topic": "Phác đồ chu phẫu"
+      "topic": "Phác đồ chu phẫu",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -3965,8 +3578,8 @@
       "source": "SURG-26 §5.4 (lịch tái khám lần 1, 1–2 tuần sau mổ)",
       "subtopic": "Tái khám lần 1 (1–2 tuần sau mổ)",
       "text": "Một bệnh nhân tái khám 10 ngày sau mổ Lichtenstein: vết mổ khô, đau nhẹ và giảm dần, không thấy khối phồng, đi tiểu bình thường. Theo lịch tái khám lần 1 (1–2 tuần sau mổ), đánh giá nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -3989,8 +3602,8 @@
       "source": "SURG-26 §5.4 (lịch tái khám lần 2, 3 tháng sau mổ)",
       "subtopic": "Tái khám lần 2 (3 tháng sau mổ) — đánh giá đau mạn",
       "text": "Một bệnh nhân tái khám 3 tháng sau mổ mở thoát vị bẹn: đau vùng bẹn mức độ vừa, tăng khi đi bộ xa, ảnh hưởng công việc, không thấy khối phồng tái phát, vết mổ khô, không sốt. Theo lịch tái khám lần 2, xử trí nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -4013,8 +3626,8 @@
       "source": "SURG-26 §5.4 (theo dõi dài hạn 6–12 tháng sau mổ)",
       "subtopic": "Theo dõi dài hạn (6–12 tháng sau mổ)",
       "text": "Tại lần theo dõi dài hạn 6–12 tháng sau mổ thoát vị bẹn, mục tiêu đánh giá chính là gì và nếu phát hiện tái phát thì xử trí nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -4037,8 +3650,8 @@
       "source": "SURG-26 §5.4 (tiêu chí nhập viện/theo dõi nội trú)",
       "subtopic": "Tiêu chí nhập viện — khối kẹt hoặc nghi ngờ nghẹt",
       "text": "Một nữ 68 tuổi đến khám vì khối nhỏ dưới dây chằng bẹn phải, căng, không đẩy lên được, đau tăng dần 3 ngày, chưa sốt, bụng chưa cứng, chưa có dấu hiệu viêm phúc mạc. Theo tiêu chí phân luồng §5.4, xử trí nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Cấp cứu thoát vị"
+      "topic": "Cấp cứu thoát vị",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -4061,8 +3674,8 @@
       "source": "SURG-26 §5.4 (tiêu chí xuất viện/chuyển ngoại trú)",
       "subtopic": "Tiêu chí xuất viện sau mổ chương trình",
       "text": "Một bệnh nhân 6 giờ sau mổ chương trình Lichtenstein không biến chứng: tỉnh táo, đau kiểm soát được, ăn uống được, đi tiểu được, không sốt, vết mổ khô, không có khối phồng mới, đã hiểu dấu hiệu cần tái khám sớm và có người nhà hỗ trợ. Theo tiêu chí §5.4, quyết định nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -4085,8 +3698,8 @@
       "source": "SURG-26 §5.4 (dấu hiệu cần tái khám sớm)",
       "subtopic": "Dấu hiệu cần tái khám sớm — khối phồng trở lại",
       "text": "Một bệnh nhân 3 tuần sau mổ Lichtenstein thấy khối phồng xuất hiện trở lại tại vị trí mổ, không đau nhiều, không sốt. Theo §5.4, xử trí nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -4109,8 +3722,8 @@
       "source": "SURG-26 §5.4 (tiêu chí chuyển tuyến — tái phát sau cả 2 đường mổ)",
       "subtopic": "Chuyển tuyến — tái phát sau cả đường trước và đường sau",
       "text": "Một bệnh nhân đã mổ thoát vị bẹn bằng đường trước, tái phát nên mổ lại bằng đường sau, nay lại thấy khối phồng tái phát tại vị trí mổ. Theo tiêu chí chuyển tuyến §5.4, bước tiếp theo nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -4133,8 +3746,8 @@
       "source": "SURG-26 §5.4 (tiêu chí chuyển tuyến — đau mạn nặng)",
       "subtopic": "Chuyển tuyến — đau mạn nặng không đáp ứng điều trị",
       "text": "Một bệnh nhân đau mạn vùng bẹn 8 tháng sau mổ thoát vị, mức độ vừa-nặng, đã dùng thuốc giảm đau và block thần kinh nhưng không đỡ, ảnh hưởng công việc. Theo tiêu chí chuyển tuyến §5.4, bước tiếp theo nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -4157,8 +3770,8 @@
       "source": "SURG-26 §5.4 (tiêu chí chuyển tuyến — nhiễm trùng lưới nặng hoặc dò)",
       "subtopic": "Chuyển tuyến — nhiễm trùng lưới nặng hoặc dò",
       "text": "Một bệnh nhân 2 tháng sau mổ lưới thoát vị bẹn: sốt kéo dài, vết mổ chảy dịch mủ, siêu âm nghi ngờ nhiễm trùng lưới nặng có dò. Theo tiêu chí chuyển tuyến §5.4, xử trí nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Theo dõi và tái khám"
+      "topic": "Theo dõi và tái khám",
+      "type": "vignette"
     },
     {
       "bloom": "Analyze",
@@ -4181,8 +3794,8 @@
       "source": "SURG-26 §6 Lưu đồ quyết định (bước 1–3, nhánh cấp cứu)",
       "subtopic": "Lưu đồ §6 nhánh cấp cứu — bước 1–3",
       "text": "Một nam 65 tuổi đến cấp cứu vì khối thoát vị bẹn trái kẹt 4 giờ: khối căng, không đẩy lên được, đau quặn từng cơn, nôn 2 lần, chưa có dấu hiệu nghẹt hay viêm phúc mạc. Bác sĩ thử nắn nhẹ nhàng nhưng khối không xẹp, bệnh nhân đau tăng. Theo lưu đồ §6 (bước 1–3), bước tiếp theo nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Lưu đồ quyết định"
+      "topic": "Lưu đồ quyết định",
+      "type": "vignette"
     },
     {
       "bloom": "Analyze",
@@ -4200,493 +3813,493 @@
         "Mổ cấp cứu ngay trong vài giờ vì khối phồng bẹn đã tồn tại 1 năm nay rồi.",
         "Mổ lưới kịp thời như thoát vị đùi vì khối thoát vị nắn được dễ dàng khi nằm.",
         "Theo dõi chờ bắt buộc, tuyệt đối không được mổ chương trình vì bệnh nhân không đau chút nào cả suốt 1 năm.",
-        "Theo dõi chờ hoặc mổ chương trình theo quyết định chung, giải thích 70,6% chuyển sang mổ sau 10 năm."
+        "Theo dõi chờ hoặc mổ chương trình theo quyết định chung, giải thích đa số sẽ chuyển sang mổ sau 10 năm."
       ],
       "source": "SURG-26 §6 Lưu đồ quyết định (bước 4–6, nhánh chương trình)",
       "subtopic": "Lưu đồ §6 nhánh chương trình — bước 4–6",
       "text": "Một nam 68 tuổi đến khám vì khối phồng bẹn phải 1 năm, chỉ xuất hiện khi đứng và ho, xẹp khi nằm, nắn được dễ dàng, không đau, không nôn, không chướng. Theo lưu đồ §6 (bước 4–6), quyết định nào sau đây là đúng?",
-      "type": "vignette",
-      "topic": "Lưu đồ quyết định"
+      "topic": "Lưu đồ quyết định",
+      "type": "vignette"
     },
     {
-      "id": "HERN-181",
-      "type": "vignette",
-      "topic": "Lưu đồ quyết định",
-      "subtopic": "Plan A đủ nguồn lực — nội soi TAPP/TEP",
       "bloom": "Apply",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-26 §6 (Plan A)",
-      "text": "Một bệnh viện có đủ nguồn lực và trang thiết bị nội soi. Một nam bệnh nhân 58 tuổi có thoát vị bẹn một bên nguyên phát, có triệu chứng. Phẫu thuật viên đã thực hiện 120 ca mổ nội soi thoát vị bẹn.\nTheo Plan A trong lưu đồ quyết định của bài, lựa chọn nào phù hợp nhất?",
+      "explanation": "Plan A (đủ nguồn lực): mổ nội soi TAPP hoặc TEP cho thoát vị bẹn một bên nguyên phát và thoát vị đùi, phẫu thuật viên đủ khoảng 100 ca kinh nghiệm, MRI khi nghi ngờ thoát vị ẩn. Phẫu thuật viên này đã có 120 ca nên đủ điều kiện.",
+      "id": "HERN-181",
+      "option_explanations": [
+        "Sai: Lichtenstein dưới gây tê tại chỗ bằng lưới chi phí thấp là Plan B cho cơ sở thiếu nguồn lực, không phải Plan A.",
+        "Đúng: Plan A là mổ nội soi TAPP/TEP khi đủ nguồn lực và phẫu thuật viên đủ khoảng 100 ca kinh nghiệm; MRI dùng khi nghi ngờ thoát vị ẩn.",
+        "Sai: bệnh nhân có triệu chứng nên mổ chương trình; theo dõi chờ chỉ đặt ra cho nam thoát vị bẹn không triệu chứng hoặc triệu chứng nhẹ.",
+        "Sai: đường cong học tập nội soi khoảng 100 ca; mới làm 20 ca thì chưa đủ kinh nghiệm, mổ nội soi sẽ tái phát cao."
+      ],
       "options": [
         "Mổ mở Lichtenstein dưới gây tê tại chỗ và dùng lưới chi phí thấp.",
         "Mổ nội soi TAPP hoặc TEP; chụp MRI nếu nghi ngờ thoát vị ẩn.",
         "Theo dõi chờ vì thoát vị một bên nguyên phát ít nguy hiểm.",
         "Mổ nội soi ngay dù phẫu thuật viên mới làm được 20 ca."
       ],
-      "correct": 1,
-      "explanation": "Plan A (đủ nguồn lực): mổ nội soi TAPP hoặc TEP cho thoát vị bẹn một bên nguyên phát và thoát vị đùi, phẫu thuật viên đủ khoảng 100 ca kinh nghiệm, MRI khi nghi ngờ thoát vị ẩn. Phẫu thuật viên này đã có 120 ca nên đủ điều kiện.",
-      "option_explanations": [
-        "Sai: Lichtenstein dưới gây tê tại chỗ bằng lưới chi phí thấp là Plan B cho cơ sở thiếu nguồn lực, không phải Plan A.",
-        "Đúng: Plan A là mổ nội soi TAPP/TEP khi đủ nguồn lực và phẫu thuật viên đủ khoảng 100 ca kinh nghiệm; MRI dùng khi nghi ngờ thoát vị ẩn.",
-        "Sai: bệnh nhân có triệu chứng nên mổ chương trình; theo dõi chờ chỉ đặt ra cho nam thoát vị bẹn không triệu chứng hoặc triệu chứng nhẹ.",
-        "Sai: đường cong học tập nội soi khoảng 100 ca; mới làm 20 ca thì chưa đủ kinh nghiệm, mổ nội soi sẽ tái phát cao."
-      ]
+      "source": "SURG-26 §6 (Plan A)",
+      "subtopic": "Plan A đủ nguồn lực — nội soi TAPP/TEP",
+      "text": "Một bệnh viện có đủ nguồn lực và trang thiết bị nội soi. Một nam bệnh nhân 58 tuổi có thoát vị bẹn một bên nguyên phát, có triệu chứng. Phẫu thuật viên đã thực hiện 120 ca mổ nội soi thoát vị bẹn.\nTheo Plan A trong lưu đồ quyết định của bài, lựa chọn nào phù hợp nhất?",
+      "topic": "Lưu đồ quyết định",
+      "type": "vignette"
     },
     {
-      "id": "HERN-182",
-      "type": "vignette",
-      "topic": "Lưu đồ quyết định",
-      "subtopic": "Plan B thiếu nguồn lực — Lichtenstein gây tê tại chỗ",
       "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-26 §6 (Plan B) và §9",
-      "text": "Một bệnh viện tuyến huyện thiếu nguồn lực, chưa có phẫu thuật viên mổ nội soi thoát vị và chưa có máy MRI. Một nam bệnh nhân 50 tuổi có thoát vị bẹn có triệu chứng, khám lâm sàng đã rõ chẩn đoán.\nTheo Plan B trong lưu đồ quyết định của bài, xử trí nào phù hợp nhất?",
+      "explanation": "Plan B (thiếu nguồn lực): mổ mở Lichtenstein dưới gây tê tại chỗ bằng lưới chi phí thấp là lựa chọn an toàn và hiệu quả; siêu âm thay cho MRI khi nghi ngờ thoát vị ẩn; chuyển tuyến khi cần mổ nội soi hoặc khi tái phát phức tạp. Bệnh nhân có triệu chứng nên mổ, không theo dõi chờ.",
+      "id": "HERN-182",
+      "option_explanations": [
+        "Sai: chỉ chuyển tuyến khi cần mổ nội soi hoặc tái phát phức tạp; mổ mở Lichtenstein làm được tại chỗ thì không cần chuyển mọi ca.",
+        "Sai: mổ nội soi khi chưa đủ kinh nghiệm làm tái phát cao và biến chứng trong ổ bụng; phải tôn trọng đường cong khoảng 100 ca.",
+        "Đúng: Plan B là Lichtenstein dưới gây tê tại chỗ bằng lưới chi phí thấp, dùng siêu âm thay MRI khi nghi ngờ thoát vị ẩn.",
+        "Sai: theo dõi chờ chỉ cho nam thoát vị bẹn không triệu chứng hoặc triệu chứng nhẹ; bệnh nhân này có triệu chứng nên mổ chương trình."
+      ],
       "options": [
         "Chuyển tuyến mọi bệnh nhân lên tuyến trên, dù mổ mở tại chỗ làm được và chẩn đoán đã rõ.",
         "Mổ nội soi TAPP ngay dù chưa có phẫu thuật viên nào đủ 100 ca.",
         "Mổ mở Lichtenstein gây tê tại chỗ, lưới chi phí thấp; siêu âm thay MRI.",
         "Theo dõi chờ mọi thoát vị bẹn có triệu chứng vì cơ sở thiếu nguồn lực."
       ],
-      "correct": 2,
-      "explanation": "Plan B (thiếu nguồn lực): mổ mở Lichtenstein dưới gây tê tại chỗ bằng lưới chi phí thấp là lựa chọn an toàn và hiệu quả; siêu âm thay cho MRI khi nghi ngờ thoát vị ẩn; chuyển tuyến khi cần mổ nội soi hoặc khi tái phát phức tạp. Bệnh nhân có triệu chứng nên mổ, không theo dõi chờ.",
-      "option_explanations": [
-        "Sai: chỉ chuyển tuyến khi cần mổ nội soi hoặc tái phát phức tạp; mổ mở Lichtenstein làm được tại chỗ thì không cần chuyển mọi ca.",
-        "Sai: mổ nội soi khi chưa đủ kinh nghiệm làm tái phát cao và biến chứng trong ổ bụng; phải tôn trọng đường cong khoảng 100 ca.",
-        "Đúng: Plan B là Lichtenstein dưới gây tê tại chỗ bằng lưới chi phí thấp, dùng siêu âm thay MRI khi nghi ngờ thoát vị ẩn.",
-        "Sai: theo dõi chờ chỉ cho nam thoát vị bẹn không triệu chứng hoặc triệu chứng nhẹ; bệnh nhân này có triệu chứng nên mổ chương trình."
-      ]
+      "source": "SURG-26 §6 (Plan B) và §9",
+      "subtopic": "Plan B thiếu nguồn lực — Lichtenstein gây tê tại chỗ",
+      "text": "Một bệnh viện tuyến huyện thiếu nguồn lực, chưa có phẫu thuật viên mổ nội soi thoát vị và chưa có máy MRI. Một nam bệnh nhân 50 tuổi có thoát vị bẹn có triệu chứng, khám lâm sàng đã rõ chẩn đoán.\nTheo Plan B trong lưu đồ quyết định của bài, xử trí nào phù hợp nhất?",
+      "topic": "Lưu đồ quyết định",
+      "type": "vignette"
     },
     {
-      "id": "HERN-183",
-      "type": "vignette",
-      "topic": "Sai lầm thường gặp",
-      "subtopic": "Mổ nội soi khi chưa đủ kinh nghiệm — đường cong 100 ca",
       "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-26 §7 sai lầm 7",
-      "text": "Một phẫu thuật viên mới thực hiện được 15 ca mổ nội soi thoát vị bẹn (TEP) muốn mổ nội soi cho một bệnh nhân thoát vị bẹn một bên nguyên phát, dù bệnh viện vẫn làm tốt mổ mở Lichtenstein.\nVì sao bài học coi đây là một sai lầm thường gặp?",
+      "explanation": "Sai lầm 7 (§7): mổ nội soi khi chưa đủ kinh nghiệm gây tái phát cao và biến chứng trong ổ bụng; phải tôn trọng đường cong học tập khoảng 100 ca và chọn Lichtenstein khi chưa đủ kinh nghiệm.",
+      "id": "HERN-183",
+      "option_explanations": [
+        "Sai: lợi ích ít đau sau mổ của nội soi chỉ đạt được khi phẫu thuật viên đã qua đường cong học tập; chưa đủ kinh nghiệm thì biến chứng tăng.",
+        "Sai: mổ nội soi thường dài hơn mổ mở, không ngắn hơn ngay từ những ca đầu.",
+        "Sai: chính vì chưa đủ kinh nghiệm nên tỉ lệ tái phát tăng cao, chứ không phải nội soi tự nó đã ít tái phát.",
+        "Đúng: mổ nội soi khi chưa đủ kinh nghiệm làm tái phát cao và biến chứng trong ổ bụng; cần tôn trọng đường cong khoảng 100 ca."
+      ],
       "options": [
         "Đau sau mổ giảm hẳn so với mổ mở, dù phẫu thuật viên mới làm 15 ca và chưa qua đường cong.",
         "Thời gian mổ ngắn hơn mổ mở ngay từ những ca nội soi đầu tiên.",
         "Tỉ lệ tái phát không đổi vì kỹ thuật nội soi vốn ít tái phát hơn.",
         "Tái phát cao và biến chứng trong ổ bụng; cần đủ khoảng 100 ca kinh nghiệm."
       ],
-      "correct": 3,
-      "explanation": "Sai lầm 7 (§7): mổ nội soi khi chưa đủ kinh nghiệm gây tái phát cao và biến chứng trong ổ bụng; phải tôn trọng đường cong học tập khoảng 100 ca và chọn Lichtenstein khi chưa đủ kinh nghiệm.",
-      "option_explanations": [
-        "Sai: lợi ích ít đau sau mổ của nội soi chỉ đạt được khi phẫu thuật viên đã qua đường cong học tập; chưa đủ kinh nghiệm thì biến chứng tăng.",
-        "Sai: mổ nội soi thường dài hơn mổ mở, không ngắn hơn ngay từ những ca đầu.",
-        "Sai: chính vì chưa đủ kinh nghiệm nên tỉ lệ tái phát tăng cao, chứ không phải nội soi tự nó đã ít tái phát.",
-        "Đúng: mổ nội soi khi chưa đủ kinh nghiệm làm tái phát cao và biến chứng trong ổ bụng; cần tôn trọng đường cong khoảng 100 ca."
-      ]
+      "source": "SURG-26 §7 sai lầm 7",
+      "subtopic": "Mổ nội soi khi chưa đủ kinh nghiệm — đường cong 100 ca",
+      "text": "Một phẫu thuật viên mới thực hiện được 15 ca mổ nội soi thoát vị bẹn (TEP) muốn mổ nội soi cho một bệnh nhân thoát vị bẹn một bên nguyên phát, dù bệnh viện vẫn làm tốt mổ mở Lichtenstein.\nVì sao bài học coi đây là một sai lầm thường gặp?",
+      "topic": "Sai lầm thường gặp",
+      "type": "vignette"
     },
     {
-      "id": "HERN-184",
-      "type": "vignette",
-      "topic": "Sai lầm thường gặp",
-      "subtopic": "Kiểm tra lỗ đùi trong mọi ca mổ thoát vị ở nữ",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §7 sai lầm 12 và §11 Tip 1, 18",
-      "text": "Một nữ bệnh nhân 55 tuổi được mổ thoát vị bẹn phải. Trong mổ, phẫu thuật viên kiểm tra cả lỗ đùi cùng bên dù khối thoát vị chính nằm ở ống bẹn.\nVì sao bài học yêu cầu kiểm tra lỗ đùi trong mọi ca mổ thoát vị vùng bẹn ở nữ?",
+      "explanation": "Sai lầm 12 (§7) và Tip 1, 18 (§11): không khám lỗ đùi trong mổ thoát vị ở nữ sẽ bỏ sót thoát vị đùi, bệnh nhân phải mổ lại vì 'tái phát' giả; khoảng 40% ca mổ lại ở nữ phát hiện thoát vị đùi đã bị bỏ sót.",
+      "id": "HERN-184",
+      "option_explanations": [
+        "Đúng: bỏ sót thoát vị đùi trong mổ ở nữ là nguyên nhân mổ lại vì 'tái phát' giả; vì vậy phải kiểm tra lỗ đùi trong mọi ca.",
+        "Sai: lưới được đặt để gia cố thành sau ống bẹn và vùng bẹn–đùi, không phải chỉ đặt ở lỗ đùi.",
+        "Sai: kiểm tra lỗ đùi không liên quan tới việc chọn gây tê tại chỗ hay gây mê trong mổ mở.",
+        "Sai: không phải mọi phụ nữ đều có thoát vị đùi; kiểm tra là để phát hiện nếu có, không phải để khâu kín thường quy."
+      ],
       "options": [
         "Thoát vị đùi bỏ sót sẽ khiến bệnh nhân phải mổ lại vì tưởng là tái phát.",
         "Lỗ đùi là vị trí duy nhất có thể đặt lưới trong mổ thoát vị vùng bẹn được.",
         "Kiểm tra lỗ đùi giúp tránh phải dùng gây tê tại chỗ trong mổ mở.",
         "Lỗ đùi ở nữ luôn có thoát vị nên phải khâu kín thường quy."
       ],
-      "correct": 0,
-      "explanation": "Sai lầm 12 (§7) và Tip 1, 18 (§11): không khám lỗ đùi trong mổ thoát vị ở nữ sẽ bỏ sót thoát vị đùi, bệnh nhân phải mổ lại vì 'tái phát' giả; khoảng 40% ca mổ lại ở nữ phát hiện thoát vị đùi đã bị bỏ sót.",
-      "option_explanations": [
-        "Đúng: bỏ sót thoát vị đùi trong mổ ở nữ là nguyên nhân mổ lại vì 'tái phát' giả; vì vậy phải kiểm tra lỗ đùi trong mọi ca.",
-        "Sai: lưới được đặt để gia cố thành sau ống bẹn và vùng bẹn–đùi, không phải chỉ đặt ở lỗ đùi.",
-        "Sai: kiểm tra lỗ đùi không liên quan tới việc chọn gây tê tại chỗ hay gây mê trong mổ mở.",
-        "Sai: không phải mọi phụ nữ đều có thoát vị đùi; kiểm tra là để phát hiện nếu có, không phải để khâu kín thường quy."
-      ]
+      "source": "SURG-26 §7 sai lầm 12 và §11 Tip 1, 18",
+      "subtopic": "Kiểm tra lỗ đùi trong mọi ca mổ thoát vị ở nữ",
+      "text": "Một nữ bệnh nhân 55 tuổi được mổ thoát vị bẹn phải. Trong mổ, phẫu thuật viên kiểm tra cả lỗ đùi cùng bên dù khối thoát vị chính nằm ở ống bẹn.\nVì sao bài học yêu cầu kiểm tra lỗ đùi trong mọi ca mổ thoát vị vùng bẹn ở nữ?",
+      "topic": "Sai lầm thường gặp",
+      "type": "vignette"
     },
     {
-      "id": "HERN-185",
-      "type": "vignette",
-      "topic": "Đau mạn sau mổ CPIP",
-      "subtopic": "Hỏi đau trước mổ và đau sớm sau mổ để dự báo đau mạn",
       "bloom": "Apply",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-26 §11 Tip 9",
-      "text": "Một bệnh nhân sắp mổ thoát vị bẹn hỏi bác sĩ: 'Làm sao biết tôi có bị đau dai dẳng vùng bẹn sau mổ hay không?' Bác sĩ muốn dự báo nguy cơ đau mạn sau mổ (CPIP) cho bệnh nhân này.\nTheo bài học, bác sĩ nên hỏi và theo dõi yếu tố nào vì nó dự báo đau mạn tốt nhất?",
+      "explanation": "Tip 9 (§11): hỏi đau trước mổ và đau sớm sau mổ, vì 2 yếu tố này dự báo đau mạn tốt hơn bất kỳ xét nghiệm nào. Đây là yếu tố dự báo cần hỏi thường quy khi tư vấn trước mổ.",
+      "id": "HERN-185",
+      "option_explanations": [
+        "Sai: xét nghiệm máu trước mổ không dự báo đau mạn sau mổ; bài học nhấn mạnh hỏi đau lâm sàng thay vì xét nghiệm.",
+        "Đúng: đau trước mổ và đau sớm sau mổ là 2 yếu tố dự báo đau mạn tốt hơn bất kỳ xét nghiệm nào.",
+        "Sai: kích thước khối thoát vị trên siêu âm không phải yếu tố dự báo đau mạn được bài học nêu.",
+        "Sai: tuổi và giới không phải yếu tố dự báo đau mạn tốt nhất theo bài học; yếu tố quyết định là đau trước mổ và đau sớm sau mổ."
+      ],
       "options": [
         "Kết quả xét nghiệm máu và sinh hoá trước mổ của bệnh nhân.",
         "Mức độ đau trước mổ và mức độ đau sớm ngay sau mổ.",
         "Kích thước khối thoát vị đo được trên siêu âm trước mổ.",
         "Tuổi và giới tính của bệnh nhân lúc vào viện."
       ],
-      "correct": 1,
-      "explanation": "Tip 9 (§11): hỏi đau trước mổ và đau sớm sau mổ, vì 2 yếu tố này dự báo đau mạn tốt hơn bất kỳ xét nghiệm nào. Đây là yếu tố dự báo cần hỏi thường quy khi tư vấn trước mổ.",
-      "option_explanations": [
-        "Sai: xét nghiệm máu trước mổ không dự báo đau mạn sau mổ; bài học nhấn mạnh hỏi đau lâm sàng thay vì xét nghiệm.",
-        "Đúng: đau trước mổ và đau sớm sau mổ là 2 yếu tố dự báo đau mạn tốt hơn bất kỳ xét nghiệm nào.",
-        "Sai: kích thước khối thoát vị trên siêu âm không phải yếu tố dự báo đau mạn được bài học nêu.",
-        "Sai: tuổi và giới không phải yếu tố dự báo đau mạn tốt nhất theo bài học; yếu tố quyết định là đau trước mổ và đau sớm sau mổ."
-      ]
+      "source": "SURG-26 §11 Tip 9",
+      "subtopic": "Hỏi đau trước mổ và đau sớm sau mổ để dự báo đau mạn",
+      "text": "Một bệnh nhân sắp mổ thoát vị bẹn hỏi bác sĩ: 'Làm sao biết tôi có bị đau dai dẳng vùng bẹn sau mổ hay không?' Bác sĩ muốn dự báo nguy cơ đau mạn sau mổ (CPIP) cho bệnh nhân này.\nTheo bài học, bác sĩ nên hỏi và theo dõi yếu tố nào vì nó dự báo đau mạn tốt nhất?",
+      "topic": "Đau mạn sau mổ CPIP",
+      "type": "vignette"
     },
     {
-      "id": "HERN-186",
-      "type": "vignette",
-      "topic": "Đau mạn sau mổ CPIP",
-      "subtopic": "Nhận diện và bảo vệ 3 thần kinh bẹn trước khi đặt lưới",
       "bloom": "Apply",
+      "correct": 2,
       "difficulty": 3,
-      "source": "SURG-26 §11 Tip 10",
-      "text": "Trong mổ mở thoát vị bẹn, phẫu thuật viên đang bóc tách vùng bẹn và sắp đặt lưới gia cố thành sau ống bẹn. Bệnh nhân này đã có đau vùng bẹn trước mổ.\nTheo bài học, bước nào trước khi đặt lưới giúp phòng đau mạn sau mổ hiệu quả nhất?",
+      "explanation": "Tip 10 (§11): trong mổ, nhận diện và bảo vệ 3 thần kinh bẹn trước khi đặt lưới, vì 5 phút nhận diện thần kinh có thể tránh nhiều năm đau mạn. Tổn thương thần kinh trong mổ là một cơ chế chính của đau mạn sau mổ.",
+      "id": "HERN-186",
+      "option_explanations": [
+        "Sai: đặt lưới vội vàng làm tăng nguy cơ tổn thương thần kinh và đặt lưới sai vị trí, gây đau mạn chứ không phòng được đau mạn.",
+        "Sai: cắt thần kinh thường quy không được bài học khuyên; chỉ cân nhắc cắt thần kinh ở ca đau mạn chọn lọc khi điều trị bảo tồn thất bại.",
+        "Đúng: nhận diện và bảo vệ 3 thần kinh bẹn trước khi đặt lưới giúp tránh tổn thương thần kinh gây đau mạn nhiều năm.",
+        "Sai: bài học khuyên không dùng plug vì tỉ lệ xói mòn cao hơn lưới phẳng; plug cũng không bảo vệ được thần kinh."
+      ],
       "options": [
         "Đặt lưới càng nhanh càng tốt, để rút ngắn thời gian mổ và tránh đau.",
         "Cắt bỏ thần kinh bẹn thường quy để phòng đau sau mổ.",
         "Nhận diện và bảo vệ 3 thần kinh bẹn trước khi đặt lưới.",
         "Dùng lưới plug để cố định chắc vùng thần kinh bẹn."
       ],
-      "correct": 2,
-      "explanation": "Tip 10 (§11): trong mổ, nhận diện và bảo vệ 3 thần kinh bẹn trước khi đặt lưới, vì 5 phút nhận diện thần kinh có thể tránh nhiều năm đau mạn. Tổn thương thần kinh trong mổ là một cơ chế chính của đau mạn sau mổ.",
-      "option_explanations": [
-        "Sai: đặt lưới vội vàng làm tăng nguy cơ tổn thương thần kinh và đặt lưới sai vị trí, gây đau mạn chứ không phòng được đau mạn.",
-        "Sai: cắt thần kinh thường quy không được bài học khuyên; chỉ cân nhắc cắt thần kinh ở ca đau mạn chọn lọc khi điều trị bảo tồn thất bại.",
-        "Đúng: nhận diện và bảo vệ 3 thần kinh bẹn trước khi đặt lưới giúp tránh tổn thương thần kinh gây đau mạn nhiều năm.",
-        "Sai: bài học khuyên không dùng plug vì tỉ lệ xói mòn cao hơn lưới phẳng; plug cũng không bảo vệ được thần kinh."
-      ]
+      "source": "SURG-26 §11 Tip 10",
+      "subtopic": "Nhận diện và bảo vệ 3 thần kinh bẹn trước khi đặt lưới",
+      "text": "Trong mổ mở thoát vị bẹn, phẫu thuật viên đang bóc tách vùng bẹn và sắp đặt lưới gia cố thành sau ống bẹn. Bệnh nhân này đã có đau vùng bẹn trước mổ.\nTheo bài học, bước nào trước khi đặt lưới giúp phòng đau mạn sau mổ hiệu quả nhất?",
+      "topic": "Đau mạn sau mổ CPIP",
+      "type": "vignette"
     },
     {
-      "id": "HERN-187",
-      "type": "concept",
-      "topic": "Phân loại Nyhus và EHS",
-      "subtopic": "Ghi phân loại EHS vào hồ sơ mổ",
       "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-26 §11 Tip 17",
-      "text": "Sau một ca mổ thoát vị bẹn, phẫu thuật viên ghi vào hồ sơ mổ mã phân loại EHS của ca bệnh, gồm loại thoát vị và kích thước khiếm khuyết.\nTheo bài học, việc ghi mã EHS này có ích gì cho lần mổ sau?",
+      "explanation": "Tip 17 (§11): ghi phân loại EHS vào hồ sơ mổ, vì mã EHS giúp lần mổ sau biết ngay loại thoát vị và kích thước khiếm khuyết — đặc biệt quan trọng khi mổ lại tái phát qua mô sẹo.",
+      "id": "HERN-187",
+      "option_explanations": [
+        "Sai: mã EHS phục vụ bác sĩ phẫu thuật lần sau, không phải để bệnh nhân tự đọc hiểu bệnh của mình.",
+        "Sai: mã EHS là thông tin bổ sung trong hồ sơ mổ, không thay thế biên bản mổ chi tiết.",
+        "Sai: mã EHS dùng để mô tả loại thoát vị và kích thước khiếm khuyết, không phải để tính chi phí hay thanh toán bảo hiểm.",
+        "Đúng: mã EHS giúp lần mổ sau biết ngay loại thoát vị và kích thước khiếm khuyết mà không phải suy đoán lại."
+      ],
       "options": [
         "Để bệnh nhân tự đọc hồ sơ và hiểu loại thoát vị của mình.",
         "Để thay thế hoàn toàn biên bản mổ chi tiết của ca bệnh.",
         "Để tính chi phí mổ và thanh toán bảo hiểm y tế cho bệnh nhân này.",
         "Để lần mổ sau biết ngay loại thoát vị và kích thước khiếm khuyết."
       ],
-      "correct": 3,
-      "explanation": "Tip 17 (§11): ghi phân loại EHS vào hồ sơ mổ, vì mã EHS giúp lần mổ sau biết ngay loại thoát vị và kích thước khiếm khuyết — đặc biệt quan trọng khi mổ lại tái phát qua mô sẹo.",
-      "option_explanations": [
-        "Sai: mã EHS phục vụ bác sĩ phẫu thuật lần sau, không phải để bệnh nhân tự đọc hiểu bệnh của mình.",
-        "Sai: mã EHS là thông tin bổ sung trong hồ sơ mổ, không thay thế biên bản mổ chi tiết.",
-        "Sai: mã EHS dùng để mô tả loại thoát vị và kích thước khiếm khuyết, không phải để tính chi phí hay thanh toán bảo hiểm.",
-        "Đúng: mã EHS giúp lần mổ sau biết ngay loại thoát vị và kích thước khiếm khuyết mà không phải suy đoán lại."
-      ]
+      "source": "SURG-26 §11 Tip 17",
+      "subtopic": "Ghi phân loại EHS vào hồ sơ mổ",
+      "text": "Sau một ca mổ thoát vị bẹn, phẫu thuật viên ghi vào hồ sơ mổ mã phân loại EHS của ca bệnh, gồm loại thoát vị và kích thước khiếm khuyết.\nTheo bài học, việc ghi mã EHS này có ích gì cho lần mổ sau?",
+      "topic": "Phân loại Nyhus và EHS",
+      "type": "concept"
     },
     {
-      "id": "HERN-188",
-      "type": "vignette",
-      "topic": "Thoát vị theo giới và tuổi",
-      "subtopic": "Trẻ em — thoát vị gián tiếp bẩm sinh do ống phúc mạc còn mở",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §8.2",
-      "text": "Một bé trai 6 tuổi có khối phồng vùng bẹn phải mỗi khi khóc hoặc rặn, xẹp xuống khi nằm yên, không đau, không nôn. Khám thấy khối nằm ở ống bẹn, nắn được.\nTheo bài học, giải thích cơ chế và hướng xử trí nào sau đây là đúng?",
+      "explanation": "§8.2: thoát vị bẹn ở trẻ em là thoát vị gián tiếp bẩm sinh do ống phúc mạc còn mở, xử trí theo bài riêng về thoát vị bẹn trẻ em, không áp dụng số liệu và khuyến cáo của bài người lớn này.",
+      "id": "HERN-188",
+      "option_explanations": [
+        "Đúng: ở trẻ em, thoát vị gián tiếp bẩm sinh do ống phúc mạc còn mở; xử trí theo bài trẻ em riêng, không áp số liệu người lớn.",
+        "Sai: thành sau yếu dần theo tuổi là cơ chế thoát vị trực tiếp ở người lớn, không phải cơ chế thoát vị bẩm sinh ở trẻ em.",
+        "Sai: theo dõi chờ là lựa chọn cho nam lớn tuổi thoát vị bẹn không triệu chứng; trẻ em xử trí theo bài riêng, không áp khuyến cáo này.",
+        "Sai: mổ lưới Lichtenstein là kỹ thuật cho người lớn; trẻ em không áp dụng số liệu và khuyến cáo của bài người lớn này."
+      ],
       "options": [
         "Ống phúc mạc còn mở gây thoát vị gián tiếp bẩm sinh; theo bài trẻ em riêng.",
         "Thành sau ống bẹn yếu dần theo tuổi và gây thoát vị trực tiếp ở người lớn.",
         "Theo dõi chờ như nam lớn tuổi có thoát vị bẹn không triệu chứng.",
         "Mổ lưới Lichtenstein như thoát vị bẹn ở người lớn."
       ],
-      "correct": 0,
-      "explanation": "§8.2: thoát vị bẹn ở trẻ em là thoát vị gián tiếp bẩm sinh do ống phúc mạc còn mở, xử trí theo bài riêng về thoát vị bẹn trẻ em, không áp dụng số liệu và khuyến cáo của bài người lớn này.",
-      "option_explanations": [
-        "Đúng: ở trẻ em, thoát vị gián tiếp bẩm sinh do ống phúc mạc còn mở; xử trí theo bài trẻ em riêng, không áp số liệu người lớn.",
-        "Sai: thành sau yếu dần theo tuổi là cơ chế thoát vị trực tiếp ở người lớn, không phải cơ chế thoát vị bẩm sinh ở trẻ em.",
-        "Sai: theo dõi chờ là lựa chọn cho nam lớn tuổi thoát vị bẹn không triệu chứng; trẻ em xử trí theo bài riêng, không áp khuyến cáo này.",
-        "Sai: mổ lưới Lichtenstein là kỹ thuật cho người lớn; trẻ em không áp dụng số liệu và khuyến cáo của bài người lớn này."
-      ]
+      "source": "SURG-26 §8.2",
+      "subtopic": "Trẻ em — thoát vị gián tiếp bẩm sinh do ống phúc mạc còn mở",
+      "text": "Một bé trai 6 tuổi có khối phồng vùng bẹn phải mỗi khi khóc hoặc rặn, xẹp xuống khi nằm yên, không đau, không nôn. Khám thấy khối nằm ở ống bẹn, nắn được.\nTheo bài học, giải thích cơ chế và hướng xử trí nào sau đây là đúng?",
+      "topic": "Thoát vị theo giới và tuổi",
+      "type": "vignette"
     },
     {
-      "id": "HERN-189",
-      "type": "concept",
-      "topic": "Áp dụng tại Việt Nam",
-      "subtopic": "Chưa có guideline riêng của Bộ Y tế — dùng HerniaSurge làm chuẩn",
       "bloom": "Apply",
-      "difficulty": 2,
-      "source": "SURG-26 §9",
-      "text": "Một bệnh viện tại Việt Nam muốn xây dựng phác đồ chuẩn về chẩn đoán và điều trị thoát vị vùng bẹn cho khoa Ngoại của mình.\nTheo §9 Áp dụng tại Việt Nam của bài học, bệnh viện nên lấy chuẩn nào làm căn cứ?",
-      "options": [
-        "Áp dụng guideline riêng của Bộ Y tế về thoát vị vùng bẹn.",
-        "Áp dụng HerniaSurge 2018 và bản cập nhật 2023 làm chuẩn.",
-        "Chỉ dùng số liệu Việt Nam vì số liệu nước ngoài không áp dụng được.",
-        "Không cần guideline nào vì mổ thoát vị đã được chuẩn hoá."
-      ],
       "correct": 1,
+      "difficulty": 2,
       "explanation": "§9: chưa có guideline riêng của Bộ Y tế về thoát vị vùng bẹn, vì vậy áp dụng guideline quốc tế HerniaSurge 2018 và bản cập nhật 2023 làm chuẩn. Chưa có số liệu quốc gia về tỉ lệ mắc thoát vị vùng bẹn, tỉ lệ thoát vị đùi hay tỉ lệ mổ cấp cứu tại Việt Nam được đối chiếu. [NGOÀI ABSTRACT]",
+      "id": "HERN-189",
       "option_explanations": [
         "Sai: Bộ Y tế chưa có guideline riêng về thoát vị vùng bẹn nên không thể lấy đó làm chuẩn.",
         "Đúng: vì chưa có guideline riêng của Bộ Y tế nên áp dụng HerniaSurge 2018 và bản cập nhật 2023 làm chuẩn.",
         "Sai: bài học dạy số liệu sổ bộ Thụy Điển và các thử nghiệm nước ngoài kèm lưu ý đó là số liệu nước ngoài; không có lệnh chỉ dùng số liệu Việt Nam.",
         "Sai: chính vì chưa có guideline riêng nên càng cần một chuẩn quốc tế được đối chiếu là HerniaSurge."
-      ]
+      ],
+      "options": [
+        "Áp dụng guideline riêng của Bộ Y tế về thoát vị vùng bẹn.",
+        "Áp dụng guideline quốc tế (bản 2018 và cập nhật 2023) làm chuẩn.",
+        "Chỉ dùng số liệu Việt Nam vì số liệu nước ngoài không áp dụng được.",
+        "Không cần guideline nào vì mổ thoát vị đã được chuẩn hoá."
+      ],
+      "source": "SURG-26 §9",
+      "subtopic": "Chưa có guideline riêng của Bộ Y tế — dùng guideline quốc tế làm chuẩn",
+      "text": "Một bệnh viện tại Việt Nam muốn xây dựng phác đồ chuẩn về chẩn đoán và điều trị thoát vị vùng bẹn cho khoa Ngoại của mình.\nTheo §9 Áp dụng tại Việt Nam của bài học, bệnh viện nên lấy chuẩn nào làm căn cứ?",
+      "topic": "Áp dụng tại Việt Nam",
+      "type": "concept"
     },
     {
-      "id": "HERN-190",
-      "type": "vignette",
-      "topic": "Áp dụng tại Việt Nam",
-      "subtopic": "Tập trung ca nội soi về phẫu thuật viên chuyên trách",
       "bloom": "Analyze",
+      "correct": 2,
       "difficulty": 3,
-      "source": "SURG-26 §9 (Đào tạo; Lưới và kỹ thuật mổ)",
-      "text": "Một bệnh viện tuyến tỉnh muốn triển khai mổ nội soi TAPP/TEP. Bệnh viện có 4 phẫu thuật viên, mỗi người chỉ làm được khoảng 10 ca nội soi thoát vị mỗi năm, và chưa ai đủ 100 ca kinh nghiệm.\nTheo §9 Áp dụng tại Việt Nam, giải pháp tổ chức nào phù hợp nhất?",
+      "explanation": "§9: đường cong học tập khoảng 100 ca nội soi là thách thức lớn ở cơ sở ít ca, vì vậy cần tập trung ca nội soi về phẫu thuật viên chuyên trách thay vì dàn trải cho nhiều người cùng làm ít ca. Về nguồn lực: siêu âm có sẵn ở hầu hết bệnh viện tuyến tỉnh, CT có sẵn ở tuyến tỉnh/trung ương, MRI có sẵn ở tuyến trung ương và một số bệnh viện tuyến tỉnh lớn; Lichtenstein thực hiện được ở hầu hết bệnh viện có khoa ngoại.",
+      "id": "HERN-190",
+      "option_explanations": [
+        "Sai: dàn trải ca cho nhiều người cùng làm ít ca khiến không ai đủ 100 ca kinh nghiệm — đúng điều §9 cảnh báo phải tránh.",
+        "Sai: mổ nội soi khi chưa đủ kinh nghiệm làm tái phát cao và biến chứng trong ổ bụng; thiếu kinh nghiệm không thể bù bằng số lượng ca.",
+        "Đúng: tập trung ca nội soi về phẫu thuật viên chuyên trách để người đó sớm đủ đường cong khoảng 100 ca, thay vì dàn trải.",
+        "Sai: thiếu MRI không phải lý do ngừng nội soi; siêu âm có sẵn ở tuyến tỉnh và thay được cho MRI khi nghi ngờ thoát vị ẩn."
+      ],
       "options": [
         "Dàn trải ca nội soi cho cả 4 phẫu thuật viên để ai cũng có kinh nghiệm.",
         "Mổ nội soi ngay cho mọi bệnh nhân dù chưa ai đủ 100 ca kinh nghiệm.",
         "Tập trung ca nội soi về phẫu thuật viên chuyên trách thay vì dàn trải.",
         "Ngừng hẳn mổ nội soi vì tuyến tỉnh chưa có máy MRI."
       ],
-      "correct": 2,
-      "explanation": "§9: đường cong học tập khoảng 100 ca nội soi là thách thức lớn ở cơ sở ít ca, vì vậy cần tập trung ca nội soi về phẫu thuật viên chuyên trách thay vì dàn trải cho nhiều người cùng làm ít ca. Về nguồn lực: siêu âm có sẵn ở hầu hết bệnh viện tuyến tỉnh, CT có sẵn ở tuyến tỉnh/trung ương, MRI có sẵn ở tuyến trung ương và một số bệnh viện tuyến tỉnh lớn; Lichtenstein thực hiện được ở hầu hết bệnh viện có khoa ngoại.",
-      "option_explanations": [
-        "Sai: dàn trải ca cho nhiều người cùng làm ít ca khiến không ai đủ 100 ca kinh nghiệm — đúng điều §9 cảnh báo phải tránh.",
-        "Sai: mổ nội soi khi chưa đủ kinh nghiệm làm tái phát cao và biến chứng trong ổ bụng; thiếu kinh nghiệm không thể bù bằng số lượng ca.",
-        "Đúng: tập trung ca nội soi về phẫu thuật viên chuyên trách để người đó sớm đủ đường cong khoảng 100 ca, thay vì dàn trải.",
-        "Sai: thiếu MRI không phải lý do ngừng nội soi; siêu âm có sẵn ở tuyến tỉnh và thay được cho MRI khi nghi ngờ thoát vị ẩn."
-      ]
+      "source": "SURG-26 §9 (Đào tạo; Lưới và kỹ thuật mổ)",
+      "subtopic": "Tập trung ca nội soi về phẫu thuật viên chuyên trách",
+      "text": "Một bệnh viện tuyến tỉnh muốn triển khai mổ nội soi TAPP/TEP. Bệnh viện có 4 phẫu thuật viên, mỗi người chỉ làm được khoảng 10 ca nội soi thoát vị mỗi năm, và chưa ai đủ 100 ca kinh nghiệm.\nTheo §9 Áp dụng tại Việt Nam, giải pháp tổ chức nào phù hợp nhất?",
+      "topic": "Áp dụng tại Việt Nam",
+      "type": "vignette"
     },
     {
-      "id": "HERN-191",
-      "type": "vignette",
-      "topic": "Case thoát vị",
-      "subtopic": "Case 1 — nam lớn tuổi, thoát vị bẹn nắn được không đau",
       "bloom": "Apply",
-      "difficulty": 2,
-      "source": "SURG-26 §10 Case 1",
-      "text": "Một nam bệnh nhân 65 tuổi có khối phồng vùng bẹn phải 1 năm, chỉ xuất hiện khi đứng và ho, xẹp khi nằm, không đau, không nôn, không chướng bụng. Tiền sử ho mạn do hút thuốc lá và táo bón lâu năm.\nTư vấn và xử trí nào sau đây là đúng nhất?",
-      "options": [
-        "Mổ cấp cứu ngay vì khối thoát vị đã tồn tại suốt 1 năm, ngày càng to dần và gây khó chịu.",
-        "Cho bệnh nhân về nhà và không hẹn tái khám vì khối thoát vị không đau.",
-        "Chụp CT bụng thường quy để xác định chẩn đoán trước mọi quyết định.",
-        "Theo dõi chờ được chấp nhận; tư vấn 70,6% chuyển mổ sau 10 năm, trị ho và táo bón, tái khám định kỳ."
-      ],
       "correct": 3,
+      "difficulty": 2,
       "explanation": "Case 1 (§10): không có dấu hiệu cấp cứu, khối nắn được không biến chứng nên theo dõi chờ là lựa chọn chấp nhận được, nhưng phải tư vấn rõ 70,6% chuyển sang mổ sau 10 năm (thường do đau tăng) và kẹt cấp hiếm nhưng có thật (1,8 ca/1.000 bệnh nhân-năm); điều trị ho mạn và táo bón; khám lại sau 6 tháng rồi hằng năm; nếu chọn mổ thì mổ lưới chương trình.",
+      "id": "HERN-191",
       "option_explanations": [
         "Sai: không có dấu hiệu cấp cứu nên mổ cấp cứu là sai; đây là thoát vị bẹn nắn được không biến chứng.",
         "Sai: cho về không hẹn tái khám là sai vì thoát vị sẽ to dần và có thể kẹt; phải hẹn khám lại sau 6 tháng rồi hằng năm.",
         "Sai: chỉ định CT thường quy là sai vì chẩn đoán đã rõ trên lâm sàng và CT không thay đổi quyết định.",
         "Đúng: theo dõi chờ được chấp nhận với tư vấn đầy đủ về 70,6% chuyển mổ sau 10 năm, điều trị ho và táo bón, tái khám định kỳ."
-      ]
+      ],
+      "options": [
+        "Mổ cấp cứu ngay vì khối thoát vị đã tồn tại suốt 1 năm, ngày càng to dần và gây khó chịu.",
+        "Cho bệnh nhân về nhà và không hẹn tái khám vì khối thoát vị không đau.",
+        "Chụp CT bụng thường quy để xác định chẩn đoán trước mọi quyết định.",
+        "Theo dõi chờ được chấp nhận; tư vấn đa số chuyển mổ sau 10 năm, trị ho/táo bón, tái khám định kỳ."
+      ],
+      "source": "SURG-26 §10 Case 1",
+      "subtopic": "Case 1 — nam lớn tuổi, thoát vị bẹn nắn được không đau",
+      "text": "Một nam bệnh nhân 65 tuổi có khối phồng vùng bẹn phải 1 năm, chỉ xuất hiện khi đứng và ho, xẹp khi nằm, không đau, không nôn, không chướng bụng. Tiền sử ho mạn do hút thuốc lá và táo bón lâu năm.\nTư vấn và xử trí nào sau đây là đúng nhất?",
+      "topic": "Case thoát vị",
+      "type": "vignette"
     },
     {
-      "id": "HERN-192",
-      "type": "vignette",
-      "topic": "Case thoát vị",
-      "subtopic": "Case 2 (a) — chẩn đoán thoát vị đùi kẹt kèm tắc ruột",
       "bloom": "Analyze",
+      "correct": 0,
       "difficulty": 3,
-      "source": "SURG-26 §10 Case 2",
-      "text": "Một nữ bệnh nhân 71 tuổi đến viện vì khối nhỏ dưới dây chằng bẹn phải xuất hiện 3 ngày, đau tăng dần, khối căng và không đẩy lên được. Bệnh nhân nôn 2 lần, bụng hơi chướng, không sốt.\nChẩn đoán nào phù hợp nhất với bệnh nhân này?",
+      "explanation": "Case 2 (§10): khối dưới dây chằng bẹn ở nữ gợi ý thoát vị đùi kẹt; khối căng, không đẩy lên được nghĩa là kẹt; nôn và chướng bụng gợi ý tắc ruột; đây là cấp cứu ngoại khoa. Chưa sốt và bụng chưa cứng nghĩa là có thể chưa hoại tử, nhưng không loại trừ được.",
+      "id": "HERN-192",
+      "option_explanations": [
+        "Đúng: khối dưới dây chằng bẹn ở nữ, căng, không đẩy lên được kèm nôn và chướng bụng là thoát vị đùi kẹt kèm tắc ruột.",
+        "Sai: khối nằm dưới dây chằng bẹn và không đẩy lên được nên không phải thoát vị bẹn nắn được; đây là thoát vị đùi đã kẹt.",
+        "Sai: giãn tĩnh mạch dây chằng tròn gặp ở phụ nữ mang thai, phồng vùng bẹn tự giới hạn và không có khối căng, đau, nôn, chướng.",
+        "Sai: hạch bẹn viêm không giải thích được khối căng không đẩy lên được kèm nôn và chướng bụng gợi ý tắc ruột."
+      ],
       "options": [
         "Thoát vị đùi kẹt kèm tắc ruột — cấp cứu ngoại khoa.",
         "Thoát vị bẹn nắn được, chưa có biến chứng gì cần xử trí.",
         "Giãn tĩnh mạch dây chằng tròn vùng bẹn phải.",
         "Hạch bẹn viêm do nhiễm trùng vùng đùi phải."
       ],
-      "correct": 0,
-      "explanation": "Case 2 (§10): khối dưới dây chằng bẹn ở nữ gợi ý thoát vị đùi kẹt; khối căng, không đẩy lên được nghĩa là kẹt; nôn và chướng bụng gợi ý tắc ruột; đây là cấp cứu ngoại khoa. Chưa sốt và bụng chưa cứng nghĩa là có thể chưa hoại tử, nhưng không loại trừ được.",
-      "option_explanations": [
-        "Đúng: khối dưới dây chằng bẹn ở nữ, căng, không đẩy lên được kèm nôn và chướng bụng là thoát vị đùi kẹt kèm tắc ruột.",
-        "Sai: khối nằm dưới dây chằng bẹn và không đẩy lên được nên không phải thoát vị bẹn nắn được; đây là thoát vị đùi đã kẹt.",
-        "Sai: giãn tĩnh mạch dây chằng tròn gặp ở phụ nữ mang thai, phồng vùng bẹn tự giới hạn và không có khối căng, đau, nôn, chướng.",
-        "Sai: hạch bẹn viêm không giải thích được khối căng không đẩy lên được kèm nôn và chướng bụng gợi ý tắc ruột."
-      ]
+      "source": "SURG-26 §10 Case 2",
+      "subtopic": "Case 2 (a) — chẩn đoán thoát vị đùi kẹt kèm tắc ruột",
+      "text": "Một nữ bệnh nhân 71 tuổi đến viện vì khối nhỏ dưới dây chằng bẹn phải xuất hiện 3 ngày, đau tăng dần, khối căng và không đẩy lên được. Bệnh nhân nôn 2 lần, bụng hơi chướng, không sốt.\nChẩn đoán nào phù hợp nhất với bệnh nhân này?",
+      "topic": "Case thoát vị",
+      "type": "vignette"
     },
     {
-      "id": "HERN-193",
-      "type": "vignette",
-      "topic": "Cấp cứu thoát vị",
-      "subtopic": "Case 2 (b) — xử trí cấp cứu thoát vị đùi kẹt",
       "bloom": "Apply",
+      "correct": 1,
       "difficulty": 3,
-      "source": "SURG-26 §10 Case 2",
-      "text": "Cùng bệnh nhân nữ 71 tuổi ở câu trước: khối nhỏ dưới dây chằng bẹn phải, căng, không đẩy lên được, đau tăng dần, nôn 2 lần, bụng hơi chướng, không sốt — đã chẩn đoán thoát vị đùi kẹt kèm tắc ruột.\nXử trí cấp cứu nào sau đây là đúng nhất?",
+      "explanation": "Case 2 (§10): nhịn ăn, truyền dịch, xét nghiệm máu (công thức máu, điện giải, chức năng thận, lactate), CT bụng chậu cấp cứu nếu cần, hội chẩn ngoại khoa ngay; thử nắn nhẹ chỉ khi chưa nghi thiếu máu ruột, dừng ngay khi đau tăng; nắn thất bại hoặc nghi nghẹt thì mổ cấp cứu ngay trong vài giờ, cắt ruột hoại tử nếu cần.",
+      "id": "HERN-193",
+      "option_explanations": [
+        "Sai: hẹn tái khám sau 1 tuần là sai vì thoát vị đùi nghẹt rất nhanh và có thể hoại tử trong vài giờ.",
+        "Đúng: hồi sức, xét nghiệm và CT cấp cứu nếu cần, hội chẩn ngoại khoa ngay, nắn nhẹ có điều kiện và mổ cấp cứu trong vài giờ khi nắn thất bại.",
+        "Sai: nắn mạnh là sai vì có thể đẩy ruột hoại tử vào ổ bụng gây viêm phúc mạc; chỉ nắn nhẹ khi chưa nghi thiếu máu ruột.",
+        "Sai: cho thuốc giảm đau rồi cho về là sai vì che lấp dấu hiệu nghẹt và làm mất thời gian vàng."
+      ],
       "options": [
         "Hẹn tái khám sau 1 tuần và cho thuốc giảm đau về nhà uống theo dõi thêm.",
         "Hồi sức, hội chẩn ngoại khoa; nắn nhẹ khi chưa nghi thiếu máu ruột, thất bại thì mổ cấp cứu.",
         "Nắn mạnh khối thoát vị nhiều lần cho đến khi đẩy lên được hẳn mới thôi.",
         "Cho thuốc giảm đau mạnh rồi cho về nhà, dặn tái khám khi đau hơn nữa."
       ],
-      "correct": 1,
-      "explanation": "Case 2 (§10): nhịn ăn, truyền dịch, xét nghiệm máu (công thức máu, điện giải, chức năng thận, lactate), CT bụng chậu cấp cứu nếu cần, hội chẩn ngoại khoa ngay; thử nắn nhẹ chỉ khi chưa nghi thiếu máu ruột, dừng ngay khi đau tăng; nắn thất bại hoặc nghi nghẹt thì mổ cấp cứu ngay trong vài giờ, cắt ruột hoại tử nếu cần.",
-      "option_explanations": [
-        "Sai: hẹn tái khám sau 1 tuần là sai vì thoát vị đùi nghẹt rất nhanh và có thể hoại tử trong vài giờ.",
-        "Đúng: hồi sức, xét nghiệm và CT cấp cứu nếu cần, hội chẩn ngoại khoa ngay, nắn nhẹ có điều kiện và mổ cấp cứu trong vài giờ khi nắn thất bại.",
-        "Sai: nắn mạnh là sai vì có thể đẩy ruột hoại tử vào ổ bụng gây viêm phúc mạc; chỉ nắn nhẹ khi chưa nghi thiếu máu ruột.",
-        "Sai: cho thuốc giảm đau rồi cho về là sai vì che lấp dấu hiệu nghẹt và làm mất thời gian vàng."
-      ]
+      "source": "SURG-26 §10 Case 2",
+      "subtopic": "Case 2 (b) — xử trí cấp cứu thoát vị đùi kẹt",
+      "text": "Cùng bệnh nhân nữ 71 tuổi ở câu trước: khối nhỏ dưới dây chằng bẹn phải, căng, không đẩy lên được, đau tăng dần, nôn 2 lần, bụng hơi chướng, không sốt — đã chẩn đoán thoát vị đùi kẹt kèm tắc ruột.\nXử trí cấp cứu nào sau đây là đúng nhất?",
+      "topic": "Cấp cứu thoát vị",
+      "type": "vignette"
     },
     {
-      "id": "HERN-194",
-      "type": "vignette",
-      "topic": "Case thoát vị",
-      "subtopic": "Case 3 — đau mạn sau mổ 6 tháng, loại trừ tái phát ẩn",
       "bloom": "Analyze",
+      "correct": 2,
       "difficulty": 3,
-      "source": "SURG-26 §10 Case 3",
-      "text": "Một nam bệnh nhân 48 tuổi mổ mở thoát vị bẹn phải 6 tháng trước, nay đau vùng bẹn dai dẳng từ sau mổ, mức độ vừa, tăng khi đi bộ xa và mang vác, ảnh hưởng công việc. Khám không thấy khối phồng tái phát, vết mổ khô, không sốt.\nChẩn đoán và bước tiếp theo nào sau đây là đúng nhất?",
+      "explanation": "Case 3 (§10): đau kéo dài 6 tháng (hơn 3 tháng), mức độ vừa, ảnh hưởng hoạt động thường ngày phù hợp định nghĩa đau mạn sau mổ; mổ mở là yếu tố nguy cơ; cần siêu âm vùng bẹn để loại trừ tái phát ẩn và tụ dịch; quản lý đau mạn bằng đội đa chuyên khoa (thuốc, block thần kinh, vật lý trị liệu, hỗ trợ tâm lý), chỉ cân nhắc cắt thần kinh hoặc gỡ lưới ở ca chọn lọc khi điều trị bảo tồn thất bại.",
+      "id": "HERN-194",
+      "option_explanations": [
+        "Sai: khám không thấy khối phồng tái phát; mổ lại ngay khi siêu âm không thấy tái phát là sai vì mổ lại qua mô sẹo làm đau nặng hơn.",
+        "Sai: vết mổ khô, không sốt nên không có dấu hiệu nhiễm trùng vết mổ.",
+        "Đúng: đau trên 3 tháng, ảnh hưởng sinh hoạt là đau mạn sau mổ; siêu âm loại trừ tái phát ẩn rồi quản lý đa chuyên khoa.",
+        "Sai: cho rằng bệnh nhân giả vờ đau là sai vì đau mạn sau mổ là biến chứng thật với tỉ lệ 10–17%."
+      ],
       "options": [
         "Tái phát thoát vị, cần mổ lại ngay để tìm khối tái phát trong mổ lần này.",
         "Nhiễm trùng vết mổ, cần dùng kháng sinh và mở vết mổ kiểm tra.",
         "Đau mạn sau mổ; siêu âm loại trừ tái phát ẩn, rồi quản lý đa chuyên khoa.",
         "Bệnh nhân giả vờ đau, chỉ cần trấn an và cho về nhà theo dõi thêm."
       ],
-      "correct": 2,
-      "explanation": "Case 3 (§10): đau kéo dài 6 tháng (hơn 3 tháng), mức độ vừa, ảnh hưởng hoạt động thường ngày phù hợp định nghĩa đau mạn sau mổ; mổ mở là yếu tố nguy cơ; cần siêu âm vùng bẹn để loại trừ tái phát ẩn và tụ dịch; quản lý đau mạn bằng đội đa chuyên khoa (thuốc, block thần kinh, vật lý trị liệu, hỗ trợ tâm lý), chỉ cân nhắc cắt thần kinh hoặc gỡ lưới ở ca chọn lọc khi điều trị bảo tồn thất bại.",
-      "option_explanations": [
-        "Sai: khám không thấy khối phồng tái phát; mổ lại ngay khi siêu âm không thấy tái phát là sai vì mổ lại qua mô sẹo làm đau nặng hơn.",
-        "Sai: vết mổ khô, không sốt nên không có dấu hiệu nhiễm trùng vết mổ.",
-        "Đúng: đau trên 3 tháng, ảnh hưởng sinh hoạt là đau mạn sau mổ; siêu âm loại trừ tái phát ẩn rồi quản lý đa chuyên khoa.",
-        "Sai: cho rằng bệnh nhân giả vờ đau là sai vì đau mạn sau mổ là biến chứng thật với tỉ lệ 10–17%."
-      ]
+      "source": "SURG-26 §10 Case 3",
+      "subtopic": "Case 3 — đau mạn sau mổ 6 tháng, loại trừ tái phát ẩn",
+      "text": "Một nam bệnh nhân 48 tuổi mổ mở thoát vị bẹn phải 6 tháng trước, nay đau vùng bẹn dai dẳng từ sau mổ, mức độ vừa, tăng khi đi bộ xa và mang vác, ảnh hưởng công việc. Khám không thấy khối phồng tái phát, vết mổ khô, không sốt.\nChẩn đoán và bước tiếp theo nào sau đây là đúng nhất?",
+      "topic": "Case thoát vị",
+      "type": "vignette"
     },
     {
-      "id": "HERN-195",
-      "type": "concept",
-      "topic": "Cơ chế bảo vệ ống bẹn",
-      "subtopic": "Collagen type 1/type 3 và MMP — vì sao thành bụng giãn",
       "bloom": "Analyze",
+      "correct": 3,
       "difficulty": 3,
-      "source": "SURG-26 §11b (Cơ chế phân tử chuyên sâu)",
-      "text": "Một bệnh nhân có thoát vị bẹn tái phát nhiều lần dù đã mổ đúng kỹ thuật. Xét nghiệm mô cân thành bụng của bệnh nhân cho thấy tỉ lệ collagen type 1 trên type 3 giảm và hoạt động của enzyme phân huỷ chất nền (MMP) tăng cao.\nVì sao những thay đổi này làm thành bụng của bệnh nhân dễ giãn và thoát vị dễ tái phát?",
+      "explanation": "§11b: collagen type 1 tạo độ bền kéo, type 3 tạo độ đàn hồi; ở bệnh nhân thoát vị, tỉ lệ collagen type 1/type 3 thường giảm nên thành bụng giãn dễ dàng dưới áp lực; MMP hoạt động mạnh hơn, phá vỡ collagen nhanh hơn tốc độ tổng hợp của nguyên bào sợi; hút thuốc lá làm tăng MMP và giảm tổng hợp collagen.",
+      "id": "HERN-195",
+      "option_explanations": [
+        "Sai: vấn đề là thiếu collagen type 1 tạo độ bền kéo, chứ không phải thừa collagen bền; cân yếu vì nhiều collagen đàn hồi, ít collagen bền.",
+        "Sai: cơ chế phân tử ở đây là rối loạn collagen và MMP ở cân, không phải teo cơ thành bụng.",
+        "Sai: mô mỡ dưới da dày không phải cơ chế được nêu; cơ chế là collagen yếu và bị phá vỡ nhanh hơn tổng hợp.",
+        "Đúng: tỉ lệ collagen type 1/type 3 giảm làm cân nhiều đàn hồi, ít bền kéo; MMP phá vỡ collagen nhanh hơn nguyên bào sợi tổng hợp."
+      ],
       "options": [
         "Cân có quá nhiều collagen bền kéo nên cứng và dễ rách khi tăng áp lực ổ bụng.",
         "Cơ thành bụng teo đi nên không còn khả năng co thắt bảo vệ ống bẹn.",
         "Mô mỡ dưới da dày lên làm tăng áp lực trong ổ bụng liên tục.",
         "Cân nhiều collagen đàn hồi, ít collagen bền, lại bị MMP phá vỡ nhanh."
       ],
-      "correct": 3,
-      "explanation": "§11b: collagen type 1 tạo độ bền kéo, type 3 tạo độ đàn hồi; ở bệnh nhân thoát vị, tỉ lệ collagen type 1/type 3 thường giảm nên thành bụng giãn dễ dàng dưới áp lực; MMP hoạt động mạnh hơn, phá vỡ collagen nhanh hơn tốc độ tổng hợp của nguyên bào sợi; hút thuốc lá làm tăng MMP và giảm tổng hợp collagen.",
-      "option_explanations": [
-        "Sai: vấn đề là thiếu collagen type 1 tạo độ bền kéo, chứ không phải thừa collagen bền; cân yếu vì nhiều collagen đàn hồi, ít collagen bền.",
-        "Sai: cơ chế phân tử ở đây là rối loạn collagen và MMP ở cân, không phải teo cơ thành bụng.",
-        "Sai: mô mỡ dưới da dày không phải cơ chế được nêu; cơ chế là collagen yếu và bị phá vỡ nhanh hơn tổng hợp.",
-        "Đúng: tỉ lệ collagen type 1/type 3 giảm làm cân nhiều đàn hồi, ít bền kéo; MMP phá vỡ collagen nhanh hơn nguyên bào sợi tổng hợp."
-      ]
+      "source": "SURG-26 §11b (Cơ chế phân tử chuyên sâu)",
+      "subtopic": "Collagen type 1/type 3 và MMP — vì sao thành bụng giãn",
+      "text": "Một bệnh nhân có thoát vị bẹn tái phát nhiều lần dù đã mổ đúng kỹ thuật. Xét nghiệm mô cân thành bụng của bệnh nhân cho thấy tỉ lệ collagen type 1 trên type 3 giảm và hoạt động của enzyme phân huỷ chất nền (MMP) tăng cao.\nVì sao những thay đổi này làm thành bụng của bệnh nhân dễ giãn và thoát vị dễ tái phát?",
+      "topic": "Cơ chế bảo vệ ống bẹn",
+      "type": "concept"
     },
     {
-      "id": "HERN-196",
-      "type": "vignette",
-      "topic": "Cơ chế bảo vệ ống bẹn",
-      "subtopic": "Ehlers-Danlos / Marfan — collagen yếu bẩm sinh",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §11b (Cơ chế phân tử chuyên sâu)",
-      "text": "Một nam bệnh nhân 30 tuổi có hội chứng Marfan, đã mổ thoát vị bẹn một lần và nay tái phát ở cùng bên. Bệnh nhân hỏi vì sao thoát vị của mình dễ tái phát hơn người khác.\nTheo cơ chế phân tử trong bài học, giải thích nào đúng nhất?",
+      "explanation": "§11b: rối loạn chuyển hoá collagen bẩm sinh như hội chứng Ehlers-Danlos và hội chứng Marfan làm tăng nguy cơ thoát vị và tái phát, vì collagen của họ yếu ngay từ đầu. Hiểu cơ chế này giúp giải thích vì sao thoát vị có yếu tố gia đình và tái phát hay xảy ra ở cùng một bệnh nhân.",
+      "id": "HERN-196",
+      "option_explanations": [
+        "Đúng: Marfan là rối loạn chuyển hoá collagen bẩm sinh làm collagen yếu ngay từ đầu, tăng nguy cơ thoát vị và tái phát.",
+        "Sai: ống phúc mạc còn mở là cơ chế thoát vị gián tiếp bẩm sinh ở trẻ em, không phải cơ chế tái phát ở bệnh nhân Marfan trưởng thành.",
+        "Sai: ho mạn và táo bón là yếu tố tăng áp lực ổ bụng, nhưng không giải thích được vì sao bệnh nhân Marfan tái phát hơn người khác.",
+        "Sai: không có thông tin bệnh nhân mổ bằng plug; và plug gây xói mòn chứ không giải thích nguy cơ tái phát do bệnh nền Marfan."
+      ],
       "options": [
         "Collagen yếu ngay từ đầu do rối loạn chuyển hoá collagen bẩm sinh.",
         "Bệnh nhân có ống phúc mạc còn mở nên thoát vị luôn là loại gián tiếp bẩm sinh.",
         "Bệnh nhân bị tăng áp lực ổ bụng do ho mạn và táo bón lâu năm.",
         "Bệnh nhân đã mổ bằng kỹ thuật plug nên lưới bị xói mòn nhanh."
       ],
-      "correct": 0,
-      "explanation": "§11b: rối loạn chuyển hoá collagen bẩm sinh như hội chứng Ehlers-Danlos và hội chứng Marfan làm tăng nguy cơ thoát vị và tái phát, vì collagen của họ yếu ngay từ đầu. Hiểu cơ chế này giúp giải thích vì sao thoát vị có yếu tố gia đình và tái phát hay xảy ra ở cùng một bệnh nhân.",
-      "option_explanations": [
-        "Đúng: Marfan là rối loạn chuyển hoá collagen bẩm sinh làm collagen yếu ngay từ đầu, tăng nguy cơ thoát vị và tái phát.",
-        "Sai: ống phúc mạc còn mở là cơ chế thoát vị gián tiếp bẩm sinh ở trẻ em, không phải cơ chế tái phát ở bệnh nhân Marfan trưởng thành.",
-        "Sai: ho mạn và táo bón là yếu tố tăng áp lực ổ bụng, nhưng không giải thích được vì sao bệnh nhân Marfan tái phát hơn người khác.",
-        "Sai: không có thông tin bệnh nhân mổ bằng plug; và plug gây xói mòn chứ không giải thích nguy cơ tái phát do bệnh nền Marfan."
-      ]
+      "source": "SURG-26 §11b (Cơ chế phân tử chuyên sâu)",
+      "subtopic": "Ehlers-Danlos / Marfan — collagen yếu bẩm sinh",
+      "text": "Một nam bệnh nhân 30 tuổi có hội chứng Marfan, đã mổ thoát vị bẹn một lần và nay tái phát ở cùng bên. Bệnh nhân hỏi vì sao thoát vị của mình dễ tái phát hơn người khác.\nTheo cơ chế phân tử trong bài học, giải thích nào đúng nhất?",
+      "topic": "Cơ chế bảo vệ ống bẹn",
+      "type": "vignette"
     },
     {
-      "id": "HERN-197",
-      "type": "vignette",
-      "topic": "Mổ mở so với TAPP/TEP",
-      "subtopic": "Kiểm tra thoát vị ẩn đối bên trong mổ TAPP — cần đồng ý trước mổ",
       "bloom": "Analyze",
+      "correct": 1,
       "difficulty": 3,
-      "source": "SURG-26 §11b (Tranh luận trong y văn hiện tại)",
-      "text": "Một bệnh nhân sắp mổ nội soi TAPP thoát vị bẹn một bên. Phẫu thuật viên cân nhắc có nên kiểm tra cả bên đối diện trong cùng lần mổ hay không.\nTheo bài học, cách làm nào sau đây là đúng?",
+      "explanation": "§11b tranh luận 3: HerniaSurge 2018 gợi ý sau khi có sự đồng ý của bệnh nhân, trong mổ TAPP nên kiểm tra bên đối diện, nhưng không gợi ý điều này trong mổ TEP một bên. Quan điểm hiện tại: kiểm tra bên đối diện trong TAPP là hợp lý vì phát hiện thoát vị ẩn đối bên giúp tránh mổ lại, nhưng cần sự đồng ý của bệnh nhân trước mổ.",
+      "id": "HERN-197",
+      "option_explanations": [
+        "Sai: HerniaSurge 2018 không gợi ý kiểm tra bên đối diện trong mổ TEP một bên; gợi ý này chỉ áp dụng cho TAPP.",
+        "Đúng: trong mổ TAPP, kiểm tra bên đối diện sau khi đã có sự đồng ý của bệnh nhân trước mổ là cách làm được gợi ý.",
+        "Sai: phát hiện thoát vị ẩn đối bên giúp tránh mổ lại nên kiểm tra là hợp lý, không phải không bao giờ kiểm tra.",
+        "Sai: mọi can thiệp thêm đều cần sự đồng ý của bệnh nhân trước mổ; không được mổ sửa khi chưa có đồng ý."
+      ],
       "options": [
         "Kiểm tra bên đối diện trong mổ TEP một bên mà không cần hỏi bệnh nhân.",
         "Trong mổ TAPP, kiểm tra bên đối diện khi đã có đồng ý của bệnh nhân trước mổ.",
         "Không bao giờ kiểm tra bên đối diện vì thoát vị ẩn không cần điều trị và không cần mổ sửa.",
         "Mổ sửa luôn thoát vị ẩn đối bên mà không cần sự đồng ý trước mổ của bệnh nhân."
       ],
-      "correct": 1,
-      "explanation": "§11b tranh luận 3: HerniaSurge 2018 gợi ý sau khi có sự đồng ý của bệnh nhân, trong mổ TAPP nên kiểm tra bên đối diện, nhưng không gợi ý điều này trong mổ TEP một bên. Quan điểm hiện tại: kiểm tra bên đối diện trong TAPP là hợp lý vì phát hiện thoát vị ẩn đối bên giúp tránh mổ lại, nhưng cần sự đồng ý của bệnh nhân trước mổ.",
-      "option_explanations": [
-        "Sai: HerniaSurge 2018 không gợi ý kiểm tra bên đối diện trong mổ TEP một bên; gợi ý này chỉ áp dụng cho TAPP.",
-        "Đúng: trong mổ TAPP, kiểm tra bên đối diện sau khi đã có sự đồng ý của bệnh nhân trước mổ là cách làm được gợi ý.",
-        "Sai: phát hiện thoát vị ẩn đối bên giúp tránh mổ lại nên kiểm tra là hợp lý, không phải không bao giờ kiểm tra.",
-        "Sai: mọi can thiệp thêm đều cần sự đồng ý của bệnh nhân trước mổ; không được mổ sửa khi chưa có đồng ý."
-      ]
+      "source": "SURG-26 §11b (Tranh luận trong y văn hiện tại)",
+      "subtopic": "Kiểm tra thoát vị ẩn đối bên trong mổ TAPP — cần đồng ý trước mổ",
+      "text": "Một bệnh nhân sắp mổ nội soi TAPP thoát vị bẹn một bên. Phẫu thuật viên cân nhắc có nên kiểm tra cả bên đối diện trong cùng lần mổ hay không.\nTheo bài học, cách làm nào sau đây là đúng?",
+      "topic": "Mổ mở so với TAPP/TEP",
+      "type": "vignette"
     },
     {
-      "id": "HERN-198",
-      "type": "vignette",
-      "topic": "Điều trị thoát vị",
-      "subtopic": "Thoát vị tái phát — giải phẫu biến dạng, cần phẫu thuật viên kinh nghiệm",
       "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-26 §11b (Sinh lý bệnh các thể đặc biệt)",
-      "text": "Một bệnh nhân có thoát vị bẹn tái phát sau mổ mở lần đầu, nay cần mổ lại. Trong lần mổ này, phẫu thuật viên thấy mô sẹo dày, thần kinh bị dính và lưới cũ đã xơ hoá.\nTheo bài học, vì sao ca mổ lại này khó hơn mổ lần đầu và nên do ai thực hiện?",
+      "explanation": "§11b: thoát vị tái phát sau mổ có giải phẫu biến dạng vì mô sẹo, thần kinh bị dính, lưới cũ xơ hoá, vì vậy mổ lại khó hơn mổ lần đầu và nên do phẫu thuật viên có kinh nghiệm thực hiện.",
+      "id": "HERN-198",
+      "option_explanations": [
+        "Sai: tái phát không đồng nghĩa với nhiễm trùng; khó khăn của mổ lại là giải phẫu biến dạng, không phải nhiễm trùng.",
+        "Sai: khối tái phát không nhất thiết lớn hơn khối ban đầu; khó khăn chính là mô sẹo, thần kinh dính và lưới cũ xơ hoá.",
+        "Đúng: mô sẹo, thần kinh bị dính và lưới cũ xơ hoá làm giải phẫu biến dạng nên mổ lại khó hơn và cần phẫu thuật viên có kinh nghiệm.",
+        "Sai: tuổi bệnh nhân không phải lý do mổ lại khó hơn; lý do là giải phẫu biến dạng do mô sẹo và lưới cũ."
+      ],
       "options": [
         "Vì thoát vị tái phát luôn kèm nhiễm trùng nên phải dùng kháng sinh kéo dài sau mổ nhiều ngày.",
         "Vì khối thoát vị tái phát luôn lớn hơn khối ban đầu nên cần lưới lớn hơn.",
         "Giải phẫu biến dạng vì mô sẹo, thần kinh dính, lưới cũ xơ hoá; cần người có kinh nghiệm.",
         "Vì bệnh nhân tái phát thường lớn tuổi hơn nên gây mê khó khăn hơn."
       ],
-      "correct": 2,
-      "explanation": "§11b: thoát vị tái phát sau mổ có giải phẫu biến dạng vì mô sẹo, thần kinh bị dính, lưới cũ xơ hoá, vì vậy mổ lại khó hơn mổ lần đầu và nên do phẫu thuật viên có kinh nghiệm thực hiện.",
-      "option_explanations": [
-        "Sai: tái phát không đồng nghĩa với nhiễm trùng; khó khăn của mổ lại là giải phẫu biến dạng, không phải nhiễm trùng.",
-        "Sai: khối tái phát không nhất thiết lớn hơn khối ban đầu; khó khăn chính là mô sẹo, thần kinh dính và lưới cũ xơ hoá.",
-        "Đúng: mô sẹo, thần kinh bị dính và lưới cũ xơ hoá làm giải phẫu biến dạng nên mổ lại khó hơn và cần phẫu thuật viên có kinh nghiệm.",
-        "Sai: tuổi bệnh nhân không phải lý do mổ lại khó hơn; lý do là giải phẫu biến dạng do mô sẹo và lưới cũ."
-      ]
+      "source": "SURG-26 §11b (Sinh lý bệnh các thể đặc biệt)",
+      "subtopic": "Thoát vị tái phát — giải phẫu biến dạng, cần phẫu thuật viên kinh nghiệm",
+      "text": "Một bệnh nhân có thoát vị bẹn tái phát sau mổ mở lần đầu, nay cần mổ lại. Trong lần mổ này, phẫu thuật viên thấy mô sẹo dày, thần kinh bị dính và lưới cũ đã xơ hoá.\nTheo bài học, vì sao ca mổ lại này khó hơn mổ lần đầu và nên do ai thực hiện?",
+      "topic": "Điều trị thoát vị",
+      "type": "vignette"
     },
     {
-      "id": "HERN-199",
-      "type": "vignette",
-      "topic": "Mổ mở so với TAPP/TEP",
-      "subtopic": "Ưu tiên nội soi — nữ, 2 bên, tái phát sau mổ trước",
       "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-26 §11d",
-      "text": "Một nữ bệnh nhân 52 tuổi có thoát vị bẹn 2 bên, đã từng mổ mở thoát vị bẹn phải 3 năm trước và nay tái phát. Bệnh viện có phẫu thuật viên đủ kinh nghiệm nội soi.\nTheo §11d, phương pháp nào được ưu tiên cho bệnh nhân này?",
+      "explanation": "§11d: ưu tiên nội soi khi có chuyên môn, thoát vị 2 bên, nữ, tái phát sau mổ trước; ưu tiên mổ mở khi chưa đủ kinh nghiệm nội soi hoặc cơ sở thiếu nguồn lực. Bệnh nhân này hội đủ cả 4 yếu tố ưu tiên nội soi.",
+      "id": "HERN-199",
+      "option_explanations": [
+        "Sai: tái phát sau mổ mở là yếu tố ưu tiên nội soi, không phải lý do quay lại mổ mở; hơn nữa tái phát sau đường trước nên mổ lại bằng đường sau.",
+        "Sai: theo dõi chờ không áp dụng cho bệnh nhân nữ có thoát vị 2 bên và tái phát; nữ nên mổ nội soi để tránh bỏ sót thoát vị đùi.",
+        "Sai: Shouldice chỉ là lựa chọn cho nhóm chọn lọc (nam trẻ thoát vị nhỏ, từ chối lưới, hoặc nhiễm trùng), không phải ưu tiên cho bệnh nhân này.",
+        "Đúng: có chuyên môn, thoát vị 2 bên, nữ và tái phát sau mổ trước đều là yếu tố ưu tiên mổ nội soi theo §11d."
+      ],
       "options": [
         "Mổ mở Lichtenstein trở lại vì bệnh nhân đã từng mổ mở trước đó 3 năm.",
         "Theo dõi chờ, vì thoát vị 2 bên thường ít biến chứng cấp tính nguy hiểm và vì đã mổ trước đó.",
         "Khâu mô Shouldice vì bệnh nhân nữ được cho là không nên đặt lưới nhân tạo.",
         "Mổ nội soi vì có chuyên môn, thoát vị 2 bên ở nữ và tái phát sau mổ trước."
       ],
-      "correct": 3,
-      "explanation": "§11d: ưu tiên nội soi khi có chuyên môn, thoát vị 2 bên, nữ, tái phát sau mổ trước; ưu tiên mổ mở khi chưa đủ kinh nghiệm nội soi hoặc cơ sở thiếu nguồn lực. Bệnh nhân này hội đủ cả 4 yếu tố ưu tiên nội soi.",
-      "option_explanations": [
-        "Sai: tái phát sau mổ mở là yếu tố ưu tiên nội soi, không phải lý do quay lại mổ mở; hơn nữa tái phát sau đường trước nên mổ lại bằng đường sau.",
-        "Sai: theo dõi chờ không áp dụng cho bệnh nhân nữ có thoát vị 2 bên và tái phát; nữ nên mổ nội soi để tránh bỏ sót thoát vị đùi.",
-        "Sai: Shouldice chỉ là lựa chọn cho nhóm chọn lọc (nam trẻ thoát vị nhỏ, từ chối lưới, hoặc nhiễm trùng), không phải ưu tiên cho bệnh nhân này.",
-        "Đúng: có chuyên môn, thoát vị 2 bên, nữ và tái phát sau mổ trước đều là yếu tố ưu tiên mổ nội soi theo §11d."
-      ]
+      "source": "SURG-26 §11d",
+      "subtopic": "Ưu tiên nội soi — nữ, 2 bên, tái phát sau mổ trước",
+      "text": "Một nữ bệnh nhân 52 tuổi có thoát vị bẹn 2 bên, đã từng mổ mở thoát vị bẹn phải 3 năm trước và nay tái phát. Bệnh viện có phẫu thuật viên đủ kinh nghiệm nội soi.\nTheo §11d, phương pháp nào được ưu tiên cho bệnh nhân này?",
+      "topic": "Mổ mở so với TAPP/TEP",
+      "type": "vignette"
     },
     {
-      "id": "HERN-200",
-      "type": "vignette",
-      "topic": "Mổ mở so với TAPP/TEP",
-      "subtopic": "Nội soi sửa cả 2 bên một lần và phát hiện thoát vị đùi kèm",
       "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-26 §11d",
-      "text": "Một bệnh nhân có thoát vị bẹn 2 bên kèm nghi ngờ thoát vị đùi bên phải chưa được xác định rõ trên lâm sàng. Phẫu thuật viên đang cân nhắc giữa mổ mở phía trước và mổ nội soi.\nTheo §11d, ưu điểm nào của mổ nội soi là quyết định trong trường hợp này?",
+      "explanation": "§11d: mổ nội soi sửa được cả 2 bên trong một lần mổ (mổ mở cần 2 đường riêng) và phát hiện + sửa luôn thoát vị đùi kèm theo mà mổ mở phía trước dễ bỏ sót.",
+      "id": "HERN-200",
+      "option_explanations": [
+        "Đúng: nội soi sửa cả 2 bên trong một lần mổ và phát hiện, sửa luôn thoát vị đùi kèm theo mà mổ mở phía trước dễ bỏ sót.",
+        "Sai: mổ nội soi tốn kém hơn mổ mở và đòi hỏi phẫu thuật viên có khoảng 100 ca kinh nghiệm, không phải rẻ hơn và không cần kinh nghiệm.",
+        "Sai: mổ nội soi có nguy cơ nhỏ biến chứng trong ổ bụng độ 3b, trong khi mổ mở hiếm gặp biến chứng này.",
+        "Sai: mổ nội soi thoát vị thường cần gây mê toàn thân; gây tê tại chỗ là ưu điểm của mổ mở Lichtenstein."
+      ],
       "options": [
         "Nội soi sửa cả 2 bên một lần và phát hiện, sửa luôn thoát vị đùi kèm theo.",
         "Mổ nội soi luôn rẻ hơn mổ mở, và không cần phẫu thuật viên có kinh nghiệm gì.",
         "Mổ nội soi không bao giờ gây biến chứng trong ổ bụng như mổ mở cả.",
         "Mổ nội soi giúp bệnh nhân không cần gây mê toàn thân khi mổ thoát vị."
       ],
-      "correct": 0,
-      "explanation": "§11d: mổ nội soi sửa được cả 2 bên trong một lần mổ (mổ mở cần 2 đường riêng) và phát hiện + sửa luôn thoát vị đùi kèm theo mà mổ mở phía trước dễ bỏ sót.",
-      "option_explanations": [
-        "Đúng: nội soi sửa cả 2 bên trong một lần mổ và phát hiện, sửa luôn thoát vị đùi kèm theo mà mổ mở phía trước dễ bỏ sót.",
-        "Sai: mổ nội soi tốn kém hơn mổ mở và đòi hỏi phẫu thuật viên có khoảng 100 ca kinh nghiệm, không phải rẻ hơn và không cần kinh nghiệm.",
-        "Sai: mổ nội soi có nguy cơ nhỏ biến chứng trong ổ bụng độ 3b, trong khi mổ mở hiếm gặp biến chứng này.",
-        "Sai: mổ nội soi thoát vị thường cần gây mê toàn thân; gây tê tại chỗ là ưu điểm của mổ mở Lichtenstein."
-      ]
+      "source": "SURG-26 §11d",
+      "subtopic": "Nội soi sửa cả 2 bên một lần và phát hiện thoát vị đùi kèm",
+      "text": "Một bệnh nhân có thoát vị bẹn 2 bên kèm nghi ngờ thoát vị đùi bên phải chưa được xác định rõ trên lâm sàng. Phẫu thuật viên đang cân nhắc giữa mổ mở phía trước và mổ nội soi.\nTheo §11d, ưu điểm nào của mổ nội soi là quyết định trong trường hợp này?",
+      "topic": "Mổ mở so với TAPP/TEP",
+      "type": "vignette"
     },
     {
       "bloom": "Apply",
@@ -5026,30 +4639,6 @@
     },
     {
       "bloom": "Apply",
-      "correct": 2,
-      "difficulty": 2,
-      "explanation": "Theo Phụ lục G, thoát vị đùi chỉ chiếm khoảng 2–4% các ca mổ thoát vị vùng bẹn nói chung, nhưng tới 20–31% ở nữ. Điều này phù hợp với giải phẫu khung chậu nữ rộng hơn và lỗ đùi rộng hơn, nên khi mổ thoát vị vùng bẹn ở nữ phải luôn kiểm tra lỗ đùi.",
-      "id": "HERN-215",
-      "option_explanations": [
-        "Sai: hai tỉ lệ bị đảo ngược — 20–31% là tỉ lệ ở nữ, không phải tỉ lệ chung.",
-        "Sai: thoát vị đùi không chiếm tới 40% và có khác biệt rõ rệt theo giới.",
-        "Đúng: 2–4% nói chung nhưng 20–31% ở nữ.",
-        "Sai: thoát vị đùi không hiếm tới dưới 1%; riêng ở nữ đã chiếm 20–31% các ca mổ bẹn."
-      ],
-      "options": [
-        "20–31% nói chung, nhưng chỉ 2–4% ở nữ.",
-        "Khoảng 40% ở cả hai giới, không khác biệt nam–nữ.",
-        "2–4% nói chung, nhưng tới 20–31% ở nữ.",
-        "Dưới 1% ở cả nam và nữ, rất hiếm gặp."
-      ],
-      "source": "SURG-26 Phụ lục G (thoát vị đùi ~2–4% ca mổ bẹn, nhưng 20–31% ở nữ)",
-      "subtopic": "Tỉ lệ thoát vị đùi trong các ca mổ bẹn, chung và ở nữ (Phụ lục G)",
-      "text": "Một bác sĩ ngoại khoa giải thích cho sinh viên vì sao thoát vị đùi lại là bệnh chủ yếu gặp ở nữ. Theo Phụ lục G, trong số các ca mổ thoát vị vùng bẹn, thoát vị đùi chiếm tỉ lệ nào sau đây?",
-      "topic": "Thoát vị đùi — vòng đùi và ống đùi",
-      "type": "concept"
-    },
-    {
-      "bloom": "Apply",
       "correct": 3,
       "difficulty": 2,
       "explanation": "Mổ cấp cứu thoát vị đùi làm tăng nguy cơ tử vong 10 lần so với dân số chung, trong khi mổ chương trình thì nguy cơ tử vong không vượt dân số chung (Dahlstrand 2009, abstract đã verify; §1.5/§4.6). Vì thoát vị đùi nghẹt nhanh và hay phải mổ cấp cứu, mổ chương trình sớm là cách tránh phải mổ cấp cứu với nguy cơ tử vong cao hơn nhiều lần.",
@@ -5120,5 +4709,8 @@
       "topic": "Chẩn đoán phân biệt",
       "type": "vignette"
     }
-  ]
+  ],
+  "title": "SURG-26: Thoát vị bẹn và thoát vị đùi",
+  "updated": "2026-11-30T15:27:00Z",
+  "version": 1
 }
