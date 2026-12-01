@@ -1,0 +1,2484 @@
+{
+ "description": "bản v2 từ file OCR _1 (01/12/2026): key NKOCR-28 đổi D→B, thêm NKOCR-104 (Câu 16 img_02), 103 câu; tag trang giữ đủ từng câu",
+ "format": "medmcq-bank",
+ "group": "Ngoại khoa",
+ "id": "bank_ngoai_khoa_ocr",
+ "lesson": "TEST-NGOAI-KHOA-OCR",
+ "questions": [
+  {
+   "bloom": "Understand",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Xuất huyết tiêu hóa do loét dạ dày tá tràng gây mất máu cấp: da xanh, niêm mạc nhợt do thiếu máu, kèm đau thượng vị do ổ loét.",
+   "id": "NKOCR-01",
+   "option_explanations": [
+    "Đúng: da xanh, niêm mạc nhợt phản ánh mất máu cấp do loét chảy máu; ấn thượng vị đau phù hợp ổ loét dạ dày tá tràng.",
+    "Sai: lách to và thay đổi kích thước lách sau nôn máu gợi ý tăng áp lực tĩnh mạch cửa do xơ gan, không phải loét dạ dày tá tràng.",
+    "Sai: bụng chướng kèm tuần hoàn bàng hệ là dấu hiệu tăng áp lực tĩnh mạch cửa, không phải xuất huyết do loét.",
+    "Sai: gan to kèm lách to gợi ý bệnh gan mạn hoặc tăng áp lực tĩnh mạch cửa, không phải triệu chứng đặc trưng của xuất huyết do loét."
+   ],
+   "options": [
+    "Da xanh, niêm mạc nhợt, ấn thượng vị đau.",
+    "Lách to, sau khi nôn máu lách nhỏ lại.",
+    "Bụng chướng, có tuần hoàn bàng hệ.",
+    "Gan to dưới bờ sườn, lách to."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 34 (img_01, Trang 106)",
+   "subtopic": "Trang 106",
+   "text": "Triệu chứng nào là của xuất huyết tiêu hóa do loét dạ dày tá tràng?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Teo ruột gây tắc ruột hoàn toàn từ sau sinh: trẻ nôn nhiều, bụng chướng dần, không ỉa phân su sau 24 giờ; thăm trực tràng chỉ thấy các kết thể nhầy trắng vì đoạn ruột dưới chỗ teo rỗng, không có phân su đi xuống được.",
+   "id": "NKOCR-02",
+   "option_explanations": [
+    "Sai: bệnh Hirschsprung cũng gây chậm ỉa phân su, nhưng dấu hiệu gợi ý là tháo phân ồ ạt khi kích thích hậu môn do đoạn ruột vô hạch; bệnh cảnh ở đây phù hợp tắc hoàn toàn do teo ruột hơn.",
+    "Sai: hội chứng nút nhầy phân su gây tắc do phân su đặc quánh, thường gặp ở trẻ sinh non, nhưng nút nhầy có thể được tháo ra; bệnh cảnh tắc hoàn toàn với trực tràng chỉ có nhầy trắng phù hợp teo ruột hơn.",
+    "Đúng: teo ruột là tắc ruột hoàn toàn bẩm sinh — nôn nhiều, chướng bụng tăng dần, không ỉa phân su sau 24 giờ, trực tràng không có phân su mà chỉ có nhầy trắng.",
+    "Sai: viêm phúc mạc bào thai gây tắc ruột thứ phát sau thủng ruột trong tử cung, thường kèm hình ảnh vôi hóa phúc mạc trên X-quang; không phải bệnh cảnh mô tả ở đây."
+   ],
+   "options": [
+    "Tắc ruột do bệnh Hirschsprung.",
+    "Tắc ruột do hội chứng nút nhầy phân su.",
+    "Tắc ruột sơ sinh do teo ruột.",
+    "Tắc ruột sơ sinh do viêm phúc mạc bào thai."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 35 (img_01, Trang 106)",
+   "subtopic": "Trang 106",
+   "text": "Trẻ nữ sinh non tháng; sau sinh nôn nhiều, bụng chướng dần. Không ỉa phân su sau 24h. Thăm trực tràng không thấy có phân su mà chỉ có các kết thể nhầy trắng. Triệu chứng trên có giá trị để hướng tới bệnh cảnh tắc ruột sơ sinh nào?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Sa trực tràng có thể bị nghẹt: khối trực tràng sa ra ngoài không tự co lên được, phù nề, ứ máu, có nguy cơ thiếu máu và hoại tử nếu không xử trí kịp.",
+   "id": "NKOCR-03",
+   "option_explanations": [
+    "Sai: ung thư trực tràng dưới là bệnh lý riêng của trực tràng, không phải biến chứng của sa trực tràng.",
+    "Sai: quá phát van hậu môn không phải biến chứng điển hình của sa trực tràng.",
+    "Đúng: sa trực tràng nghẹt là biến chứng có thể gặp — khối sa bị kẹt ngoài hậu môn, phù nề và có nguy cơ hoại tử.",
+    "Sai: áp xe hậu môn là nhiễm khuẩn vùng hậu môn trực tràng, không phải biến chứng trực tiếp của sa trực tràng."
+   ],
+   "options": [
+    "Ung thư trực tràng dưới.",
+    "Quá phát van hậu môn.",
+    "Thoát vị hậu môn nghẹt.",
+    "Áp xe hậu môn."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 36 (img_01, Trang 106)",
+   "subtopic": "Trang 106",
+   "text": "Biến chứng nào sau đây có thể gặp ở bệnh lý sa trực tràng?",
+   "topic": "Hậu môn – trực tràng — trĩ, sa trực tràng",
+   "type": "concept"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Viêm gan virus B mạn là nguyên nhân hay gặp nhất gây ung thư tế bào gan nguyên phát, thông qua xơ gan và tác động sinh ung thư trực tiếp của virus trên tế bào gan.",
+   "id": "NKOCR-04",
+   "option_explanations": [
+    "Đúng: viêm gan virus B mạn là nguyên nhân hàng đầu của ung thư tế bào gan nguyên phát.",
+    "Sai: nhiễm amip gây áp xe gan amip, không phải nguyên nhân gây ung thư tế bào gan nguyên phát.",
+    "Sai: viêm gan virus A gây viêm gan cấp và tự khỏi, không gây viêm gan mạn, không dẫn tới ung thư gan.",
+    "Sai: nhiễm E. coli gây nhiễm khuẩn đường mật hoặc áp xe gan, không phải nguyên nhân gây ung thư tế bào gan nguyên phát."
+   ],
+   "options": [
+    "Viêm gan virus B",
+    "Nhiễm Amip",
+    "Viêm gan virus A",
+    "Nhiễm E.coli"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 37 (img_01, Trang 106)",
+   "subtopic": "Trang 106",
+   "text": "Nguyên nhân nào hay gặp gây ung thư tế bào gan nguyên phát?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Viêm tụy cấp do sỏi ống mật chủ thì nguyên nhân là sỏi gây tắc nghẽn đường mật; nội soi mật tụy ngược dòng (ERCP) cấp cứu lấy sỏi sẽ giải quyết tắc nghẽn, giảm ứ mật và ngăn viêm tụy tiếp diễn.",
+   "id": "NKOCR-05",
+   "option_explanations": [
+    "Đúng: ERCP cấp cứu lấy sỏi ống mật chủ, giải quyết nguyên nhân tắc nghẽn gây viêm tụy cấp.",
+    "Sai: điều trị nội khoa rồi mổ trì hoãn không giải quyết sỏi đang tắc ống mật chủ.",
+    "Sai: can thiệp ngoại khoa cấp cứu không phải lựa chọn đầu tay khi có thể lấy sỏi qua nội soi mật tụy ngược dòng.",
+    "Sai: điều trị nội khoa đơn thuần không xử lý nguyên nhân là sỏi tắc ống mật chủ."
+   ],
+   "options": [
+    "Tiến hành nội soi mật tụy ngược dòng cấp cứu.",
+    "Điều trị nội khoa, mổ có trì hoãn.",
+    "Can thiệp ngoại khoa cấp cứu.",
+    "Điều trị nội khoa đơn thuần."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 39 (img_01, Trang 106)",
+   "subtopic": "Trang 106",
+   "text": "Người bệnh nữ 60 tuổi, đau dữ dội thượng vị lan ra sau lưng kèm theo nôn nhiều; vào viện được khám và chẩn đoán viêm tụy cấp do sỏi ống mật chủ. Hướng điều trị nào phù hợp với người bệnh này?",
+   "topic": "Viêm tụy cấp",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Khối phồng chạm mặt búp ngón tay khi thăm khám qua lỗ bẹn nông là dấu hiệu của thoát vị bẹn gián tiếp (tạng thoát vị đi qua ống bẹn, chạm đầu ngón tay khi thăm lỗ bẹn nông). Ở người bệnh 57 tuổi, phẫu thuật Lichtenstein — sửa chữa không căng bằng mảnh ghép — là phương pháp phù hợp.",
+   "id": "NKOCR-06",
+   "option_explanations": [
+    "Sai: phẫu thuật McVay là sửa chữa thành bụng sau, thường dành cho thoát vị đùi hoặc thoát vị trực tiếp, không phải lựa chọn phù hợp ở đây.",
+    "Đúng: thoát vị bẹn gián tiếp ở người lớn tuổi được sửa chữa không căng bằng mảnh ghép theo Lichtenstein.",
+    "Sai: phẫu thuật Bassini là kỹ thuật khâu có căng, tỉ lệ tái phát cao hơn so với sửa chữa bằng mảnh ghép.",
+    "Sai: phẫu thuật Forgue ít được dùng và không phải phương pháp ưu tiên cho thoát vị bẹn gián tiếp ở người bệnh này."
+   ],
+   "options": [
+    "Phẫu thuật McVay.",
+    "Phẫu thuật Lichtenstein.",
+    "Phẫu thuật Bassini.",
+    "Phẫu thuật Forgue."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 40 (img_01, Trang 106)",
+   "subtopic": "Trang 106",
+   "text": "Bệnh nhân nam 57 tuổi vào viện với lý do có khối phồng vùng bẹn trái, to lên khi vận động, nhỏ đi khi nghỉ ngơi. Khám thấy khi tăng áp lực ổ bụng, bệnh nhân xuất hiện khối phồng chạm mặt búp ngón tay khi thăm khám qua lỗ bẹn nông. Siêu âm bẹn bìu thấy hình ảnh có cấu trúc giống ống tiêu hóa trong ống bẹn khi tăng áp lực ổ bụng. Phương pháp xử trí nào sau đây là phù hợp nhất ở bệnh nhân này?",
+   "topic": "Thoát vị bẹn – đùi",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 3,
+   "difficulty": 1,
+   "explanation": "Nhiễm H. pylori là yếu tố nguy cơ quan trọng nhất của ung thư dạ dày; Nhật Bản có tỉ lệ nhiễm H. pylori cao trong cộng đồng, góp phần giải thích tỉ lệ ung thư dạ dày cao ở nước này.",
+   "id": "NKOCR-07",
+   "option_explanations": [
+    "Sai: ô nhiễm môi trường không phải nguyên nhân chính giải thích tỉ lệ ung thư dạ dày cao ở Nhật Bản.",
+    "Sai: thói quen ăn uống (như ăn nhiều muối, thực phẩm muối chua) chỉ là yếu tố góp phần, không phải nguyên nhân chính mà đề hỏi.",
+    "Sai: yếu tố di truyền chỉ giải thích một phần nhỏ các ca ung thư dạ dày, không phải nguyên nhân chính ở quy mô dân số.",
+    "Đúng: tình trạng nhiễm H. pylori phổ biến ở Nhật Bản là nguyên nhân chính dẫn tới tỉ lệ ung thư dạ dày cao."
+   ],
+   "options": [
+    "Môi trường bị ô nhiễm",
+    "Thói quen ăn uống",
+    "Yếu tố di truyền",
+    "Tình trạng nhiễm H.P. tại Nhật Bản"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 9 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Nhật Bản là một trong những nước có tỉ lệ ung thư dạ dày cao nhất thế giới. Nguyên nhân nào dẫn tới tình trạng trên?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Teo ruột gây tắc ruột hoàn toàn: hơi và dịch ứ đọng phía trên chỗ tắc, X-quang bụng thấy hình ảnh mức nước – mức hơi. Đây là dấu hiệu phù hợp với chẩn đoán teo ruột ở trẻ này.",
+   "id": "NKOCR-08",
+   "option_explanations": [
+    "Sai: tháo phân ồ ạt (dấu hiệu tháo cống) khi kích thích hậu môn bằng ống thông gợi ý bệnh Hirschsprung, không phải teo ruột.",
+    "Sai: hình bọt xà phòng ở hố chậu phải gợi ý tắc ruột do phân su đặc (tắc phân su), không phải teo ruột.",
+    "Sai: nghiệm pháp Farber không phải dấu hiệu đặc trưng để chẩn đoán teo ruột trong tình huống này.",
+    "Đúng: mức nước – mức hơi trên X-quang bụng là hình ảnh của tắc ruột hoàn toàn do teo ruột."
+   ],
+   "options": [
+    "Có dấu hiệu tháo cống khi kích thích hậu môn bằng ống thông.",
+    "X-quang bụng có hình bọt xà phòng ở hố chậu phải.",
+    "Nghiệm pháp Farber (+).",
+    "X-quang bụng có hình ảnh mức nước – mức hơi."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 10 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Trẻ nam sinh non tháng, cân nặng lúc sinh là 2500 gram. Sau sinh 48h được chẩn đoán xác định là tắc ruột sơ sinh do teo ruột. Triệu chứng nào sau đây phù hợp với chẩn đoán ở bệnh nhân này?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Liền vết thương diễn ra theo trình tự: thời kỳ viêm (làm sạch vết thương), thời kỳ tăng sinh (tạo mô hạt và collagen), rồi thời kỳ trưởng thành (tái cấu trúc, vết thương chắc dần).",
+   "id": "NKOCR-09",
+   "option_explanations": [
+    "Sai: thời kỳ trưởng thành là giai đoạn cuối, không đứng đầu trình tự.",
+    "Sai: thời kỳ tăng sinh đứng sau thời kỳ viêm và trước thời kỳ trưởng thành, không đứng cuối.",
+    "Đúng: viêm, rồi tăng sinh, rồi trưởng thành là trình tự sinh lý của liền vết thương.",
+    "Sai: thời kỳ tăng sinh không đứng trước thời kỳ viêm."
+   ],
+   "options": [
+    "Thời kỳ trưởng thành, thời kỳ viêm, thời kỳ tăng sinh.",
+    "Thời kỳ viêm, thời kỳ trưởng thành, thời kỳ tăng sinh.",
+    "Thời kỳ viêm, thời kỳ tăng sinh, thời kỳ trưởng thành.",
+    "Thời kỳ tăng sinh, thời kỳ viêm, thời kỳ trưởng thành."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 11 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Trong sinh lý liền vết thương theo trình tự nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Chẩn đoán mô bệnh học ung thư biểu mô tuyến hang vị đã có; để chẩn đoán giai đoạn bệnh (mức xâm lấn, hạch vùng, di căn xa) cần chụp CT ổ bụng, phương tiện khảo sát toàn ổ bụng phù hợp nhất.",
+   "id": "NKOCR-10",
+   "option_explanations": [
+    "Sai: siêu âm nội soi đánh giá độ sâu xâm lấn tại chỗ rất tốt, nhưng không khảo sát toàn ổ bụng và di căn xa để phân giai đoạn.",
+    "Sai: X-quang dạ dày chỉ cho hình ảnh lòng dạ dày, không đánh giá được giai đoạn ung thư.",
+    "Đúng: CT ổ bụng khảo sát mức xâm lấn, hạch vùng và di căn, phù hợp nhất để chẩn đoán giai đoạn.",
+    "Sai: X-quang ổ bụng không chuẩn bị chỉ thấy hơi tự do hoặc mức nước – mức hơi, không dùng để phân giai đoạn ung thư dạ dày."
+   ],
+   "options": [
+    "Siêu âm nội soi dạ dày",
+    "Chụp X-quang dạ dày",
+    "Chụp CT scanner ổ bụng",
+    "Chụp X-quang ổ bụng không chuẩn bị"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 12 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Bệnh nhân nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài tháng nay, nôn xa bữa ăn, không sốt, không vàng mắt vàng da; khám thấy thể trạng suy kiệt, thượng vị có khối khoảng 5 cm cứng chắc, kém di động; siêu âm ổ bụng tổng quát thấy toàn bộ hang vị thành dày 1 cm gây hẹp lòng; nội soi sinh thiết cho kết quả ung thư biểu mô tuyến. Để chẩn đoán giai đoạn bệnh, cận lâm sàng nào sau đây phù hợp nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Ở bệnh nhân đa chấn thương, sau lưng và tầng sinh môn là vùng dễ bị bỏ sót nhất khi kiểm soát chảy máu vì bệnh nhân nằm ngửa, khó quan sát — phải lật người (log-roll) để khám kỹ vùng này.",
+   "id": "NKOCR-11",
+   "option_explanations": [
+    "Sai: bụng thường được khám và khảo sát bằng siêu âm FAST, ít bị bỏ sót hơn.",
+    "Đúng: sau lưng và tầng sinh môn khuất tầm khám khi bệnh nhân nằm ngửa nên dễ bị bỏ sót nhất.",
+    "Sai: chi dễ quan sát và kiểm tra trực tiếp, ít bị bỏ sót.",
+    "Sai: ngực được nghe, khám và chụp X-quang thường quy, ít bị bỏ sót hơn."
+   ],
+   "options": [
+    "Bụng",
+    "Sau lưng và tầng sinh môn",
+    "Chi",
+    "Ngực"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 13 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Ở bệnh nhân đa chấn thương, khi kiểm soát tình trạng chảy máu đang diễn ra, vùng cơ thể dễ bị bỏ sót nhất là gì?",
+   "topic": "Chấn thương và cấp cứu ngoại khoa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Bệnh nhân sốc mất máu sau mổ vỡ gan, huyết áp tâm thu chỉ 60–80 mmHg dù đã dùng noradrenalin liều cao, PVC 15 cmH2O cho thấy thể tích tuần hoàn đã được bù; lúc này cần thêm một thuốc vận mạch thứ hai, và vasopressin là thuốc co mạch bổ sung giúp nâng huyết áp mà không làm tăng thêm gánh catecholamine.",
+   "id": "NKOCR-12",
+   "option_explanations": [
+    "Sai: adrenalin làm tăng nhịp tim và nhu cầu oxy cơ tim, không phải thuốc bổ sung ưu tiên ở đây.",
+    "Sai: dopamin có tác dụng vận mạch yếu và gây tăng nhịp tim, không phù hợp làm thuốc vận mạch bổ sung trong tình huống này.",
+    "Đúng: vasopressin là thuốc co mạch bổ sung khi noradrenalin liều cao vẫn không kiểm soát được huyết áp.",
+    "Sai: dobutamin là thuốc tăng co bóp cơ tim có tác dụng giãn mạch, không phù hợp khi huyết áp đang thấp."
+   ],
+   "options": [
+    "Adrenalin",
+    "Dopamin",
+    "Vasopressin",
+    "Dobutamin"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 14 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Bệnh nhân nam, 50 tuổi sau mổ vỡ gan giờ thứ 2, hiện tại mạch 120 lần/phút. Huyết áp tâm thu dao động 60–80 mmHg. PVC 15 cmH2O, hemoglobin 110 g/l, đang dùng noradrenalin liều cao. Thuốc phù hợp trên bệnh nhân này là gì?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Khối sùi chỉ 0,5 cm đã có kết quả sinh thiết ung thư biểu mô tuyến; để cân nhắc cắt khối u tại chỗ thì điều quyết định là độ sâu xâm lấn qua các lớp thành dạ dày và hạch vùng — siêu âm nội soi là phương tiện đánh giá lớp thành dạ dày chính xác nhất.",
+   "id": "NKOCR-13",
+   "option_explanations": [
+    "Sai: MRI dạ dày không phải phương tiện đánh giá độ sâu xâm lấn qua lớp thành dạ dày tại chỗ.",
+    "Đúng: siêu âm nội soi đánh giá độ sâu xâm lấn và hạch vùng, có giá trị nhất khi cân nhắc cắt u tại chỗ.",
+    "Sai: X-quang dạ dày chỉ thấy hình ảnh lòng dạ dày, không đánh giá được độ sâu xâm lấn.",
+    "Sai: CT ổ bụng đánh giá giai đoạn toàn thể nhưng kém chính xác hơn siêu âm nội soi về độ sâu xâm lấn tại chỗ."
+   ],
+   "options": [
+    "Chụp MRI dạ dày",
+    "Siêu âm nội soi dạ dày",
+    "Chụp X-quang dạ dày",
+    "Chụp CT scanner ổ bụng"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 15 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Bệnh nhân nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài ngày nay, không nôn, không sốt, không vàng mắt vàng da; khám thấy thể trạng trung bình, bụng không chướng, không sờ thấy u; nội soi dạ dày thấy có khối sùi kích thước 0,5 cm góc bờ cong nhỏ, sinh thiết là ung thư biểu mô tuyến. Để cân nhắc khả năng cắt khối u tại chỗ, cận lâm sàng nào có giá trị nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Nghiệm pháp chặn lỗ bẹn sâu mà khối phồng vẫn xuất hiện nghĩa là tạng thoát vị không đi qua lỗ bẹn sâu — tức thoát vị bẹn trực tiếp. Ở bệnh nhân 80 tuổi, phẫu thuật Lichtenstein (sửa chữa không căng bằng mảnh ghép) được ưu tiên sử dụng.",
+   "id": "NKOCR-14",
+   "option_explanations": [
+    "Sai: đáp án in trên đề là \"Macry\" (lỗi in, ngữ cảnh ngoại khoa là McVay); McVay là kỹ thuật sửa thành bụng sau, không phải lựa chọn ưu tiên ở đây.",
+    "Sai: phẫu thuật Shouldice là kỹ thuật khâu có căng nhiều lớp, không được ưu tiên bằng sửa chữa bằng mảnh ghép ở bệnh nhân cao tuổi này.",
+    "Sai: phẫu thuật Bassini là kỹ thuật khâu có căng, không được ưu tiên bằng sửa chữa bằng mảnh ghép ở đây.",
+    "Đúng: thoát vị bẹn trực tiếp ở người cao tuổi được ưu tiên sửa chữa không căng bằng mảnh ghép theo Lichtenstein."
+   ],
+   "options": [
+    "Phẫu thuật Macry.",
+    "Phẫu thuật Shouldice.",
+    "Phẫu thuật Bassini.",
+    "Phẫu thuật Lichtenstein."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 1 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Bệnh nhân nam 80 tuổi vào viện với lý do xuất hiện khối phồng vùng bẹn trái, to lên khi vận động, nhỏ đi khi nghỉ ngơi. Khám thấy khi tăng áp lực ổ bụng, bệnh nhân xuất hiện khối phồng. Khi làm nghiệm pháp chặn lỗ bẹn sâu thì hiện tượng này vẫn xảy ra. Siêu âm bẹn bìu thấy hình ảnh có cấu trúc giống ống tiêu hóa đi vào ống bẹn khi tăng áp lực ổ bụng. Phương pháp xử trí nào sau đây được ưu tiên sử dụng ở bệnh nhân này?",
+   "topic": "Thoát vị bẹn – đùi",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Chẩn đoán xác định ung thư cần bằng chứng mô bệnh học; chọc hút kim nhỏ khối u gan lấy tế bào làm xét nghiệm giải phẫu bệnh, cho chẩn đoán xác định theo đáp án của đề. Lưu ý: thực hành hiện đại thường chẩn đoán ung thư gan nguyên phát không xâm lấn bằng CT/MRI có thuốc khi hình ảnh điển hình, chọc hút chỉ khi cần thêm — điểm này đã ghi cờ để Hưng quyết (xem slice_1_fixes.md).",
+   "id": "NKOCR-15",
+   "option_explanations": [
+    "Sai: CT ổ bụng không thuốc không thấy được hình ảnh tăng sinh mạch điển hình của khối u gan, không đủ để chẩn đoán xác định.",
+    "Sai: định lượng virus viêm gan E chỉ khảo sát tình trạng nhiễm virus, không chẩn đoán được ung thư gan.",
+    "Sai: CT ổ bụng có thuốc hỗ trợ chẩn đoán hình ảnh ung thư gan, nhưng theo đề thì chẩn đoán xác định cần bằng chứng mô bệnh học.",
+    "Đúng: chọc hút kim nhỏ lấy tế bào khối u cho chẩn đoán mô bệnh học xác định."
+   ],
+   "options": [
+    "Chụp cắt lớp vi tính ổ bụng không thuốc.",
+    "Định lượng virus viêm gan E",
+    "Chụp cắt lớp vi tính ổ bụng có thuốc.",
+    "Chọc hút kim nhỏ khối u gan."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 2 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Bệnh nhân nam, 60 tuổi, tiền sử nghiện rượu, đợt này có cổ chướng, vào khám thấy khối hạ sườn phải di động, dấu hiệu cục đá nổi (+), nghi bị ung thư gan. Cần làm cận lâm sàng gì để chẩn đoán xác định?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Alpha-fetoprotein (AFP) tăng cao rõ (620 ng/ml) là dấu ấn sinh học định hướng mạnh nhất cho ung thư gan nguyên phát trong các kết quả đã cho.",
+   "id": "NKOCR-16",
+   "option_explanations": [
+    "Đúng: AFP 620 ng/ml tăng cao rõ là kết quả có giá trị định hướng nhất cho ung thư gan nguyên phát.",
+    "Sai: siêu âm thấy khối u gan cho biết có tổn thương, nhưng không đặc hiệu để định hướng ung thư gan nguyên phát.",
+    "Sai: chụp bóng gan thấy bóng gan to là dấu hiệu không đặc hiệu, gặp trong nhiều bệnh lý gan.",
+    "Sai: AST và ALT tăng chỉ phản ánh tổn thương tế bào gan, gặp trong nhiều bệnh gan khác nhau, không đặc hiệu cho ung thư gan nguyên phát."
+   ],
+   "options": [
+    "Định lượng alpha FP 620 ng/ml",
+    "Siêu âm ổ bụng khối u gan hạ phân thùy 6, kích thước 2x3cm.",
+    "Chụp bóng gan xa thấy bóng gan to",
+    "Định lượng AST 405 U/L, ALT 232 U/L"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 3 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Bệnh nhân nam, 60 tuổi, vào viện với lý do đau bụng hạ sườn phải, gầy sút cân, vàng da tăng dần khám thấy khối vùng hạ sườn phải, mật độ chắc, lổn nhổn. Kết quả cận lâm sàng nào là để định hướng chẩn đoán ung thư gan nguyên phát có giá trị nhất?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Suy thận cấp được phản ánh bằng creatinin máu tăng cao rõ (330 micromol/l). Ure máu 6,0 mmol/l chưa tăng; bilirubin trực tiếp và gián tiếp phản ánh tình trạng ứ mật, không phản ánh chức năng thận.",
+   "id": "NKOCR-17",
+   "option_explanations": [
+    "Sai: ure máu 6,0 mmol/l chưa tăng, không phù hợp với suy thận cấp rõ trên bệnh nhân này.",
+    "Đúng: creatinin máu 330 micromol/l tăng cao rõ, phù hợp nhất với suy thận cấp.",
+    "Sai: bilirubin trực tiếp phản ánh ứ mật, không phải xét nghiệm đánh giá suy thận.",
+    "Sai: bilirubin gián tiếp phản ánh tình trạng tan máu hoặc ứ mật, không phải xét nghiệm đánh giá suy thận."
+   ],
+   "options": [
+    "Ure máu: 6.0 mmol/l.",
+    "Creatinin máu 330 micromol/l",
+    "Bilirubin trực tiếp máu: 10 micromol/l.",
+    "Bilirubin gián tiếp: 3 micromol/l"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 4 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Bệnh nhân nữ 66 tuổi, đau hạ sườn phải, sốt, vàng da tăng dần. Vào viện được khám và chẩn đoán suy thận cấp do sỏi đường mật. Kết quả xét nghiệm nào phù hợp nhất ở bệnh nhân này?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Vết thương nhiễm khuẩn có nhiều tổ chức hoại tử và nhiều mủ phải được cắt lọc sạch tổ chức hoại tử và để hở vết thương để dẫn lưu mủ, tạo điều kiện liền thương thì hai; khâu kín hay băng kín sẽ giữ mủ lại bên trong.",
+   "id": "NKOCR-18",
+   "option_explanations": [
+    "Sai: khâu vết thương nhiễm khuẩn nhiều mủ sẽ giữ mủ và tổ chức hoại tử bên trong, làm nhiễm khuẩn nặng thêm.",
+    "Đúng: cắt lọc tổ chức hoại tử và để hở vết thương để dẫn lưu mủ là xử lý thực thụ vết thương nhiễm khuẩn.",
+    "Sai: cắt lọc rồi băng kín vết thương sẽ cản trở dẫn lưu mủ ra ngoài.",
+    "Sai: chỉ thay băng nhiều lần mà không cắt lọc thì tổ chức hoại tử và mủ vẫn còn trong vết thương."
+   ],
+   "options": [
+    "Khâu vết thương",
+    "Cắt lọc tổ chức hoại tử, để hở vết thương.",
+    "Cắt lọc tổ chức hoại tử, băng kín vết thương.",
+    "Thay băng vết thương nhiều lần"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 5 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Xử lý thực thụ vết thương nhiễm khuẩn, có nhiều tổ chức hoại tử, nhiều mủ như thế nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Sốc nhiễm trùng đường mật do sỏi gây tắc mật và nhiễm trùng huyết, làm giảm tưới máu thận và gây suy thận cấp trước thận: ure máu tăng cao (20 mmol/l, gấp nhiều lần giới hạn trên bình thường khoảng 8 mmol/l) là dấu hiệu phù hợp nhất. Các chỉ số còn lại đều trong giới hạn bình thường nên không phản ánh tình trạng sốc.",
+   "id": "NKOCR-19",
+   "option_explanations": [
+    "Ure máu 20 mmol/l tăng rõ, phù hợp với suy thận cấp do giảm tưới máu thận trong sốc nhiễm trùng đường mật.",
+    "Lượng nước tiểu 2000 ml/24h là bình thường, không phù hợp với thiểu niệu của suy thận trong sốc.",
+    "Mạch 85 lần/phút trong giới hạn bình thường; bệnh nhân sốc nhiễm trùng thường mạch nhanh.",
+    "Huyết áp 110/80 mmHg trong giới hạn bình thường; bệnh nhân sốc thường tụt huyết áp."
+   ],
+   "options": [
+    "Ure máu: 20 mmol/l.",
+    "Nước tiểu: 2000 ml/24h.",
+    "Mạch: 85 lần/phút.",
+    "Huyết áp động mạch: 110/80 mmHg."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 6 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Triệu chứng sau đây là phù hợp nhất ở bệnh nhân shock nhiễm trùng đường mật do sỏi ống mật chủ?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Các dung dịch cơ bản để rửa vết thương phần mềm là oxy già, nước muối sinh lý, povidine (dung dịch iod) và nước sạch. Cồn 90 độ, thuốc tím và thuốc đỏ không dùng để rửa vết thương vì gây kích ứng, độc tế bào và làm chậm liền vết thương.",
+   "id": "NKOCR-20",
+   "option_explanations": [
+    "Đúng bộ bốn dung dịch rửa vết thương cơ bản: oxy già, nước muối sinh lý, povidine, nước sạch.",
+    "Sai vì có cồn 90 độ và thuốc tím, không phải dung dịch rửa vết thương.",
+    "Sai vì có cồn 90 độ, không dùng để rửa vết thương phần mềm.",
+    "Sai vì có thuốc đỏ (mercurochrome), không dùng để rửa vết thương."
+   ],
+   "options": [
+    "Oxy già, nước muối sinh lý, povidine, nước sạch",
+    "Nước muối sinh lý, cồn 90 độ, oxy già, thuốc tím",
+    "Oxy già, cồn 90 độ, nước sạch, nước muối sinh lý",
+    "Oxy già, nước muối sinh lý, thuốc đỏ, nước sạch."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 7 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Các dung dịch cơ bản nào sau đây dùng để rửa vết thương phần mềm?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Thành trước ống bẹn được tạo bởi cân cơ chéo bụng ngoài (cân của cơ chéo bụng ngoài). Trong mổ mở Lichtenstein, sau khi rạch da phải rạch cân cơ chéo bụng ngoài mới vào được lòng ống bẹn.",
+   "id": "NKOCR-21",
+   "option_explanations": [
+    "Cân cơ chéo bụng ngoài tạo thành trước ống bẹn, là lớp phẫu thuật viên rạch qua để vào ống bẹn.",
+    "Dây chằng bẹn tạo thành dưới ống bẹn, không phải thành trước nên không phải lớp được rạch ở bước này.",
+    "Mạc ngang tạo thành sau ống bẹn, nằm sâu hơn, chưa được rạch khi mới mở thành trước.",
+    "Liềm bẹn là phần bám của cân cơ chéo bụng trong và cơ ngang bụng ở phía trong ống bẹn, không phải thành trước."
+   ],
+   "options": [
+    "Cân cơ chéo bụng ngoài.",
+    "Dây chằng bẹn.",
+    "Mạc ngang.",
+    "Liềm bẹn."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 8 (img_03, Trang 95)",
+   "subtopic": "Trang 95",
+   "text": "Bệnh nhân nam 27 tuổi được chẩn đoán là thoát vị bẹn trái và được mổ mở đặt lưới theo phương pháp Lichtenstein. Sau khi rạch da, phẫu thuật viên tiến hành rạch thành trước ống bẹn, vào bên trong ống bẹn. Thành phần nào sau đây đã được phẫu thuật viên rạch qua?",
+   "topic": "Thoát vị bẹn – đùi",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Vật liệu phục hồi thành bụng (lưới) phải trơ về mặt hóa học: không gây phản ứng viêm mạnh, không bị cơ thể đào thải hay phân hủy, nhờ đó tồn tại lâu dài và duy trì được độ bền của thành bụng sau mổ.",
+   "id": "NKOCR-22",
+   "option_explanations": [
+    "Trơ về mặt hóa học là tiêu chí cơ bản của vật liệu cấy ghép: không phản ứng với mô, không bị phân hủy.",
+    "Vật liệu không cần theo một hình dạng nhất định; ngược lại lưới phải mềm dẻo để cắt tạo hình theo khuyết hổng.",
+    "Tính kháng khuẩn không phải tiêu chí lựa chọn vật liệu; phòng nhiễm khuẩn dựa vào vô khuẩn và kháng sinh dự phòng.",
+    "Vật liệu tự tiêu sau 1 năm sẽ làm thành bụng yếu trở lại và thoát vị tái phát, nên không phù hợp."
+   ],
+   "options": [
+    "Trơ về mặt hóa học.",
+    "Theo hình dạng nhất định.",
+    "Có tính kháng khuẩn.",
+    "Có thể tự tiêu sau 1 năm."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 37 (img_04, Trang 102)",
+   "subtopic": "Trang 102",
+   "text": "Tiêu chí nào sau đây là phù hợp để lựa chọn vật liệu phục hồi thành bụng trong phẫu thuật điều trị thoát vị bẹn?",
+   "topic": "Thoát vị bẹn – đùi",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Hội chứng gan thận do sỏi đường mật với ure máu 40 mmol/l là suy thận nặng, đe dọa tính mạng do tăng ure máu và rối loạn điện giải, cần thận nhân tạo cấp cứu trước. Phẫu thuật lấy sỏi lúc này quá nguy hiểm vì bệnh nhân đang suy thận nặng và chưa được hồi sức ổn định.",
+   "id": "NKOCR-23",
+   "option_explanations": [
+    "Ure máu 40 mmol/l cho thấy suy thận nặng, cần thận nhân tạo cấp cứu để xử trí tăng ure máu trước khi tính đến phẫu thuật.",
+    "Phẫu thuật cấp cứu khẩn cấp trên bệnh nhân suy thận nặng chưa được lọc máu có nguy cơ tử vong rất cao.",
+    "Mổ nội soi lấy sỏi không giải quyết được suy thận cấp đang đe dọa tính mạng và cũng không thực hiện được khi bệnh nhân chưa ổn định.",
+    "Phẫu thuật có trì hoãn vẫn là phẫu thuật, chưa xử trí tình trạng suy thận nặng cần cấp cứu trước mắt."
+   ],
+   "options": [
+    "Thận nhân tạo cấp cứu.",
+    "Phẫu thuật cấp cứu khẩn cấp.",
+    "Mổ nội soi lấy sỏi.",
+    "Phẫu thuật cấp cứu có trì hoãn."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 38 (img_04, Trang 102)",
+   "subtopic": "Trang 102",
+   "text": "Bệnh nhân nam 65 tuổi vào viện được chẩn đoán là hội chứng gan thận do sỏi đường mật. Xét nghiệm Ure máu là: 40 mmol/l. Hướng điều trị nào phù hợp nhất với tình trạng của bệnh nhân này?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Đánh giá vết thương phần mềm dựa vào bốn đặc điểm: tình trạng mép vết thương, vết thương mới hay cũ, có kèm theo tổn thương khác hay không, và vết thương ở vùng nào của cơ thể — vì mỗi yếu tố quyết định một khía cạnh xử trí (cắt lọc, khâu thì đầu hay thì hai, xử trí tổn thương phối hợp, tiên lượng chức năng và thẩm mỹ theo vùng).",
+   "id": "NKOCR-24",
+   "option_explanations": [
+    "Thiếu yếu tố thời gian (mới hay cũ) và đưa 'sưng nề hay không' vào, không phải đặc điểm đánh giá chính.",
+    "Thiếu yếu tố vị trí vùng cơ thể và 'có dị vật' cùng 'kín hay hở' không thay thế được việc đánh giá tổn thương kèm theo và vị trí.",
+    "Đủ bốn đặc điểm: mép vết thương, mới hay cũ, tổn thương kèm theo, vùng cơ thể.",
+    "Thiếu yếu tố tổn thương kèm theo; 'bẩn hay sạch' là đặc điểm của phân loại vết thương chứ không nằm trong bộ bốn đặc điểm đánh giá này."
+   ],
+   "options": [
+    "Tình trạng mép vết thương, vết thương sưng nề hay không, có kèm theo tổn thương khác hay không, vết thương vùng nào của cơ thể",
+    "Tình trạng mép vết thương, vết thương mới hay cũ, có dị vật, vết thương kín hay hở",
+    "Tình trạng mép vết thương, vết thương mới hay cũ, có kèm theo tổn thương khác hay không, vết thương vùng nào của cơ thể",
+    "Tình trạng mép vết thương, vết thương mới hay cũ, vết thương bẩn hay sạch, vết thương vùng nào của cơ thể."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 39 (img_04, Trang 102)",
+   "subtopic": "Trang 102",
+   "text": "Để đánh giá vết thương phần mềm cần dựa vào những đặc điểm nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 3,
+   "explanation": "Động mạch cánh tay bị đụng dập một đoạn 2 cm, phần mềm dập nát nhiều: sau khi cắt bỏ đoạn mạch dập nát, khuyết hổng quá dài nên nối hai đầu trực tiếp sẽ căng và dễ tắc, thắt mạch sẽ gây thiếu máu chi. Cách xử trí triệt để là ghép mạch tự thân (thường lấy tĩnh mạch hiển) để bắc cầu qua đoạn mạch đã cắt bỏ, phục hồi lưu thông máu cho chi.",
+   "id": "NKOCR-25",
+   "option_explanations": [
+    "Cầu nối ngoài giải phẫu dùng cho trường hợp không thể bắc cầu qua vùng tổn thương (ví dụ nhiễm khuẩn nặng, mất mô lớn), không phải lựa chọn ở đây khi có thể ghép tại chỗ.",
+    "Nối hai đầu trực tiếp chỉ được khi khuyết hổng ngắn; sau cắt bỏ đoạn dập nát 2 cm, nối trực tiếp sẽ căng và dễ tắc mạch.",
+    "Thắt động mạch cánh tay gây thiếu máu chi dưới, chỉ dùng khi không còn cách nào bảo tồn mạch và tính mạng bị đe dọa.",
+    "Ghép mạch tự thân bắc cầu qua đoạn mạch dập nát đã cắt bỏ là xử trí triệt để, phục hồi tưới máu chi."
+   ],
+   "options": [
+    "Làm cầu nối ngoài giải phẫu",
+    "Nối 2 đầu mạch trực tiếp",
+    "Mổ thắt động mạch",
+    "Ghép mạch tự thân"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 40 (img_04, Trang 102)",
+   "subtopic": "Trang 102",
+   "text": "Bệnh nhân nam, 20 tuổi, vào viện với lí do tai nạn giao thông giờ thứ 3. Sau tai nạn 1/3 dưới cánh tay phải sưng nề, đau nhiều, cánh tay phải biến dạng, lệch trục chi. Bệnh nhân được chỉ định phẫu thuật. Trong quá trình phẫu thuật kiểm tra thấy phần mềm dập nát nhiều, gãy 1/3 dưới xương cánh tay, động mạch cánh tay đoạn 1/3 dưới đụng dập một khoảng 2 cm. Cách xử trí triệt để nào sau đây là phù hợp đối với trường hợp này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Có đủ dấu hiệu thiếu máu chi: đầu ngón nhợt nhạt, búp ngón xẹp, động mạch quay không bắt được, mất vận động và mất cảm giác. Tai nạn đã 26 giờ, tức thiếu máu kéo dài quá thời gian chịu đựng của cơ và thần kinh, nên chi không còn khả năng hồi phục.",
+   "id": "NKOCR-26",
+   "option_explanations": [
+    "Sai mức hồi phục: thiếu máu đã kéo dài 26 giờ kèm mất vận động và mất cảm giác nên không còn hồi phục hoàn toàn.",
+    "Sai vì có rõ dấu hiệu thiếu máu chi (đầu ngón nhợt nhạt, búp ngón xẹp, mất mạch quay, mất vận động và cảm giác).",
+    "Đúng: có thiếu máu chi, và sau 26 giờ thiếu máu kèm mất vận động, mất cảm giác thì chi không còn hồi phục.",
+    "Sai mức hồi phục: mất vận động và mất cảm giác sau 26 giờ thiếu máu cho thấy tổn thương đã không còn hồi phục, chứ không chỉ hồi phục một phần."
+   ],
+   "options": [
+    "Vết thương đứt bán phần động mạch quay trái có thiếu máu chi, còn hồi phục hoàn toàn.",
+    "Vết thương đứt bán phần động mạch quay trái không có thiếu máu chi.",
+    "Vết thương đứt bán phần động mạch quay trái có thiếu máu chi, không còn hồi phục.",
+    "Vết thương đứt bán phần động mạch quay trái có thiếu máu chi, còn hồi phục một phần."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 8 (img_05, Trang 104)",
+   "subtopic": "Trang 104",
+   "text": "Bệnh nhân nam, 20 tuổi, vào viện với lí do vết thương cẳng tay trái do tai nạn lao động giờ thứ 26, bệnh nhân đã được băng ép cầm máu. Khám thấy vết thương 1/3 trên ngoài cẳng tay trái kích thước 3x8 cm, bờ sắc gọn, động mạch quay đứt bán phần, có máu phun thành tia. Khám chi phía dưới tổn thương thấy: đầu ngón tay nhợt nhạt, búp ngón xẹp, động mạch quay không bắt được. Các ngón tay không cử động được, mất cảm giác. Chẩn đoán nào sau đây là phù hợp nhất với triệu chứng của bệnh nhân này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Trĩ nội được phân độ theo mức sa: độ I không sa, độ II sa khi rặn rồi tự co lên, độ III sa phải dùng tay đẩy lên mới được, độ IV sa thường trực và không đẩy lên được. Bệnh nhân sa búi trĩ ra ngoài và dùng tay không đẩy lên được nên là trĩ nội độ IV.",
+   "id": "NKOCR-27",
+   "option_explanations": [
+    "Trĩ nội độ II sa khi rặn rồi tự co lên được, trái với bệnh nhân này không đẩy lên được.",
+    "Trĩ nội độ III sa và đẩy lên được bằng tay, trái với bệnh nhân này dùng tay mà không đẩy lên được.",
+    "Trĩ nội độ IV: búi trĩ sa thường trực, không đẩy lên được bằng tay.",
+    "Trĩ nội độ I chỉ chảy máu, không có búi sa ra ngoài hậu môn."
+   ],
+   "options": [
+    "Trĩ nội độ II",
+    "Trĩ nội độ III",
+    "Trĩ nội độ IV",
+    "Trĩ nội độ I"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 9 (img_05, Trang 104)",
+   "subtopic": "Trang 104",
+   "text": "Bệnh nhân nam, 43 tuổi, ở nhà thấy khối sa ra ngoài hậu môn, bệnh nhân dùng tay nhưng không đẩy lên được, đến khám phát hiện có búi trĩ gốc nằm trên đường lược. Chẩn đoán nào sau đây phù hợp với bệnh nhân này?",
+   "topic": "Hậu môn – trực tràng — trĩ, sa trực tràng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Teo ruột gây tắc ruột hoàn toàn từ sau sinh: trẻ không ỉa phân su sau 24 giờ mà chỉ ỉa ra kết thể màu trắng, bụng chướng, nôn nhiều; X-quang ổ bụng có nhiều mức nước – mức hơi do hơi và dịch ứ đọng phía trên chỗ teo; thăm trực tràng bằng ống thông không thấy phân su vì quai ruột trên chỗ teo giãn còn đoạn ruột dưới chỗ teo rỗng, không có hơi và không có phân su đi xuống được.",
+   "id": "NKOCR-28",
+   "option_explanations": [
+    "Sai: tắc ruột phân su điển hình có hình bọt xà phòng ở hố chậu phải do phân su đặc ứ ở đoạn cuối hồi tràng, ít hoặc không có nhiều mức nước – mức hơi như trong vignette này.",
+    "Sai: viêm phúc mạc bào thai (key cũ theo đề) cần bằng chứng thủng ruột trong tử cung như hình ảnh vôi hóa phúc mạc, cổ trướng hoặc phân su thoát ra ổ bụng trước sinh — không có dấu hiệu nào trong vignette này.",
+    "Đúng: teo ruột là tắc ruột hoàn toàn bẩm sinh — không ỉa phân su sau 24 giờ, chỉ ỉa kết thể trắng, bụng chướng, nôn nhiều, X-quang nhiều mức nước – mức hơi, thăm trực tràng không thấy phân su.",
+    "Sai: tắc tá tràng chỉ có hình \"bóng đôi\" trên X-quang và chướng chủ yếu vùng thượng vị, không phù hợp với nhiều mức nước – mức hơi lan tỏa như trong vignette này."
+   ],
+   "options": [
+    "Tắc ruột phân su.",
+    "Viêm phúc mạc bào thai.",
+    "Teo ruột.",
+    "Tắc tá tràng."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 10 (img_05, Trang 104)",
+   "subtopic": "Trang 104",
+   "text": "Trẻ nam sinh non tháng, cân nặng lúc sinh là 2500 gram. Sau sinh 24h không ỉa phân su mà chỉ ỉa ra kết thể màu trắng, bụng chướng, nôn nhiều. Chụp X-quang ổ bụng không chuẩn bị có nhiều hình ảnh mức nước – mức hơi điển hình. Thăm trực tràng bằng ống thông không thấy phân su. Chẩn đoán lâm sàng phù hợp nhất với các triệu chứng trên là gì?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Lỗ rò cạnh hậu môn với dải xơ nối tới hốc hậu môn là rò hậu môn. Chụp X-quang đường rò có thuốc cản quang (chụp đường rò/fistulography) bơm thuốc vào lỗ rò ngoài để hiện hình đường rò, lỗ trong và các ngóc ngách, có giá trị chẩn đoán xác định đường đi của rò.",
+   "id": "NKOCR-29",
+   "option_explanations": [
+    "Nội soi đại tràng đánh giá lòng đại tràng và lỗ trong ở trực tràng nhưng không hiện được toàn bộ đường đi của đường rò.",
+    "Chụp cắt lớp vi tính tiểu khung có thể thấy ổ áp xe và đường rò nhưng không phải cận lâm sàng xác định đường đi của rò như chụp đường rò.",
+    "Chụp X-quang đường rò có thuốc cản quang bơm thuốc trực tiếp vào lỗ rò, hiện rõ đường rò và lỗ trong nên có giá trị chẩn đoán xác định.",
+    "Chụp khung đại tràng có thụt baryt khảo sát lòng đại tràng, không bơm thuốc vào đường rò nên không xác định được đường rò."
+   ],
+   "options": [
+    "Nội soi đại tràng toàn bộ ống mềm",
+    "Chụp cắt lớp vi tính tiểu khung",
+    "Chụp X-quang đường rò có thuốc cản quang",
+    "Chụp X-quang khung đại tràng có thụt baryt"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 11 (img_05, Trang 104)",
+   "subtopic": "Trang 104",
+   "text": "Bệnh nhân nam, 53 tuổi, ở nhà thấy lỗ chảy dịch vàng, mùi hôi cạnh hậu môn vị trí 2h, đến khám thấy dải xơ đi từ vị trí 2h đến hốc hậu môn tương ứng. Chỉ định cận lâm sàng nào sau đây là có giá trị chẩn đoán xác định ở bệnh nhân này?",
+   "topic": "Hậu môn – trực tràng — trĩ, sa trực tràng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Có đủ dấu hiệu thiếu máu chi nặng: đầu ngón nhợt nhạt, búp ngón xẹp, mất mạch quay, mất vận động và mất cảm giác, kèm Doppler mất tín hiệu đoạn 1/3 dưới động mạch cánh tay. Tai nạn đã 30 giờ, thiếu máu kéo dài quá thời gian chịu đựng của cơ và thần kinh nên chi không còn hồi phục.",
+   "id": "NKOCR-30",
+   "option_explanations": [
+    "Sai mức hồi phục: thiếu máu đã 30 giờ kèm mất vận động và mất cảm giác nên không còn hồi phục, chứ không chỉ hồi phục một phần.",
+    "Sai mức hồi phục: các dấu hiệu thiếu máu nặng kéo dài 30 giờ loại trừ khả năng hồi phục hoàn toàn.",
+    "Đúng: có thiếu máu chi, và sau 30 giờ thiếu máu kèm mất vận động, mất cảm giác thì chi không còn hồi phục.",
+    "Sai vì có rõ dấu hiệu thiếu máu chi (đầu ngón nhợt nhạt, búp ngón xẹp, mất mạch quay, mất vận động và cảm giác, Doppler mất tín hiệu)."
+   ],
+   "options": [
+    "Chấn thương động mạch cánh tay phải có thiếu máu chi, còn hồi phục một phần.",
+    "Chấn thương động mạch cánh tay phải có thiếu máu chi, còn hồi phục hoàn toàn.",
+    "Chấn thương động mạch cánh tay phải có thiếu máu chi, không còn hồi phục.",
+    "Chấn thương động mạch cánh tay phải không có thiếu máu chi."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 12 (img_05, Trang 104)",
+   "subtopic": "Trang 104",
+   "text": "Bệnh nhân nam, 20 tuổi, vào viện với lí do tai nạn giao thông giờ thứ 30. Sau tai nạn 1/3 dưới cánh tay phải sưng nề, đau nhiều, cánh tay phải biến dạng, lệch trục chi. Khám chi phía dưới tổn thương thấy: đầu ngón tay nhợt nhạt, búp ngón xẹp, động mạch quay không bắt được. Các ngón tay không cử động được, mất cảm giác. Siêu âm Doppler thấy mất tín hiệu đoạn 1/3 dưới động mạch cánh tay phải. Chẩn đoán nào sau đây là phù hợp nhất với triệu chứng của bệnh nhân này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Liền vết thương diễn ra theo ba thời kỳ nối tiếp: thời kỳ viêm (cầm máu, dọn sạch mảnh vụn và vi khuẩn), rồi thời kỳ tăng sinh (tạo mô hạt, tân tạo mạch và collagen), cuối cùng là thời kỳ trưởng thành hay tái cấu trúc (collagen được sắp xếp lại và vết thương chắc dần).",
+   "id": "NKOCR-31",
+   "option_explanations": [
+    "Sai thứ tự: tăng sinh không đứng trước viêm.",
+    "Đúng trình tự: viêm, rồi tăng sinh, rồi trưởng thành.",
+    "Sai thứ tự: trưởng thành là thời kỳ cuối cùng, không đứng đầu.",
+    "Sai thứ tự: trưởng thành đứng sau tăng sinh, không đứng trước nó."
+   ],
+   "options": [
+    "Thời kỳ tăng sinh, thời kỳ viêm, thời kỳ trưởng thành.",
+    "Thời kỳ viêm, thời kỳ tăng sinh, thời kỳ trưởng thành.",
+    "Thời kỳ trưởng thành, thời kỳ viêm, thời kỳ tăng sinh.",
+    "Thời kỳ viêm, thời kỳ trưởng thành, thời kỳ tăng sinh."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 13 (img_05, Trang 104)",
+   "subtopic": "Trang 104",
+   "text": "Trong sinh lý liền vết thương theo trình tự nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Sốc nhiễm trùng đường mật nặng kèm suy thận (ure 20 mmol/l) thì ưu tiên trước mắt là hồi sức tích cực: bù dịch, kháng sinh, nâng đỡ huyết áp và chức năng tạng. Chỉ khi bệnh nhân đã được hồi sức ổn định mới tính đến dẫn lưu đường mật hay phẫu thuật lấy sỏi; mổ ngay lúc đang sốc nặng có nguy cơ tử vong cao.",
+   "id": "NKOCR-32",
+   "option_explanations": [
+    "Thận nhân tạo chỉ xử trí suy thận đơn độc, không giải quyết được sốc nhiễm trùng và tắc mật đang đe dọa tính mạng.",
+    "Dẫn lưu đường mật là bước cần làm để giải quyết ổ nhiễm trùng, nhưng chỉ thực hiện sau khi bệnh nhân đã được hồi sức ổn định.",
+    "Hồi sức tích cực là ưu tiên trước mắt khi sốc và tắc mật được đánh giá là nặng.",
+    "Mổ cấp cứu lấy sỏi ngay lúc đang sốc nặng là quá nguy hiểm; cần hồi sức ổn định trước."
+   ],
+   "options": [
+    "Thận nhân tạo cấp cứu.",
+    "Dẫn lưu đường mật tối thiểu.",
+    "Hồi sức tích cực.",
+    "Mổ cấp cứu lấy sỏi."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 14 (img_05, Trang 104)",
+   "subtopic": "Trang 104",
+   "text": "Bệnh nhân nam 65 tuổi vào viện được chẩn đoán là shock nhiễm trùng đường mật do sỏi. Xét nghiệm Ure máu là: 20 mmol/l. Tình trạng shock và tắc mật được đánh giá là nặng. Hướng điều trị nào phù hợp với tình trạng của bệnh nhân này?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Đáp án theo đề gốc (khoanh đỏ) là thấm mật phúc mạc do sỏi ống mật chủ: sỏi gây tắc và tăng áp lực đường mật, mật thấm ra ngoài vào ổ bụng gây cảm ứng phúc mạc, bụng trướng và dịch quanh túi mật trên siêu âm. Lưu ý: vignette cũng có tam chứng Charcot (đau hạ sườn phải, sốt, vàng da) của viêm đường mật cấp, nên câu này đã được gắn cờ để Hưng quyết định lại (xem fixes log).",
+   "id": "NKOCR-33",
+   "option_explanations": [
+    "Chảy máu đường mật thường biểu hiện nôn ra máu hoặc đi ngoài phân đen, không có trong vignette này.",
+    "Áp xe đường mật gây sốt cao và đau hạ sườn phải, nhưng cảm ứng phúc mạc lan tỏa và dịch quanh túi mật gợi ý mật đã thấm ra ổ bụng hơn là áp xe khu trú.",
+    "Đáp án theo đề gốc: mật thấm ra ổ bụng gây viêm phúc mạc, phù hợp với cảm ứng phúc mạc, bụng trướng và dịch quanh túi mật.",
+    "Viêm tụy cấp do sỏi thường đau thượng vị lan ra sau lưng, không phải đau hạ sườn phải với túi mật to như trong vignette này."
+   ],
+   "options": [
+    "Chảy máu đường mật do sỏi ống mật chủ.",
+    "Áp xe đường mật do sỏi ống mật chủ.",
+    "Thấm mật phúc mạc do sỏi ống mật chủ.",
+    "Viêm tụy cấp do sỏi ống mật chủ."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 28 (img_07, Trang 98)",
+   "subtopic": "Trang 98",
+   "text": "Bệnh nhân nữ 78 tuổi, đau hạ sườn phải, sốt, vàng da tăng dần, bụng trướng, có cảm ứng phúc mạc. Khám thấy gan to, túi mật to. Siêu âm có hình ảnh tăng âm kèm bóng cản trong lòng ống mật chủ, dịch quanh túi mật. Chẩn đoán nào là phù hợp nhất ở bệnh nhân này?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Có thiếu máu chi nhưng còn nhẹ: đầu ngón nhợt nhạt, mạch quay bắt yếu, song các ngón tay vẫn cử động được, chỉ đau nhức và tê bì (chưa mất vận động, chưa mất cảm giác hoàn toàn). Tai nạn mới 10 giờ, thiếu máu chưa kéo dài và chưa gây tổn thương không hồi phục, nên chi còn hồi phục một phần.",
+   "id": "NKOCR-34",
+   "option_explanations": [
+    "Sai mức hồi phục: vẫn có thiếu máu (đầu ngón nhợt nhạt, mạch quay yếu, tê bì) nên không thể nói hồi phục hoàn toàn.",
+    "Sai mức hồi phục: thiếu máu mới 10 giờ, các ngón vẫn cử động được nên chưa đến mức không còn hồi phục.",
+    "Sai vì có dấu hiệu thiếu máu chi rõ (đầu ngón nhợt nhạt, mạch quay bắt yếu, tê bì).",
+    "Đúng: có thiếu máu chi, nhưng còn nhẹ và mới 10 giờ nên chi còn hồi phục một phần."
+   ],
+   "options": [
+    "Vết thương đứt bán phần động mạch quay trái có thiếu máu chi, còn hồi phục hoàn toàn.",
+    "Vết thương đứt bán phần động mạch quay trái có thiếu máu chi, không còn hồi phục.",
+    "Vết thương đứt bán phần động mạch quay trái không có thiếu máu chi.",
+    "Vết thương đứt bán phần động mạch quay trái có thiếu máu chi, còn hồi phục một phần."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 25 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Người bệnh nam 20 tuổi, vào viện với lí do vết thương cẳng tay trái do tai nạn lao động giờ thứ 10, đã được băng ép cầm máu. Khám thấy vết thương 1/3 trên ngoài cẳng tay trái kích thước 3x8 cm, bờ sắc gọn, động mạch quay đứt bán phần, máu phun thành tia. Khám chi phía dưới tổn thương thấy: đầu ngón tay nhợt nhạt, động mạch quay bắt yếu. Các ngón tay cử động được, đau nhức, tê bì. Chẩn đoán nào sau đây là phù hợp nhất với triệu chứng của người bệnh này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Phương pháp Longo (cắt trĩ bằng máy khâu vòng – stapled hemorrhoidopexy) không cắt búi trĩ mà cắt một vòng niêm mạc và dưới niêm mạc trực tràng trên đường lược, rồi khâu nối bằng máy, nhờ đó kéo búi trĩ sa lên lại vị trí giải phẫu và cắt nguồn máu nuôi búi trĩ.",
+   "id": "NKOCR-35",
+   "option_explanations": [
+    "Cắt búi trĩ rồi khâu kín cầu da và niêm mạc là kỹ thuật cắt trĩ kinh điển (Ferguson), không phải Longo.",
+    "Cắt búi trĩ để hở cầu da và niêm mạc là kỹ thuật cắt trĩ kinh điển (Milligan-Morgan), không phải Longo.",
+    "Cắt vòng tròn niêm mạc ống hậu môn ở ranh giới da – niêm mạc là mô tả sai vị trí: Longo cắt vòng niêm mạc trực tràng trên đường lược, không cắt ở ranh giới da – niêm mạc.",
+    "Đúng kỹ thuật Longo: cắt vòng niêm mạc và dưới niêm mạc trực tràng trên đường lược, khâu nối bằng máy."
+   ],
+   "options": [
+    "Cắt búi trĩ, khâu kín cầu da và niêm mạc",
+    "Cắt búi trĩ, để hở cầu da và niêm mạc",
+    "Cắt vòng tròn niêm mạc ống hậu môn ở ranh giới giữa da và niêm mạc",
+    "Cắt vòng niêm mạc, dưới niêm mạc trực tràng trên đường lược"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 26 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Bệnh nhân nam, 53 tuổi, ở nhà xuất hiện khối sa vùng hậu môn vị trí 4h từ lâu, bệnh nhân đến khám được chẩn đoán là trĩ độ IV và được chỉ định mổ bằng phương pháp Longo. Kỹ thuật nào sau đây đã được thực hiện trên bệnh nhân này?",
+   "topic": "Hậu môn – trực tràng — trĩ, sa trực tràng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 3,
+   "difficulty": 1,
+   "explanation": "Chấn thương phần mềm có thể gây mất máu và nhiễm khuẩn vết thương, nên hai hội chứng thường gặp là hội chứng sốc (do mất máu, đau) và hội chứng nhiễm trùng (do vết thương nhiễm khuẩn).",
+   "id": "NKOCR-36",
+   "option_explanations": [
+    "Vàng da không phải là hội chứng thường gặp của chấn thương phần mềm.",
+    "Tắc ruột không phải là hội chứng thường gặp của chấn thương phần mềm.",
+    "Hội chứng ba giảm là hội chứng của tràn khí màng phổi, không phải của chấn thương phần mềm.",
+    "Sốc (do mất máu, đau) và nhiễm trùng (do vết thương nhiễm khuẩn) là hai hội chứng thường gặp trong chấn thương phần mềm."
+   ],
+   "options": [
+    "Hội chứng shock, hội chứng vàng da",
+    "Hội chứng nhiễm trùng, hội chứng tắc ruột",
+    "Hội chứng nhiễm trùng, hội chứng ba giảm",
+    "Hội chứng shock, hội chứng nhiễm trùng"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 27 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Trong chấn thương phần mềm có thể gặp hội chứng nào sau đây?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Teo ruột là dị tật bẩm sinh gây tắc ruột hoàn toàn ngay từ sau sinh: trẻ không ỉa phân su trong 24 giờ đầu, bụng chướng, nôn nhiều, X-quang ổ bụng có hình ảnh mức nước – mức hơi điển hình, thăm trực tràng không thấy phân su. Đây là đáp án khoanh mực đỏ trên đề gốc.",
+   "id": "NKOCR-37",
+   "option_explanations": [
+    "Viêm phúc mạc bào thai thường do thủng ruột trong tử cung, bệnh cảnh là viêm phúc mạc (bụng chướng cứng, nhiễm trùng nặng), không phải là tắc ruột đơn thuần như ở đây.",
+    "Tắc tá tràng gây nôn nhiều ngay sau sinh nhưng thường nôn dịch xanh, bụng trên chướng, X-quang có hình ảnh 'bóng đôi' (double bubble) chứ không phải nhiều mức nước – mức hơi khắp ổ bụng.",
+    "Tắc ruột phân su do phân su đặc quánh gây tắc là chẩn đoán phân biệt gần nhất với bệnh cảnh này; theo đáp án khoanh trên đề, chẩn đoán phù hợp nhất được chọn là teo ruột. Câu này được ghi cờ để blind solver và lead kiểm tra lại (xem slice_3_fixes.md).",
+    "Teo ruột gây tắc ruột hoàn toàn từ sau sinh: không ỉa phân su, bụng chướng, nôn, X-quang có nhiều mức nước – mức hơi, thăm trực tràng không thấy phân su."
+   ],
+   "options": [
+    "Viêm phúc mạc bào thai",
+    "Tắc tá tràng",
+    "Tắc ruột phân su.",
+    "Teo ruột."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 28 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Trẻ nam sinh non tháng, cân nặng lúc sinh là 2500 gram. Sau sinh 24h không ỉa phân su mà chỉ ỉa ra kết thể màu trắng, bụng chướng, nôn nhiều. Chụp Xquang ổ bụng không chuẩn bị có nhiều hình ảnh mức nước – mức hơi điển hình. Thăm trực tràng bằng ống thông không thấy phân su. Chẩn đoán lâm sàng phù hợp nhất với các triệu chứng trên là gì?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Nôn ra máu và đại tiện phân đen (melena) là hai dấu hiệu điển hình của chảy máu tiêu hóa cao (nguồn chảy máu từ thực quản, dạ dày hoặc tá tràng). Ở người bệnh này, tiền sử ổ loét dạ dày càng gợi ý nguồn chảy máu ở đường tiêu hóa trên.",
+   "id": "NKOCR-38",
+   "option_explanations": [
+    "Hồi tràng thuộc đường tiêu hóa thấp; chảy máu ở đây thường gây đi ngoài phân máu đỏ, không gây nôn ra máu.",
+    "Nôn ra máu kèm phân đen là dấu hiệu điển hình của chảy máu tiêu hóa cao; tiền sử loét dạ dày phù hợp với nguồn chảy máu ở dạ dày.",
+    "Chảy máu tiêu hóa thấp thường biểu hiện bằng đi ngoài phân máu đỏ tươi hoặc đỏ sẫm, không có nôn ra máu.",
+    "Chảy máu ở đại tràng thuộc chảy máu tiêu hóa thấp, thường gây đi ngoài phân máu, không gây nôn ra máu."
+   ],
+   "options": [
+    "Chảy máu ở hồi tràng.",
+    "Chảy máu tiêu hóa cao.",
+    "Chảy máu tiêu hóa thấp.",
+    "Chảy máu ở đại tràng."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 29 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Người bệnh nam 60 tuổi, tiền sử điều trị ổ loét dạ dày; vào viện với lý do nôn ra máu, đại tiện phân đen. Chẩn đoán nào là phù hợp nhất ở người bệnh này?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Nhiễm khuẩn yếm khí (đặc biệt là vi khuẩn sinh hơi như Clostridium) gây hoại tử mô, dịch vết thương đen đục, có mùi thối đặc trưng, thường kèm bọt khí.",
+   "id": "NKOCR-39",
+   "option_explanations": [
+    "Dịch trong, không màu là dịch của vết thương sạch, không nhiễm khuẩn, hoặc dịch thanh dịch, không phải dịch của nhiễm khuẩn yếm khí.",
+    "Dịch đen đục, thối là biểu hiện điển hình của nhiễm khuẩn yếm khí gây hoại tử mô.",
+    "Dịch trắng xanh thường gặp trong nhiễm khuẩn mủ do vi khuẩn hiếu khí (ví dụ Pseudomonas cho mủ xanh), không phải đặc trưng của nhiễm khuẩn yếm khí.",
+    "Dịch đỏ thẫm thường là máu cục hoặc dịch máu cũ, không phải biểu hiện đặc trưng của nhiễm khuẩn yếm khí."
+   ],
+   "options": [
+    "Dịch trong, không màu",
+    "Đen đục, thối",
+    "Trắng xanh",
+    "Đỏ thẫm"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 30 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Trong trường hợp bị nhiễm khuẩn yếm khí thì dịch vết thương có biểu hiện như thế nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Phẫu thuật Billroth II (cắt dạ dày bán phần kèm nối vị – hỗng tràng) là nối mỏm dạ dày còn lại với quai hỗng tràng đầu tiên, mỏm tá tràng được đóng kín. Đây là điểm khác với Billroth I là nối dạ dày với mỏm tá tràng.",
+   "id": "NKOCR-40",
+   "option_explanations": [
+    "Nối thực quản với hỗng tràng là miệng nối thực quản – hỗng tràng sau cắt toàn bộ dạ dày, không phải Billroth II.",
+    "Billroth II là nối dạ dày (mỏm dạ dày còn lại sau cắt bán phần) với quai hỗng tràng đầu tiên, mỏm tá tràng đóng kín.",
+    "Nối dạ dày với mỏm tá tràng là phương pháp Billroth I, không phải Billroth II.",
+    "Không có phương pháp nối thực quản với mỏm tá tràng trong phẫu thuật cắt dạ dày."
+   ],
+   "options": [
+    "Nối thực quản với quai hỗng tràng đầu tiên",
+    "Nối dạ dày với quai hỗng tràng đầu tiên",
+    "Nối dạ dày với mỏm tá tràng",
+    "Nối thực quản với mỏm tá tràng"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 31 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Phương pháp nối Billroth II được thực hiện như thế nào?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Áp lực tĩnh mạch trung tâm (PVC/CVP) phản ánh áp lực nhĩ phải và tiền gánh của tim phải, được dùng để đánh giá khối lượng tuần hoàn và hướng dẫn bù dịch trong sốc mất máu. PVC thấp gợi ý giảm thể tích tuần hoàn, PVC tăng gợi ý quá tải dịch hoặc suy tim phải.",
+   "id": "NKOCR-41",
+   "option_explanations": [
+    "Thiếu máu được đánh giá bằng xét nghiệm hồng cầu, hemoglobin, hematocrit, không phải bằng PVC.",
+    "Tiên lượng điều trị dựa trên toàn bộ diễn biến lâm sàng và các chỉ số khác; PVC là một thông số theo dõi huyết động, không phải công cụ tiên lượng.",
+    "Truyền dịch nhanh cần đường truyền có lưu lượng lớn (kim to, đường truyền ngoại vi lớn hoặc catheter trung tâm nhiều nòng); bản thân việc đo PVC không phải là mục đích để truyền dịch nhanh.",
+    "PVC phản ánh tiền gánh và khối lượng tuần hoàn, dùng để đánh giá và hướng dẫn bù dịch trong sốc mất máu."
+   ],
+   "options": [
+    "Đánh giá thiếu máu",
+    "Để tiên lượng điều trị",
+    "Để truyền dịch nhanh",
+    "Đánh giá khối lượng tuần hoàn"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 32 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Bệnh nhân nữ 30 tuổi, tiền sử khỏe mạnh, vào viện vì sốc mất máu do đa chấn thương. Bệnh nhân được đặt PVC (áp lực tĩnh mạch trung tâm) tĩnh mạch cảnh trong. Mục đích đặt PVC trong trường hợp này là gì?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Xử trí thực thụ (xử trí triệt để) vết thương phần mềm ở chi đòi hỏi phải mở rộng vết thương đủ để quan sát được đáy vết thương, đánh giá mức độ tổn thương các tổ chức sâu, lấy bỏ dị vật và mô dập nát, rồi mới cắt lọc và khâu. Không nhìn thấy đáy vết thương thì không thể xử trí triệt để được.",
+   "id": "NKOCR-42",
+   "option_explanations": [
+    "Cắt lọc rộng rãi một cách mù quáng mà chưa quan sát được đáy vết thương có thể cắt bỏ mô lành không cần thiết; nguyên tắc là mở rộng để quan sát đáy trước, rồi mới cắt lọc có chọn lọc.",
+    "Mở rộng vết thương để quan sát đáy là nguyên tắc của xử trí thực thụ: chỉ khi thấy rõ đáy mới đánh giá đúng tổn thương sâu, dị vật và mô hoại tử.",
+    "Không rạch rộng vết thương thì không quan sát được đáy và không lấy được dị vật sâu, trái với nguyên tắc xử trí thực thụ.",
+    "Dị vật nằm sâu phải được lấy bỏ khi xử trí thực thụ; để lại dị vật là nguyên nhân nhiễm trùng và liền vết thương xấu."
+   ],
+   "options": [
+    "Cắt lọc rộng rãi vết thương",
+    "Mở rộng vết thương, quan sát đáy vết thương",
+    "Không rạch rộng vết thương, chống chèn ép khoang",
+    "Không cố gắng lấy bỏ dị vật nằm ở sâu"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 33 (img_08, Trang 109)",
+   "subtopic": "Trang 109",
+   "text": "Xử trí thực thụ vết thương phần mềm ở chi, theo nguyên tắc nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Thiểu năng tụy (thiếu enzyme tụy) làm phân su đặc quánh, khó tống xuất, gây ứ đọng và tắc ruột ở đoạn cuối hồi tràng – đại tràng, gọi là tắc ruột phân su (meconium ileus). Tình trạng này thường gặp ở trẻ xơ nang, trong đó thiểu năng tụy là một biểu hiện của bệnh.",
+   "id": "NKOCR-43",
+   "option_explanations": [
+    "Viêm phúc mạc bào thai do thủng ruột trong tử cung, không liên quan đến thiểu năng tụy hay ứ đọng phân su.",
+    "Thiểu năng tụy làm phân su đặc quánh, ứ đọng và gây tắc ruột phân su.",
+    "Hội chứng nút nhầy phân su (meconium plug syndrome) là nút nhầy tắc ở đại tràng, thường do đại tràng trái kém nhu động, không phải do thiểu năng tụy.",
+    "Tắc ruột do dính là biến chứng sau mổ hoặc sau viêm phúc mạc, không phải hậu quả của thiểu năng tụy."
+   ],
+   "options": [
+    "Viêm phúc mạc bào thai",
+    "Tắc ruột phân su",
+    "Hội chứng nút nhầy phân su",
+    "Tắc ruột do dính"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 17 (img_09)",
+   "subtopic": "img_09",
+   "text": "Thiểu năng tụy tạm thời gây tình trạng táo bón và ứ đọng phân su ở trực tràng là nguyên nhân gây nên?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "concept"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Khi cắt lọc vết thương phần mềm, mép da nham nhở được xén bằng phẳng để mép vết thương gọn, dễ khâu và liền tốt, đồng thời phải tiết kiệm da tối đa vì da khó tái tạo và thiếu da sẽ gây khó khăn khi đóng vết thương.",
+   "id": "NKOCR-44",
+   "option_explanations": [
+    "Cơ dập nát, hoại tử phải được cắt bỏ triệt để vì là ổ nhiễm khuẩn; hạn chế cắt bỏ cơ dập nát là sai nguyên tắc.",
+    "Cắt lọc được tiến hành từ nông đến sâu (từ ngoài vào trong, từ da vào các lớp sâu), không phải từ sâu đến nông.",
+    "Xén bằng phẳng mép da nham nhở và tiết kiệm da là quy tắc đúng khi cắt lọc vết thương phần mềm.",
+    "Cắt ngang cân cơ không phải là quy tắc cắt lọc; cân cơ chỉ được rạch khi cần giải phóng chèn ép khoang hoặc mở rộng để quan sát."
+   ],
+   "options": [
+    "Hạn chế cắt bỏ phần cơ dập nát",
+    "Phải tiến hành cắt lọc từ sâu đến nông",
+    "Xén bằng phẳng mép da nham nhở, tiết kiệm da",
+    "Cắt ngang cân cơ"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 18 (img_09)",
+   "subtopic": "img_09",
+   "text": "Cắt lọc vết thương phần mềm, theo quy tắc nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Tính theo công thức trong contract: 1 đơn vị hồng cầu khối thể tích 350 ml nâng Hemoglobin khoảng 10 g/L ở người lớn khoảng 65–70 kg. Hemoglobin hiện tại là 70 g/L, cần đưa về khoảng 90 g/L, tức cần tăng 90 − 70 = 20 g/L. Số đơn vị tối thiểu = 20 / 10 = 2 đơn vị.",
+   "id": "NKOCR-45",
+   "option_explanations": [
+    "1 đơn vị chỉ nâng Hemoglobin khoảng 10 g/L, từ 70 lên khoảng 80 g/L, chưa đạt mức khoảng 90 g/L cần thiết.",
+    "2 đơn vị nâng Hemoglobin khoảng 20 g/L, từ 70 lên khoảng 90 g/L — đúng số đơn vị tối thiểu cần bù.",
+    "3 đơn vị nâng Hemoglobin khoảng 30 g/L, vượt quá mức tối thiểu cần bù, nên không phải đáp án 'tối thiểu'.",
+    "4 đơn vị nâng Hemoglobin khoảng 40 g/L, vượt xa mức tối thiểu cần bù, nên không phải đáp án 'tối thiểu'."
+   ],
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 19 (img_09)",
+   "subtopic": "img_09",
+   "text": "Bệnh nhân nam 26 tuổi, thể trạng trung bình, cân nặng 65 kg bị đâm nhiều nhát vào ngực và bụng. Người bệnh được chẩn đoán Sốc mất máu/Đa vết thương ngực, bụng do dao đâm. Kết quả xét nghiệm máu của bệnh nhân ngay sau phẫu thuật cấp cứu cầm máu là: số lượng hồng cầu 2,6 T/L, Hemoglobin 70 g/L, Hematocrite 22%. Người bệnh này cần bù tối thiểu bao nhiêu đơn vị hồng cầu khối cùng nhóm thể tích 350ml?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "calc"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Động mạch cánh tay đứt rời, hai đầu cách xa nhau khoảng 3 cm nên không thể nối trực tiếp (nối trực tiếp sẽ gây căng, dễ tắc hoặc bục miệng nối). Cách xử trí triệt để là bắc cầu bằng đoạn tĩnh mạch hiển đảo chiều (tĩnh mạch hiển lớn lấy ở chi dưới, lộn ngược để van tĩnh mạch không cản dòng máu) để nối hai đầu động mạch.",
+   "id": "NKOCR-46",
+   "option_explanations": [
+    "Hai đầu mạch cách xa nhau khoảng 3 cm nên nối trực tiếp sẽ gây căng miệng nối, dễ tắc hoặc bục; không phù hợp khi khoảng cách lớn như vậy.",
+    "Ghép nối bằng tĩnh mạch hiển đảo chiều là cách xử trí triệt để khi hai đầu động mạch cách xa nhau, không nối trực tiếp được.",
+    "Thắt động mạch cánh tay gây thiếu máu nuôi cẳng tay và bàn tay, chỉ là biện pháp cầm máu tạm thời trong cấp cứu, không phải xử trí triệt để.",
+    "Cầu nối ngoài giải phẫu (đi ngoài đường đi giải phẫu bình thường của mạch) không phù hợp với vết thương động mạch cánh tay ở chi trên; đây không phải là xử trí triệt để trong trường hợp này."
+   ],
+   "options": [
+    "Nối 2 đầu mạch trực tiếp",
+    "Ghép nối mạch máu bằng tĩnh mạch hiển đảo chiều",
+    "Thắt lại động mạch",
+    "Làm cầu nối ngoài giải phẫu"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 20 (img_09)",
+   "subtopic": "img_09",
+   "text": "Bệnh nhân nam, 20 tuổi, bị vết thương cánh tay trái do tai nạn lao động. Khám thấy đoạn 1/3 giữa cánh tay trái có vết thương khoảng 3x5 cm bờ nham nhở, thấy động mạch cánh tay đứt rời, 2 đầu cách xa nhau khoảng 3 cm. Cách xử trí triệt để nào sau đây là phù hợp đối với trường hợp này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo phân loại Parks, rò hậu môn xuyên cơ thắt (transsphincteric) là đường rò từ lỗ nguyên phát ở ống hậu môn xuyên qua cả cơ thắt trong và cơ thắt ngoài rồi đi ra da vùng quanh hậu môn. Lỗ nguyên phát xuyên qua cơ thắt ngoài là đặc điểm phân biệt của loại rò này.",
+   "id": "NKOCR-47",
+   "option_explanations": [
+    "Đường rò nằm giữa cơ thắt ngoài và cơ thắt trong là đặc điểm của rò gian cơ thắt (intersphincteric), không phải rò xuyên cơ thắt.",
+    "Đường rò nằm dưới niêm mạc – da là đặc điểm của rò dưới niêm mạc (rò nông), không phải rò xuyên cơ thắt.",
+    "Đường rò chạy lên trên cơ mu trực tràng rồi đổ xuống xuyên cơ nâng và hố ngồi trực tràng là đặc điểm của rò trên cơ thắt (suprasphincteric), không phải rò xuyên cơ thắt.",
+    "Rò xuyên cơ thắt có lỗ nguyên phát xuyên qua cơ thắt ngoài (sau khi đã xuyên qua cơ thắt trong) rồi đi ra da."
+   ],
+   "options": [
+    "Đường rò nằm giữa cơ thắt ngoài và cơ thắt trong",
+    "Đường rò nằm dưới niêm mạc - da",
+    "Đường rò chạy lên trên cơ mu trực tràng và đổ xuống xuyên cơ nâng và hố ngồi trực tràng để tới da",
+    "Đường rò có lỗ nguyên phát xuyên qua cơ thắt ngoài"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 21 (img_09)",
+   "subtopic": "img_09",
+   "text": "Trong rò hậu môn xuyên cơ thắt, đường rò có đặc điểm là gì?",
+   "topic": "Hậu môn – trực tràng — trĩ, sa trực tràng",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Người bệnh đã có chẩn đoán mô bệnh học là ung thư biểu mô tuyến dạ dày. Để chẩn đoán giai đoạn bệnh cần đánh giá mức độ xâm lấn tại chỗ, hạch vùng và di căn xa — chụp CT scanner ổ bụng là thăm khám phù hợp nhất vì đánh giá được cả thành dạ dày, hạch và các tạng trong ổ bụng (gan, phúc mạc) trên một lần chụp.",
+   "id": "NKOCR-48",
+   "option_explanations": [
+    "Siêu âm nội soi dạ dày đánh giá tốt độ sâu xâm lấn thành dạ dày và hạch lân cận, nhưng không đánh giá được di căn xa trong ổ bụng, nên không phải là thăm khám phù hợp nhất để chẩn đoán giai đoạn toàn diện.",
+    "Chụp CT scanner ổ bụng đánh giá được xâm lấn tại chỗ, hạch vùng và di căn xa (gan, phúc mạc), là thăm khám phù hợp nhất để chẩn đoán giai đoạn ung thư dạ dày.",
+    "Chụp X-quang ổ bụng không chuẩn bị chỉ phát hiện hơi tự do, mức nước – mức hơi hay dị vật cản quang, không đánh giá được giai đoạn ung thư dạ dày.",
+    "Chụp X-quang dạ dày có thuốc cản quang chỉ thấy hình ảnh lòng dạ dày và tổn thương niêm mạc, không đánh giá được xâm lấn, hạch hay di căn."
+   ],
+   "options": [
+    "Siêu âm nội soi dạ dày",
+    "Chụp CT scanner ổ bụng",
+    "Chụp X-quang ổ bụng không chuẩn bị",
+    "Chụp X-quang dạ dày"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 22 (img_09)",
+   "subtopic": "img_09",
+   "text": "Người bệnh nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài tháng nay, nôn xa bữa ăn, không sốt, không vàng mắt vàng da; khám thấy thể trạng suy kiệt, thượng vị có khối khoảng 5cm cứng chắc, kém di động; siêu âm ổ bụng tổng quát thấy toàn bộ hang vị thành dày 1cm gây hẹp lòng; nội soi sinh thiết cho kết quả ung thư biểu mô tuyến. Để chẩn đoán giai đoạn bệnh, cận lâm sàng nào sau đây phù hợp nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Ung thư nguyên bào gan (hepatoblastoma) là khối u gan ác tính nguyên phát thường gặp nhất ở trẻ em, đặc biệt ở trẻ dưới 3 tuổi. Ung thư tế bào gan (hepatocellular carcinoma) là loại thường gặp nhất ở người lớn.",
+   "id": "NKOCR-49",
+   "option_explanations": [
+    "Ung thư đường mật trong gan (cholangiocarcinoma) chủ yếu gặp ở người lớn, hiếm ở trẻ em.",
+    "Ung thư nguyên bào gan (hepatoblastoma) là ung thư gan nguyên phát thường gặp nhất ở trẻ em.",
+    "Ung thư đường mật ngoài gan chủ yếu gặp ở người lớn, hiếm ở trẻ em.",
+    "Ung thư tế bào gan là ung thư gan nguyên phát thường gặp nhất ở người lớn, không phải ở trẻ em."
+   ],
+   "options": [
+    "Ung thư đường mật trong gan",
+    "Ung thư nguyên bào gan",
+    "Ung thư đường mật ngoài gan",
+    "Ung thư tế bào gan"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 23 (img_09)",
+   "subtopic": "img_09",
+   "text": "Loại ung thư gan nào sau đây thường gặp ở trẻ em?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Bệnh nhân chửa ngoài tử cung vỡ nhưng huyết động còn bù (tỉnh, mạch 90 lần/phút, huyết áp 110/60 mmHg) — đang mất máu nhưng chưa sốc nặng. Dịch ưu tiên đầu tiên là dịch tinh thể đẳng trương (Natri clorid 0,9% hoặc Ringer lactat) để hồi sức thể tích ban đầu; truyền máu được chỉ định khi mất máu tiếp tục nặng hoặc hemoglobin giảm sâu.",
+   "id": "NKOCR-50",
+   "option_explanations": [
+    "Dịch tinh thể đẳng trương (Natri clorid 0,9%, Ringer lactat) là dịch hồi sức thể tích ưu tiên đầu tiên ở bệnh nhân mất máu còn bù.",
+    "Máu toàn phần không phải là dịch ưu tiên đầu tiên khi bệnh nhân còn bù; máu được dùng khi mất máu nặng, tiếp tục chảy máu hoặc hemoglobin giảm sâu, và hiện nay thường dùng chế phẩm máu thành phần thay cho máu toàn phần.",
+    "Dịch keo (Heasteril, gelatin) không phải là dịch hồi sức ưu tiên đầu tiên; dịch tinh thể được ưu tiên hơn vì rẻ, sẵn có và an toàn hơn.",
+    "Glucose 5% là dịch cung cấp nước và năng lượng, nhanh chóng phân bố ra ngoài lòng mạch nên không có tác dụng hồi sức thể tích, không dùng để hồi sức mất máu."
+   ],
+   "options": [
+    "Natriclorid 0,9%, ringer lactat",
+    "Máu toàn phần",
+    "Heasteril 6%, gelatin",
+    "Glucose 5%"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 24 (img_09)",
+   "subtopic": "img_09",
+   "text": "Bệnh nhân nữ 30 tuổi, được chẩn đoán chửa ngoài tử cung vỡ. Bệnh nhân tỉnh, mạch 90 lần/phút, huyết áp 110/60mmHg. Dịch ưu tiên đầu tiên ở bệnh nhân này là gì?",
+   "topic": "Cấp cứu sản phụ khoa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Động mạch cánh tay đứt rời, hai đầu cách xa nhau khoảng 3 cm nên không thể nối trực tiếp (nối trực tiếp sẽ gây căng, dễ tắc hoặc bục miệng nối). Cách xử trí triệt để là bắc cầu bằng đoạn tĩnh mạch hiển đảo chiều (tĩnh mạch hiển lớn lấy ở chi dưới, lộn ngược để van tĩnh mạch không cản dòng máu) để nối hai đầu động mạch. (Câu này trùng nội dung với NKOCR-46 ở img_09, chỉ khác thứ tự các lựa chọn và key khoanh; cả hai câu đều được giữ theo đúng đề gốc.)",
+   "id": "NKOCR-51",
+   "option_explanations": [
+    "Ghép nối bằng tĩnh mạch hiển đảo chiều là cách xử trí triệt để khi hai đầu động mạch cách xa nhau, không nối trực tiếp được.",
+    "Thắt động mạch cánh tay gây thiếu máu nuôi cẳng tay và bàn tay, chỉ là biện pháp cầm máu tạm thời trong cấp cứu, không phải xử trí triệt để.",
+    "Hai đầu mạch cách xa nhau khoảng 3 cm nên nối trực tiếp sẽ gây căng miệng nối, dễ tắc hoặc bục; không phù hợp khi khoảng cách lớn như vậy.",
+    "Cầu nối ngoài giải phẫu (đi ngoài đường đi giải phẫu bình thường của mạch) không phù hợp với vết thương động mạch cánh tay ở chi trên; đây không phải là xử trí triệt để trong trường hợp này."
+   ],
+   "options": [
+    "Ghép nối mạch máu bằng tĩnh mạch hiển đảo chiều",
+    "Thắt lại động mạch",
+    "Nối 2 đầu mạch trực tiếp",
+    "Làm cầu nối ngoài giải phẫu"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 10 (img_10)",
+   "subtopic": "img_10",
+   "text": "Bệnh nhân nam, 20 tuổi, bị vết thương cánh tay trái do tai nạn lao động. Khám thấy đoạn 1/3 giữa cánh tay trái có vết thương khoảng 3x5 cm bờ nham nhở, thấy động mạch cánh tay đứt rời, 2 đầu cách xa nhau khoảng 3 cm. Cách xử trí triệt để nào sau đây là phù hợp đối với trường hợp này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 3,
+   "explanation": "Bệnh cảnh là ngộ độc opioid: suy hô hấp nặng (thở 4 lần/phút, có cơn ngừng thở), đồng tử co nhỏ, ý thức giảm (Glasgow 10 điểm), kèm nhiều nốt tiêm ở chân tay. Hướng xử trí là khai thông đường thở bằng thủ thuật đơn giản (nâng hàm, hút đờm rãi), thở oxy và bóp bóng hỗ trợ, đồng thời dùng naloxon — thuốc đối kháng opioid — để đảo ngược suy hô hấp. Đặt nội khí quản không phải là bước đầu tiên khi các biện pháp đơn giản cộng naloxon có thể cải thiện hô hấp.",
+   "id": "NKOCR-52",
+   "option_explanations": [
+    "Đặt nội khí quản ngay mà không dùng naloxon bỏ qua thuốc đối kháng đặc hiệu của ngộ độc opioid; đặt nội khí quản là bước sau nếu naloxon và bóp bóng không cải thiện hô hấp.",
+    "Nâng hàm, hút đờm rãi, thở oxy, bóp bóng hỗ trợ và dùng naloxon là xử trí đúng: vừa hỗ trợ hô hấp vừa đảo ngược nguyên nhân ngộ độc opioid.",
+    "Đặt nội khí quản trước rồi mới tiêm naloxone là sai thứ tự: naloxon cần được dùng sớm cùng với hỗ trợ hô hấp bằng bóp bóng, đặt nội khí quản chỉ khi các biện pháp này không hiệu quả.",
+    "Bóp bóng và naloxone rồi mới đặt nội khí quản nghe có vẻ hợp lý, nhưng phương án này bỏ qua bước khai thông đường thở (nâng hàm, hút đờm rãi) và thở oxy trước khi bóp bóng; phương án B đầy đủ các bước theo đúng trình tự hơn."
+   ],
+   "options": [
+    "Đặt nội khí quản, hút đờm rãi, bóp bóng qua ống nội khí quản",
+    "Nâng hàm, hút đờm rãi, thở oxy, bóp bóng hỗ trợ, thuốc naloxon",
+    "Đặt nội khí quản, bóp bóng qua ống nội khí quản, tiêm naloxone",
+    "Bóp bóng hỗ trợ, thuốc naloxone, đặt nội khí quản"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 11 (img_10)",
+   "subtopic": "img_10",
+   "text": "Bệnh nhân nam 30 tuổi, vào viện trong tình trạng mạch 60 lần/phút, huyết áp 110/70mmHg, nhịp thở 4 lần/phút, có cơn ngừng thở, Glasgow 10đ. Khám đồng tử co nhỏ, da, môi tím. Bệnh nhân không có tiền sử chấn thương trước đó, chân tay nhiều nốt tiêm. Hướng xử trí tiếp theo ở bệnh nhân này là gì?",
+   "topic": "Dị vật đường thở và cấp cứu hô hấp",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Viêm tụy cấp do sỏi ống mật chủ nghĩa là có sỏi gây tắc nghẽn đường mật — cần giải quyết tắc nghẽn, không chỉ điều trị nội khoa. Nội soi mật tụy ngược dòng (ERCP) cấp cứu để mở cơ thắt, lấy sỏi và giải áp đường mật là hướng xử trí phù hợp; mổ cấp cứu lấy sỏi khi viêm tụy đang cấp có nguy cơ cao và không phải lựa chọn đầu tay khi ERCP làm được; mổ trì hoãn chỉ đặt ra sau khi viêm đã lui và tắc nghẽn đã được giải quyết.",
+   "id": "NKOCR-53",
+   "option_explanations": [
+    "Điều trị nội khoa đơn thuần không giải quyết được sỏi gây tắc ống mật chủ — nguyên nhân của đợt viêm tụy.",
+    "ERCP cấp cứu giải áp đường mật và lấy sỏi gây tắc — đúng hướng xử trí viêm tụy cấp do sỏi đường mật có tắc nghẽn.",
+    "Mổ trì hoãn là phương án sau khi tình trạng viêm đã ổn định, không phải xử trí cấp cứu cho tắc nghẽn đường mật đang diễn ra.",
+    "Can thiệp ngoại khoa cấp cứu trong viêm tụy cấp có nguy cơ biến chứng cao và không phải lựa chọn đầu tay khi có thể giải áp qua nội soi."
+   ],
+   "options": [
+    "Điều trị nội khoa đơn thuần.",
+    "Tiến hành nội soi mật tụy ngược dòng cấp cứu.",
+    "Điều trị nội khoa, mổ có trì hoãn.",
+    "Can thiệp ngoại khoa cấp cứu."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 12 (img_10)",
+   "subtopic": "img_10",
+   "text": "Bệnh nhân nữ 60 tuổi, đau dữ dội thượng vị lan ra sau lưng kèm theo nôn nhiều; vào viện được khám và chẩn đoán viêm tụy cấp do sỏi ống mật chủ. Hướng điều trị nào phù hợp với bệnh nhân này?",
+   "topic": "Viêm tụy cấp",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Morphin là thuốc họ opioid, ức chế trung tâm hô hấp ở hành não và làm giảm đáp ứng với CO2 — biểu hiện điển hình là nhịp thở chậm, nông, có thể dẫn tới ngừng thở. Đây là tác dụng phụ nguy hiểm cần phát hiện sớm sau khi dùng morphin.",
+   "id": "NKOCR-54",
+   "option_explanations": [
+    "Nhịp thở chậm do morphin ức chế trung tâm hô hấp — dấu hiệu điển hình của suy hô hấp do opioid.",
+    "Nhịp thở nhanh gặp trong suy hô hấp do nguyên nhân khác (ví dụ tổn thương phổi, toan chuyển hóa), không phải tác dụng ức chế hô hấp của opioid.",
+    "Da, môi nhợt gợi ý thiếu máu hoặc mất máu, không phải dấu hiệu đặc trưng của suy hô hấp do morphin.",
+    "Kích thích, vật vã là dấu hiệu thiếu oxy giai đoạn sớm hoặc của nguyên nhân khác; bệnh nhân suy hô hấp do opioid thường li bì, thở chậm."
+   ],
+   "options": [
+    "Nhịp thở chậm.",
+    "Nhịp thở nhanh.",
+    "Da, môi nhợt.",
+    "Kích thích, vật vã."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 13 (img_10)",
+   "subtopic": "img_10",
+   "text": "Bệnh nhân nam 70 tuổi, vào viện do gãy xương đùi sau tai nạn, sau khi tiêm 10mg morphin dưới da để giảm đau bệnh nhân xuất hiện suy hô hấp. Triệu chứng suy hô hấp có thể gặp là gì?",
+   "topic": "Chấn thương và cấp cứu ngoại khoa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Khối u thân–hang vị đã thâm nhiễm tụy và gây hẹp đường xuống, tức tắc nghẽn lối ra dạ dày — không còn khả năng cắt bỏ triệt căn. Mục tiêu lúc này là giảm nhẹ: phẫu thuật nối vị tràng tạo đường lưu thông mới cho thức ăn qua chỗ hẹp, giúp bệnh nhân ăn uống được. Xạ trị và hóa trị không giải quyết được tắc nghẽn cơ học; mở thông hỗng tràng chỉ là đường nuôi ăn qua ống, không khôi phục lưu thông qua dạ dày.",
+   "id": "NKOCR-55",
+   "option_explanations": [
+    "Xạ trị không giải quyết được tắc nghẽn cơ học do khối u chèn ép đường xuống.",
+    "Nối vị tràng vòng qua chỗ hẹp, khôi phục lưu thông cho thức ăn — là phẫu thuật giảm nhẹ phù hợp khi u không cắt được.",
+    "Mở thông hỗng tràng là đường nuôi ăn, không giải quyết tình trạng nôn do tắc lối ra dạ dày.",
+    "Hóa trị không làm hết tắc nghẽn cơ học cấp do u xâm lấn gây hẹp."
+   ],
+   "options": [
+    "Xạ trị",
+    "Phẫu thuật nối vị tràng",
+    "Phẫu thuật mở thông hỗng tràng",
+    "Hóa trị"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 14 (img_10)",
+   "subtopic": "img_10",
+   "text": "Bệnh nhân nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài tháng nay, nôn xa bữa ăn, không sốt, không vàng mắt vàng da; khám thấy thể trạng suy kiệt, thượng vị có khối cứng chắc, kém di động; nội soi dạ dày thấy toàn bộ hang vị thân vị thâm nhiễm cứng, hẹp đường xuống, sinh thiết cho kết quả ung thư biểu mô tuyến dày; Chụp CTScanner ổ bụng thấy khối u thân hang vị thâm nhiễm tụy. Lựa chọn điều trị nào sau đây là phù hợp nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Tắc ruột phân su là phân su đặc quánh bít tắc hồi tràng đoạn cuối ở trẻ sơ sinh (thường gặp ở trẻ non tháng). Trên X-quang bụng, phân su trộn với khí tạo hình \"bọt xà phòng\" ở hố chậu phải — dấu hiệu đặc trưng của bệnh.",
+   "id": "NKOCR-56",
+   "option_explanations": [
+    "Hình \"bọt xà phòng\" ở hố chậu phải là dấu hiệu đặc trưng của tắc ruột phân su do phân su đặc bít hồi tràng cuối.",
+    "Hình phễu đoạn đại tràng sigma–trực tràng là dấu hiệu của bệnh Hirschsprung, không phải tắc ruột phân su.",
+    "Đại tràng giãn to toàn bộ gợi ý bệnh Hirschsprung hoặc tắc đại tràng, không phải tắc ruột phân su (tắc ở hồi tràng).",
+    "Hình hai bóng hơi (\"double bubble\") là dấu hiệu của teo tá tràng, không phải tắc ruột phân su."
+   ],
+   "options": [
+    "Xquang bụng có hình bọt xà phòng ở hố chậu phải.",
+    "Xquang đại tràng có hình phễu.",
+    "Chụp đại tràng có cản quang thấy đại tràng giãn to toàn bộ.",
+    "Xquang bụng có hình ảnh hai bóng hơi."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 16 (img_10)",
+   "subtopic": "img_10",
+   "text": "Trẻ nữ sinh non tháng, cân nặng lúc sinh là 2500 gram. Sau sinh 48h được chẩn đoán xác định là tắc ruột phân su. Triệu chứng nào sau đây phù hợp với chẩn đoán?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Viêm tụy cấp do sỏi phần thấp ống mật chủ — sỏi nằm ở đoạn cuối ống mật chủ và gây tắc nghẽn. Nội soi mật tụy ngược dòng (ERCP) mở cơ thắt Oddi và lấy sỏi là cách giải quyết trực tiếp nguyên nhân tắc nghẽn, ít xâm lấn hơn mổ.",
+   "id": "NKOCR-57",
+   "option_explanations": [
+    "Lấy sỏi xuyên gan qua da bằng máy tán sỏi điện thủy lực không phải đường lấy sỏi phần thấp ống mật chủ thường dùng.",
+    "Dẫn lưu đường mật xuyên gan qua da chỉ dẫn lưu mật, không lấy được sỏi đang gây tắc.",
+    "ERCP mở cơ thắt Oddi kết hợp lấy sỏi giải quyết trực tiếp sỏi phần thấp ống mật chủ — ít xâm lấn hơn mổ.",
+    "Mổ cấp cứu lấy sỏi kèm dẫn lưu Kehr xâm lấn hơn nhiều và không phải lựa chọn đầu tay khi ERCP lấy được sỏi phần thấp."
+   ],
+   "options": [
+    "Lấy sỏi xuyên gan qua da bằng máy tán sỏi điện thủy lực.",
+    "Dẫn lưu đường mật xuyên gan qua da.",
+    "Nội soi mật tụy ngược dòng mở cơ thắt Oddi kết hợp lấy sỏi.",
+    "Mổ cấp cứu lấy sỏi ống mật chủ, dẫn lưu Kehr."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 17 (img_10)",
+   "subtopic": "img_10",
+   "text": "Chỉ định điều trị nào là phù hợp nhất với bệnh nhân viêm tụy cấp do sỏi phần thấp ống mật chủ?",
+   "topic": "Viêm tụy cấp",
+   "type": "concept"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Bàn tay được cấp máu bởi hai động mạch quay và trụ nối với nhau qua cung gan tay nông và sâu, nên thắt một nhánh ở cẳng tay vẫn còn nhánh kia cấp máu bù qua cung gan tay. Theo đáp án của đề, động mạch trụ là nhánh có thể thắt với ảnh hưởng ít nhất tới tưới máu ngoại vi; động mạch nách và động mạch cánh tay là trục chính cấp máu cho toàn bộ chi trên, thắt sẽ gây thiếu máu nặng. Lưu ý: nhánh quay cũng tham gia cung gan tay nên câu này có nguy cơ gây tranh cãi giữa hai nhánh quay/trụ — đã ghi cờ ở fixes log để lead quyết.",
+   "id": "NKOCR-58",
+   "option_explanations": [
+    "Động mạch trụ có tuần hoàn bàng hệ qua cung gan tay (nhánh quay bù trừ), nên thắt ít ảnh hưởng tới tưới máu bàn tay — đáp án của đề.",
+    "Động mạch nách là trục chính cấp máu chi trên, thắt gây thiếu máu nặng toàn bộ chi.",
+    "Động mạch cánh tay là trục chính ở cánh tay, thắt gây thiếu máu nặng cẳng tay và bàn tay.",
+    "Động mạch quay cũng tham gia cung gan tay; đáp án của đề chọn động mạch trụ — điểm này đã ghi cờ nghi ngờ ở fixes log để lead đối chiếu lại."
+   ],
+   "options": [
+    "Động mạch trụ",
+    "Động mạch nách",
+    "Động mạch cánh tay",
+    "Động mạch quay"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 18 (img_10)",
+   "subtopic": "img_10",
+   "text": "Động mạch nào có thể thắt lại mà ảnh hưởng ít nhất đến việc cấp máu phía ngoại vi?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Viêm phúc mạc bào thai là thủng ruột trong tử cung, phân su tràn vào ổ bụng gây viêm dính — ruột bị co kéo, thu lại về vùng giữa bụng, trên X-quang thấy một mức nước–mức hơi lớn. Đây là hình ảnh đặc trưng, phân biệt với các tắc ruột sơ sinh khác.",
+   "id": "NKOCR-59",
+   "option_explanations": [
+    "Hình \"bọt xà phòng\" ở hố chậu phải là dấu hiệu tắc ruột phân su, không phải viêm phúc mạc bào thai.",
+    "Hình phễu đoạn sigma–trực tràng là dấu hiệu của bệnh Hirschsprung.",
+    "Quai ruột giãn, không thấy hơi ở trực tràng gợi ý tắc ruột thấp nói chung, không đặc trưng cho viêm phúc mạc bào thai.",
+    "Một mức nước–mức hơi lớn với ruột thu lại vùng giữa bụng là hình ảnh đặc trưng của viêm phúc mạc bào thai."
+   ],
+   "options": [
+    "Hình \"bọt xà phòng\" ở hố chậu phải.",
+    "Hình phễu đoạn đại tràng sigma – trực tràng trên film chụp đại tràng.",
+    "Hình quai ruột giãn, không thấy hơi ở trực tràng.",
+    "Hình một mức nước – mức hơi lớn, ruột bị thu lại vùng giữa bụng."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 19 (img_11)",
+   "subtopic": "img_11",
+   "text": "Trẻ nam sinh đủ tháng, sau sinh 24h không ỉa phân su, bụng chướng căng; có tuần hoàn bàng hệ; nôn nhiều; tràn dịch tinh mạc hai bên. Được chẩn đoán là Viêm phúc mạc bào thai. Hình ảnh Xquang nào sau đây phù hợp nhất với chẩn đoán trên?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Teo ruột là đoạn ruột bị gián đoạn bẩm sinh — phía dưới chỗ teo không có phân su đi qua nên trực tràng rỗng, chỉ còn các kết thể nhầy trắng (chất nhầy và tế bào bong). Thăm trực tràng thấy chỉ có nhầy trắng là dấu hiệu định hướng teo ruột.",
+   "id": "NKOCR-60",
+   "option_explanations": [
+    "Hình \"bọt xà phòng\" ở hố chậu phải là dấu hiệu của tắc ruột phân su.",
+    "Nôn ra dịch mật gặp trong nhiều tắc ruột cao, không đặc hiệu cho teo ruột.",
+    "Mức nước–hơi điển hình gặp trong tắc ruột nói chung, không phân biệt được teo ruột với các nguyên nhân khác.",
+    "Trực tràng chỉ có kết thể nhầy trắng nghĩa là phía dưới chỗ tắc không có phân su — định hướng teo ruột."
+   ],
+   "options": [
+    "Xquang bụng có hình ảnh \"bọt xà phòng\" ở hố chậu phải.",
+    "Nôn ra dịch mật.",
+    "Xquang bụng có mức nước – hơi điển hình.",
+    "Thăm trực tràng chỉ có các kết thể nhầy trắng."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 20 (img_11)",
+   "subtopic": "img_11",
+   "text": "Trẻ nam sinh non tháng; sau sinh 48h không ỉa phân su đồng thời biểu hiện các triệu chứng của tắc ruột sơ sinh. Triệu chứng nào sau đây để định hướng tới tắc ruột sơ sinh do teo ruột?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 3,
+   "explanation": "Đây là thoát vị đùi: khối phồng vùng đùi qua vòng đùi vào tam giác Scarpa. Sửa thoát vị đùi bằng vật liệu tự thân theo kỹ thuật McVay là khâu dây chằng Cooper (dây chằng lược) với liềm bẹn để đóng kín vòng đùi. Các cách khâu khác hoặc thuộc về sửa thoát vị bẹn, hoặc không đóng được vòng đùi.",
+   "id": "NKOCR-61",
+   "option_explanations": [
+    "Khâu cơ chéo ngoài với liềm bẹn là kỹ thuật sửa thoát vị bẹn (kiểu Bassini), không đóng vòng đùi.",
+    "Khâu dây chằng Lacuna với liềm bẹn không tạo được bờ sau vững chắc để đóng vòng đùi.",
+    "Khâu dây chằng Cooper với dây chằng Lacuna không phải cặp khâu của kỹ thuật McVay và không đóng kín được vòng đùi.",
+    "Khâu dây chằng Cooper với liềm bẹn đóng kín vòng đùi — kỹ thuật McVay cho thoát vị đùi."
+   ],
+   "options": [
+    "Khâu cơ chéo ngoài với liềm bẹn",
+    "Khâu dây chằng Lacuna với liềm bẹn",
+    "Khâu dây chằng Cooper và dây chằng Lacuna",
+    "Khâu dây chằng Cooper và liềm bẹn"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 21 (img_11)",
+   "subtopic": "img_11",
+   "text": "Một bệnh nhân nữ 70 tuổi vào viện với lý do có khối phồng vùng đùi trái. Qua hỏi và thăm khám thấy khối phồng không đau, đẩy lên được. Khối có mật độ mềm, ấn không đau, siêu âm thấy có cấu trúc dạng ống tiêu hóa đi qua lỗ vòng đùi vào tam giác Scarpa. Bệnh nhân được chỉ định phẫu thuật phục hồi thành bụng bằng vật liệu tự thân. Kỹ thuật nào sau đây là phù hợp khi phẫu thuật cho bệnh nhân này?",
+   "topic": "Thoát vị bẹn – đùi",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Sau khi đã truyền dịch, truyền máu và phẫu thuật cầm máu mà huyết áp trung bình vẫn chỉ 55 mmHg, mạch 120 lần/phút, PVC 12 cmH2O (tiền tải không còn thấp) — vấn đề lúc này cần thuốc vận mạch để nâng sức cản mạch hệ thống. Noradrenalin là thuốc vận mạch ưu tiên: co mạch mạnh, ít gây nhịp nhanh như adrenalin.",
+   "id": "NKOCR-62",
+   "option_explanations": [
+    "Adrenalin dùng trong ngừng tim và sốc phản vệ; gây nhịp nhanh, tăng tiêu thụ oxy cơ tim, không phải vận mạch ưu tiên ở đây.",
+    "Dobutamin tăng sức co bóp cơ tim, dùng khi suy tim hoặc giảm cung lượng tim — không phải ưu tiên khi vấn đề chính là huyết áp thấp sau khi đã bù đủ dịch.",
+    "Dopamin có tác dụng không chọn lọc, phụ thuộc liều và hiện ít được ưu tiên hơn noradrenalin làm thuốc vận mạch.",
+    "Noradrenalin là thuốc vận mạch ưu tiên khi huyết áp vẫn thấp sau bù dịch, máu và cầm máu."
+   ],
+   "options": [
+    "Adrenalin",
+    "Dobutamin",
+    "Dopamin",
+    "Noradrenalin"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 22 (img_11)",
+   "subtopic": "img_11",
+   "text": "Bệnh nhân nữ 30 tuổi, tiền sử khỏe mạnh, vào viện vì sốc mất máu do đa chấn thương. Sau khi truyền dịch, máu song song với phẫu thuật cầm máu hiện tại mạch 120 lần/phút, huyết áp trung bình 55mmHg dao động, PVC 12cmH2O, hemoglobin 100g/l. Thuốc ưu tiên dùng cho bệnh nhân này là gì?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Trẻ sặc bột — đường thở bị tắc bởi bột và đờm rãi. Nguyên tắc cấp cứu dị vật đường thở: làm sạch đường thở trước (hút hết đờm rãi, bột), rồi mới bóp bóng Ambu để thông khí. Bóp bóng khi đường thở còn tắc sẽ không đưa được khí vào phổi và có thể đẩy dị vật xuống sâu hơn.",
+   "id": "NKOCR-63",
+   "option_explanations": [
+    "Hút sạch đờm rãi, bột rồi mới bóp bóng — làm sạch đường thở là bước bắt buộc trước khi thông khí.",
+    "Mở khí quản là thủ thuật xâm lấn, chỉ đặt ra khi các biện pháp làm sạch đường thở trên không hiệu quả.",
+    "Đặt nội khí quản khi đường thở còn đầy bột sẽ khó khăn và không giải quyết được tắc nghẽn; hút sạch là bước trước.",
+    "Thở oxy, bóp bóng mà không hút sạch đờm rãi, bột thì khí không vào được phổi do đường thở vẫn tắc."
+   ],
+   "options": [
+    "Hút hết đờm rãi, bột -> bóp bóng Ambu",
+    "Mở khí quản -> bóp bóng Ambu",
+    "Đặt nội khí quản -> bóp bóng qua nội khí quản",
+    "Thở oxy, bóp bóng Ambu"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 23 (img_11)",
+   "subtopic": "img_11",
+   "text": "Bệnh nhi nam, 20 tháng tuổi, vào viện vì lý do khó thở sau sặc bột. Khám thấy bệnh nhi tím, nhịp thở 40 lần/phút, lồng ngực giãn nở kém, cơ hô hấp co kéo mạnh. Xử trí bệnh nhi này theo trình tự nào?",
+   "topic": "Dị vật đường thở và cấp cứu hô hấp",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Vết thương ở 1/3 giữa cánh tay — đây là đoạn thần kinh quay chạy sát xương cánh tay trong rãnh xoắn nên rất dễ bị tổn thương. Tổn thương thần kinh gây tê bì, mất cảm giác ở vùng chi phối phía dưới tổn thương. Vết thương đã qua 25 giờ và được băng ép cầm máu, triệu chứng thần kinh là biểu hiện cần tìm.",
+   "id": "NKOCR-64",
+   "option_explanations": [
+    "Đầu ngón tay nhợt nhạt nhưng búp ngón không xẹp không phải triệu chứng đặc trưng của tổn thương thần kinh hay mạch ở đây.",
+    "Tê bì, mất cảm giác dưới tổn thương gợi ý tổn thương thần kinh — thần kinh quay ở 1/3 giữa cánh tay.",
+    "Các ngón tay đau nhức nhưng cử động bình thường không đặc hiệu cho tổn thương thần kinh hay mạch máu.",
+    "Động mạch quay bắt yếu là dấu hiệu tổn thương mạch máu; ở bệnh nhân này vết thương đã cầm máu bằng băng ép và đáp án của đề là triệu chứng thần kinh."
+   ],
+   "options": [
+    "Đầu ngón tay nhợt nhạt, nhưng búp ngón không xẹp.",
+    "Tê bì, mất cảm giác dưới tổn thương.",
+    "Các ngón tay đau nhức, cử động bình thường.",
+    "Động mạch quay bắt yếu."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 24 (img_11)",
+   "subtopic": "img_11",
+   "text": "Bệnh nhân nam, 20 tuổi, vào viện với lí do vết thương 1/3 giữa cánh tay trái do tai nạn lao động giờ thứ 25, bệnh nhân đã được băng ép cầm máu. Triệu chứng nào sau đây có thể gặp ở bệnh nhân này?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Máu đỏ tươi phun thành tia là chảy máu động mạch — mất máu cấp. Phản ứng bù trừ sớm nhất và thường gặp nhất của cơ thể khi mất máu cấp là tim nhanh (mạch 100 chu kỳ/phút) để duy trì cung lượng tim. Các dấu hiệu khác xuất hiện khi mất máu nặng hơn.",
+   "id": "NKOCR-65",
+   "option_explanations": [
+    "Tim nhanh là dấu hiệu bù trừ sớm nhất và thường gặp nhất của mất máu cấp do chảy máu động mạch.",
+    "Da xanh, niêm mạc nhợt xuất hiện khi mất máu đã nhiều, không phải dấu hiệu sớm và thường gặp nhất.",
+    "Thổi tâm thu cơ năng ở tim không phải biểu hiện của chảy máu động mạch cấp do vết thương.",
+    "Huyết áp 80/50 mmHg là sốc mất máu đã rõ, xuất hiện muộn hơn nhịp tim nhanh."
+   ],
+   "options": [
+    "Mạch 100 chu kì/phút",
+    "Da xanh, niêm mạc nhợt",
+    "Nghe tim có thổi tâm thu cơ năng",
+    "Huyết áp 80/50 mmHg"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 25 (img_11)",
+   "subtopic": "img_11",
+   "text": "Bệnh nhân nam, 20 tuổi, bị vết thương 1/3 giữa cánh tay trái do tai nạn lao động và được đưa vào trạm y tế sơ cứu. Khám thấy đoạn 1/3 giữa trước trong cánh tay có vết thương khoảng 3x5 cm bờ nham nhở, thấy có máu đỏ tươi phun thành tia. Triệu chứng nào sau đây là thường gặp nhất ở bệnh nhân này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Tắc ruột phân su là phân su đặc quánh bít tắc hồi tràng đoạn cuối. Trên X-quang bụng, phân su trộn với khí tạo hình \"bọt xà phòng\" ở hố chậu phải — dấu hiệu định hướng tắc ruột phân su.",
+   "id": "NKOCR-66",
+   "option_explanations": [
+    "Thăm trực tràng chỉ có kết thể nhầy trắng định hướng teo ruột, không phải tắc ruột phân su.",
+    "Hình \"bọt xà phòng\" ở hố chậu phải là dấu hiệu đặc trưng của tắc ruột phân su.",
+    "Bụng chướng, tuần hoàn bàng hệ gặp trong viêm phúc mạc bào thai và tắc ruột nặng nói chung, không đặc hiệu cho tắc ruột phân su.",
+    "Mức nước–hơi điển hình gặp trong tắc ruột nói chung, không phân biệt được tắc ruột phân su."
+   ],
+   "options": [
+    "Thăm trực tràng chỉ có các kết thể nhầy trắng.",
+    "Xquang bụng có hình ảnh \"bọt xà phòng\" ở hố chậu phải.",
+    "Bụng chướng, có tuần hoàn bàng hệ.",
+    "Xquang bụng có mức nước – hơi điển hình."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 26 (img_11)",
+   "subtopic": "img_11",
+   "text": "Trẻ nam sinh non tháng; sau sinh 48h không ỉa phân su đồng thời biểu hiện các triệu chứng của tắc ruột sơ sinh. Triệu chứng nào sau đây để định hướng tới tắc ruột phân su?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Tắc ruột do nút nhầy phân su (meconium plug syndrome) là phân su tạo nút ở đại tràng — thường thông được bằng thụt tháo và điều trị nội khoa, không cần phẫu thuật. Các loại còn lại đều là tổn thương cấu trúc, bắt buộc phải can thiệp ngoại khoa.",
+   "id": "NKOCR-67",
+   "option_explanations": [
+    "Teo ruột là gián đoạn lòng ruột bẩm sinh, bắt buộc phải phẫu thuật nối ruột.",
+    "Tắc ruột do dính gây tắc cơ học, cần phẫu thuật gỡ dính.",
+    "Bệnh Hirschsprung là vô hạch đại tràng bẩm sinh, cần phẫu thuật cắt đoạn vô hạch.",
+    "Tắc ruột do nút nhầy phân su thường thông được bằng điều trị nội khoa, không cần phẫu thuật."
+   ],
+   "options": [
+    "Tắc ruột do teo ruột.",
+    "Tắc ruột do dính.",
+    "Tắc ruột do bệnh Hirschsprung.",
+    "Tắc ruột do nút nhầy phân su."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 27 (img_11)",
+   "subtopic": "img_11",
+   "text": "Trong các loại tắc ruột sơ sinh, loại nào chỉ cần điều trị nội khoa đơn thuần mà không cần phẫu thuật?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Viêm phúc mạc bào thai là thủng ruột trong tử cung, phân su tràn vào ổ bụng gây viêm dính — ruột bị co kéo, thu lại về vùng giữa bụng, trên X-quang thấy một mức nước–mức hơi lớn. Đây là hình ảnh đặc trưng, phân biệt với các tắc ruột sơ sinh khác. (Cùng vignette với NKOCR-59; nội dung đáp án đúng giống hệt nhau, chỉ khác vị trí đáp án — key C ở đây, key D ở NKOCR-59.)",
+   "id": "NKOCR-68",
+   "option_explanations": [
+    "Quai ruột giãn, không thấy hơi ở trực tràng gợi ý tắc ruột thấp nói chung, không đặc trưng cho viêm phúc mạc bào thai.",
+    "Hình \"bọt xà phòng\" ở hố chậu phải là dấu hiệu tắc ruột phân su.",
+    "Một mức nước–mức hơi lớn với ruột thu lại vùng giữa bụng là hình ảnh đặc trưng của viêm phúc mạc bào thai.",
+    "Hình phễu đoạn sigma–trực tràng là dấu hiệu của bệnh Hirschsprung."
+   ],
+   "options": [
+    "Hình quai ruột giãn, không thấy hơi ở trực tràng.",
+    "Hình \"bọt xà phòng\" ở hố chậu phải.",
+    "Hình một mức nước – mức hơi lớn, ruột bị thu lại vùng giữa bụng.",
+    "Hình phễu đoạn đại tràng sigma – trực tràng trên film chụp đại tràng."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 1 (img_12)",
+   "subtopic": "img_12",
+   "text": "Trẻ nam sinh đủ tháng, sau sinh 24h không ỉa phân su, bụng chướng căng; có tuần hoàn bàng hệ; nôn nhiều; tràn dịch tinh mạc hai bên. Được chẩn đoán là Viêm phúc mạc bào thai. Hình ảnh Xquang nào sau đây phù hợp nhất với chẩn đoán trên?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 3,
+   "explanation": "Khối loét sùi toàn bộ hang vị gây hẹp đường xuống ở bệnh nhân suy kiệt — theo đáp án của đề, mục tiêu phẫu thuật ở đây là giảm nhẹ triệu chứng tắc nghẽn (giải quyết hẹp lối ra dạ dày) chứ không đặt mục tiêu cắt bỏ triệt căn; xạ trị và hóa trị không giải quyết được tắc nghẽn cơ học do khối u gây ra. Lưu ý: stem không nêu di căn hay xâm lấn không cắt được, nên về mặt y khoa \"phẫu thuật triệt căn\" cũng có thể được bàn — đã ghi cờ nghi ngờ ở fixes log để lead/Hưng quyết.",
+   "id": "NKOCR-69",
+   "option_explanations": [
+    "Phẫu thuật giảm nhẹ giải quyết tắc nghẽn do khối u hang vị gây hẹp đường xuống — đáp án của đề.",
+    "Phẫu thuật triệt căn đòi hỏi u còn cắt bỏ được; stem không cho dữ kiện ủng hộ cắt triệt căn và đáp án của đề là phẫu thuật giảm nhẹ (xem cờ nghi ngờ ở fixes log).",
+    "Xạ trị không giải quyết được tắc nghẽn cơ học do u gây hẹp đường xuống.",
+    "Hóa trị không làm hết hẹp tắc do khối u chèn ép."
+   ],
+   "options": [
+    "Phẫu thuật giảm nhẹ",
+    "Phẫu thuật triệt căn",
+    "Xạ trị",
+    "Hóa trị"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 2 (img_12)",
+   "subtopic": "img_12",
+   "text": "Bệnh nhân nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài tháng nay, nôn xa bữa ăn, không sốt, không vàng mắt vàng da; khám thấy thể trạng suy kiệt, thượng vị có khối khoảng 5cm cứng chắc, kém di động; nội soi dạ dày thấy khối loét sùi toàn bộ hang vị gây hẹp đường xuống, sinh thiết cho kết quả ung thư biểu mô tuyến dày. Lựa chọn điều trị nào sau đây là phù hợp nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Viêm phúc mạc bào thai xảy ra khi ruột bị thủng trong tử cung, phân su thoát vào ổ phúc mạc gây viêm phúc mạc vô khuẩn; dịch viêm theo ống phúc mạc - tinh hoàn (còn thông ở trẻ sơ sinh) xuống bìu gây tràn dịch tinh hoàn, thường hai bên. Bệnh cảnh tắc ruột sơ sinh (chậm ỉa phân su, bụng chướng căng, tuần hoàn bàng hệ, nôn nhiều) kèm tràn dịch tinh hoàn hai bên là gợi ý kinh điển của nguyên nhân này.",
+   "id": "NKOCR-70",
+   "option_explanations": [
+    "Tắc ruột do phân su thường gây tắc ruột non do phân su đặc quánh, nhưng không giải thích được tràn dịch tinh hoàn hai bên.",
+    "Bệnh Hirschsprung gây chậm ỉa phân su và bụng chướng do đoạn ruột vô hạch, nhưng không gây tràn dịch tinh hoàn hai bên.",
+    "Đúng: thủng ruột trong tử cung làm phân su thoát vào phúc mạc, dịch viêm xuống bìu qua ống phúc mạc - tinh hoàn gây tràn dịch tinh hoàn hai bên.",
+    "Teo ruột gây tắc ruột sơ sinh với bụng chướng và nôn, nhưng không giải thích được tràn dịch tinh hoàn hai bên."
+   ],
+   "options": [
+    "Tắc ruột do phân su.",
+    "Bệnh Hirschsprung.",
+    "Viêm phúc mạc bào thai.",
+    "Teo ruột."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 3 (img_12)",
+   "subtopic": "img_12",
+   "text": "Trẻ nam, sinh đủ tháng; sau sinh 24 giờ không ỉa phân su. Bụng chướng căng, có tuần hoàn bàng hệ; nôn nhiều. Khám thấy có tràn dịch tinh hoàn hai bên. Bệnh cảnh tắc ruột sơ sinh kèm tràn dịch tinh hoàn hai bên phù hợp với chẩn đoán tắc ruột sơ sinh do nguyên nhân nào?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Mất mạch ngoại vi phía dưới tổn thương là dấu hiệu lâm sàng trực tiếp và có giá trị nhất gợi ý chấn thương động mạch ngoại vi: động mạch bị đứt, chèn ép hoặc tắc do huyết khối thì sóng mạch không còn truyền xuống ngọn chi. Đây là dấu hiệu khám được ngay tại giường bệnh, quyết định hướng xử trí cấp cứu mạch máu.",
+   "id": "NKOCR-71",
+   "option_explanations": [
+    "Tê bì ngọn chi có thể do tổn thương thần kinh kèm theo hoặc do thiếu máu, không đặc hiệu cho chấn thương động mạch.",
+    "Mất tín hiệu dòng chảy trên siêu âm Doppler là kết quả cận lâm sàng hỗ trợ chẩn đoán, nhưng có thể bị ảnh hưởng bởi kỹ thuật đo và băng ép; nó không phải là triệu chứng lâm sàng có giá trị nhất theo đề.",
+    "Đầu chi nhợt nhạt, tím lạnh là biểu hiện của thiếu máu chi, có thể gặp trong nhiều nguyên nhân khác ngoài chấn thương động mạch (sốc, lạnh, co mạch).",
+    "Đúng: mất mạch ngoại vi là dấu hiệu lâm sàng trực tiếp, có giá trị nhất gợi ý động mạch ngoại vi bị tổn thương."
+   ],
+   "options": [
+    "Tê bì ngọn chi phía ngoại vi",
+    "Mất tín hiệu dòng chảy trên siêu âm Doppler",
+    "Đầu chi nhợt nhạt, tím lạnh",
+    "Động mạch ngoại vi không bắt được"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 4 (img_12)",
+   "subtopic": "img_12",
+   "text": "Triệu chứng nào sau đây có giá trị nhất để chẩn đoán chấn thương động mạch ngoại vi?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 3,
+   "explanation": "Bệnh nhân có bệnh cảnh sốc nhiễm khuẩn: nhiễm khuẩn ổ bụng (đau bụng, phản ứng thành bụng, sốt cao) kèm hạ huyết áp, lactat máu tăng cao (6 mmol/L) và không đáp ứng sau khi đã bù 1000 ml dịch tinh thể trong 1 giờ, CVP đã 10 mmHg. Khi bù dịch ban đầu không khôi phục được huyết áp và tưới máu, bước tiếp theo là dùng thuốc vận mạch, trong đó noradrenaline là thuốc vận mạch hàng đầu trong sốc nhiễm khuẩn, phối hợp với bù dịch duy trì. (Kiểm soát ổ nhiễm khuẩn ngoại khoa vẫn cần được xử trí song song, nhưng câu hỏi chỉ hỏi điều trị nội khoa tiếp theo.)",
+   "id": "NKOCR-72",
+   "option_explanations": [
+    "Dobutamine là thuốc tăng co bóp cơ tim, dùng khi có suy tim hoặc cung lượng tim thấp; bệnh nhân này không có bằng chứng suy tim, vấn đề chính là giãn mạch do nhiễm khuẩn.",
+    "Đúng: noradrenaline là thuốc vận mạch hàng đầu trong sốc nhiễm khuẩn không đáp ứng với bù dịch, dùng phối hợp với bù dịch duy trì.",
+    "Ngừng bù dịch hoàn toàn là sai: bệnh nhân vẫn cần duy trì dịch song song với vận mạch để bảo đảm thể tích tuần hoàn và tưới máu mô.",
+    "Chỉ tiếp tục bù dịch mà không dùng vận mạch sẽ làm chậm việc khôi phục huyết áp khi bệnh nhân đã không đáp ứng với 1000 ml dịch ban đầu và lactat vẫn cao."
+   ],
+   "options": [
+    "Dobutamine phối hợp bù dịch duy trì",
+    "Noradrenaline phối hợp bù dịch duy trì",
+    "Ngừng bù dịch và dùng vận mạch",
+    "Tiếp tục bù 1000 ml dịch tinh thể"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 5 (img_12)",
+   "subtopic": "img_12",
+   "text": "Bệnh nhân nam 55 tuổi tiền sử khỏe mạnh, vào viện vì bị sốt, đau bụng và nôn 2 ngày gần đây. Ngày nay xuất hiện sốt kèm theo nên vào viện. Khi kiểm tra thấy các dấu hiệu quan trọng của anh ấy như sau:\nTỉnh táo, tiếp xúc tốt; nhiệt độ 39 độ C; tần số thở 26 lần/phút; nhịp tim 100 lần/phút; huyết áp 90/60 mmHg; độ bão hòa oxy trong không khí 94%; bụng chướng; phản ứng thành bụng (+); sau khi bù 1000 ml dung dịch tinh thể trong 1 giờ, các dấu hiệu trên không cải thiện; lactat máu 6 mmol/L, CVP 10 mmHg. Điều trị nội khoa thích hợp nhất cần thực hiện tiếp theo ở người bệnh này là gì?",
+   "topic": "Nhiễm khuẩn, sốc nhiễm khuẩn và qSOFA",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Ung thư dạ dày đã thâm nhiễm tụy (xâm lấn tạng lân cận) và gây hẹp đường xuống với nôn xa bữa ăn, khối cứng chắc kém di động, thể trạng suy kiệt: đây là ung thư giai đoạn tiến triển, không còn khả năng cắt bỏ triệt để. Điều trị phù hợp nhất là phẫu thuật giảm nhẹ nối vị tràng (nối dạ dày với hỗng tràng) để dẫn lưu thức ăn qua chỗ hẹp, giúp bệnh nhân ăn uống được và giảm nôn.",
+   "id": "NKOCR-73",
+   "option_explanations": [
+    "Cắt dạ dày vét hạch là phẫu thuật triệt để, không thực hiện được khi khối u đã thâm nhiễm tụy và không còn ranh giới cắt bỏ an toàn.",
+    "Mở thông hỗng tràng chỉ để nuôi ăn qua ống, không giải quyết được tình trạng tắc nghẽn gây nôn xa bữa ăn do hẹp đường xuống.",
+    "Cắt dạ dày kèm cắt phần tụy xâm lấn là phẫu thuật quá rộng, nguy cơ cao ở bệnh nhân suy kiệt, không phải lựa chọn phù hợp cho ung thư đã tiến triển này.",
+    "Đúng: nối vị tràng là phẫu thuật giảm nhẹ, tạo đường dẫn lưu thức ăn qua chỗ hẹp, phù hợp với ung thư dạ dày tiến triển không cắt được."
+   ],
+   "options": [
+    "Phẫu thuật cắt dạ dày vét hạch",
+    "Phẫu thuật mở thông hỗng tràng",
+    "Phẫu thuật cắt dạ dày + tụy xâm lấn",
+    "Phẫu thuật nối vị tràng"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 6 (img_12)",
+   "subtopic": "img_12",
+   "text": "Bệnh nhân nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài tháng nay, nôn xa bữa ăn, không sốt, không vàng mắt vàng da; khám thấy thể trạng suy kiệt, thượng vị có khối cứng chắc, kém di động; nội soi dạ dày thấy toàn bộ hang vị thân vị thâm nhiễm cứng, hẹp đường xuống, sinh thiết cho kết quả ung thư biểu mô tuyến dày; chụp CT scanner ổ bụng thấy khối u thân hang vị thâm nhiễm tụy. Lựa chọn điều trị nào sau đây là phù hợp nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Áp xe gan amip điển hình với đau hạ sườn phải, sốt, gan to và đau (nghiệm pháp rung gan dương tính), sờ thấy khối mềm vùng hạ sườn phải. Alpha FP 5 ng/ml ở mức bình thường giúp loại trừ các ung thư gan tiết AFP. Đây là bệnh cảnh nhiễm khuẩn khu trú của gan, không phải khối u.",
+   "id": "NKOCR-74",
+   "option_explanations": [
+    "Ung thư nguyên bào gan chủ yếu gặp ở trẻ em và thường kèm alpha FP tăng rất cao, không phù hợp với bệnh nhân 56 tuổi có AFP bình thường.",
+    "Tăng sản tuyến khu trú của gan thường là tổn thương lành tính, ít khi gây sốt và đau hạ sườn phải cấp tính kèm rung gan dương tính.",
+    "Đúng: đau hạ sườn phải, sốt, gan to đau, rung gan dương tính, khối mềm, AFP bình thường phù hợp với áp xe gan amip.",
+    "Ung thư tế bào gan nguyên phát thường kèm alpha FP tăng cao và tiến triển mạn tính trên nền xơ gan, không phù hợp với AFP 5 ng/ml và bệnh cảnh sốt cấp này."
+   ],
+   "options": [
+    "Ung thư nguyên bào gan",
+    "Tăng sản tuyến khu trú của gan",
+    "Áp xe gan amip",
+    "Ung thư tế bào gan nguyên phát"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 1 (img_13)",
+   "subtopic": "img_13",
+   "text": "Bệnh nhân nữ, 56 tuổi, ở nhà đau bụng vùng hạ sườn phải, kèm theo sốt. Khám thấy gan to dưới bờ sườn, khối vùng hạ sườn phải, mật độ mềm, nghiệm pháp rung gan dương tính. Xét nghiệm alpha FP cho kết quả 5 ng/ml. Chẩn đoán nào sau đây là phù hợp nhất ở bệnh nhân này?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Ung thư dạ dày đã thâm nhiễm tụy và gây hẹp đường xuống với nôn xa bữa ăn, khối cứng chắc kém di động, thể trạng suy kiệt: đây là ung thư giai đoạn tiến triển, không còn khả năng cắt bỏ triệt để. Điều trị phù hợp nhất là phẫu thuật giảm nhẹ nối vị tràng (nối dạ dày với hỗng tràng) để dẫn lưu thức ăn qua chỗ hẹp, giúp bệnh nhân ăn uống được và giảm nôn. (Đây là cùng một tình huống lâm sàng với NKOCR-73, chỉ khác thứ tự các lựa chọn.)",
+   "id": "NKOCR-75",
+   "option_explanations": [
+    "Cắt dạ dày vét hạch là phẫu thuật triệt để, không thực hiện được khi khối u đã thâm nhiễm tụy và không còn ranh giới cắt bỏ an toàn.",
+    "Cắt dạ dày kèm cắt phần tụy xâm lấn là phẫu thuật quá rộng, nguy cơ cao ở bệnh nhân suy kiệt, không phải lựa chọn phù hợp cho ung thư đã tiến triển này.",
+    "Đúng: nối vị tràng là phẫu thuật giảm nhẹ, tạo đường dẫn lưu thức ăn qua chỗ hẹp, phù hợp với ung thư dạ dày tiến triển không cắt được.",
+    "Mở thông hỗng tràng chỉ để nuôi ăn qua ống, không giải quyết được tình trạng tắc nghẽn gây nôn xa bữa ăn do hẹp đường xuống."
+   ],
+   "options": [
+    "Phẫu thuật cắt dạ dày vét hạch",
+    "Phẫu thuật cắt dạ dày + tụy xâm lấn",
+    "Phẫu thuật nối vị tràng",
+    "Phẫu thuật mở thông hỗng tràng"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 2 (img_13)",
+   "subtopic": "img_13",
+   "text": "Bệnh nhân nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài tháng nay, nôn xa bữa ăn, không sốt, không vàng mắt vàng da; khám thấy thể trạng suy kiệt, thượng vị có khối cứng chắc, kém di động; nội soi dạ dày thấy toàn bộ hang vị thân vị thâm nhiễm cứng, hẹp đường xuống, sinh thiết cho kết quả ung thư biểu mô tuyến dày; chụp CT scanner ổ bụng thấy khối u thân hang vị thâm nhiễm tụy. Lựa chọn điều trị nào sau đây là phù hợp nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Dấu hiệu “tháo cống” là khi thăm trực tràng và kích thích hậu môn, phân và hơi ứ đọng phía trên đoạn ruột vô hạch thoát ra ồ ạt như tháo cống. Đây là dấu hiệu đặc trưng của bệnh Hirschsprung: đoạn trực tràng - đại tràng dưới không có hạch thần kinh nên không giãn nở, phân ứ lại phía trên; khi nong hậu môn, phân ứ được giải phóng đột ngột.",
+   "id": "NKOCR-76",
+   "option_explanations": [
+    "Teo ruột non gây tắc ruột cơ học hoàn toàn với bụng chướng và nôn, nhưng thăm trực tràng không cho dấu hiệu tháo cống đặc trưng.",
+    "Đúng: dấu hiệu tháo cống sau kích thích hậu môn là đặc trưng của bệnh Hirschsprung do đoạn ruột vô hạch.",
+    "Teo tá tràng gây nôn nhiều và bụng chướng ở trẻ sơ sinh, nhưng không có dấu hiệu tháo cống khi thăm trực tràng.",
+    "Viêm phúc mạc bào thai gây tắc ruột kèm tràn dịch tinh hoàn (xem NKOCR-70), không biểu hiện bằng dấu hiệu tháo cống."
+   ],
+   "options": [
+    "Teo ruột non.",
+    "Bệnh Hirschsprung.",
+    "Teo tá tràng",
+    "Viêm phúc mạc bào thai."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 3 (img_13)",
+   "subtopic": "img_13",
+   "text": "Trẻ nam 02 ngày tuổi; sinh non tháng; không ỉa phân su; bụng chướng căng, có tuần hoàn bàng hệ, nôn nhiều. Thăm trực tràng và kích thích hậu môn bằng sonde Nelaton thấy có dấu hiệu “tháo cống”. Dấu hiệu này là đặc trưng của bệnh nào sau đây?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Sa trực tràng là tình trạng trực tràng lộn ra ngoài qua hậu môn; khối sa có thể bị nghẹt (kẹt, không đẩy lên được), phù nề, thiếu máu nuôi dưỡng và hoại tử nếu không được xử trí kịp thời. Nghẹt là biến chứng cấp tính điển hình của sa trực tràng.",
+   "id": "NKOCR-78",
+   "option_explanations": [
+    "Ung thư trực tràng dưới là bệnh lý riêng của trực tràng, không phải là biến chứng của sa trực tràng.",
+    "Áp xe hậu môn là nhiễm khuẩn vùng hậu môn - trực tràng, không phải là biến chứng đặc trưng của sa trực tràng.",
+    "Quá phát van hậu môn không phải là biến chứng được ghi nhận của sa trực tràng.",
+    "Đúng: khối trực tràng sa ra ngoài có thể bị nghẹt, phù nề và thiếu máu nuôi dưỡng."
+   ],
+   "options": [
+    "Ung thư trực tràng dưới.",
+    "Áp xe hậu môn.",
+    "Quá phát van hậu môn.",
+    "Thoát vị hậu môn nghẹt."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 5 (img_13)",
+   "subtopic": "img_13",
+   "text": "Biến chứng nào sau đây có thể gặp ở bệnh lý sa trực tràng?",
+   "topic": "Hậu môn – trực tràng — trĩ, sa trực tràng",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Vết thương 1/3 giữa cánh tay có thể kèm tổn thương các dây thần kinh đi trong cánh tay (thần kinh giữa, thần kinh trụ, thần kinh quay); tổn thương thần kinh gây tê bì và mất cảm giác ở vùng da do thần kinh đó chi phối phía dưới tổn thương. Đây là triệu chứng thần kinh cần khám để đánh giá mức độ tổn thương kèm theo của vết thương chi trên.",
+   "id": "NKOCR-79",
+   "option_explanations": [
+    "Đúng: tê bì, mất cảm giác phía dưới tổn thương phù hợp với tổn thương thần kinh kèm theo vết thương cánh tay.",
+    "Đầu ngón tay nhợt nhạt kèm búp ngón không xẹp là mô tả mâu thuẫn và không phải triệu chứng điển hình được hỏi ở đây.",
+    "Các ngón tay đau nhức nhưng cử động bình thường không đặc trưng cho tổn thương thần kinh hay mạch máu sau vết thương cánh tay.",
+    "Động mạch quay bắt yếu gợi ý tổn thương động mạch; đề gốc khoanh đáp án về triệu chứng thần kinh, và stem không mô tả bằng chứng thiếu máu chi rõ rệt (đã băng ép cầm máu, giờ thứ 25)."
+   ],
+   "options": [
+    "Tê bì, mất cảm giác dưới tổn thương.",
+    "Đầu ngón tay nhợt nhạt, nhưng búp ngón không xẹp.",
+    "Các ngón tay đau nhức, cử động bình thường.",
+    "Động mạch quay bắt yếu."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 6 (img_13)",
+   "subtopic": "img_13",
+   "text": "Người bệnh nam 20 tuổi, vào viện với lí do vết thương 1/3 giữa cánh tay trái do tai nạn lao động giờ thứ 25, đã được băng ép cầm máu. Triệu chứng nào sau đây có thể gặp ở người bệnh này?",
+   "topic": "Chấn thương và cấp cứu ngoại khoa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Sỏi ống mật chủ (hình tăng âm kèm bóng cản trong lòng ống mật chủ) gây tắc mật: vàng da tăng dần, sốt, gan to, túi mật to. Áp lực đường mật tăng làm mật rò rỉ qua thành đường mật hoặc túi mật vào ổ phúc mạc, gây thấm mật phúc mạc: bụng trướng, cảm ứng phúc mạc và dịch quanh túi mật trên siêu âm. Đây là biến chứng của sỏi ống mật chủ gây viêm phúc mạc do mật, phù hợp nhất với toàn bộ bệnh cảnh.",
+   "id": "NKOCR-80",
+   "option_explanations": [
+    "Viêm tụy cấp do sỏi ống mật chủ thường biểu hiện bằng đau thượng vị dữ dội lan ra sau lưng kèm nôn nhiều, không phải bệnh cảnh thấm mật gây cảm ứng phúc mạc lan tỏa này.",
+    "Áp xe đường mật do sỏi ống mật chủ là ổ mủ khu trú trong đường mật, siêu âm sẽ thấy ổ giảm âm dạng nang, không phải hình ảnh thấm mật phúc mạc với dịch quanh túi mật.",
+    "Đúng: sỏi ống mật chủ gây tắc mật, áp lực đường mật tăng làm mật thấm vào phúc mạc, gây bụng trướng, cảm ứng phúc mạc và dịch quanh túi mật.",
+    "Chảy máu đường mật do sỏi ống mật chủ thường có tam chứng đau hạ sườn phải, vàng da và chảy máu tiêu hóa, không có trong bệnh cảnh này."
+   ],
+   "options": [
+    "Viêm tụy cấp do sỏi ống mật chủ.",
+    "Áp xe đường mật do sỏi ống mật chủ.",
+    "Thấm mật phúc mạc do sỏi ống mật chủ.",
+    "Chảy máu đường mật do sỏi ống mật chủ."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 7 (img_13)",
+   "subtopic": "img_13",
+   "text": "Bệnh nhân nữ 78 tuổi, đau hạ sườn phải, sốt, vàng da tăng dần, bụng trướng, có cảm ứng phúc mạc. Khám thấy gan to, túi mật to. Siêu âm có hình ảnh tăng âm kèm bóng cản trong lòng ống mật chủ, dịch quanh túi mật. Chẩn đoán nào là phù hợp nhất ở bệnh nhân này?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Bệnh nhân ung thư gan trên nền xơ gan Child-Pugh C (xơ gan mất bù nặng) với cổ chướng số lượng nhiều gây khó thở: vấn đề cấp bách nhất lúc này là tràn dịch màng bụng làm bệnh nhân khó thở, cần giải quyết triệu chứng bằng chọc hút dịch ổ bụng để giảm áp lực ổ bụng và cải thiện hô hấp. Các phương pháp điều trị khối u (đốt sóng cao tần, cắt gan, hóa tắc mạch gan) đều không phù hợp ở bệnh nhân xơ gan Child-Pugh C mất bù và cũng không giải quyết được khó thở do cổ chướng.",
+   "id": "NKOCR-81",
+   "option_explanations": [
+    "Đốt sóng cao tần u gan là điều trị tại chỗ khối u, không phù hợp ở bệnh nhân xơ gan Child-Pugh C và không giải quyết được cổ chướng gây khó thở.",
+    "Phẫu thuật cắt gan chống chỉ định ở bệnh nhân xơ gan Child-Pugh C vì nguy cơ suy gan sau mổ rất cao.",
+    "Đúng: chọc hút dịch ổ bụng giải quyết cổ chướng số lượng nhiều đang gây khó thở, là xử trí tốt nhất lúc này cho bệnh nhân xơ gan mất bù.",
+    "Hóa tắc mạch gan đã điều trị trước đó và chỉ đáp ứng một phần; lặp lại hóa tắc mạch không giải quyết được cổ chướng gây khó thở và nguy hiểm ở bệnh nhân Child-Pugh C."
+   ],
+   "options": [
+    "Đốt sóng cao tần u gan",
+    "Phẫu thuật cắt gan",
+    "Chọc hút dịch ổ bụng",
+    "Hóa tắc mạch gan"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 8 (img_13 + img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Bệnh nhân nam, 60 tuổi, vẫn làm các hoạt động tự vệ sinh cá nhân, tiền sử viêm gan B được chẩn đoán ung thư gan nguyên phát T3N0M0/xơ gan Child-Pugh C, đã điều trị hóa tắc mạch gan, bệnh nhân đáp ứng một phần. Đợt này chụp cắt lớp vi tính cho thấy u gan phải 1 ổ kích thước 5 cm, hoại tử bán phần, dịch cổ chướng số lượng nhiều, không có huyết khối tĩnh mạch cửa. Tràn dịch màng bụng làm bệnh nhân khó thở. Hướng xử trí nào sau đây là tốt nhất cho bệnh nhân?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 3,
+   "explanation": "Ung thư gan nguyên phát trên nền xơ gan gây vàng da do ứ mật/tắc mật trong gan: da vàng xạm (vàng da sậm màu do ứ mật mạn tính) và bilirubin trực tiếp chiếm phần lớn trong bilirubin toàn phần (50 trên 70 micro mol/L), tức vàng da chủ yếu do bilirubin trực tiếp tăng. Ngược lại, vàng da với bilirubin trực tiếp thấp (10 trên 70) là vàng da do bilirubin gián tiếp, gặp trong tan máu hoặc vàng da trước gan, không phù hợp với ung thư gan/xơ gan.",
+   "id": "NKOCR-82",
+   "option_explanations": [
+    "Da vàng rơm kèm bilirubin trực tiếp thấp (10 trên 70) là kiểu vàng da do bilirubin gián tiếp, không phù hợp với ung thư gan/xơ gan.",
+    "Bilirubin trực tiếp cao (50 trên 70) thì phù hợp với ứ mật, nhưng da vàng rơm không phải màu da điển hình của vàng da ứ mật mạn tính trong xơ gan.",
+    "Da vàng xạm thì phù hợp với ứ mật mạn tính, nhưng bilirubin trực tiếp thấp (10 trên 70) lại là kiểu vàng da do bilirubin gián tiếp.",
+    "Đúng: da vàng xạm kèm bilirubin trực tiếp chiếm phần lớn (50 trên 70 micro mol/L) phù hợp với vàng da ứ mật trong ung thư gan nguyên phát/xơ gan."
+   ],
+   "options": [
+    "Da vàng rơm, xét nghiệm Billirubin toàn phần: 70 micro mol/L, trực tiếp: 10 micro mol/L.",
+    "Da vàng rơm, xét nghiệm Billirubin toàn phần: 70 micro mol/L, trực tiếp: 50 micro mol/L.",
+    "Da vàng xạm, xét nghiệm Billirubin toàn phần: 70 micro mol/L, trực tiếp: 10 micro mol/L.",
+    "Da vàng xạm, xét nghiệm Billirubin toàn phần: 70 micro mol/L, trực tiếp: 50 micro mol/L."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 34 (img_14, Trang 105)",
+   "subtopic": "Trang 105",
+   "text": "Những triệu chứng nào sau đây là phù hợp với bệnh nhân được chẩn đoán là ung thư gan nguyên phát/xơ gan?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Viêm tụy cấp do sỏi ống mật chủ là viêm tụy do tắc nghẽn: sỏi kẹt ở ống mật chủ gây ứ mật và viêm tụy. Cần giải quyết nguyên nhân tắc nghẽn bằng nội soi mật tụy ngược dòng (ERCP) cấp cứu để lấy sỏi, dẫn lưu đường mật; chỉ điều trị nội khoa đơn thuần không giải quyết được sỏi gây tắc. (Đề gốc in “nối soi” ở lựa chọn B — lỗi in trên đề, giữ nguyên theo bản OCR; đúng chuyên môn là “nội soi mật tụy ngược dòng”.)",
+   "id": "NKOCR-83",
+   "option_explanations": [
+    "Điều trị nội khoa đơn thuần không lấy được sỏi gây tắc ống mật chủ, là nguyên nhân gây viêm tụy cấp ở bệnh nhân này.",
+    "Đúng: nội soi mật tụy ngược dòng cấp cứu lấy sỏi và dẫn lưu đường mật, giải quyết nguyên nhân tắc nghẽn gây viêm tụy cấp do sỏi ống mật chủ.",
+    "Can thiệp ngoại khoa cấp cứu (mổ mở) không phải là lựa chọn đầu tay khi có thể lấy sỏi qua nội soi mật tụy ngược dòng.",
+    "Điều trị nội khoa rồi mổ có trì hoãn để lại sỏi gây tắc, viêm tụy có thể tiếp tục tiến triển; cần giải quyết tắc nghẽn sớm bằng nội soi."
+   ],
+   "options": [
+    "Điều trị nội khoa đơn thuần",
+    "Tiến hành nối soi mật tụy ngược dòng cấp cứu",
+    "Can thiệp ngoại khoa cấp cứu",
+    "Điều trị nội khoa, mổ có trì hoãn."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 35 (img_14, Trang 105)",
+   "subtopic": "Trang 105",
+   "text": "Người bệnh nữ 60 tuổi, đau dữ dội thượng vị lan ra sau lưng kèm theo nôn nhiều; vào viện được khám và chẩn đoán viêm tụy cấp do sỏi ống mật chủ. Hướng điều trị nào phù hợp với người bệnh này?",
+   "topic": "Viêm tụy cấp",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Áp xe gan đường mật và viêm mủ đường mật đều là nhiễm khuẩn đường mật do sỏi ống mật chủ, nên các xét nghiệm máu (máu lắng, prothrombin, phosphatase kiềm, SGOT, SGPT) và nuôi cấy dịch mật đều có thể thay đổi tương tự ở cả hai bệnh. Chỉ có chẩn đoán hình ảnh (siêu âm và chụp cắt lớp vi tính gan - mật - tụy) mới thấy được ổ áp xe khu trú trong nhu mô gan, từ đó phân biệt áp xe gan đường mật với viêm mủ đường mật lan tỏa không có ổ áp xe.",
+   "id": "NKOCR-84",
+   "option_explanations": [
+    "Chọc hút dịch mật nuôi cấy phân lập vi khuẩn có thể dương tính ở cả hai bệnh vì cùng là nhiễm khuẩn đường mật, nên không phân biệt được.",
+    "Máu lắng tăng và tỷ lệ prothrombin giảm là dấu hiệu viêm và rối loạn chức năng gan chung, gặp ở cả hai bệnh.",
+    "Phosphatase kiềm tăng và SGOT, SGPT tăng cao là dấu hiệu ứ mật và tổn thương tế bào gan, gặp ở cả hai bệnh do cùng có sỏi ống mật chủ.",
+    "Đúng: siêu âm và chụp cắt lớp vi tính thấy được ổ áp xe khu trú trong gan, phân biệt áp xe gan đường mật với viêm mủ đường mật."
+   ],
+   "options": [
+    "Chọc hút lấy dịch mật nuôi cấy phân lập vi khuẩn.",
+    "Xét nghiệm máu: Máu lắng tăng; tỷ lệ Prothrombin giảm",
+    "Xét nghiệm máu: Phosphatase kiềm tăng; SGOT, SGPT tăng cao.",
+    "Siêu âm và chụp cắt lớp vi tính gan – mật – tụy"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 36 (img_14, Trang 105)",
+   "subtopic": "Trang 105",
+   "text": "Cận lâm sàng nào sau đây để chẩn đoán phân biệt áp xe gan đường mật do sỏi ống mật chủ với viêm mủ đường mật?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Thoát vị bẹn gián tiếp là khối thoát vị đi qua lỗ bẹn sâu, dọc theo ống bẹn và ra lỗ bẹn nông, nên khi thăm khám qua lỗ bẹn nông đầu ngón tay chạm được khối phồng; thường gặp ở người trẻ. Khối to lên khi vận động/tăng áp lực ổ bụng và nhỏ đi khi nghỉ ngơi, không có dấu hiệu nghẹt (không đau dữ dội, không căng cứng, vẫn thay đổi kích thước theo tư thế), nên đây là thoát vị bẹn thường (không nghẹt) gián tiếp bên trái.",
+   "id": "NKOCR-85",
+   "option_explanations": [
+    "Thoát vị bẹn trực tiếp thoát vị qua thành sau ống bẹn (tam giác Hesselbach), không đi qua lỗ bẹn nông nên không chạm đầu ngón tay khi thăm khám qua lỗ bẹn nông; thường gặp ở người lớn tuổi.",
+    "Thoát vị bẹn nghẹt trực tiếp vừa sai về loại (trực tiếp) vừa sai về tình trạng: khối nghẹt sẽ căng, đau, không nhỏ đi khi nghỉ ngơi.",
+    "Thoát vị bẹn nghẹt gián tiếp sai về tình trạng: khối nghẹt không nhỏ đi khi nghỉ ngơi và thường đau, căng cứng.",
+    "Đúng: thoát vị gián tiếp qua lỗ bẹn nông, khối thay đổi theo áp lực ổ bụng và tư thế, không có dấu hiệu nghẹt."
+   ],
+   "options": [
+    "Thoát vị bẹn thường trực tiếp bên trái",
+    "Thoát vị bẹn nghẹt trực tiếp bên trái",
+    "Thoát vị bẹn nghẹt gián tiếp bên trái",
+    "Thoát vị bẹn thường gián tiếp bên trái"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 37 (img_14, Trang 105)",
+   "subtopic": "Trang 105",
+   "text": "Bệnh nhân nam 22 tuổi vào viện với lý do xuất hiện khối phồng vùng bẹn trái, to lên khi vận động, nhỏ đi khi nghỉ ngơi, khi tăng áp lực ổ bụng, thấy kích thước khối này tăng lên, khối phồng chạm đầu ngón tay khi thăm khám qua lỗ bẹn nông. Chẩn đoán sơ bộ nào sau đây là phù hợp nhất ở bệnh nhân này?",
+   "topic": "Thoát vị bẹn – đùi",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Đây là ung thư dạ dày sớm: khối sùi nhỏ 0,5 cm, khu trú ở bề mặt niêm mạc dạ dày trên siêu âm nội soi, chưa xâm lấn sâu, CT ổ bụng không thấy bất thường (không hạch, không di căn). Với ung thư dạ dày sớm khu trú niêm mạc, kích thước nhỏ, cắt khối u tại chỗ qua nội soi can thiệp là đủ để lấy bỏ tổn thương mà vẫn bảo tồn dạ dày, tránh một cuộc mổ cắt dạ dày lớn không cần thiết.",
+   "id": "NKOCR-86",
+   "option_explanations": [
+    "Mổ mở cắt dạ dày vét hạch là phẫu thuật lớn, quá mức cần thiết cho ung thư sớm chỉ khu trú ở niêm mạc.",
+    "Mổ cắt dạ dày rồi hóa trị bổ trợ là điều trị cho ung thư giai đoạn tiến triển, không phù hợp với ung thư sớm khu trú niêm mạc.",
+    "Đúng: ung thư dạ dày sớm, khối nhỏ 0,5 cm khu trú niêm mạc, cắt tại chỗ qua nội soi can thiệp là lựa chọn tốt nhất.",
+    "Mổ nội soi cắt dạ dày vét hạch vẫn là cắt bỏ dạ dày, quá mức cần thiết khi tổn thương chỉ khu trú ở bề mặt niêm mạc và có thể cắt qua nội soi."
+   ],
+   "options": [
+    "Mổ mở cắt dạ dày vét hạch",
+    "Mổ cắt dạ dày rồi hóa trị bổ trợ",
+    "Cắt khối u tại chỗ qua nội soi can thiệp",
+    "Mổ nội soi cắt dạ dày, vét hạch"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 38 (img_14, Trang 105)",
+   "subtopic": "Trang 105",
+   "text": "Bệnh nhân nữ 65 tuổi, tiền sử khỏe mạnh, vào viện với các triệu chứng đau thượng vị vài ngày nay, không nôn, không sốt, không vàng mắt vàng da, khám thấy thể trạng trung bình, bụng không chướng, không sờ thấy u; nội soi dạ dày thấy có khối sùi kích thước 0,5 cm góc bờ cong nhỏ, sinh thiết là ung thư biểu mô tuyến; chụp CT scanner ổ bụng không thấy bất thường, siêu âm nội soi thấy khối u khu trú ở bề mặt niêm mạc dạ dày. Lựa chọn điều trị nào cho bệnh nhân này là tốt nhất?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Thang qSOFA (Seymour 2016) gồm đúng 3 tiêu chí: ý thức (GCS < 15), tần số thở ≥ 22 lần/phút và huyết áp tâm thu ≤ 100 mmHg. Trong ca này, 3 dấu hiệu tương ứng là (1) ý thức, (3) tần số thở 26 lần/phút và (5) huyết áp tâm thu 90 mmHg. Bệnh nhân tỉnh táo (GCS 15) nên tiêu chí ý thức không ghi điểm, nhưng ý thức vẫn là một trong 3 tiêu chí dùng để lượng giá; 2 tiêu chí bất thường ở đây là thở nhanh và tụt huyết áp, tức qSOFA = 2 điểm.",
+   "id": "NKOCR-87",
+   "option_explanations": [
+    "Nhiệt độ, nhịp tim và SpO2 không nằm trong 3 tiêu chí của qSOFA.",
+    "Đúng 3 tiêu chí của qSOFA: ý thức (1), tần số thở (3) và huyết áp tâm thu (5).",
+    "Nhiệt độ (2) không phải là tiêu chí của qSOFA, dù ý thức (1) và tần số thở (3) đúng.",
+    "Nhiệt độ (2) không phải là tiêu chí của qSOFA, dù tần số thở (3) và huyết áp (5) đúng."
+   ],
+   "options": [
+    "(2); (4); (6)",
+    "(1); (3); (5)",
+    "(1); (2); (3)",
+    "(2); (3); (5)"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 39 (img_14, Trang 105)",
+   "subtopic": "Trang 105",
+   "text": "Bệnh nhân nam 55 tuổi tiền sử khỏe mạnh, vào viện vì bị sốt, đau bụng và nôn 2 ngày gần đây. Ngày nay xuất hiện sốt kèm theo nên vào viện. Khi kiểm tra thấy các dấu hiệu quan trọng của anh ấy như sau: (1). Tỉnh táo, tiếp xúc tốt (2). Nhiệt độ 38 độ C (3). Tần số thở 26 lần/phút (4). Nhịp tim 100 lần/phút (5). Huyết áp 90/60 mmHg (6). Độ bão hòa oxy trong không khí 94%. Kết hợp những dấu hiệu nào được dùng để lượng giá điểm qSOFA của người bệnh trên?",
+   "topic": "Nhiễm khuẩn, sốc nhiễm khuẩn và qSOFA",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Có đủ bằng chứng thiếu máu chi: đầu ngón tay nhợt nhạt, động mạch quay bắt yếu, Doppler mất tín hiệu đoạn 1/3 dưới động mạch cánh tay. Tuy nhiên các ngón tay vẫn cử động được, chỉ đau nhức và tê bì, tức chức năng vận động còn, cảm giác chưa mất hoàn toàn — thiếu máu chưa tới mức hoại tử không hồi phục, nhưng cũng không thể gọi là hồi phục hoàn toàn vì đã có dấu hiệu thiếu máu rõ. Vì vậy mức độ phù hợp nhất là thiếu máu chi còn hồi phục một phần.",
+   "id": "NKOCR-88",
+   "option_explanations": [
+    "Thiếu máu không còn hồi phục đòi hỏi mất vận động, mất cảm giác hoàn toàn hoặc dấu hiệu hoại tử — bệnh nhân vẫn cử động được các ngón tay.",
+    "Đúng: có thiếu máu chi rõ (nhợt nhạt, mạch quay yếu, Doppler mất tín hiệu) nhưng vận động còn nên vẫn có khả năng hồi phục một phần.",
+    "Hồi phục hoàn toàn không đúng vì đã có bằng chứng thiếu máu chi khách quan (mạch quay yếu, Doppler mất tín hiệu).",
+    "Sai vì có đủ dấu hiệu thiếu máu chi: đầu ngón tay nhợt nhạt, động mạch quay bắt yếu, Doppler mất tín hiệu."
+   ],
+   "options": [
+    "Chấn thương động mạch cánh tay phải có thiếu máu chi, không còn hồi phục.",
+    "Chấn thương động mạch cánh tay phải có thiếu máu chi, còn hồi phục một phần.",
+    "Chấn thương động mạch cánh tay phải có thiếu máu chi, còn hồi phục hoàn toàn.",
+    "Chấn thương động mạch cánh tay phải không có thiếu máu chi."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 40 (img_14, Trang 105)",
+   "subtopic": "Trang 105",
+   "text": "Người bệnh nam, 20 tuổi, vào viện với lí do tai nạn giao thông giờ thứ 10. Sau tai nạn 1/3 dưới cánh tay phải sưng nề, đau nhiều, cánh tay phải biến dạng, lệch trục chi. Khám chi phía dưới tổn thương thấy: đầu ngón tay nhợt nhạt, động mạch quay bắt yếu. Các ngón tay cử động được, đau nhức, tê bì. Siêu âm Doppler thấy mất tín hiệu đoạn 1/3 dưới động mạch cánh tay phải. Chẩn đoán nào sau đây là phù hợp nhất với triệu chứng của người bệnh này?",
+   "topic": "Vết thương mạch máu, sốc và truyền máu",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Nguyên tắc xử trí vết thương phần mềm là làm sạch vết thương trước (loại bỏ dị vật, mô bẩn), sau đó đắp gạc vô trùng và băng lại để bảo vệ vết thương, cầm máu và phòng nhiễm khuẩn.",
+   "id": "NKOCR-89",
+   "option_explanations": [
+    "Oxy già không phải dung dịch rửa vết thương thường quy; rửa bằng oxy già gây tổn thương mô hạt và làm chậm liền vết thương.",
+    "Chỉ cố định và đắp gạc mà không làm sạch thì dị vật, mô bẩn còn lại trong vết thương, dễ nhiễm khuẩn.",
+    "Đúng trình tự: làm sạch vết thương, đắp gạc vô trùng rồi băng lại.",
+    "Đắp gạc mà không làm sạch vết thương trước thì không loại bỏ được tác nhân gây nhiễm khuẩn."
+   ],
+   "options": [
+    "Dùng oxy già rửa, đắp gạc vô trùng rồi băng lại",
+    "Cố định vết thương, đắp gạc rồi băng lại",
+    "Làm sạch vết thương, đắp gạc vô trùng rồi băng lại",
+    "Đắp gạc lên trên vết thương rồi băng lại"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 9 (img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Vết thương phần mềm được xử trí như thế nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Khối phồng vùng bẹn sa xuống bìu, không di động, kèm nôn, bụng chướng và X-quang có mức nước mức hơi là hình ảnh tắc ruột cơ học do thoát vị bẹn nghẹt: quai ruột kẹt trong ống bẹn gây tắc lưu thông. Siêu âm thấy cấu trúc dạng ống tiêu hóa trong ống bẹn củng cố rằng tạng nghẹt là ruột. Chưa có bằng chứng hoại tử (không có cảm ứng phúc mạc, chưa có dấu hiệu nhiễm khuẩn toàn thân hay hoại tử) nên chỉ kết luận tắc ruột do thoát vị bẹn nghẹt.",
+   "id": "NKOCR-90",
+   "option_explanations": [
+    "Đúng: thoát vị bẹn nghẹt với quai ruột kẹt gây tắc ruột cơ học (nôn, bụng chướng, mức nước mức hơi).",
+    "Không có bằng chứng tạng nghẹt là mạc nối (siêu âm thấy cấu trúc dạng ống tiêu hóa), và chưa có dấu hiệu hoại tử.",
+    "Xoắn tinh hoàn gây đau bìu cấp, không gây nôn kéo dài, bụng chướng hay mức nước mức hơi trên X-quang bụng.",
+    "Hoại tử ruột cần thêm dấu hiệu nặng (cảm ứng phúc mạc, nhiễm khuẩn, sốc); ở đây bụng chưa có cảm ứng phúc mạc nên chưa kết luận hoại tử."
+   ],
+   "options": [
+    "Tắc ruột do thoát vị bẹn nghẹt",
+    "Hoại tử mạc nối do thoát vị bẹn nghẹt",
+    "Xoắn tinh hoàn do thoát vị bẹn nghẹt",
+    "Hoại tử ruột do thoát vị bẹn nghẹt"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 10 (img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Trẻ nam 15 tháng tuổi vào viện vì quấy khóc nhiều, nôn giờ thứ 15. Khám thấy vùng bẹn trái có khối phồng sa xuống dưới bìu, không di động. Bụng chướng, không có cảm ứng phúc mạc. X-Quang bụng không chuẩn bị có hình ảnh mức nước mức hơi, siêu âm bẹn bìu thấy có hình ảnh cấu trúc tương tự ống tiêu hóa nằm trong ống bẹn. Chẩn đoán nào sau đây là phù hợp ở bệnh nhân này?",
+   "topic": "Thoát vị bẹn – đùi",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Đau hạ sườn phải, sốt, vàng da tăng dần gợi ý bệnh lý đường mật do sỏi ống mật chủ gây tắc nghẽn và nhiễm khuẩn. Siêu âm thấy nhiều ổ giảm âm trong lòng đường mật là hình ảnh các ổ áp xe khu trú trong đường mật — biến chứng nhiễm khuẩn nặng của sỏi ống mật chủ gây ứ đọng mật. Bụng trướng và gan to, túi mật to phù hợp với ứ mật kéo dài.",
+   "id": "NKOCR-91",
+   "option_explanations": [
+    "Viêm tụy cấp thường đau thượng vị lan ra sau lưng, kèm tăng men tụy; không giải thích được các ổ giảm âm trong lòng đường mật.",
+    "Thấm mật phúc mạc gây viêm phúc mạc với bụng cứng, cảm ứng phúc mạc rõ — không có trong ca này.",
+    "Chảy máu đường mật thường biểu hiện bằng tam chứng đau hạ sườn phải, vàng da và chảy máu tiêu hóa (nôn máu, phân đen) — không có ở đây.",
+    "Đúng: sỏi ống mật chủ gây tắc và nhiễm khuẩn đường mật, tạo nhiều ổ áp xe trong lòng đường mật thấy trên siêu âm."
+   ],
+   "options": [
+    "Viêm tụy cấp do sỏi ống mật chủ",
+    "Thấm mật phúc mạc do sỏi ống mật chủ",
+    "Chảy máu đường mật do sỏi ống mật chủ",
+    "Áp xe đường mật do sỏi ống mật chủ"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 11 (img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Bệnh nhân nữ 78 tuổi, đau hạ sườn phải, sốt, vàng da tăng dần, bụng trướng. Khám thấy gan to, túi mật to. Siêu âm có hình ảnh nhiều ổ giảm âm trong lòng đường mật. Chẩn đoán nào là phù hợp nhất ở bệnh nhân này?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 3,
+   "explanation": "Vàng da trong ung thư gan nguyên phát trên nền xơ gan là vàng da do tổn thương tế bào gan: bilirubin trực tiếp chiếm ưu thế trong bilirubin toàn phần (60 trên 70 micro mol/L), và vàng da kéo dài do bệnh gan mạn làm da vàng xạm (sẫm màu) chứ không vàng rơm tươi. Vì vậy đáp án đúng phải kết hợp da vàng xạm với bilirubin trực tiếp cao.",
+   "id": "NKOCR-92",
+   "option_explanations": [
+    "Bilirubin trực tiếp chiếm ưu thế thì đúng, nhưng da vàng rơm là màu vàng da của tan máu (bilirubin gián tiếp), không phù hợp với bệnh gan mạn.",
+    "Da vàng rơm và bilirubin trực tiếp thấp (20) đều gợi ý vàng da trước gan do tan máu, không phải vàng da do bệnh gan.",
+    "Da vàng xạm thì đúng với bệnh gan mạn, nhưng bilirubin trực tiếp chỉ 20 trên 70 nghĩa là bilirubin gián tiếp chiếm ưu thế — kiểu vàng da tan máu.",
+    "Đúng: da vàng xạm của bệnh gan mạn kết hợp bilirubin trực tiếp chiếm ưu thế (60/70), phù hợp vàng da do tổn thương tế bào gan."
+   ],
+   "options": [
+    "Da vàng rơm, xét nghiệm Bilirubin toàn phần: 70 micro mol/L, trực tiếp: 60 micro mol/L.",
+    "Da vàng rơm, xét nghiệm Bilirubin toàn phần: 70 micro mol/L, trực tiếp: 20 micro mol/L.",
+    "Da vàng xạm, xét nghiệm Bilirubin toàn phần: 70 micro mol/L, trực tiếp: 20 micro mol/L.",
+    "Da vàng xạm, xét nghiệm Bilirubin toàn phần: 70 micro mol/L, trực tiếp: 60 micro mol/L."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 12 (img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Những triệu chứng nào sau đây là phù hợp với bệnh nhân được chẩn đoán là ung thư gan nguyên phát/ xơ gan?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Không ỉa phân su sau 24 giờ, nôn nhiều và bụng chướng dần là tắc ruột sơ sinh. Thăm trực tràng chỉ thấy các kết thể nhầy trắng mà không có phân su cho thấy đoạn ruột dưới chỗ tắc trống rỗng, không có phân su đi xuống được — phù hợp với teo ruột: lòng ruột bị gián đoạn bẩm sinh nên phân su không thể xuống tới trực tràng, chỉ còn chất nhầy do niêm mạc đoạn ruột dưới tiết ra.",
+   "id": "NKOCR-93",
+   "option_explanations": [
+    "Hội chứng nút nhầy phân su gây tắc do nút phân su đặc; thăm trực tràng thường thấy nút phân su và sau khi nút được tống ra thì tắc ruột giải quyết — không phù hợp với trực tràng chỉ có kết thể nhầy trắng.",
+    "Bệnh Hirschsprung cũng gây chậm ỉa phân su, nhưng thăm trực tràng thường thấy bóng trực tràng rỗng và khi rút tay thăm thì phân khí phụt ra; hình ảnh chỉ có kết thể nhầy trắng gợi ý lòng ruột bị gián đoạn hơn.",
+    "Viêm phúc mạc bào thai là hậu quả thủng ruột trong tử cung, thường kèm vôi hóa phúc mạc và tràn dịch; không giải thích được trực tràng chỉ có kết thể nhầy trắng.",
+    "Đúng: teo ruột làm gián đoạn lòng ruột nên phân su không xuống được trực tràng, chỉ còn chất nhầy trắng ở đoạn ruột dưới chỗ teo."
+   ],
+   "options": [
+    "Tắc ruột do hội chứng nút nhầy phân su",
+    "Tắc ruột do bệnh Hirschsprung.",
+    "Tắc ruột sơ sinh do viêm phúc mạc bào thai.",
+    "Tắc ruột sơ sinh do teo ruột."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 13 (img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Trẻ nữ sinh non tháng, sau sinh nôn nhiều, bụng chướng dần. Không ỉa phân su sau 24h. Thăm trực tràng không thấy có phân su mà chỉ có các kết thể nhầy trắng. Triệu chứng trên có giá trị để hướng tới bệnh cảnh tắc ruột sơ sinh nào?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Ung thư gan nguyên phát trên nền xơ gan thường diễn tiến âm thầm: sốt nhẹ kéo dài, đôi khi sốt cao dai dẳng do hoại tử u hoặc bội nhiễm, bụng chướng do cổ trướng (tăng áp cửa và suy chức năng gan), sờ thấy bờ dưới gan do gan to, cứng, bờ sắc. Đây là bộ ba gợi ý ung thư gan trên xơ gan mất bù.",
+   "id": "NKOCR-94",
+   "option_explanations": [
+    "Đau hạ sườn phải kèm phản ứng thành bụng là dấu hiệu viêm túi mật cấp, không phải ung thư gan.",
+    "Đúng: sốt dai dẳng, bụng chướng dịch (cổ trướng) và sờ thấy bờ dưới gan là biểu hiện điển hình của ung thư gan nguyên phát trên xơ gan.",
+    "Đau, sốt, vàng da tái diễn từng đợt là tam chứng Charcot của viêm đường mật cấp do sỏi, không phải ung thư gan.",
+    "Sốt từng cơn về chiều kèm gan to gợi ý áp xe gan hơn là ung thư gan nguyên phát."
+   ],
+   "options": [
+    "Đau vùng hạ sườn phải, sốt vừa, có phản ứng thành bụng hạ sườn phải.",
+    "Sốt nhẹ, đôi khi có sốt cao dai dẳng, bụng chướng dịch, sờ thấy bờ dưới gan.",
+    "Đau, sốt, vàng da từng đợt tái diễn nhiều lần.",
+    "Sốt từng cơn về chiều, sờ thấy gan dưới bờ sườn."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 14 (img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Những triệu chứng nào sau đây là phù hợp với người bệnh được chẩn đoán là ung thư gan nguyên phát/ xơ gan?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Nôn ra máu và đại tiện phân đen là xuất huyết tiêu hóa cao. Ở người có tiền sử ổ loét dạ dày đã điều trị, nguyên nhân phù hợp nhất là chảy máu từ chính ổ loét đó — ổ loét ăn mòn vào mạch máu gây chảy máu.",
+   "id": "NKOCR-95",
+   "option_explanations": [
+    "Đúng: tiền sử loét dạ dày cộng với nôn máu, phân đen hướng tới chảy máu ổ loét dạ dày.",
+    "Vỡ tĩnh mạch thực quản thường gặp trên nền xơ gan, tăng áp cửa — ca này không có tiền sử bệnh gan.",
+    "Chảy máu ruột non thường gây phân đen nhưng ít gây nôn ra máu, và không liên quan tới tiền sử loét dạ dày.",
+    "Chảy máu đường mật thường kèm đau hạ sườn phải và vàng da (tam chứng Quincke), không có ở đây."
+   ],
+   "options": [
+    "Chảy máu ổ loét dạ dày.",
+    "Vỡ tĩnh mạch thực quản.",
+    "Chảy máu ở ruột non.",
+    "Chảy máu đường mật."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 15 (img_15, Trang 108)",
+   "subtopic": "Trang 108",
+   "text": "Người bệnh nam 60 tuổi, tiền sử điều trị ổ loét dạ dày, vào viện với lý do nôn ra máu, đại tiện phân đen. Chẩn đoán nào là phù hợp nhất ở người bệnh này?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Liền vết thương kỳ 2 diễn ra theo trình tự: giai đoạn viêm (cầm máu, làm sạch), giai đoạn tăng sinh mô hạt (tân tạo mạch, nguyên bào sợi lấp đầy khuyết hổng), sau đó sẹo ổn định rồi mới tới giai đoạn tái tạo tổ chức (sắp xếp lại collagen, sẹo co rút và bền dần). Đáp án A là đúng trình tự theo đề thi.",
+   "id": "NKOCR-96",
+   "option_explanations": [
+    "Đúng trình tự: viêm, tăng sinh mô hạt, sẹo ổn định, tái tạo tổ chức.",
+    "Sai vì tái tạo tổ chức là giai đoạn cuối, không thể đứng ngay sau giai đoạn viêm.",
+    "Sai vì tái tạo tổ chức và tăng sinh mô hạt đều bị đảo lên trước sẹo ổn định.",
+    "Sai vì đặt tái tạo tổ chức trước sẹo ổn định, ngược với trình tự của đề."
+   ],
+   "options": [
+    "Giai đoạn viêm, giai đoạn tăng sinh mô hạt, sẹo ổn định, tái tạo tổ chức",
+    "Giai đoạn viêm, tái tạo tổ chức, sẹo ổn định, giai đoạn tăng sinh mô hạt",
+    "Giai đoạn viêm, tái tạo tổ chức, giai đoạn tăng sinh mô hạt, sẹo ổn định",
+    "Giai đoạn viêm, giai đoạn tăng sinh mô hạt, tái tạo tổ chức, sẹo ổn định"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 1 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Liền vết thương kỳ 2 theo trình tự nào sau đây?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Đây là sốc nhiễm khuẩn từ nguồn tiết niệu (sỏi niệu quản gây tắc nghẽn, nhiễm khuẩn đường tiết niệu): sốt cao, lơ mơ, huyết áp vẫn thấp 85/50 mmHg sau khi đã truyền nhanh 2000 ml dịch tinh thể, lactate 5 mmol/L cho thấy tưới máu mô không đủ. Khi bù dịch không nâng được huyết áp, thuốc vận mạch đầu tay theo Surviving Sepsis Campaign là noradrenalin.",
+   "id": "NKOCR-97",
+   "option_explanations": [
+    "Đúng: noradrenalin là thuốc vận mạch đầu tay trong sốc nhiễm khuẩn khi huyết áp không đáp ứng với bù dịch.",
+    "Dopamin không còn là lựa chọn đầu tay vì nguy cơ rối loạn nhịp cao hơn và hiệu quả kém hơn noradrenalin trong sốc nhiễm khuẩn.",
+    "Vasopressin chỉ là thuốc phối hợp thêm khi noradrenalin chưa đủ, không phải thuốc đầu tiên.",
+    "Adrenalin là thuốc thay thế hàng hai khi các thuốc vận mạch khác không hiệu quả, không phải lựa chọn đầu tiên."
+   ],
+   "options": [
+    "Noradrenalin",
+    "Dopamin",
+    "Vasopressin",
+    "Adrenalin"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 2 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Bệnh nhân nữ 30 tuổi nhập viện với tình trạng sốt, đau vùng thắt lưng và tiểu buốt. Tiền sử phát hiện sỏi niệu quản cách 3 tháng. Vào viện trong tình trạng huyết áp 80/50 mmHg và được truyền tĩnh mạch nhanh 2000 ml dịch tinh thể. Hiện tại: lơ mơ, nhiệt độ 40 độ C, nhịp thở 25 lần/phút, nhịp tim 110 lần/phút, huyết áp 85/50 mmHg. SpO2 là 92%, khí máu tĩnh mạch cho thấy lactate 5 mmol/L. Thuốc đầu tiên được lựa chọn thích hợp cho người bệnh này là gì?",
+   "topic": "Nhiễm khuẩn, sốc nhiễm khuẩn và qSOFA",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Tính điểm qSOFA (Seymour 2016) cho ca này: ý thức tỉnh táo (GCS 15) = 0 điểm; tần số thở 26 lần/phút (≥ 22) = 1 điểm; huyết áp tâm thu 90 mmHg (≤ 100) = 1 điểm. Tổng qSOFA = 2 điểm. Theo nghiên cứu gốc của Seymour 2016, bệnh nhân có qSOFA 2 điểm có tỷ lệ tử vong nội viện khoảng 10%.",
+   "id": "NKOCR-98",
+   "option_explanations": [
+    "Đúng: qSOFA = 2 điểm (thở nhanh + tụt huyết áp, ý thức còn tỉnh) tương ứng tử vong nội viện khoảng 10% theo Seymour 2016.",
+    "Sai: 20% cao hơn mức tử vong tương ứng với qSOFA 2 điểm trong nghiên cứu gốc.",
+    "Sai: 30% cao hơn mức tử vong tương ứng với qSOFA 2 điểm trong nghiên cứu gốc.",
+    "Sai: 40% cao hơn nhiều mức tử vong tương ứng với qSOFA 2 điểm trong nghiên cứu gốc."
+   ],
+   "options": [
+    "10",
+    "20",
+    "30",
+    "40"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 3 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Bệnh nhân nam 55 tuổi tiền sử khỏe mạnh, vào viện vì bị sốt, đau bụng và nôn 2 ngày gần đây. Ngày nay xuất hiện sốt kèm theo nên vào viện. Khi kiểm tra thấy các dấu hiệu quan trọng của anh ấy như sau: Tỉnh táo, tiếp xúc tốt; Nhiệt độ 38 độ C; Tần số thở 26 lần/phút; Nhịp tim 100 lần/phút; Huyết áp 90/60 mmHg; Độ bão hòa oxy trong không khí 94%; Tỷ lệ tử vong của người bệnh này tương ứng với các dấu hiệu như trên theo qSOFA là khoảng bao nhiêu %?",
+   "topic": "Nhiễm khuẩn, sốc nhiễm khuẩn và qSOFA",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Khối sa màu hồng đỏ của niêm mạc ruột với các nếp niêm mạc vòng tròn đồng tâm từ đáy tới đỉnh là hình ảnh sa trực tràng toàn bộ ở trẻ nhỏ. Ở trẻ em, sa trực tràng thường do các phương tiện treo giữ hậu môn trực tràng còn yếu (cơ nâng hậu môn, các dây chằng và mạc treo trực tràng chưa vững), khiến trực tràng dễ tụt xuống khi trẻ rặn, tiêu chảy kéo dài hay suy dinh dưỡng.",
+   "id": "NKOCR-99",
+   "option_explanations": [
+    "Đúng: sa trực tràng ở trẻ nhỏ chủ yếu do các phương tiện treo giữ hậu môn trực tràng suy yếu, chưa đủ vững để giữ trực tràng tại chỗ.",
+    "Khuyết tật giải phẫu nói chung quá mơ hồ và không phải cơ chế điển hình gây sa trực tràng ở trẻ 19 tháng tuổi.",
+    "Giãn các búi tĩnh mạch ống hậu môn là cơ chế của bệnh trĩ, không phải sa trực tràng — trĩ không có các nếp niêm mạc vòng tròn đồng tâm toàn bộ như khối sa này.",
+    "Dị tật hậu môn trực tràng bẩm sinh thường biểu hiện ngay sau sinh (không có hậu môn, rò), không phải khối sa xuất hiện ở trẻ 19 tháng tuổi."
+   ],
+   "options": [
+    "Sự suy yếu các phương tiện treo giữ hậu môn trực tràng.",
+    "Những khuyết tật về giải phẫu.",
+    "Giãn các búi tĩnh mạch ống hậu môn.",
+    "Do dị tật hậu môn trực tràng."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 4 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Bệnh nhân nữ, 19 tháng tuổi, đến khám với khối sa vùng hậu môn, có màu hồng đỏ của niêm mạc ruột, từ đáy tới đỉnh có nhiều nếp niêm mạc vòng tròn đồng tâm. Khối này chạm vào trẻ đau, quấy khóc. Nguyên nhân nào sau đây có thể dẫn tới bệnh lý ở bệnh nhân này?",
+   "topic": "Hậu môn – trực tràng — trĩ, sa trực tràng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Vết thương 1/3 giữa cánh tay có thể làm tổn thương các dây thần kinh đi cùng bó mạch cánh tay (thần kinh giữa, thần kinh quay, thần kinh trụ). Tổn thương thần kinh biểu hiện bằng rối loạn cảm giác dưới vị trí tổn thương: tê bì, mất cảm giác. Đây là triệu chứng thần kinh điển hình cần tìm khi khám vết thương cánh tay, bên cạnh việc đánh giá mạch và vận động.",
+   "id": "NKOCR-100",
+   "option_explanations": [
+    "Đúng: tê bì, mất cảm giác dưới tổn thương là biểu hiện tổn thương thần kinh do vết thương cánh tay.",
+    "Đầu ngón tay nhợt nhạt kèm búp ngón không xẹp là mô tả mâu thuẫn và không phải triệu chứng điển hình cần tìm ở vết thương cánh tay đã được băng ép cầm máu.",
+    "Đau nhức kèm cử động bình thường là triệu chứng không đặc hiệu, gặp trong mọi vết thương phần mềm, không chỉ ra tổn thương cấu trúc nào.",
+    "Động mạch quay bắt yếu là dấu hiệu tổn thương mạch máu; đề bài không cho dấu hiệu thiếu máu chi nào (bệnh nhân đã được băng ép cầm máu, giờ thứ 25) nên đây không phải triệu chứng được hỏi."
+   ],
+   "options": [
+    "Tê bì, mất cảm giác dưới tổn thương.",
+    "Đầu ngón tay nhợt nhạt, nhưng búp ngón không xẹp.",
+    "Các ngón tay đau nhức, cử động bình thường.",
+    "Động mạch quay bắt yếu."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 5 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Bệnh nhân nam, 20 tuổi, vào viện với lí do vết thương 1/3 giữa cánh tay trái do tai nạn lao động giờ thứ 25, bệnh nhân đã được băng ép cầm máu. Triệu chứng nào sau đây có thể gặp ở bệnh nhân này?",
+   "topic": "Chấn thương và cấp cứu ngoại khoa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Ung thư tế bào gan nguyên phát (ung thư biểu mô tế bào gan) về đại thể thường gặp nhất là thể khối: một hoặc nhiều khối u đặc, ranh giới tương đối rõ trong nhu mô gan, có thể kèm hoại tử, xuất huyết bên trong. Thể khối là hình thái đại thể điển hình được dạy cho ung thư gan nguyên phát.",
+   "id": "NKOCR-101",
+   "option_explanations": [
+    "Thể sùi là hình thái đại thể của ung thư ống tiêu hóa (dạ dày, đại tràng), không phải ung thư gan.",
+    "Thể loét cũng là hình thái đại thể của ung thư ống tiêu hóa, không phải ung thư gan.",
+    "Đúng: ung thư tế bào gan nguyên phát về đại thể thường gặp nhất là thể khối.",
+    "Thể thâm nhiễm là hình thái lan tỏa, ít gặp và không phải thể điển hình nhất của ung thư tế bào gan nguyên phát."
+   ],
+   "options": [
+    "Ung thư thể sùi",
+    "Ung thư thể loét",
+    "Ung thư thể khối",
+    "Ung thư thể thâm nhiễm"
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 6 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Giải phẫu bệnh đại thể nào sau đây là phù hợp nhất với bệnh nhân ung thư tế bào gan nguyên phát?",
+   "topic": "Gan mật — ung thư gan nguyên phát, sỏi mật, bệnh lý đường mật",
+   "type": "concept"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Nguyên tắc sơ cứu vết thương có dị vật là KHÔNG rút dị vật ra: dị vật có thể đang chèn ép mạch máu và giúp cầm máu, rút ra sẽ gây chảy máu ồ ạt và tổn thương thêm. Cách đúng là cố định dị vật tại chỗ bằng gạc kê xung quanh rồi băng ép lại, giữ dị vật không di động, sau đó chuyển nạn nhân tới cơ sở y tế để lấy dị vật trong điều kiện kiểm soát được.",
+   "id": "NKOCR-102",
+   "option_explanations": [
+    "Đúng: kê gạc quanh dị vật để cố định rồi băng ép, tuyệt đối không rút dị vật ra khi sơ cứu.",
+    "Dùng tay ép trực tiếp lên vết thương có dị vật sẽ đẩy dị vật sâu thêm và gây tổn thương, chảy máu.",
+    "Tay nạn nhân ép lên vết thương có dị vật cũng đẩy dị vật sâu thêm; ép trực tiếp lên dị vật là sai nguyên tắc.",
+    "Rút dị vật ra khi sơ cứu có thể gây chảy máu ồ ạt vì dị vật đang chèn mạch máu, và làm tổn thương thêm mô xung quanh."
+   ],
+   "options": [
+    "Dùng gạc đặt lên vết thương có dị vật và băng ép lại.",
+    "Người sơ cứu dùng tay ép vết thương có dị vật.",
+    "Dùng tay nạn nhân ép lên vết thương có dị vật và băng ép lại.",
+    "Rút dị vật ra và băng ép lại vết thương."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 7 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Nguyên tắc sơ cứu một vết thương phần mềm có dị vật như thế nào?",
+   "topic": "Vết thương phần mềm và liền vết thương",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Nôn ra máu và đại tiện phân đen là biểu hiện của xuất huyết tiêu hóa cao: máu từ thực quản, dạ dày hoặc tá tràng bị dịch vị tác động thành phân đen, và máu trào ngược lên gây nôn ra máu. Tiền sử loét dạ dày càng củng cố nguồn chảy máu ở đường tiêu hóa trên. Chảy máu hồi tràng hay đại tràng thuộc tiêu hóa thấp, thường gây phân máu đỏ tươi chứ không gây nôn ra máu.",
+   "id": "NKOCR-103",
+   "option_explanations": [
+    "Chảy máu hồi tràng thuộc tiêu hóa thấp, không gây nôn ra máu.",
+    "Chảy máu đại tràng thuộc tiêu hóa thấp, thường gây phân máu đỏ, không gây nôn ra máu.",
+    "Đúng: nôn máu kèm phân đen là xuất huyết tiêu hóa cao (nguồn từ thực quản, dạ dày, tá tràng trở lên).",
+    "Chảy máu tiêu hóa thấp không giải thích được nôn ra máu."
+   ],
+   "options": [
+    "Chảy máu ở hồi tràng.",
+    "Chảy máu ở đại tràng.",
+    "Chảy máu tiêu hóa cao.",
+    "Chảy máu tiêu hóa thấp."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 8 (img_16, Trang 99)",
+   "subtopic": "Trang 99",
+   "text": "Bệnh nhân nam 60 tuổi, tiền sử điều trị ổ loét dạ dày; vào viện với lý do nôn ra máu, đại tiện phân đen. Chẩn đoán nào là phù hợp nhất ở bệnh nhân này?",
+   "topic": "Dạ dày – tá tràng — loét, ung thư dạ dày, xuất huyết tiêu hóa",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Tắc ruột phân su do phân su đặc, quánh ứ đọng gây tắc ở đoạn cuối hồi tràng; phù hợp với hình ảnh bọt xà phòng ở hố chậu phải (vị trí hồi tràng cuối) trong vignette.",
+   "id": "NKOCR-104",
+   "option_explanations": [
+    "Sai: kết thể phân su ứ đọng ở trực tràng là hội chứng nút phân su (meconium plug syndrome), không phải tắc ruột phân su.",
+    "Sai vị trí: tắc ruột phân su do phân su đặc ứ ở đoạn cuối hồi tràng, không phải đoạn đầu hỗng tràng.",
+    "Đúng: trong tắc ruột phân su, kết thể phân su đặc tập trung ở đoạn cuối hồi tràng, gây tắc ruột và cho hình bọt xà phòng ở hố chậu phải.",
+    "Sai vị trí: tắc ruột phân su do phân su đặc ứ ở đoạn cuối hồi tràng, không phải đại tràng lên."
+   ],
+   "options": [
+    "Kết thể phân su tập trung ở trực tràng.",
+    "Kết thể phân su tập trung ở đoạn đầu hỗng tràng.",
+    "Kết thể phân su tập trung ở đoạn cuối hồi tràng.",
+    "Kết thể phân su tập trung ở đại tràng lên."
+   ],
+   "source": "Test Ngoại khoa OCR — Câu 16 (img_02, Trang 100)",
+   "subtopic": "Trang 100",
+   "text": "Trẻ nam sinh non tháng. Sau sinh 24h không ỉa phân su; bụng chướng dần; có tuần hoàn bàng hệ; X-quang ổ bụng có hình ảnh bọt xà phòng ở hố chậu phải. Được chẩn đoán là tắc ruột phân su. Đặc điểm nào sau đây phù hợp với đặc điểm của bệnh ?",
+   "topic": "Tắc ruột sơ sinh",
+   "type": "vignette"
+  }
+ ],
+ "title": "Ngoại khoa OCR",
+ "updated": "2026-12-01T14:41:28Z",
+ "version": 1
+}
