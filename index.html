@@ -1579,6 +1579,12 @@ Câu 2: ..."></textarea>
       const out = [];
       if (q.type && TYPE_LABEL[q.type]) out.push(`<span class="chip chip-type"><span>${TYPE_LABEL[q.type]}</span></span>`);
       if (q.topic) out.push(`<span class="chip" title="Chủ đề"><span>${esc(q.topic)}</span></span>`);
+      // Số câu gốc + trang trong đề (bank OCR: source dạng "… Câu 34 (img_01, Trang 106)"; ảnh không có số trang thì chỉ hiện "Câu N").
+      const m = q.source && String(q.source).match(/Câu\s+(\d+)/);
+      if (m) {
+        const page = q.subtopic && /^Trang\s+\d+$/.test(String(q.subtopic)) ? String(q.subtopic) : null;
+        out.push(`<span class="chip chip-neutral" title="Câu gốc và trang trong đề"><span>Câu ${m[1]}${page ? ' · ' + esc(page) : ''}</span></span>`);
+      }
       const d = Number(q.difficulty);
       if (DIFFICULTY_LABEL[d]) {
         const dots = [1, 2, 3].map((n) => `<i class="${n <= d ? 'on' : ''}"></i>`).join('');
