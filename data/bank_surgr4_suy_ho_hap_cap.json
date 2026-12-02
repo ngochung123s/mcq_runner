@@ -4,968 +4,968 @@
   "id": "bank_surgr4_suy_ho_hap_cap",
   "lesson": "SURG-R4",
   "group": "Ngoại khoa",
-  "title": "SURG-R4: Suy hô hấp cấp (Barem — 40 câu phủ 6 bậc Bloom)",
-  "description": "3 hệ thống trao đổi khí, Shunt vs V/Q vs giảm thông khí, 3 tuýp suy hô hấp, bảng phân tầng mức độ, khai thông đường thở & chỉ định NKQ, liệu pháp oxy và nguyên nhân ngoại khoa.",
-  "updated": "2026-11-12T13:27:35Z",
+  "title": "SURG-R4: Suy hô hấp cấp (Barem rebuild — 40 câu, Apply+ 78%)",
+  "description": "v20: cấu trúc lựa chọn kiểu pilot (chỉ hành động/đáp án, cấm mệnh đề vì..., cấm nhắc lại dữ kiện đề) + SURGR4-03 viết lại: thời điểm khí máu hằng số ở cả 4 lựa chọn, lỗi của B nằm ở liều/thiết bị (Venturi 40% vượt trần ≤ 28–32% của barem §IV.2), key D quyết được từ stem theo nguyên tắc xử trí song song §I + liều thấp có kiểm soát §IV.2. Stem/key/id 40/40 giữ từ v19.",
+  "updated": "2026-12-02T01:08:42Z",
   "questions": [
     {
-      "id": "SURGR4-A01",
-      "type": "concept",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Định nghĩa suy hô hấp cấp",
-      "bloom": "nhớ",
-      "difficulty": 1,
+      "id": "SURGR4-01",
+      "type": "vignette",
+      "topic": "Đại cương và định nghĩa",
+      "subtopic": "Mức độ ưu tiên cấp cứu của suy hô hấp cấp",
+      "bloom": "Apply",
+      "difficulty": 2,
       "source": "SURG-R4 §I",
-      "text": "Theo định nghĩa sinh lý bệnh học, tình trạng suy hô hấp cấp tính được xác định khi phân áp oxy máu động mạch (PaO₂) giảm xuống dưới ngưỡng bao nhiêu?",
+      "text": "Tại khoa Cấp cứu, cùng lúc tiếp nhận hai bệnh nhân đều nguy kịch: một cụ bà 70 tuổi khó thở dữ dội, tím môi, SpO2 81% khi thở khí trời; và một người đàn ông 45 tuổi xuất huyết tiêu hóa, huyết áp 85/55 mmHg, mạch 130 lần/phút, đã mở hai đường truyền tĩnh mạch và đang được truyền máu chống sốc. Theo barem, quyết định xử trí nào sau đây là đúng?",
       "options": [
-        "Dưới 50 mmHg",
-        "Dưới 80 mmHg",
-        "Dưới 70 mmHg",
-        "Dưới 60 mmHg"
+        "Nội soi trước, rồi mới thở oxy",
+        "Oxy ngay, tạm dừng truyền máu",
+        "Oxy ngay, tiếp tục truyền máu song song",
+        "Chụp CT trước, rồi mới thở oxy"
       ],
-      "correct": 3,
-      "explanation": "Theo barem Mục I: Suy hô hấp cấp được định nghĩa là PaO₂ < 60 mmHg kèm theo hoặc không kèm theo PaCO₂ ≥ 46 mmHg (toan hô hấp).",
+      "correct": 2,
+      "explanation": "Theo barem §I, suy hô hấp cấp là tình trạng bệnh lý cấp cứu thường gặp nhất tại khoa Hồi sức cấp cứu và là nguyên nhân tử vong hàng đầu của các bệnh nhân nặng. Theo nguyên tắc ABC, đường thở và hô hấp được ưu tiên trước: cụ bà khó thở, tím, SpO2 81% phải được cho thở oxy ngay. Bệnh nhân xuất huyết đã có đường truyền và đang được truyền máu chống sốc nên việc hồi sức vẫn tiếp tục song song, không chờ đủ xét nghiệm hay chờ nội soi xong mới xử trí — barem yêu cầu xử trí song song giữa cấp cứu duy trì oxy não và đánh giá chẩn đoán nguyên nhân. Lưới 2×2: cho oxy ngay hay trì hoãn × tiếp tục truyền máu hay tạm dừng — chỉ một ô đúng cả hai trục.",
       "option_explanations": [
-        "Đúng — Định nghĩa chuẩn trong barem Mục I: PaO₂ < 60 mmHg kèm theo hoặc không kèm theo PaCO₂ ≥ 46 mmHg.",
-        "Sai — Mốc PaO₂ < 55 mmHg và PaCO₂ > 60 mmHg là tiêu chuẩn khí máu của suy hô hấp mức độ Nguy kịch (Mục III.2).",
-        "Sai — Mốc PaO₂ > 60 mmHg và PaCO₂ 45–55 mmHg là tiêu chuẩn khí máu của suy hô hấp mức độ Trung bình (Mục III.2).",
-        "Sai — Mốc PaO₂ 55–60 mmHg và PaCO₂ 55–60 mmHg là tiêu chuẩn khí máu của suy hô hấp mức độ Nặng (Mục III.2)."
+        "Sai: đưa bệnh nhân xuất huyết đi nội soi trước mà để cụ bà khó thở, SpO2 81% chờ sau mới thở oxy là đảo thứ tự ABC.",
+        "Sai: thở oxy ngay là đúng thứ tự ABC, nhưng tạm dừng truyền máu chống sốc là bỏ hồi sức đang chạy khi bệnh nhân xuất huyết còn huyết áp 85/55 mmHg, mạch 130 lần/phút.",
+        "Đúng: suy hô hấp cấp là cấp cứu thường gặp nhất ở khoa Hồi sức cấp cứu và là nguyên nhân tử vong hàng đầu ở bệnh nhân nặng (barem §I); đường thở và hô hấp được ưu tiên theo ABC, còn hồi sức truyền máu vẫn chạy song song.",
+        "Sai: chuyển cả hai đi chụp CT trước khi ổn định hô hấp là trì hoãn cấp cứu duy trì oxy não; chẩn đoán không thay thế được cấp cứu oxy."
       ]
     },
     {
-      "id": "SURGR4-A02",
-      "type": "concept",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "3 hệ thống trao đổi khí",
-      "bloom": "hiểu",
+      "id": "SURGR4-02",
+      "type": "vignette",
+      "topic": "Đại cương và định nghĩa",
+      "subtopic": "Chẩn đoán suy hô hấp từ khí máu động mạch",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §I",
+      "text": "Bệnh nhân nam 68 tuổi, hút thuốc 30 năm, có bệnh phổi tắc nghẽn mạn tính nhẹ nhưng chưa từng ứ CO2 mạn, từng có một đợt ứ CO2 cấp đã hồi phục hoàn toàn và khí máu gần nhất trước đợt này cho PaCO2 bình thường, nhập viện vì khó thở tăng dần. Khí máu động mạch cho kết quả PaO2 58 mmHg, PaCO2 45 mmHg, pH 7,36. Theo định nghĩa của barem, bước tiếp theo nào sau đây là đúng nhất?",
+      "options": [
+        "Suy hô hấp, oxy đích 92–95%",
+        "Suy hô hấp, oxy đích 88–92%",
+        "Chưa nặng, chờ xử trí sau",
+        "Chưa suy hô hấp, theo dõi thêm"
+      ],
+      "correct": 0,
+      "explanation": "Barem §I định nghĩa suy hô hấp là PaO2 < 60 mmHg kèm theo hoặc không kèm theo ứ trệ khí carbonic (PaCO2 ≥ 46 mmHg). Bệnh nhân có PaO2 58 mmHg (< 60) nên đã đủ tiêu chuẩn dù PaCO2 45 mmHg chưa vượt ngưỡng và pH 7,36 còn trong giới hạn bình thường; phải xử trí cấp cứu ngay, cho thở oxy tới đích chung 92–95% (§IV.2) và theo dõi sát. Trước khi chọn đích phải kiểm tra tiền sử ứ CO2 mạn: bệnh nhân hút thuốc và có COPD nhẹ nhưng chưa từng ứ CO2 mạn, đợt ứ CO2 cũ đã hồi phục hoàn toàn và PaCO2 hiện tại còn bình thường, nên đích 88–92% của COPD ứ CO2 mạn không áp dụng được ở đây — đích oxy đi theo tình trạng ứ CO2 hiện tại, không đi theo tiền sử. Lưu ý ngưỡng PaCO2 của barem là ≥ 46 mmHg, khác ngưỡng 45 mmHg thường dùng ở một số tài liệu khác; còn 55 mmHg là mốc PaO2 của mức độ Nặng trong bảng phân tầng, không phải ngưỡng chẩn đoán.",
+      "option_explanations": [
+        "Đúng: PaO2 58 < 60 mmHg theo đúng định nghĩa của barem §I; 'kèm theo hoặc không kèm theo' nghĩa là PaCO2 chưa tăng không loại trừ chẩn đoán; đợt ứ CO2 cũ đã hồi phục và PaCO2 hiện tại bình thường nên áp đích chung 92–95%.",
+        "Sai: oxy liều thấp đích 88–92% là chiến lược thật, dành cho bệnh nhân COPD đợt cấp có ứ CO2 mạn; hút thuốc, COPD nhẹ và một đợt ứ CO2 cũ đã hồi phục chưa đồng nghĩa ứ CO2 mạn hiện tại.",
+        "Sai: PaO2 58 mmHg chưa dưới 55 mmHg nên chưa đạt mức Nặng trong bảng phân tầng (§III.2), nhưng 55 mmHg là mốc phân tầng mức độ, không phải ngưỡng chẩn đoán; chờ diễn biến xấu thêm là trì hoãn cấp cứu.",
+        "Sai: PaCO2 45 mmHg chưa đạt ngưỡng ứ CO2 nên đây chưa phải suy hô hấp tuýp 2, nhưng định nghĩa của barem chỉ cần PaO2 < 60 mmHg là đã đủ tiêu chuẩn suy hô hấp; chờ theo dõi thêm là trì hoãn cấp cứu."
+      ]
+    },
+    {
+      "id": "SURGR4-03",
+      "type": "vignette",
+      "topic": "Đại cương và định nghĩa",
+      "subtopic": "Xử trí song song: duy trì oxy và tìm nguyên nhân",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §I",
+      "text": "Bệnh nhân nam 74 tuổi có bệnh phổi tắc nghẽn mạn tính nhiều năm, từng ứ CO2 mạn, nay vào cấp cứu vì khó thở nặng, SpO2 84% khi thở khí trời, ho khạc đờm mủ, sốt 38,5 độ C, nghe phổi có ran ẩm lan tỏa nghi viêm phổi, mạch 124 lần/phút, nói được câu ngắn. Bước xử trí ban đầu nào sau đây là phù hợp nhất?",
+      "options": [
+        "Mặt nạ túi dự trữ FiO2 100%, khí máu ngay",
+        "Kính mũi 1–2 L/phút, đích 88–92%, khí máu ngay",
+        "Kính mũi 3–4 L/phút, đích 92–95%, khí máu ngay",
+        "Venturi 40%, đích 88–92%, khí máu ngay"
+      ],
+      "correct": 1,
+      "explanation": "Barem §I: suy hô hấp cấp là cấp cứu thực sự, xử trí song song — duy trì oxy và đánh giá nguyên nhân cùng lúc, không chờ chẩn đoán xong mới cho oxy; vì vậy cả bốn phương án đều làm khí máu ngay và trục quyết định của câu này là liều, thiết bị và đích oxy, không phải thời điểm khí máu. Bệnh nhân COPD nhiều năm từng ứ CO2 mạn nên barem §IV.2 bắt buộc oxy liều thấp có kiểm soát: kính mũi 1–2 L/phút hoặc mặt nạ Venturi FiO2 ≤ 28–32%, đích SpO2 chỉ 88–92%. Ran ẩm lan tỏa nghi viêm phổi gợi ý bất tương xứng V/Q vốn đáp ứng tốt khi tăng FiO2 — nhưng khi đã có ứ CO2 mạn thì trần liều thấp vẫn chi phối. Chỉ B đúng cả liều thấp có kiểm soát lẫn đích 88–92%, đồng thời làm khí máu song song ngay.",
+      "option_explanations": [
+        "Sai ở thiết bị và liều: mặt nạ túi dự trữ FiO2 100% là liệu pháp cho shunt lớn (ARDS, phù phổi cấp nặng — barem §IV.2), không phải cho COPD ứ CO2 mạn.",
+        "Đúng: kính mũi 1–2 L/phút + đích 88–92% đúng liều thấp có kiểm soát của barem §IV.2, và khí máu làm song song ngay theo nguyên tắc xử trí song song §I.",
+        "Sai ở liều và đích: kính mũi 3–4 L/phút vượt mức liều thấp có kiểm soát 1–2 L/phút và đích 92–95% vượt đích 88–92% của COPD ứ CO2 mạn (barem §IV.2); làm khí máu ngay là đúng nhưng không cứu được liều sai.",
+        "Sai ở liều: Venturi là thiết bị kiểm soát FiO2 được và đích 88–92% cũng đúng, nhưng FiO2 40% vượt trần ≤ 28–32% mà barem §IV.2 cho phép ở COPD ứ CO2 mạn."
+      ]
+    },
+    {
+      "id": "SURGR4-04",
+      "type": "vignette",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Ba hệ thống trao đổi khí: xác định khâu tổn thương",
+      "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-R4 §II",
-      "text": "Chu trình trao đổi khí nhằm cung cấp oxy và đào thải carbonic phụ thuộc vào 3 hệ thống cơ quan. Nhiệm vụ thông khí và khuếch tán khí qua màng phế nang mao mạch trực tiếp do hệ thống nào đảm nhiệm?",
+      "text": "Bệnh nhân nữ 35 tuổi bị thiếu máu nặng (hemoglobin 4,0 g/dL) sau băng huyết sau sinh, phổi nghe trong, PaO2 92 mmHg và PaCO2 40 mmHg trong giới hạn bình thường nhưng có dấu hiệu thiếu oxy mô rõ — mệt lả, tim đập nhanh, thở nhanh 30 lần/phút — da và niêm mạc không tím. Khâu nào trong ba hệ thống trao đổi khí bị tổn thương và xử trí ưu tiên là gì?",
       "options": [
-        "Hệ thống tuần hoàn vận chuyển khí giữa phổi và các mô",
-        "Hệ thống cơ hô hấp và thành ngực tạo động lực lưu thông khí",
-        "Hệ thống mô và tế bào tiêu thụ oxy và đào thải carbonic",
-        "Hệ thống phổi thực hiện chức năng thông khí và khuếch tán"
+        "Khâu mô/tế bào, tăng FiO2 lên 100%",
+        "Khâu phổi, dùng thuốc tăng co bóp tim",
+        "Khâu tuần hoàn, truyền dịch tinh thể",
+        "Khâu tuần hoàn, truyền máu ngay"
       ],
       "correct": 3,
-      "explanation": "Theo barem Mục II: 3 hệ thống trao đổi khí gồm: (1) Phổi: thông khí và khuếch tán khí qua màng phế nang - mao mạch; (2) Tuần hoàn: vận chuyển khí O₂ và CO₂; (3) Mô/Tế bào: tách O₂ từ hồng cầu để tiêu thụ và thải CO₂.",
+      "explanation": "Barem §II nêu quá trình trao đổi khí phụ thuộc vào ba hệ thống: phổi (thông khí và khuếch tán), tuần hoàn (vận chuyển O2 và CO2 giữa phổi và các mô), mô/tế bào (tách O2 từ hồng cầu để tiêu thụ). Thiếu máu nặng (hemoglobin 4,0 g/dL) làm máu mất khả năng vận chuyển oxy — tức tổn thương khâu tuần hoàn — dù PaO2 động mạch vẫn bình thường, vì PaO2 chỉ đo áp suất oxy hòa tan trong huyết tương chứ không đo hàm lượng oxy máu. Vì vậy ưu tiên là truyền máu để khôi phục khả năng chở oxy, song song với duy trì oxy. Tăng FiO2 lên 100% chỉ tăng thêm một lượng nhỏ oxy hòa tan, không bù được hồng cầu đã mất; thuốc tăng co bóp tim tăng cung lượng tim nhưng máu vẫn thiếu hồng cầu nên lượng oxy chở tới mô vẫn thấp; truyền dịch tinh thể tăng thể tích tuần hoàn nhưng không thêm hồng cầu nào. Nhãn cơ chế một mình không quyết định đáp án: option C mang đúng nhãn tuần hoàn nhưng xử trí sai, còn option B gán sai khâu và xử trí cũng sai.",
       "option_explanations": [
-        "Sai — Hệ thống tuần hoàn đảm nhiệm vận chuyển O₂ và CO₂ giữa phổi và các cơ quan ngoại vi.",
-        "Sai — Cơ hô hấp tạo chênh lệch áp lực để thông khí cơ học, nhưng barem xác định 3 hệ thống trao đổi khí chức năng là Phổi, Tuần hoàn và Mô/Tế bào.",
-        "Sai — Hệ thống mô và tế bào đảm nhiệm tách O₂ từ hồng cầu để chuyển hóa và thải CO₂ vào máu.",
-        "Đúng — Hệ thống phổi trực tiếp đảm nhiệm thông khí và khuếch tán khí qua màng phế nang - mao mạch."
+        "Sai: khâu mô/tế bào là tách oxy từ hồng cầu để tiêu thụ, không phải khâu tổn thương ở đây; tăng FiO2 lên 100% chỉ tăng oxy hòa tan, không bù được hemoglobin 4,0 g/dL.",
+        "Sai: phổi nghe trong và PaO2 92 mmHg bình thường nên khâu phổi không phải khâu tổn thương; thuốc tăng co bóp tim không khôi phục được khả năng chở oxy khi máu thiếu hồng cầu.",
+        "Sai: nhãn tuần hoàn là đúng, nhưng truyền dịch tinh thể chỉ tăng thể tích tuần hoàn chứ không thêm hồng cầu; PaO2 bình thường không có nghĩa là máu chở đủ oxy khi hemoglobin chỉ 4,0 g/dL.",
+        "Đúng: thiếu máu nặng làm giảm khả năng vận chuyển oxy của máu — tổn thương khâu tuần hoàn theo barem §II — nên truyền máu song song với duy trì oxy dù PaO2 còn bình thường."
       ]
     },
     {
-      "id": "SURGR4-A03",
+      "id": "SURGR4-05",
       "type": "vignette",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Shunt phải - trái trong phổi",
-      "bloom": "vận dụng",
-      "difficulty": 3,
-      "source": "SURG-R4 §II.1",
-      "text": "Bệnh nhân nam 45 tuổi, chấn thương ngực dập phổi nặng tiến triển ARDS đông đặc lan tỏa hai bên phế trường, PaO₂ chỉ đạt 45 mmHg dù đang thở oxy nồng độ cao qua mặt nạ túi dự trữ. Cơ chế bệnh sinh chính gây giảm oxy máu trơ ở bệnh nhân này là gì?",
-      "options": [
-        "Shunt phải - trái trong phổi với tỷ lệ thông khí tưới máu V/Q = 0",
-        "Giảm thông khí phế nang do ức chế trung tâm điều hòa hô hấp",
-        "Bất tương xứng tỷ lệ thông khí - tưới máu (V/Q không đều)",
-        "Rối loạn khuếch tán qua màng phế nang - mao mạch đơn thuần"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Mục II.1: Shunt phải - trái trong phổi (V/Q = 0): Máu tĩnh mạch đi qua phế nang không được thông khí (ARDS, xẹp phổi). Khi shunt > 30% cung lượng tim sẽ không đáp ứng với thở oxy đơn thuần.",
-      "option_explanations": [
-        "Đúng — Phế nang đông đặc trong ARDS tạo shunt phải - trái (V/Q = 0), máu tĩnh mạch không được trao đổi khí gây giảm oxy máu trơ với oxy thông thường.",
-        "Sai — Giảm thông khí phế nang do trung tâm hô hấp làm PaCO₂ tăng tỷ lệ thuận và PaO₂ cải thiện khi tăng oxy thở vào.",
-        "Sai — Bất tương xứng V/Q (như COPD, hen) có đặc điểm đáp ứng tốt khi tăng FiO₂, không gây giảm oxy máu trơ hoàn toàn.",
-        "Sai — Rối loạn khuếch tán đơn thuần hiếm gặp, chỉ thấy ở xơ phổi kẽ tiến triển mạn tính chứ không gây giảm oxy máu cấp tính trơ do ARDS."
-      ]
-    },
-    {
-      "id": "SURGR4-A04",
-      "type": "concept",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Ngưỡng shunt phải - trái không đáp ứng oxy",
-      "bloom": "nhớ",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Shunt phải-trái: không đáp ứng oxy đơn thuần khi shunt > 30% cung lượng tim",
+      "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-R4 §II.1",
-      "text": "Trong cơ chế suy hô hấp cấp do shunt phải - trái trong phổi (V/Q = 0), tình trạng thiếu oxy máu sẽ không còn đáp ứng với liệu pháp thở oxy đơn thuần khi lưu lượng dòng shunt vượt qua ngưỡng nào?",
+      "text": "Bệnh nhân nữ 55 tuổi bị hội chứng suy hô hấp cấp tiến triển (ARDS) sau hít sặc, đang thở oxy FiO2 100% qua mặt nạ nhưng PaO2 vẫn chỉ 50 mmHg và không cải thiện sau 3 giờ, PaCO2 56 mmHg và đang tăng dần, pH 7,28, thở nhanh 36 lần/phút, co kéo hõm ức và cơ hô hấp phụ, bệnh nhân vẫn tỉnh táo và hợp tác tốt. Bước tiếp theo tốt nhất là gì?",
       "options": [
-        "Vượt quá 10% lưu lượng cung lượng tim",
-        "Vượt quá 20% lưu lượng cung lượng tim",
-        "Vượt quá 30% lưu lượng cung lượng tim",
-        "Vượt quá 50% lưu lượng cung lượng tim"
+        "Đặt nội khí quản, PEEP cao, giữ thông khí phút",
+        "Thuốc giãn phế quản, lợi tiểu, duy trì FiO2 cao",
+        "Đặt nội khí quản, PEEP cao, tăng thông khí phút",
+        "Thở CPAP qua mặt nạ, PEEP cao, theo dõi sát"
       ],
       "correct": 2,
-      "explanation": "Theo barem Mục II.1: Shunt phải - trái trong phổi (V/Q = 0): Đặc điểm sống còn: Không đáp ứng với thở oxy đơn thuần khi lưu lượng shunt > 30% cung lượng tim.",
+      "explanation": "Barem §II.1: shunt phải-trái trong phổi (V/Q = 0) — máu tĩnh mạch đi qua phế nang không được thông khí (xẹp phổi, đông đặc, phù phổi cấp, ARDS) — không đáp ứng với thở oxy đơn thuần khi lưu lượng shunt > 30% cung lượng tim. Tăng FiO2 không đưa oxy tới được phế nang xẹp; cần áp lực dương (PEEP/thở máy) để mở lại phế nang và giảm shunt. PaCO2 đang tăng kèm pH 7,28 cho thấy thông khí cũng đang thất bại, nên cần thở máy xâm nhập để tăng thông khí phút và thải CO2, chứ không chỉ hỗ trợ không xâm nhập — PEEP gắn với mở phế nang xẹp, tăng thông khí phút gắn với thải CO2. Thử CPAP trông khả thi vì bệnh nhân còn tỉnh táo và hợp tác tốt, nhưng FiO2 100% đã thất bại sau 3 giờ ở ARDS nặng kèm PaCO2 tăng dần thì CPAP vẫn chưa đủ: nó không đảm bảo tăng thông khí phút để thải CO2.",
       "option_explanations": [
-        "Sai — Mức 10% là shunt sinh lý bình thường hoặc shunt nhẹ, đáp ứng rất tốt với tăng FiO₂.",
-        "Sai — Mức 20% là shunt trung bình vẫn có thể cải thiện một phần PaO₂ khi tăng nồng độ oxy hít vào.",
-        "Đúng — Barem Mục II.1 xác định ngưỡng sống còn: Không đáp ứng với thở oxy đơn thuần khi lưu lượng shunt > 30% cung lượng tim.",
-        "Sai — Mức 50% là shunt cực kỳ nặng đe dọa ngừng tuần hoàn, nhưng ngưỡng mất đáp ứng oxy đơn thuần đã xảy ra từ mốc > 30%."
+        "Sai: đặt nội khí quản với PEEP cao là đúng nấc leo thang cho shunt lớn, nhưng giữ nguyên thông khí phút thì PaCO2 56 mmHg đang tăng kèm pH 7,28 không được giải quyết — cần tăng thông khí phút để thải CO2 song song với mở phế nang.",
+        "Sai: phù phổi cấp đúng là cũng gây shunt, nhưng thuốc giãn phế quản và lợi tiểu không mở được phế nang xẹp do ARDS; chúng không giải quyết được shunt lớn đã kháng FiO2 100% hay CO2 đang tăng.",
+        "Đúng: shunt lớn không đáp ứng oxy đơn thuần; cần đặt nội khí quản thở máy với PEEP cao để mở phế nang xẹp và giảm shunt theo barem §II.1, đồng thời tăng thông khí phút để thải CO2 đang tăng.",
+        "Sai: CPAP với PEEP cao qua mặt nạ là một bước trung gian thật cho shunt, và bệnh nhân còn tỉnh táo, hợp tác tốt làm CPAP trông khả thi — nhưng FiO2 100% đã thất bại sau 3 giờ ở ARDS nặng kèm PaCO2 tăng dần thì CPAP vẫn chưa đủ: nó không đảm bảo tăng thông khí phút để thải CO2."
       ]
     },
     {
-      "id": "SURGR4-A05",
+      "id": "SURGR4-06",
       "type": "vignette",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Bất tương xứng V/Q",
-      "bloom": "hiểu",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Bất tương xứng V/Q: đáp ứng tốt khi tăng FiO2",
+      "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-R4 §II.1",
-      "text": "Cơ chế sinh lý bệnh nào sau đây là nguyên nhân thường gặp nhất gây giảm oxy máu trên lâm sàng và có đặc điểm đáp ứng tốt khi tăng FiO₂?",
+      "text": "Bệnh nhân nữ 29 tuổi lên cơn hen phế quản cấp, không có tiền sử bệnh phổi mạn, chưa từng ứ CO2 mạn, PaO2 56 mmHg khi thở khí trời, PaCO2 36 mmHg; sau khi thở oxy kính mũi 3 lít/phút thì PaO2 tăng lên 82 mmHg, SpO2 94% và khó thở giảm rõ. Chiến lược oxy phù hợp tiếp theo là gì?",
       "options": [
-        "Bất tương xứng tỷ lệ thông khí và tưới máu",
-        "Shunt phải - trái trong phổi lớn",
-        "Rối loạn khuếch tán qua màng phế nang",
-        "Giảm nồng độ oxy trong khí thở vào"
+        "Kính mũi 1–4 L/phút, đích 92–95%",
+        "Mặt nạ túi dự trữ FiO2 100%, đích 88–92%",
+        "Kính mũi 1–4 L/phút, đích 88–92%",
+        "Mặt nạ túi dự trữ FiO2 100%, đích 92–95%"
       ],
       "correct": 0,
-      "explanation": "Theo barem Mục II.1: Bất tương xứng thông khí / tưới máu (V/Q không đều) là cơ chế hay gặp nhất (COPD, hen phế quản) với đặc điểm: Đáp ứng tốt khi tăng FiO₂.",
+      "explanation": "Barem §II.1: bất tương xứng thông khí/tưới máu (V/Q không đều) là cơ chế hay gặp nhất (COPD, hen phế quản, tắc mạch phổi) và đáp ứng tốt khi tăng FiO2. Barem §IV.2: với bất tương xứng V/Q (hen, viêm phổi, suy hô hấp thông thường) bắt đầu bằng oxy kính mũi 1–4 lít/phút (FiO2 khoảng 0,24–0,4). Bệnh nhân đáp ứng tốt nên tiếp tục liều này và theo dõi. PaO2 ban đầu 56 mmHg dưới ngưỡng 60 mmHg là tiền đề đúng, nhưng bệnh nhân đã đáp ứng tốt với kính mũi nên leo thang lên FiO2 100% là quá mức; ngược lại, hen cấp chưa đồng nghĩa ứ CO2 mạn: PaCO2 36 mmHg và chưa từng ứ CO2 mạn nên áp đích chung 92–95%, không phải đích 88–92% của COPD ứ CO2 mạn. Lưới 2×2: lưu lượng (giữ kính mũi vs FiO2 100%) × đích (92–95% vs 88–92%) — chỉ một ô đúng cả hai trục.",
       "option_explanations": [
-        "Sai — Shunt phải - trái > 30% có đặc tính trơ và không đáp ứng với thở oxy thông thường liều thấp qua kính mũi.",
-        "Đúng — Bất tương xứng V/Q không đều trong COPD đáp ứng rất tốt khi tăng nồng độ FiO₂.",
-        "Sai — Giảm thông khí phế nang do ức chế hô hấp làm tăng PaCO₂ tỷ lệ thuận, nếu thở oxy đơn thuần không giải quyết được cơ chế thông khí giảm.",
-        "Sai — Rối loạn khuếch tán đơn thuần hiếm gặp, chỉ thấy ở xơ phổi kẽ tiến triển mạn tính."
+        "Đúng: bất tương xứng V/Q đáp ứng tốt khi tăng FiO2; barem §IV.2 khởi đầu bằng oxy kính mũi 1–4 lít/phút cho hen và viêm phổi; bệnh nhân chưa từng ứ CO2 mạn nên áp đích chung 92–95%.",
+        "Sai: sai cả hai trục — FiO2 100% là leo thang quá mức cho bất tương xứng V/Q đã đáp ứng, và đích 88–92% là đích của COPD ứ CO2 mạn, không áp dụng khi bệnh nhân chưa từng ứ CO2 mạn.",
+        "Sai: tiếp tục kính mũi 1–4 lít/phút là đúng liều, nhưng hạ đích xuống 88–92% là sai — đích này dành cho COPD ứ CO2 mạn; hen cấp chưa đồng nghĩa ứ CO2 mạn khi PaCO2 còn 36 mmHg.",
+        "Sai: bệnh nhân đã đáp ứng tốt với kính mũi và PaO2 đã lên 82 mmHg, nên leo thang lên FiO2 100% là quá mức; oxy nồng độ cao là liều cho shunt lớn, không phải cho bất tương xứng V/Q đã đáp ứng."
       ]
     },
     {
-      "id": "SURGR4-A06",
+      "id": "SURGR4-07",
       "type": "vignette",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Giảm thông khí phế nang",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-R4 §II.1",
-      "text": "Bệnh nhân nữ 28 tuổi sau mổ cắt ruột thừa dùng quá liều morphin giảm đau tĩnh mạch, biểu hiện ngủ gà, thở chậm 8 lần/phút, khí máu có PaO₂ 54 mmHg và PaCO₂ 58 mmHg tăng tỷ lệ thuận. Cơ chế sinh lý bệnh chính ở bệnh nhân này là gì?",
-      "options": [
-        "Shunt phải - trái trong phổi với tỷ lệ thông khí tưới máu V/Q = 0",
-        "Rối loạn khuếch tán qua màng phế nang - mao mạch đơn thuần",
-        "Bất tương xứng tỷ lệ thông khí - tưới máu (V/Q không đều)",
-        "Giảm thông khí phế nang do ức chế trung tâm điều hòa hô hấp"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục II.1: Giảm thông khí phế nang (do thuốc ức chế hô hấp, ngộ độc, tổn thương tủy): PaO₂ giảm kèm theo PaCO₂ tăng cao tỷ lệ thuận.",
-      "option_explanations": [
-        "Sai — Shunt trong phổi lớn có PaCO₂ bình thường hoặc giảm do tăng thông khí bù trừ ở vùng phổi lành.",
-        "Sai — Rối loạn khuếch tán màng phế nang - mao mạch hiếm gặp đơn thuần, chỉ gặp trong xơ phổi kẽ tiến triển.",
-        "Sai — Bất tương xứng V/Q là cơ chế của COPD/hen hoặc tắc mạch phổi, không phải cơ chế ức chế trung tâm hô hấp do morphin.",
-        "Đúng — Quá liều morphin ức chế trung tâm hô hấp gây thở chậm, giảm thông khí phế nang làm PaO₂ giảm và PaCO₂ tăng tỷ lệ thuận."
-      ]
-    },
-    {
-      "id": "SURGR4-A07",
-      "type": "concept",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Nguy cơ thở oxy liều cao ở giảm thông khí phế nang",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-R4 §II.1",
-      "text": "Ở bệnh nhân suy hô hấp cấp do cơ chế giảm thông khí phế nang bởi ức chế trung tâm hô hấp, tai biến nguy hiểm nhất cần đề phòng khi cho bệnh nhân thở oxy nồng độ cao là gì?",
-      "options": [
-        "Gây co thắt mạch vành cấp tính dẫn đến nhồi máu cơ tim",
-        "Ức chế trung tâm hô hấp làm bệnh nhân ngừng thở đột ngột",
-        "Gây vỡ phế nang dẫn đến tràn khí màng phổi áp lực cấp",
-        "Làm tăng shunt phải - trái trong phổi vượt quá 30% cung lượng"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục II.1: Giảm thông khí phế nang đáp ứng với thở oxy, nhưng thở oxy nồng độ cao có thể làm mất phản xạ kích thích do thiếu oxy, từ đó ức chế trung tâm hô hấp gây ngừng thở.",
-      "option_explanations": [
-        "Sai — Oxy liều cao có thể gây co mạch nhẹ nhưng tai biến trực tiếp đe dọa tính mạng tại trung tâm hô hấp là ngừng thở.",
-        "Đúng — Barem Mục II.1 nêu rõ: 'thở oxy nồng độ cao có thể làm ức chế trung tâm hô hấp gây ngừng thở'.",
-        "Sai — Tràn khí màng phổi do áp lực thường gặp trong thở máy áp lực dương với PEEP/áp lực đỉnh quá cao, không do thở oxy nồng độ cao đơn thuần.",
-        "Sai — Tăng shunt phải - trái xảy ra do đông đặc hoặc xẹp phổi, không phải hệ quả trực tiếp từ ức chế phản xạ thở do oxy."
-      ]
-    },
-    {
-      "id": "SURGR4-A08",
-      "type": "concept",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Rối loạn khuếch tán khí",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-R4 §II.1",
-      "text": "Theo sinh lý bệnh học hô hấp, cơ chế rối loạn khuếch tán khí qua màng phế nang - mao mạch hiếm khi xuất hiện đơn thuần, mà chỉ gặp chủ yếu trong nhóm bệnh lý nào sau đây?",
-      "options": [
-        "Viêm phổi nặng đông đặc nhu mô hoặc hội chứng suy hô hấp ARDS",
-        "Bệnh phổi tắc nghẽn mạn tính hoặc cơn hen phế quản co thắt nặng",
-        "Liệt cơ hô hấp do hội chứng Guillain-Barré hoặc tổn thương tủy cổ",
-        "Xơ phổi kẽ tiến triển hoặc tổn thương màng mao mạch nặng"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục II.1: Rối loạn khuếch tán qua màng phế nang - mao mạch: Hiếm gặp đơn thuần, chỉ gặp trong xơ phổi kẽ tiến triển, tổn thương màng mao mạch nặng.",
-      "option_explanations": [
-        "Sai — Viêm phổi nặng và ARDS có cơ chế chính là shunt phải - trái trong phổi (V/Q = 0).",
-        "Sai — COPD và hen phế quản có cơ chế chính là bất tương xứng thông khí / tưới máu (V/Q không đều).",
-        "Sai — Liệt cơ do Guillain-Barré hoặc tổn thương tủy cổ có cơ chế chính là giảm thông khí phế nang (Tuýp 2).",
-        "Đúng — Barem Mục II.1 ghi rõ rối loạn khuếch tán hiếm gặp đơn thuần, chỉ gặp trong xơ phổi kẽ tiến triển, tổn thương màng mao mạch nặng."
-      ]
-    },
-    {
-      "id": "SURGR4-A09",
-      "type": "concept",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Giảm áp lực oxy khí thở vào",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-R4 §II.1",
-      "text": "Một nhóm thợ mỏ bị mắc kẹt sâu trong hầm lò thông gió kém, xuất hiện mệt mỏi, khó thở và tím tái dù không có tổn thương nhu mô phổi trước đó. Cơ chế gây thiếu oxy máu nguyên phát trong tình huống này là gì?",
-      "options": [
-        "Giảm phân áp oxy khí thở vào do môi trường kín thiếu dưỡng khí",
-        "Shunt giải phẫu trong phổi vượt quá 30% lưu lượng tuần hoàn",
-        "Liệt cơ hoành hai bên do ngộ độc thần kinh ngoại vi cấp tính",
-        "Tắc nghẽn vi mạch phổi do thuyên tắc khí trong lòng mạch máu"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Mục II.1: Giảm áp lực oxy khí thở vào gặp ở vùng núi cao hoặc môi trường kín thiếu dưỡng khí.",
-      "option_explanations": [
-        "Đúng — Môi trường hầm kín không thông khí làm giảm phân áp O₂ khí hít vào (PiO₂), dẫn đến giảm PaO₂ máu động mạch.",
-        "Sai — Shunt trong phổi xuất phát từ bệnh lý nhu mô hoặc tim bẩm sinh, không phải cơ chế nguyên phát do môi trường hầm lò.",
-        "Sai — Liệt cơ hoành thuộc cơ chế giảm thông khí thần kinh cơ (như Guillain-Barré, tổn thương tủy), không do thiếu oxy môi trường kín đơn thuần.",
-        "Sai — Thuyên tắc khí vi mạch là tai biến phẫu thuật hoặc lặn sâu thay đổi áp suất, không phải cơ chế thiếu dưỡng khí trong hầm kín thông thường."
-      ]
-    },
-    {
-      "id": "SURGR4-A10",
-      "type": "vignette",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "Cơ chế tăng CO₂ máu do tăng sản xuất",
-      "bloom": "phân tích",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Giảm thông khí phế nang: bẫy oxy nồng độ cao ức chế trung tâm hô hấp",
+      "bloom": "Apply",
       "difficulty": 3,
-      "source": "SURG-R4 §II.2",
-      "text": "Bệnh nhân nhiễm khuẩn huyết nặng sau mổ viêm phúc mạc ruột thừa, đang sốt cao 39,5°C liên tục, co giật toàn thể và được nuôi dưỡng toàn phần qua đường tĩnh mạch với lượng lớn dung dịch carbohydrate. Khí máu động mạch ghi nhận PaCO₂ tăng vọt lên 52 mmHg dù thể tích thông khí phút vẫn bình thường. Cơ chế bệnh sinh gây tăng CO₂ ở bệnh nhân này là gì?",
+      "source": "SURG-R4 §II.1",
+      "text": "Bệnh nhân nữ 45 tuổi sau mổ dùng morphin giảm đau quá liều, thở chậm 7 lần/phút, PaO2 52 mmHg, PaCO2 72 mmHg, pH 7,27 — ứ CO2 cấp tính mới xuất hiện sau morphin, không có tiền sử bệnh phổi hay ứ CO2 mạn, khí máu lần gần nhất trước mổ cho PaCO2 38 mmHg bình thường — còn tỉnh nhưng đang lơ mơ dần. Xử trí oxy nào sau đây là đúng nhất?",
       "options": [
-        "Giảm thông khí phút do thuốc giãn cơ và giảm đau trung ương",
-        "Tăng sản xuất CO₂ quá mức từ sốt, co giật và chuyển hóa carbohydrate",
-        "Tăng thể tích khoảng chết do giãn phế nang bệnh lý lan tỏa",
-        "Shunt phải - trái trong phổi vượt quá ngưỡng dung nạp của cơ thể"
+        "Oxy liều thấp, đích 88–92%, theo dõi sát",
+        "Ngừng hẳn oxy, chờ thuốc hết tác dụng",
+        "Oxy liều thấp, đích 92–95%, xử trí nguyên nhân",
+        "FiO2 100% qua mặt nạ, chỉ theo dõi SpO2"
       ],
-      "correct": 1,
-      "explanation": "Theo barem Mục II.2: Cơ chế gây tăng CO₂ máu gồm: (1) Giảm thông khí phút; (2) Tăng khoảng chết; (3) Tăng sản xuất CO₂ quá mức (sốt cao, co giật liên tục, sốc nhiễm khuẩn, truyền quá nhiều carbohydrate).",
+      "correct": 2,
+      "explanation": "Barem §IV.2 (dòng 78): mục tiêu đích chung của liệu pháp oxy là SpO2 92–95% (PaO2 60–80 mmHg). Đích 88–92% (dòng 81) CHỈ dành cho bệnh nhân COPD đợt cấp CÓ ứ CO2 mạn — bắt buộc oxy liều thấp có kiểm soát để tránh làm mất kích thích hô hấp do thiếu oxy. Bệnh nhân này không có tiền sử bệnh phổi hay ứ CO2 mạn, khí máu trước mổ PaCO2 38 mmHg bình thường; ứ CO2 hiện tại (PaCO2 72 mmHg, pH 7,27) là ứ CO2 CẤP mới xuất hiện sau morphin quá liều, nên không thuộc chỉ định đích 88–92%. Barem §II.1: giảm thông khí phế nang do ức chế trung tâm hô hấp (quá liều opioid) làm PaO2 giảm kèm PaCO2 tăng tỷ lệ thuận — đáp ứng với thở oxy, nhưng oxy nồng độ cao có thể ức chế thêm trung tâm hô hấp gây ngừng thở, nên vẫn dùng oxy liều thấp có kiểm soát, đồng thời xử trí nguyên nhân (quá liều morphin) và chuẩn bị hỗ trợ thông khí. Thở chậm 7 lần/phút kèm lơ mơ dần có thể tiến triển nhanh tới ngừng thở nên phải theo dõi liên tục nhịp thở và tri giác. Câu này nay hòa hợp với Q33: bệnh nhân COPD chưa từng ứ CO2 mạn, PaCO2 52 mmHg, cũng có key là đích 92–95% — cùng profile 'đang ứ CO2 nhưng không mạn' thì cùng đích 92–95%.",
       "option_explanations": [
-        "Sai — Thể tích thông khí phút của bệnh nhân vẫn bình thường theo dữ kiện lâm sàng, không phải do giảm thông khí phút.",
-        "Đúng — Barem Mục II.2 chỉ rõ tăng sản xuất CO₂ quá mức gặp do sốt cao, co giật liên tục, sốc nhiễm khuẩn, truyền quá nhiều carbohydrate.",
-        "Sai — Tăng khoảng chết (dead space) gặp trong tắc mạch phổi hoặc khí phế thũng, không phản ánh nguồn gốc tăng chuyển hóa sinh CO₂.",
-        "Sai — Shunt phải - trái gây giảm oxy máu trơ chứ không phải cơ chế chính làm tăng nồng độ PaCO₂ khi thông khí phế nang còn nguyên vẹn."
+        "Sai: đích 88–92% theo barem chỉ dành cho COPD đợt cấp có ứ CO2 mạn; bệnh nhân này không tiền sử phổi hay ứ CO2 mạn, PaCO2 trước mổ 38 mmHg bình thường, ứ CO2 là cấp sau morphin nên áp đích chung 92–95%.",
+        "Sai: lo ngại ức chế hô hấp là có cơ sở, nhưng ngừng hẳn oxy thì PaO2 52 mmHg (đã dưới ngưỡng 60 mmHg) không được xử trí; đáp án đúng là oxy liều thấp có kiểm soát, không phải không cho oxy, và chờ morphin tự hết tác dụng trong khi bệnh nhân thở 7 lần/phút là để mặc nguy cơ ngừng thở.",
+        "Đúng: đích chung của barem §IV.2 là SpO2 92–95% vì bệnh nhân không thuộc nhóm COPD ứ CO2 mạn; oxy liều thấp có kiểm soát tránh ức chế thêm trung tâm hô hấp, đồng thời xử trí nguyên nhân quá liều morphin và chuẩn bị hỗ trợ thông khí, theo dõi liên tục nhịp thở và tri giác vì nguy cơ ngừng thở.",
+        "Sai: FiO2 100% qua mặt nạ có thể ức chế thêm trung tâm hô hấp đã bị morphin ức chế, gây ngừng thở (barem §II.1); chỉ theo dõi SpO2 mà không đếm nhịp thở cũng bỏ lỡ dấu hiệu suy hô hấp sớm nhất khi bệnh nhân đang thở chậm 7 lần/phút."
       ]
     },
     {
-      "id": "SURGR4-A11",
-      "type": "concept",
-      "topic": "Đại cương & Sinh lý bệnh (Shunt, V/Q, Tăng CO₂)",
-      "subtopic": "3 cơ chế tăng CO₂ máu",
-      "bloom": "hiểu",
+      "id": "SURGR4-08",
+      "type": "vignette",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Rối loạn khuếch tán: hiếm gặp đơn thuần, gặp trong xơ phổi kẽ tiến triển",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §II.1",
+      "text": "Bệnh nhân nữ 62 tuổi bị xơ phổi kẽ tiến triển nhiều năm, khó thở tăng dần khi gắng sức, PaO2 giảm rõ khi gắng sức nhưng gần bình thường lúc nghỉ (SpO2 lúc nghỉ 95%, khi gắng sức tụt xuống 86%), PaCO2 luôn bình thường, X-quang phổi có hình ảnh xơ hóa lan tỏa, không có dấu hiệu xẹp phổi hay đông đặc. Cho thở oxy thì PaO2 cải thiện rõ. Cơ chế nào giải thích đúng nhất, và chiến lược oxy nào phù hợp tiếp theo?",
+      "options": [
+        "Rối loạn khuếch tán, thở oxy và theo dõi",
+        "Rối loạn khuếch tán, FiO2 100% và chuẩn bị đặt ống",
+        "Giảm áp lực oxy khí thở vào, xuống độ cao thấp hơn",
+        "Giảm thông khí phế nang, thở oxy và theo dõi"
+      ],
+      "correct": 0,
+      "explanation": "Barem §II.1: rối loạn khuếch tán qua màng phế nang-mao mạch hiếm gặp đơn thuần, chỉ gặp trong xơ phổi kẽ tiến triển và tổn thương màng mao mạch nặng. Màng xơ hóa dày lên làm oxy khuếch tán khó khăn; khi gắng sức, thời gian máu qua mao mạch phổi ngắn lại nên PaO2 giảm rõ, còn lúc nghỉ vẫn kịp khuếch tán nên PaO2 gần bình thường. PaCO2 vẫn bình thường vì CO2 khuếch tán nhanh hơn oxy nhiều lần và được bù trừ bằng tăng thông khí. Nhãn cơ chế một mình không quyết định đáp án: option B mang đúng nhãn khuếch tán nhưng leo thang quá mức — cơ chế này đáp ứng tốt với oxy thường, chưa có chỉ định FiO2 100% hay chuẩn bị đặt nội khí quản khi SpO2 lúc nghỉ còn 95%; option D mang đúng hành động (thở oxy và theo dõi) nhưng gán sai cơ chế — giảm thông khí phế nang sẽ làm PaCO2 tăng, trong khi PaCO2 của bệnh nhân luôn bình thường. Vì cơ chế này đáp ứng tốt với oxy nên tiếp tục cho thở oxy và theo dõi đáp ứng, chưa cần leo thang xâm nhập.",
+      "option_explanations": [
+        "Đúng: barem §II.1 nêu rối loạn khuếch tán chỉ gặp trong xơ phổi kẽ tiến triển và tổn thương màng mao mạch nặng; cơ chế này đáp ứng tốt với thở oxy.",
+        "Sai: nhãn rối loạn khuếch tán là đúng, nhưng cho thở oxy FiO2 100% kèm chuẩn bị đặt nội khí quản là leo thang quá mức — cơ chế này đáp ứng tốt với oxy thường và bệnh nhân chưa có chỉ định xâm nhập khi SpO2 lúc nghỉ còn 95%.",
+        "Sai: không có thông tin bệnh nhân sống ở vùng núi cao hay môi trường kín thiếu dưỡng khí; đưa xuống độ cao thấp hơn kèm thở oxy là xử trí thật cho cơ chế theo bối cảnh môi trường, không phải cho xơ phổi kẽ.",
+        "Sai: hành động thở oxy và theo dõi đáp ứng là đúng, nhưng gán sai cơ chế — giảm thông khí phế nang do ức chế trung tâm sẽ làm PaCO2 tăng, trong khi PaCO2 của bệnh nhân luôn bình thường."
+      ]
+    },
+    {
+      "id": "SURGR4-09",
+      "type": "vignette",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Giảm áp lực oxy khí thở vào: vùng núi cao, môi trường kín",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §II.1",
+      "text": "Một đoàn leo núi lên độ cao 4.200 m, nhiều người bắt đầu khó thở, đau đầu, SpO2 giảm còn 84–87% dù phổi nghe trong và không có tiền sử bệnh phổi, chỉ một người trong đoàn bị hen nhẹ và khó thở nhiều hơn những người còn lại, đã dùng thuốc giãn phế quản dạng hít mà vẫn khó thở. Cơ chế nào phù hợp nhất và xử trí ban đầu nào sau đây là đúng?",
+      "options": [
+        "Thở oxy FiO2 100% tại chỗ, ở lại thích nghi",
+        "Xuống núi ngay, thở oxy trong lúc di chuyển",
+        "Xuống núi ngay, chỉ cho người hen thở oxy",
+        "Chia đoàn làm hai, một nửa ở lại theo dõi"
+      ],
+      "correct": 1,
+      "explanation": "Barem §II.1: giảm áp lực oxy khí thở vào xảy ra ở vùng núi cao hoặc môi trường kín thiếu dưỡng khí. Ở độ cao 4.200 m, áp suất khí quyển và áp lực riêng phần oxy trong khí thở vào đều giảm, nên PaO2 giảm dù phổi hoàn toàn bình thường; cả đoàn cùng bị ảnh hưởng cho thấy nguyên nhân là môi trường, không phải bệnh phổi của một cá nhân. Người bị hen nhẹ khó thở hơn là đúng với bệnh nền của riêng người đó, nhưng không giải thích được tình trạng của cả đoàn. Áp lực oxy khí thở vào chỉ hồi phục khi xuống độ cao thấp hơn, nên chỉ cho thở oxy tại chỗ rồi ở lại thích nghi là sai thời điểm — phải xuống núi ngay và cho thở oxy trong lúc di chuyển. Cho oxy chọn lọc hay chia đoàn để một nửa ở lại đều sai vì tất cả cùng chịu chung một môi trường thiếu oxy.",
+      "option_explanations": [
+        "Sai: thở oxy FiO2 100% tại chỗ chỉ bù tạm thời; ở lại thêm để thích nghi là sai thời điểm vì áp lực oxy khí thở vào chỉ hồi phục khi xuống độ cao thấp hơn.",
+        "Đúng: barem §II.1 xếp giảm áp lực oxy khí thở vào ở vùng núi cao; cả đoàn cùng bị cho thấy nguyên nhân môi trường, và chỉ xuống thấp mới khôi phục được áp lực oxy — cho thở oxy trong lúc di chuyển.",
+        "Sai: xuống núi ngay là đúng, nhưng chỉ cho người hen thở oxy là sai — cả đoàn cùng chịu áp lực oxy khí thở vào thấp, phổi nghe trong không có nghĩa là những người còn lại không thiếu oxy.",
+        "Sai: chia đoàn để một nửa ở lại độ cao thêm là để một nửa đoàn tiếp tục chịu áp lực oxy khí thở vào thấp; nguyên nhân là môi trường chung nên cả đoàn phải xuống thấp ngay."
+      ]
+    },
+    {
+      "id": "SURGR4-10",
+      "type": "vignette",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Tăng CO2 máu do giảm thông khí phút",
+      "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-R4 §II.2",
-      "text": "Trong 3 cơ chế gây tăng CO₂ máu (suy hô hấp tuýp 2), cơ chế nào sau đây xuất phát từ tình trạng sốt cao co giật hoặc truyền quá nhiều carbohydrate?",
+      "text": "Bệnh nhân nam 45 tuổi bị hội chứng Guillain-Barré tiến triển, cơ hô hấp yếu dần, thở nông 8 lần/phút, kèm sốt 38,6 độ C sau nhiễm trùng tiết niệu, khí máu cho PaO2 52 mmHg, PaCO2 68 mmHg. Cơ chế tăng CO2 máu và xử trí ưu tiên nào sau đây là đúng?",
       "options": [
-        "Giảm thông khí phút",
-        "Tăng sản xuất CO₂ quá mức",
-        "Tăng khoảng chết sinh lý",
-        "Rối loạn khuếch tán màng"
+        "Thông khí phút giảm, oxy kính mũi liều thấp",
+        "Thông khí phút giảm, hỗ trợ thông khí ngay",
+        "Khoảng chết tăng, tăng thông khí phút và FiO2 100%",
+        "Tăng sinh CO2, chỉ hạ sốt và truyền dịch"
       ],
       "correct": 1,
-      "explanation": "Theo barem Mục II.2: 3 cơ chế gây tăng CO₂ máu (PaCO₂ ≥ 46 mmHg) gồm: (1) Giảm thông khí phút; (2) Tăng khoảng chết; (3) Tăng sản xuất CO₂ quá mức.",
+      "explanation": "Barem §II.2: một trong ba cơ chế gây tăng CO2 máu (PaCO2 ≥ 46 mmHg) là giảm thông khí phút (Minute Ventilation). Hội chứng Guillain-Barré gây liệt cơ hô hấp tiến triển, thông khí phút giảm, CO2 không thải được nên PaCO2 tăng kèm PaO2 giảm — vì vậy xử trí ưu tiên là hỗ trợ thông khí (và duy trì oxy), không phải chỉ cho oxy hay chỉ hạ sốt. Sốt 38,6 độ C đúng là một nguyên nhân tăng sản xuất CO2 theo barem, nhưng sốt không giải thích được thở nông 8 lần/phút với cơ hô hấp yếu dần; còn khoảng chết tăng là vùng phổi được thông khí nhưng không được tưới máu, không có bằng chứng nào ở đây. Chỉ cho oxy liều thấp mà chưa hỗ trợ thông khí thì CO2 vẫn ứ đọng, và 'PaCO2 chưa quá cao' là sai — 68 mmHg đã vượt xa ngưỡng 46 mmHg trong khi cơ hô hấp còn đang liệt dần.",
       "option_explanations": [
-        "Sai — Rối loạn khuếch tán và shunt phổi gây giảm oxy máu chứ không phải cơ chế chính làm ứ đọng PaCO₂.",
-        "Đúng — 3 cơ chế tăng CO₂ máu trong barem Mục II.2: Giảm thông khí phút, Tăng khoảng chết, Tăng sản xuất CO₂ quá mức.",
-        "Sai — Shunt phải - trái và giảm FiO₂ là các cơ chế gây giảm oxy máu (PaO₂ < 60 mmHg), không phải cơ chế tăng CO₂.",
-        "Sai — Bất tương xứng V/Q và giảm tưới máu gây rối loạn trao đổi khí O₂ là chủ yếu, CO₂ khuếch tán nhanh gấp 20 lần O₂."
+        "Sai: cơ chế giảm thông khí phút là đúng, nhưng chỉ cho oxy kính mũi liều thấp mà chưa hỗ trợ thông khí thì PaCO2 68 mmHg không được thải — oxy không thay thế được thông khí.",
+        "Đúng: liệt cơ hô hấp làm thông khí phút giảm theo barem §II.2 nên phải hỗ trợ thông khí ngay kèm duy trì oxy để thải CO2; sốt cao tăng sản xuất CO2 nhưng không giải thích được thở nông 8 lần/phút.",
+        "Sai: khoảng chết tăng là vùng phổi được thông khí nhưng mất tưới máu — không có bằng chứng tắc mạch phổi ở đây; tăng thông khí phút thêm nữa cũng không thể thực hiện khi cơ hô hấp đã liệt.",
+        "Sai: sốt cao đúng là làm tăng sản xuất CO2, nhưng chỉ hạ sốt và truyền dịch mà chưa hỗ trợ thông khí thì CO2 vẫn ứ đọng; PaCO2 68 mmHg đã vượt xa ngưỡng 46 mmHg và cơ hô hấp còn đang liệt dần."
       ]
     },
     {
-      "id": "SURGR4-A12",
+      "id": "SURGR4-11",
       "type": "vignette",
-      "topic": "Phân loại 3 tuýp suy hô hấp cấp",
-      "subtopic": "Suy hô hấp Tuýp 1 (Hypoxemic)",
-      "bloom": "vận dụng",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Tăng CO2 máu do tăng khoảng chết",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "SURG-R4 §II.2",
+      "text": "Bệnh nhân nữ 58 tuổi đột ngột khó thở dữ dội kèm đau ngực kiểu màng phổi sau chuyến bay dài, PaO2 55 mmHg, PaCO2 48 mmHg, thở nhanh 30 lần/phút, SpO2 89% khi thở khí trời, nghi ngờ tắc mạch phổi. Bệnh nhân đang thở nhanh mà khí máu vẫn ứ CO2. Cơ chế nào giải thích tình trạng ứ CO2 này, và hướng xử trí nào sau đây là đúng?",
+      "options": [
+        "Tăng thông khí phút thêm nữa, thải CO2 ứ đọng",
+        "Khoảng chết tăng, oxy liều thấp, chưa xử trí tắc mạch",
+        "Khoảng chết tăng, xử trí tắc mạch và hỗ trợ oxy",
+        "Thông khí phút giảm, đặt nội khí quản và thở máy"
+      ],
+      "correct": 2,
+      "explanation": "Barem §II.2: tăng khoảng chết (Dead space) là một cơ chế gây tăng CO2 máu (PaCO2 ≥ 46 mmHg). Trong tắc mạch phổi, vùng phổi bị tắc vẫn được thông khí nhưng không được tưới máu nên trở thành khoảng chết, CO2 không thải được. Điểm ngược trực giác của câu này: bệnh nhân thở nhanh 30 lần/phút mà PaCO2 vẫn 48 mmHg — thông khí phút không hề giảm, vấn đề là một phần thông khí bị lãng phí vào vùng phổi mất tưới máu, nên tăng thông khí thêm nữa cũng chỉ lãng phí thêm. Cần xử trí nguyên nhân tắc mạch đồng thời hỗ trợ oxy; chỉ tăng FiO2 hay chỉ đặt nội khí quản thở máy đều không phục hồi được tưới máu phổi. Cơ hô hấp mệt mỏi sau thở nhanh là lo ngại thật, nhưng mệt mỏi làm thông khí phút giảm — trái với thở nhanh 30 lần/phút đang diễn ra — nên không phải cơ chế ở đây.",
+      "option_explanations": [
+        "Sai: thở nhanh đúng là thường làm PaCO2 giảm, nhưng ở đây PaCO2 vẫn 48 mmHg dù thở 30 lần/phút — chính nghịch lý này chỉ ra khoảng chết, và tăng thông khí thêm nữa chỉ lãng phí thêm vào vùng phổi mất tưới máu.",
+        "Sai: cơ chế khoảng chết là đúng, nhưng chỉ cho oxy liều thấp mà chưa xử trí tắc mạch thì vùng phổi mất tưới máu vẫn còn đó; oxy không phục hồi được tưới máu phổi.",
+        "Đúng: barem §II.2 xếp tăng khoảng chết là cơ chế gây tăng CO2; tắc mạch phổi làm vùng phổi được thông khí nhưng mất tưới máu thành khoảng chết, và thở nhanh 30 lần/phút mà PaCO2 vẫn 48 mmHg chứng tỏ thông khí bị lãng phí chứ không phải thông khí phút giảm.",
+        "Sai: cơ hô hấp mệt mỏi làm thông khí phút giảm, trái với bệnh nhân đang thở nhanh 30 lần/phút; PaCO2 48 mmHg chỉ vừa vượt ngưỡng 46 mmHg, không tự nó là chỉ định đặt nội khí quản khi cơ chế là khoảng chết do tắc mạch."
+      ]
+    },
+    {
+      "id": "SURGR4-12",
+      "type": "vignette",
+      "topic": "Cơ chế giảm Oxy và tăng CO2",
+      "subtopic": "Tăng CO2 máu do tăng sản xuất CO2 quá mức",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "SURG-R4 §II.2",
+      "text": "Bệnh nhân nữ 66 tuổi bị sốc nhiễm khuẩn, sốt cao 40,2 độ C, đang được thở máy và đã tăng thông khí phút lên gấp đôi nhưng PaCO2 vẫn tăng dần lên 56 mmHg, PaO2 62 mmHg. Cơ chế tăng CO2 máu nào sau đây giải thích đúng nhất, và xử trí then chốt là gì?",
+      "options": [
+        "Khoảng chết tăng, tăng thông khí phút và FiO2 100%",
+        "Sinh CO2 quá mức, chỉ tăng thông khí phút thêm",
+        "Thông khí phút giảm, hạ sốt và xử trí sốc nhiễm khuẩn",
+        "Sinh CO2 quá mức, hạ sốt và xử trí sốc nhiễm khuẩn"
+      ],
+      "correct": 3,
+      "explanation": "Barem §II.2: tăng sản xuất CO2 quá mức (sốt cao, co giật liên tục, sốc nhiễm khuẩn, truyền quá nhiều carbohydrate) là một cơ chế gây tăng CO2 máu (PaCO2 ≥ 46 mmHg). Sốt cao 40,2 độ C kèm sốc nhiễm khuẩn làm cơ thể sản xuất CO2 quá mức, vượt quá khả năng thải CO2 dù thông khí đã tăng gấp đôi, nên hạ sốt và xử trí sốc nhiễm khuẩn mới giải quyết được gốc rễ. Thông khí phút đã tăng gấp đôi nên không phải giảm thông khí phút; không có bằng chứng tắc mạch phổi nên không phải tăng khoảng chết; và tăng FiO2 chỉ cải thiện oxy máu, không giảm được lượng CO2 đang sản xuất quá mức. Tăng thông khí phút thêm nữa cũng không đuổi kịp nguồn sản xuất khi nguồn vẫn đang tăng.",
+      "option_explanations": [
+        "Sai: khoảng chết tăng là vùng phổi được thông khí nhưng mất tưới máu — không có bằng chứng tắc mạch phổi ở đây; tăng thông khí và FiO2 không dừng được nguồn sản xuất CO2 quá mức.",
+        "Sai: cơ chế sản xuất CO2 tăng quá mức là đúng, nhưng chỉ tăng thông khí phút thêm nữa thì không đuổi kịp nguồn sản xuất đang tăng — máy thở đã tăng gấp đôi mà PaCO2 vẫn tăng dần, cần xử trí gốc rễ là sốt và sốc nhiễm khuẩn.",
+        "Sai: hành động hạ sốt và xử trí sốc nhiễm khuẩn là đúng, nhưng cơ chế gán sai — thông khí phút đã tăng gấp đôi nên không phải giảm thông khí phút; phải gọi đúng cơ chế là sản xuất CO2 tăng quá mức.",
+        "Đúng: barem §II.2 xếp sốt cao và sốc nhiễm khuẩn vào cơ chế tăng sản xuất CO2 quá mức; thông khí đã tăng gấp đôi mà PaCO2 vẫn tăng dần nên phải xử trí sốc và hạ sốt ngay để cắt nguồn sinh CO2."
+      ]
+    },
+    {
+      "id": "SURGR4-13",
+      "type": "vignette",
+      "topic": "Phân loại 3 tuýp theo khí máu",
+      "subtopic": "Tuýp 1 giảm trao đổi oxy: PaO2 giảm, PaCO2 giảm/bình thường, P(A-a)O2 tăng",
+      "bloom": "Analyze",
       "difficulty": 2,
       "source": "SURG-R4 §II.3",
-      "text": "Bệnh nhân nam 50 tuổi vào viện vì sốt cao, ho đờm mủ và đông đặc thùy dưới phổi phải do viêm phổi nặng. Khí máu động mạch: PaO₂ 50 mmHg, PaCO₂ 34 mmHg, chênh lệch P(A-a)O₂ tăng cao. Theo phân loại 3 tuýp suy hô hấp cấp theo khí máu, bệnh nhân này thuộc tuýp nào?",
+      "text": "Bệnh nhân nữ 52 tuổi bị hội chứng suy hô hấp cấp tiến triển (ARDS) sau viêm phổi nặng, khí máu động mạch cho PaO2 50 mmHg, PaCO2 32 mmHg, chênh lệch phế nang-mao mạch P(A-a)O2 tăng cao; PaO2 vẫn 50 mmHg dù đã thở oxy kính mũi 4 lít/phút. Bệnh nhân thuộc tuýp nào và xử trí nào sau đây là đúng nhất?",
       "options": [
-        "Tuýp 1: Suy hô hấp giảm trao đổi oxy (Hypoxemic)",
-        "Tuýp 2: Suy hô hấp giảm thông khí (Hypercapnic)",
-        "Tuýp 3: Suy hô hấp hỗn hợp có bệnh phổi mạn tính",
-        "Suy hô hấp do giảm áp lực oxy khí thở vào đơn thuần"
+        "Tuýp 1 giảm trao đổi oxy, nâng FiO2 qua mặt nạ",
+        "Tuýp 2 giảm thông khí, hỗ trợ thông khí ngay",
+        "Tuýp 1 giảm trao đổi oxy, CPAP PEEP thấp",
+        "Tuýp 3 hỗn hợp, oxy liều thấp đích 88–92%"
       ],
       "correct": 0,
-      "explanation": "Theo barem Mục II.3: Tuýp 1 (Giảm trao đổi Oxy - Hypoxemic): PaO₂ giảm, PaCO₂ giảm hoặc bình thường, P(A-a)O₂ tăng. Cơ chế do rối loạn V/Q hoặc Shunt: ARDS, phù phổi cấp, viêm phổi nặng, xẹp phổi.",
+      "explanation": "Barem §II.3: tuýp 1 (giảm trao đổi oxy) có PaO2 giảm, PaCO2 giảm hoặc bình thường, P(A-a)O2 tăng; nguyên nhân điển hình là rối loạn V/Q hoặc shunt trong phổi như ARDS, phù phổi cấp, viêm phổi nặng. PaO2 50, PaCO2 32, P(A-a)O2 tăng khớp hoàn toàn với tuýp 1, và cơ chế này đáp ứng tốt khi tăng FiO2 (barem §II.1). Oxy kính mũi 4 lít/phút đã không nâng được PaO2 nên cần leo thang FiO2 qua mặt nạ ngay, rồi chuẩn bị leo thang tiếp lên CPAP/PEEP cao nếu FiO2 cao vẫn không cải thiện — đó là nấc thang của shunt lớn theo barem §IV.2, không phải bước thay thế cho việc nâng FiO2. Oxy liều thấp đích 88–92% là chiến lược của COPD ứ CO2 mạn, không áp dụng khi PaCO2 đang giảm (32 mmHg); PaCO2 thấp chứng tỏ bệnh nhân đang tăng thông khí chứ không phải giảm thông khí, nên tuýp 2 và tuýp 3 đều sai.",
       "option_explanations": [
-        "Đúng — Viêm phổi nặng đông đặc có PaO₂ giảm, PaCO₂ bình thường/giảm, P(A-a)O₂ tăng, thuộc Tuýp 1 (Giảm trao đổi Oxy).",
-        "Sai — Tuýp 2 đặc trưng bởi PaCO₂ tăng cao và P(A-a)O₂ bình thường, thường do ức chế trung tâm hô hấp hoặc liệt cơ.",
-        "Sai — Tuýp 3 có cả PaO₂ giảm, PaCO₂ tăng và P(A-a)O₂ tăng, gặp trong đợt cấp COPD hoặc hen ác tính.",
-        "Sai — Giảm áp lực oxy khí thở vào gặp ở độ cao, có P(A-a)O₂ bình thường chứ không tăng như viêm phổi."
+        "Đúng: PaO2 giảm, PaCO2 giảm, P(A-a)O2 tăng là tuýp 1 theo barem §II.3; cơ chế shunt/V/Q đáp ứng tốt khi tăng FiO2 nên phải nâng FiO2 qua mặt nạ ngay khi kính mũi đã thất bại, chuẩn bị leo thang PEEP cao nếu vẫn không cải thiện.",
+        "Sai: PaCO2 32 mmHg thấp chứng tỏ bệnh nhân đang tăng thông khí, không phải giảm thông khí; tuýp 2 đòi PaCO2 tăng và P(A-a)O2 bình thường, trong khi P(A-a)O2 ở đây tăng cao.",
+        "Sai: phân tuýp đúng là tuýp 1, nhưng chuyển sang CPAP với PEEP thấp thay cho nâng FiO2 là sai thứ tự leo thang — bước trước mắt là nâng FiO2 qua mặt nạ; PEEP cao là nấc tiếp theo nếu FiO2 cao vẫn không cải thiện, không phải bước thay thế.",
+        "Sai: tuýp 3 đòi PaCO2 tăng, trong khi PaCO2 32 mmHg đang giảm; oxy liều thấp đích 88–92% là chiến lược COPD ứ CO2 mạn, không áp dụng khi bệnh nhân không ứ CO2."
       ]
     },
     {
-      "id": "SURGR4-A13",
+      "id": "SURGR4-14",
       "type": "vignette",
-      "topic": "Phân loại 3 tuýp suy hô hấp cấp",
-      "subtopic": "Suy hô hấp Tuýp 2 (Hypercapnic)",
-      "bloom": "vận dụng",
+      "topic": "Phân loại 3 tuýp theo khí máu",
+      "subtopic": "Tuýp 2 giảm thông khí: PaO2 giảm, PaCO2 tăng, P(A-a)O2 bình thường",
+      "bloom": "Analyze",
       "difficulty": 2,
       "source": "SURG-R4 §II.3",
-      "text": "Bệnh nhân nam 24 tuổi chấn thương cột sống cổ gãy C5 gây liệt tứ chi và yếu cơ liên sườn. Khí máu động mạch phòng cấp cứu: pH 7,28; PaO₂ 52 mmHg; PaCO₂ 58 mmHg; chênh lệch phân áp oxy phế nang - mao mạch P(A-a)O₂ ở mức bình thường. Phân loại suy hô hấp phù hợp nhất ở bệnh nhân này là gì?",
+      "text": "Bệnh nhân nam 63 tuổi bị hội chứng Guillain-Barré tiến triển, liệt cơ hô hấp, thở chậm 9 lần/phút, lơ mơ, khí máu động mạch cho PaO2 55 mmHg, PaCO2 68 mmHg, pH 7,31, chênh lệch phế nang-mao mạch P(A-a)O2 trong giới hạn bình thường; bệnh nhân có tiền sử COPD nhẹ nhưng chưa từng ứ CO2 mạn. Xử trí nào sau đây là phù hợp nhất với cơ chế suy hô hấp của bệnh nhân?",
       "options": [
-        "Tuýp 1: Suy hô hấp giảm trao đổi oxy do tổn thương nhu mô",
-        "Tuýp 2: Suy hô hấp giảm thông khí phế nang thuần túy",
-        "Tuýp 3: Suy hô hấp hỗn hợp do tắc nghẽn phế quản mạn tính",
-        "Toan chuyển hóa cấp có tăng bù trừ thông khí phế nang"
+        "Tuýp 2, chỉ thở oxy FiO2 100%, chưa hỗ trợ thông khí",
+        "Tuýp 2, hỗ trợ thông khí, oxy liều thấp 92–95%",
+        "Tuýp 3, oxy liều thấp, chưa hỗ trợ thông khí",
+        "Tuýp 1, nâng FiO2 qua mặt nạ, chưa hỗ trợ thông khí"
       ],
       "correct": 1,
-      "explanation": "Theo barem Mục II.3: Tuýp 2 (Giảm thông khí - Hypercapnic): PaO₂ giảm, PaCO₂ tăng, P(A-a)O₂ bình thường. Cơ chế do ức chế trung tâm hô hấp, liệt cơ hô hấp (Guillain-Barré, nhược cơ, tổn thương tủy sống cổ), mảng sườn di động.",
+      "explanation": "Barem §II.3: tuýp 2 (giảm thông khí) có PaO2 giảm, PaCO2 tăng, P(A-a)O2 bình thường; nguyên nhân điển hình là ức chế trung tâm hô hấp (tai biến mạch não, quá liều opioid), liệt cơ hô hấp (Guillain-Barré, nhược cơ, tổn thương tủy sống cổ), mảng sườn di động. PaO2 55, PaCO2 68, P(A-a)O2 bình thường khớp hoàn toàn với tuýp 2. Tiền sử COPD nhẹ chưa từng ứ CO2 mạn không đổi phân tuýp khi P(A-a)O2 bình thường — tuýp 3 đòi hỏi P(A-a)O2 tăng; đợt cấp COPD mất bù đúng là ví dụ điển hình của tuýp 3 trong barem, nhưng nhãn tuýp đi theo số khí máu chứ không đi theo tiền sử. Cơ chế là giảm thông khí nên cần hỗ trợ thông khí; oxy liều thấp có kiểm soát vì oxy nồng độ cao có thể ức chế thêm trung tâm hô hấp (barem §II.1). Về đích SpO2: bệnh nhân đang ứ CO2 cấp (PaCO2 68 mmHg) nên liều oxy phải thấp có kiểm soát, nhưng chưa từng ứ CO2 mạn nên áp đích chung 92–95% của barem §IV.2 — đích 88–92% chỉ dành cho COPD đợt cấp có ứ CO2 mạn. 'Còn tỉnh' là bẫy — stem ghi bệnh nhân đang lơ mơ.",
       "option_explanations": [
-        "Sai — Tuýp 1 có P(A-a)O₂ tăng cao và PaCO₂ thường giảm hoặc bình thường do tổn thương nhu mô phổi (shunt/V-Q).",
-        "Đúng — Liệt cơ hô hấp do tổn thương tủy cổ có PaO₂ giảm, PaCO₂ tăng và P(A-a)O₂ bình thường, là đặc trưng của Tuýp 2 (Giảm thông khí).",
-        "Sai — Tuýp 3 có P(A-a)O₂ tăng cao kèm PaCO₂ tăng, gặp trong đợt cấp COPD hoặc hen ác tính.",
-        "Sai — pH 7,28 kèm PaCO₂ 58 mmHg là toan hô hấp do ứ CO₂, không phải toan chuyển hóa bù trừ thông khí."
+        "Sai: phân tuýp đúng là tuýp 2, nhưng chỉ thở oxy FiO2 100% mà chưa hỗ trợ thông khí thì PaCO2 68 mmHg không được thải — oxy nồng độ cao còn có thể ức chế thêm hô hấp; cần hỗ trợ thông khí kèm oxy liều thấp có kiểm soát.",
+        "Đúng: PaO2 giảm, PaCO2 tăng, P(A-a)O2 bình thường là tuýp 2 theo barem §II.3; cần hỗ trợ thông khí và oxy liều thấp có kiểm soát, đích SpO2 92–95% vì bệnh nhân chưa từng ứ CO2 mạn.",
+        "Sai: hành động oxy liều thấp là đúng hướng, nhưng phân tuýp sai — tuýp 3 đòi hỏi P(A-a)O2 tăng, trong khi P(A-a)O2 của bệnh nhân này bình thường; liệt cơ hô hấp tiến triển cũng đòi hỏi hỗ trợ thông khí, không thể chỉ cho oxy rồi chờ — và bệnh nhân đang lơ mơ chứ không còn tỉnh.",
+        "Sai: tuýp 1 có PaCO2 giảm hoặc bình thường và P(A-a)O2 tăng, trong khi bệnh nhân này PaCO2 tăng (68 mmHg) và P(A-a)O2 bình thường; nâng FiO2 đơn thuần không giải quyết được giảm thông khí do liệt cơ hô hấp."
       ]
     },
     {
-      "id": "SURGR4-A14",
+      "id": "SURGR4-15",
       "type": "vignette",
-      "topic": "Phân loại 3 tuýp suy hô hấp cấp",
-      "subtopic": "Suy hô hấp Tuýp 3 (Hỗn hợp)",
-      "bloom": "phân tích",
-      "difficulty": 3,
-      "source": "SURG-R4 §II.3",
-      "text": "Bệnh nhân nam 68 tuổi tiền sử COPD nặng 10 năm nay, vào viện vì đợt cấp bội nhiễm phổi. Khí máu động mạch ghi nhận: pH 7,26; PaO₂ 48 mmHg; PaCO₂ 62 mmHg; độ chênh oxy phế nang - mao mạch P(A-a)O₂ tăng cao rõ rệt. Theo phân loại khí máu, bệnh nhân này thuộc phân loại nào?",
-      "options": [
-        "Tuýp 1: Suy hô hấp giảm trao đổi oxy (Hypoxemic)",
-        "Suy hô hấp do giảm áp lực oxy khí thở vào đơn thuần",
-        "Tuýp 2: Suy hô hấp giảm thông khí (Hypercapnic)",
-        "Tuýp 3: Suy hô hấp hỗn hợp có bệnh phổi mạn tính"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục II.3: Tuýp 3 (Suy hô hấp hỗn hợp): PaO₂ giảm, PaCO₂ tăng, P(A-a)O₂ tăng. Gặp điển hình trong đợt cấp COPD mất bù, hen ác tính, suy hô hấp sau mổ ở bệnh nhân có bệnh phổi tắc nghẽn mạn tính.",
-      "option_explanations": [
-        "Sai — Tuýp 1 có PaCO₂ bình thường hoặc giảm do tăng thông khí, không có PaCO₂ tăng cao 62 mmHg.",
-        "Sai — Giảm áp lực oxy thở vào do độ cao có P(A-a)O₂ bình thường và PaCO₂ giảm do thở nhanh bù trừ.",
-        "Sai — Tuýp 2 có PaCO₂ tăng nhưng P(A-a)O₂ bình thường do không có tổn thương nhu mô phối hợp.",
-        "Đúng — Đợt cấp COPD có đồng thời PaO₂ giảm, PaCO₂ tăng và P(A-a)O₂ tăng, được xếp chính xác vào Tuýp 3 (Suy hô hấp hỗn hợp)."
-      ]
-    },
-    {
-      "id": "SURGR4-A15",
-      "type": "concept",
-      "topic": "Phân loại 3 tuýp suy hô hấp cấp",
-      "subtopic": "So sánh chênh lệch P(A-a)O₂ giữa các tuýp",
-      "bloom": "phân tích",
+      "topic": "Phân loại 3 tuýp theo khí máu",
+      "subtopic": "Tuýp 3 hỗn hợp: PaO2 giảm, PaCO2 tăng, P(A-a)O2 tăng",
+      "bloom": "Analyze",
       "difficulty": 2,
       "source": "SURG-R4 §II.3",
-      "text": "Chỉ số chênh lệch phân áp oxy phế nang - mao mạch P(A-a)O₂ là một tiêu chuẩn quyết định trong phân loại suy hô hấp. Trong trường hợp nào sau đây, chỉ số P(A-a)O₂ vẫn duy trì ở mức bình thường?",
+      "text": "Bệnh nhân nam 70 tuổi bị bệnh phổi tắc nghẽn mạn tính (Chronic Obstructive Pulmonary Disease - COPD) nhiều năm, nay vào đợt cấp mất bù, khí máu động mạch cho PaO2 48 mmHg, PaCO2 64 mmHg, chênh lệch phế nang-mao mạch P(A-a)O2 tăng cao. Bệnh nhân thuộc tuýp suy hô hấp nào và chiến lược oxy nào sau đây là phù hợp?",
       "options": [
-        "Suy hô hấp Tuýp 1 do phù phổi cấp huyết động và viêm phổi nặng",
-        "Suy hô hấp Tuýp 2 do quá liều thuốc an thần hoặc tổn thương tủy sống",
-        "Suy hô hấp Tuýp 1 do hội chứng suy hô hấp tiến triển người lớn (ARDS)",
-        "Suy hô hấp Tuýp 3 trong đợt cấp bệnh phổi tắc nghẽn mạn tính (COPD)"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục II.3: Tuýp 2 (Giảm thông khí): PaO₂ giảm, PaCO₂ tăng, nhưng P(A-a)O₂ bình thường. Ngược lại, Tuýp 1 và Tuýp 3 đều có P(A-a)O₂ tăng do có tổn thương nhu mô phổi (bất tương xứng V/Q hoặc shunt).",
-      "option_explanations": [
-        "Sai — Phù phổi cấp và viêm phổi nặng thuộc Tuýp 1, dịch phế nang gây cản trở trao đổi khí làm P(A-a)O₂ tăng cao.",
-        "Đúng — Trong Tuýp 2 do ức chế trung tâm hô hấp hoặc liệt cơ, màng trao đổi khí và nhu mô hoàn toàn nguyên vẹn nên P(A-a)O₂ bình thường.",
-        "Sai — ARDS thuộc Tuýp 1, gây tổn thương màng phế nang mao mạch và shunt lớn làm P(A-a)O₂ tăng rất cao.",
-        "Sai — Đợt cấp COPD thuộc Tuýp 3, có bất tương xứng V/Q nặng nề tại nhu mô làm P(A-a)O₂ tăng cao."
-      ]
-    },
-    {
-      "id": "SURGR4-A16",
-      "type": "concept",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Triệu chứng khó thở",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-R4 §III.1",
-      "text": "Dấu hiệu lâm sàng nhạy nhất và xuất hiện sớm nhất cảnh báo suy hô hấp cấp tính là gì?",
-      "options": [
-        "Tím tái môi và đầu chi",
-        "Tụt huyết áp và mạch chậm rời rạc",
-        "Khó thở và biến đổi tần số thở",
-        "Hôn mê và co giật toàn thân"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục III.1: Khó thở: Là triệu chứng nhạy nhất và xuất hiện sớm nhất. Tần số thở nhanh > 25 lần/phút hoặc chậm < 12 lần/phút, thở nghịch thường cơ hoành, co kéo cơ hô hấp phụ.",
-      "option_explanations": [
-        "Sai — Rối loạn ý thức kích thích, vã mồ hôi là dấu hiệu cảnh báo nặng do thiếu oxy não và ứ CO₂.",
-        "Sai — Mạch nhanh và tăng huyết áp phản xạ là biểu hiện tim mạch thứ phát do tăng catecholamine.",
-        "Sai — Tím tái là triệu chứng xuất hiện khi thiếu oxy đã nặng (nồng độ Hb khử > 5 g/dL), không phải dấu hiệu sớm nhất.",
-        "Đúng — Barem Mục III.1 nêu rõ: Khó thở là triệu chứng nhạy nhất và xuất hiện sớm nhất với thở nhanh > 25 lần/phút hoặc chậm < 12 lần/phút."
-      ]
-    },
-    {
-      "id": "SURGR4-A17",
-      "type": "concept",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Ngưỡng Hemoglobin khử gây tím tái",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-R4 §III.1",
-      "text": "Biểu hiện tím tái trên lâm sàng xuất hiện khi nồng độ Hemoglobin khử trong máu mao mạch vượt quá ngưỡng nồng độ nào?",
-      "options": [
-        "Vượt quá 2 g/dL",
-        "Vượt quá 3 g/dL",
-        "Vượt quá 5 g/dL",
-        "Vượt quá 8 g/dL"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục III.1: Tím tái: Xuất hiện khi nồng độ Hemoglobin khử trong máu mao mạch > 5 g/dL. Tím môi và đầu chi (sớm), tím toàn thân (muộn).",
-      "option_explanations": [
-        "Đúng — Barem Mục III.1 chỉ rõ: Tím tái xuất hiện khi nồng độ Hemoglobin khử trong máu mao mạch > 5 g/dL.",
-        "Sai — Mức 2 g/dL chưa đủ nồng độ để biểu hiện màu xanh tím trên lâm sàng.",
-        "Sai — Mức 8 g/dL là tím tái rất nặng trong suy hô hấp nguy kịch hoặc tim bẩm sinh tím, nhưng ngưỡng xuất hiện ban đầu là > 5 g/dL.",
-        "Sai — Mức 10 g/dL chiếm phần lớn lượng hemoglobin của cơ thể, không phải ngưỡng phát hiện tím ban đầu."
-      ]
-    },
-    {
-      "id": "SURGR4-A18",
-      "type": "vignette",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Ngoại lệ của triệu chứng tím tái",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-R4 §III.1",
-      "text": "Bệnh nhân nữ 35 tuổi bị sốc mất máu cấp do vỡ chửa ngoài tử cung, xét nghiệm huyết sắc tố tụt xuống mức 40 g/L. Bệnh nhân lơ mơ, thở ngáp 35 lần/phút, SpO₂ đo được 75% nhưng môi và đầu chi chỉ nhợt nhạt, không hề thấy tím tái. Hiện tượng này xuất hiện do nguyên nhân nào sau đây?",
-      "options": [
-        "Ngộ độc khí CO tạo phức hợp Carboxyhemoglobin có màu đỏ tươi",
-        "Co mạch ngoại vi dữ dội làm mất dòng tưới máu tại mao mạch",
-        "Toan chuyển hóa làm tăng giải phóng oxy đến các mô ngoại vi",
-        "Thiếu máu nặng khiến lượng Hb khử không đủ đạt ngưỡng 5 g/dL"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục III.1: Tím tái chỉ xuất hiện khi Hb khử > 5 g/dL. Không thấy tím ở bệnh nhân thiếu máu nặng (do tổng lượng Hb quá thấp, không thể tạo đủ 5 g/dL Hb khử) hoặc ngộ độc CO.",
-      "option_explanations": [
-        "Sai — Ngộ độc CO cũng không gây tím tái mà gây đỏ anh đào, nhưng bệnh nhân này có bệnh cảnh sốc mất máu cấp rõ rệt.",
-        "Sai — Co mạch ngoại vi làm đầu chi lạnh nhợt nhưng nếu đủ nồng độ Hb khử vẫn có thể tím sẫm (tím ngoại vi do ứ trệ).",
-        "Sai — Toan chuyển hóa làm tăng nhả oxy theo hiệu ứng Bohr nhưng không giải thích việc thiếu hụt số lượng phân tử Hb để gây tím.",
-        "Đúng — Tổng lượng Hb chỉ có 4 g/dL nên dù khử toàn bộ cũng không thể vượt ngưỡng 5 g/dL để biểu hiện tím tái trên lâm sàng."
-      ]
-    },
-    {
-      "id": "SURGR4-A19",
-      "type": "vignette",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Rối loạn tim mạch trong suy hô hấp",
-      "bloom": "đánh giá",
-      "difficulty": 3,
-      "source": "SURG-R4 §III.1",
-      "text": "Bệnh nhân nam 55 tuổi vào viện vì suy hô hấp cấp do phù phổi cấp. Khám ban đầu thấy bệnh nhân vật vã, vã mồ hôi, mạch nhanh 135 lần/phút và huyết áp tăng vọt lên 185/105 mmHg. Biểu hiện rối loạn tim mạch sớm này xuất hiện do cơ chế nào sau đây?",
-      "options": [
-        "Ứ trệ CO₂ kéo dài gây liệt trương lực cơ trơn thành mạch",
-        "Tụt huyết áp và suy sụp tuần hoàn do toan máu mất bù nặng",
-        "Tăng áp lực nội sọ cấp tính kích hoạt phản xạ nhịp chậm Cushing",
-        "Phản xạ tăng tiết Catecholamine của hệ thần kinh giao cảm"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục III.1: Rối loạn tim mạch: Mạch nhanh > 100 – 140 lần/phút, huyết áp tăng do tăng tiết Catecholamine phản xạ; giai đoạn nguy kịch huyết áp tụt, loạn nhịp tim hoặc ngừng tuần hoàn.",
-      "option_explanations": [
-        "Sai — Ứ CO₂ nặng làm giãn mạch và tụt huyết áp ở giai đoạn muộn, không giải thích tăng huyết áp phản xạ ban đầu.",
-        "Sai — Tụt huyết áp và suy tuần hoàn là biểu hiện của giai đoạn nguy kịch muộn, không phải biểu hiện tăng huyết áp mạch nhanh ban đầu.",
-        "Sai — Phản xạ Cushing gây tăng huyết áp kèm nhịp tim chậm, trong khi bệnh nhân có mạch nhanh 135 lần/phút do kích thích giao cảm.",
-        "Đúng — Barem Mục III.1 ghi rõ: Mạch nhanh 100 - 140 lần/phút, huyết áp tăng do tăng tiết Catecholamine phản xạ."
-      ]
-    },
-    {
-      "id": "SURGR4-A20",
-      "type": "vignette",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Rối loạn thần kinh - ý thức và phù não",
-      "bloom": "sáng tạo",
-      "difficulty": 3,
-      "source": "SURG-R4 §III.1",
-      "text": "Bệnh nhân suy hô hấp cấp diễn tiến nặng dần: từ trạng thái ban đầu lo lắng, hốt hoảng, vã mồ hôi chuyển sang lờ đờ, lú lẫn, ngủ gà rồi bùng phát các cơn co giật toàn thân và đi vào hôn mê. Biến chứng thần kinh nặng nề này là hậu quả trực tiếp của hiện tượng nào sau đây?",
-      "options": [
-        "Phù não cấp do tình trạng tăng CO₂ máu nặng kết hợp toan máu",
-        "Xuất huyết dưới nhện diện rộng do vỡ dị dạng phình mạch não",
-        "Thiếu máu cục bộ vỏ não do co thắt mạch não phản xạ lan tỏa",
-        "Tắc nghẽn xoang tĩnh mạch màng cứng do tăng đông máu phản ứng"
+        "Tuýp 3 hỗn hợp, oxy liều thấp, đích 88–92%",
+        "Tuýp 2, FiO2 60–100% qua mặt nạ túi dự trữ",
+        "Tuýp 3, FiO2 60–100% qua mặt nạ túi dự trữ",
+        "Tuýp 1, FiO2 60–100% qua mặt nạ túi dự trữ"
       ],
       "correct": 0,
-      "explanation": "Theo barem Mục III.1: Rối loạn thần kinh - ý thức (Dấu hiệu nặng): Ban đầu lo lắng hốt hoảng, vã mồ hôi, sau đó lờ đờ, lú lẫn, ngủ gà, hôn mê và co giật do phù não vì tăng CO₂ và toan máu nặng.",
+      "explanation": "Barem §II.3: tuýp 3 (suy hô hấp hỗn hợp) có PaO2 giảm, PaCO2 tăng, P(A-a)O2 tăng; nguyên nhân điển hình là 'đợt cấp COPD mất bù' — khớp hoàn toàn với bệnh nhân này (PaO2 48 mmHg, PaCO2 64 mmHg, P(A-a)O2 tăng cao, COPD nhiều năm vào đợt cấp mất bù). Barem §IV.2: bệnh nhân COPD đợt cấp có ứ CO2 mạn bắt buộc thở oxy liều thấp có kiểm soát, đích SpO2 chỉ 88–92%, để tránh làm mất kích thích hô hấp do thiếu oxy. Distractor B nay sai cả hai trục: tuýp 2 có P(A-a)O2 bình thường (bệnh nhân này tăng cao nên không phải tuýp 2), và oxy nồng độ cao FiO2 60–100% ở bệnh nhân COPD ứ CO2 mạn có thể làm mất kích thích hô hấp và gây ngừng thở — câu hỏi kiểm tra cả nhãn phân tuýp lẫn quyết định oxy, không chỉ nhãn.",
       "option_explanations": [
-        "Đúng — Barem Mục III.1 nêu rõ: Hôn mê và co giật do phù não vì tăng CO₂ và toan máu nặng.",
-        "Sai — Xuất huyết dưới nhện do vỡ phình mạch là bệnh lý mạch máu ngoại thần kinh đột ngột, không phải diễn tiến phù não của suy hô hấp.",
-        "Sai — CO₂ là chất gây giãn mạch não mạnh làm tăng thể tích não và phù não, không gây co thắt mạch não lan tỏa.",
-        "Sai — Tắc xoang tĩnh mạch màng cứng là bệnh lý huyết khối tĩnh mạch nội sọ riêng biệt, không phải cơ chế phù não phổ biến trong suy hô hấp cấp."
+        "Đúng: PaO2 giảm, PaCO2 tăng, P(A-a)O2 tăng là tuýp 3 theo barem §II.3, 'đợt cấp COPD mất bù' là ví dụ verbatim; COPD đợt cấp ứ CO2 mạn bắt buộc oxy liều thấp có kiểm soát, đích SpO2 88–92%.",
+        "Sai cả nhãn lẫn xử trí: tuýp 2 có P(A-a)O2 bình thường, trong khi P(A-a)O2 của bệnh nhân này tăng cao nên đây là tuýp 3; và oxy nồng độ cao FiO2 60–100% ở bệnh nhân COPD ứ CO2 mạn có thể làm mất kích thích hô hấp và gây ngừng thở.",
+        "Sai: phân tuýp đúng là tuýp 3, nhưng P(A-a)O2 tăng cao không phải lý do để dùng FiO2 cao — oxy nồng độ cao FiO2 60–100% ở bệnh nhân COPD ứ CO2 mạn có thể làm mất kích thích hô hấp và gây ngừng thở; đúng ra phải oxy liều thấp có kiểm soát đích 88–92%.",
+        "Sai: tuýp 1 có PaCO2 giảm hoặc bình thường, trong khi PaCO2 của bệnh nhân này tăng (64 mmHg), nên không phải tuýp 1; oxy nồng độ cao cũng sai ở bệnh nhân COPD ứ CO2 mạn."
       ]
     },
     {
-      "id": "SURGR4-B01",
-      "type": "concept",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Phân tầng mức độ theo tri giác và huyết động",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-R4 §III.2",
-      "text": "Theo bảng phân tầng mức độ suy hô hấp cấp, dấu hiệu lâm sàng nào sau đây xếp bệnh nhân vào mức độ trung bình?\nA. Điểm Glasgow 15 điểm, tần số tim 100 - 120 nhịp/phút\nB. Điểm Glasgow 13 - 15 điểm (kích thích), tần số tim 120 - 140 nhịp/phút\nC. Điểm Glasgow < 13 điểm, tần số tim > 140 nhịp/phút\nD. Điểm Glasgow < 13 điểm, nhịp tim chậm rời rạc\nĐặc điểm tri giác và tần số tim nào trên đây thuộc mức độ trung bình?",
+      "id": "SURGR4-16",
+      "type": "vignette",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Khó thở là triệu chứng nhạy nhất, xuất hiện sớm nhất; thở nhanh > 25 lần/phút",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §III.1",
+      "text": "Bệnh nhân nam 62 tuổi, ngày thứ 2 sau mổ bụng, mới xuất hiện khó thở nhẹ; đã ngồi dậy và tập thở sâu nhưng SpO2 khi thở khí trời vẫn tụt dần từ 96% xuống 93%, tần số thở 26 lần/phút, chưa tím, mạch và huyết áp trong giới hạn bình thường, bệnh nhân vẫn tỉnh táo và nói được câu dài. Bước xử trí trước mắt nào sau đây là phù hợp nhất?",
       "options": [
-        "Điểm Glasgow 13 - 15 điểm (kích thích), tần số tim 120 - 140 nhịp/phút",
-        "Điểm Glasgow 15 điểm, tần số tim 100 - 120 nhịp/phút",
-        "Điểm Glasgow < 13 điểm, tần số tim > 140 nhịp/phút",
-        "Điểm Glasgow < 13 điểm, nhịp tim chậm rời rạc"
+        "Ngồi dậy và tập thở sâu thêm, theo dõi sát",
+        "Theo dõi thêm, cho oxy khi SpO2 dưới 92%",
+        "Chụp X-quang ngực ngay, theo dõi SpO2 liên tục",
+        "Cho thở oxy ngay, theo dõi SpO2 và nhịp thở"
+      ],
+      "correct": 3,
+      "explanation": "Barem §III.1: khó thở là triệu chứng nhạy nhất và xuất hiện sớm nhất của suy hô hấp cấp; tần số thở nhanh > 25 lần/phút là dấu hiệu cảnh báo. SpO2 93% tuy còn trong đích chung 92–95% của barem (§IV.2) và bệnh nhân vẫn tỉnh táo, nói được câu dài — từng trị số riêng lẻ trông còn yên tâm — nhưng SpO2 đang tụt dần từ 96% xuống 93% kèm khó thở mới xuất hiện sau mổ và tần số thở 26 lần/phút đã vượt ngưỡng cảnh báo: đó là xu hướng xấu đi, không phải một trị số đơn lẻ còn trong đích. Bệnh nhân đã ngồi dậy và tập thở sâu nhưng SpO2 vẫn tụt — biện pháp hỗ trợ sau mổ đã thử và không chặn được xu hướng xấu đi. Vì vậy cần cho thở oxy ngay và theo dõi sát tần số thở cùng SpO2, không chờ SpO2 rơi hẳn dưới đích mới can thiệp. Option B là bẫy chờ ngưỡng: theo dõi liên tục là đúng, nhưng đặt điều kiện 'chỉ cho oxy khi SpO2 rơi dưới 92%' là bỏ qua xu hướng — diễn biến xấu đi đã bắt đầu, không chờ rơi hẳn dưới đích mới can thiệp.",
+      "option_explanations": [
+        "Sai: ngồi dậy và tập thở sâu là hỗ trợ sau mổ thật, nhưng bệnh nhân đã thử mà SpO2 vẫn tụt dần từ 96% xuống 93% kèm khó thở mới xuất hiện và tần số thở 26 lần/phút đã vượt ngưỡng cảnh báo > 25 — chỉ tập thở và theo dõi mà không cho oxy là chưa đủ, vì cả ba dấu hiệu cùng chỉ xu hướng xấu đi.",
+        "Sai: theo dõi liên tục là đúng, nhưng chờ SpO2 rơi dưới 92% mới cho oxy là bỏ qua xu hướng xấu đi — 93% còn trong đích 92–95% là đúng về trị số đơn lẻ, nhưng SpO2 đã tụt từ 96% xuống 93% kèm khó thở mới và tần số thở 26 lần/phút vượt ngưỡng > 25, cần cho oxy ngay từ lúc này.",
+        "Sai: chụp X-quang để tìm xẹp phổi sau mổ là hợp lý nhưng không được làm trước khi ổn định oxy và theo dõi sát; chẩn đoán không thay thế được cấp cứu oxy.",
+        "Đúng: khó thở là triệu chứng nhạy nhất và xuất hiện sớm nhất; SpO2 đang tụt dần từ 96% xuống 93% kèm tần số thở 26 lần/phút (vượt ngưỡng > 25) là xu hướng xấu đi, cần cho oxy và theo dõi sát ngay."
+      ]
+    },
+    {
+      "id": "SURGR4-17",
+      "type": "vignette",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Tím tái khi hemoglobin khử > 5 g/dL; tím môi và đầu chi sớm, toàn thân muộn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §III.1",
+      "text": "Bệnh nhân nữ 71 tuổi bị viêm phổi nặng, có tiền sử bệnh phổi tắc nghẽn mạn tính nhiều năm, từng ứ CO2 mạn, khó thở tăng dần, môi và đầu chi bắt đầu tím, SpO2 85% khi thở khí trời, thân mình chưa tím, thở nhanh 34 lần/phút, mạch 132 lần/phút, huyết áp 165/95 mmHg, nói được câu ngắn, Glasgow 14 điểm. Xử trí nào sau đây là phù hợp nhất lúc này?",
+      "options": [
+        "Làm khí máu ngay, cho oxy sau khi có kết quả",
+        "Oxy liều thấp ngay, đích 88–92%, khí máu song song",
+        "Venturi FiO2 60%, khí máu song song",
+        "FiO2 100% qua mặt nạ, làm khí máu sau"
       ],
       "correct": 1,
-      "explanation": "Theo bảng phân tầng mức độ suy hô hấp cấp (Mục III.2): Mức độ trung bình có ý thức Glasgow 15 điểm, tần số tim 100 - 120 nhịp/phút, huyết áp bình thường.",
+      "explanation": "Barem §III.1: tím tái xuất hiện khi nồng độ hemoglobin khử trong máu mao mạch > 5 g/dL; tím môi và đầu chi là dấu hiệu sớm, tím toàn thân là dấu hiệu muộn. Bệnh nhân đã có tím môi và đầu chi kèm SpO2 85%, thở nhanh 34 lần/phút và chỉ nói được câu ngắn nên phải xử trí cấp cứu ngay — thân mình chưa tím không có nghĩa là còn nhẹ hay còn thời gian, vì tím toàn thân là dấu hiệu muộn. Mạch 132 lần/phút nằm trong band Nặng 120–140 (§III.2) và huyết áp tăng là phản xạ tăng tiết catecholamine của suy hô hấp cấp (§III.1), càng thúc giục can thiệp ngay, nhưng không đổi đích oxy. Vì có tiền sử COPD ứ CO2 mạn nên phải thở oxy liều thấp có kiểm soát, đích SpO2 88–92% (§IV.2), và làm khí máu cùng đánh giá nguyên nhân song song ngay chứ không chờ kết quả khí máu hay chờ SpO2 rơi thêm mới cho oxy.",
       "option_explanations": [
-        "Sai — Đây là tiêu chuẩn tri giác và tần số tim của suy hô hấp cấp mức độ nặng.",
-        "Đúng — Mức độ trung bình: Glasgow 15 điểm, nhịp tim 100 - 120 nhịp/phút, HA bình thường.",
-        "Sai — Đây là tiêu chuẩn tri giác và tần số tim của suy hô hấp cấp mức độ nguy kịch (nhịp nhanh cực độ).",
-        "Sai — Đây là tiêu chuẩn tri giác và tần số tim của suy hô hấp cấp mức độ nguy kịch giai đoạn kiệt sức/trụy mạch."
+        "Sai: làm khí máu ngay là đúng, nhưng cho oxy sau khi có kết quả là trì hoãn cấp cứu — SpO2 85% kèm tím môi, đầu chi và thở nhanh 34 lần/phút đã là dấu hiệu nặng cần xử trí ngay.",
+        "Đúng: tím môi và đầu chi là dấu hiệu sớm, SpO2 85% cần xử trí cấp cứu ngay; COPD ứ CO2 mạn bắt buộc oxy liều thấp có kiểm soát đích 88–92%, làm khí máu và tìm nguyên nhân song song.",
+        "Sai: làm khí máu song song là đúng, nhưng Venturi FiO2 60% vượt mức cho phép ở COPD ứ CO2 mạn (barem: Venturi FiO2 ≤ 28–32%); tím toàn thân chưa xuất hiện không có nghĩa là còn thời gian vì đó là dấu hiệu muộn.",
+        "Sai: FiO2 100% ở bệnh nhân COPD ứ CO2 mạn có thể làm mất kích thích hô hấp; làm khí máu sau thay vì song song ngay cũng trì hoãn đánh giá nguyên nhân."
       ]
     },
     {
-      "id": "SURGR4-B02",
+      "id": "SURGR4-18",
       "type": "vignette",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Phân tầng mức độ theo khí máu động mạch",
-      "bloom": "vận dụng",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Bẫy lâm sàng: không thấy tím ở bệnh nhân thiếu máu nặng hoặc ngộ độc CO",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "SURG-R4 §III.1",
+      "text": "Bệnh nhân nam 52 tuổi bị thiếu máu nặng (hemoglobin 3,6 g/dL) sau xuất huyết tiêu hóa, khó thở dữ dội nhưng da và niêm mạc hoàn toàn không tím, PaO2 92 mmHg, SpO2 97% khi thở khí trời, mạch 130 lần/phút. Bước xử trí tiếp theo nào sau đây là đúng nhất?",
+      "options": [
+        "Truyền máu ngay, xử trí hô hấp, chuẩn bị thông khí",
+        "Truyền máu, FiO2 100%, chuẩn bị thông khí sau",
+        "Truyền máu, thở oxy kính mũi, chờ tím xuất hiện",
+        "Truyền máu, FiO2 100%, hỗ trợ thông khí muộn"
+      ],
+      "correct": 0,
+      "explanation": "Barem §III.1 lưu ý: không thấy tím ở bệnh nhân thiếu máu nặng hoặc ngộ độc CO. Tím tái chỉ xuất hiện khi hemoglobin khử trong máu mao mạch > 5 g/dL; bệnh nhân thiếu máu nặng có tổng lượng hemoglobin quá thấp nên dù thiếu oxy mô nặng cũng không đủ hemoglobin khử để tạo ra tím — vắng tím không loại trừ thiếu oxy mô. PaO2 92 mmHg bình thường vì PaO2 đo áp suất oxy hòa tan trong huyết tương, còn vấn đề ở đây là hàm lượng oxy máu: máu thiếu hồng cầu nên dù áp suất oxy bình thường, lượng oxy chở tới mô vẫn quá ít; SpO2 97% cũng chỉ đo độ bão hòa của số hồng cầu ít ỏi còn lại, không đo tổng lượng oxy vận chuyển. Vì vậy mọi kiểu chờ đợi — chờ SpO2 rơi, chờ tím xuất hiện, hay chờ tới lúc muộn mới hỗ trợ thông khí — đều bỏ lỡ thiếu oxy mô đang diễn ra: bệnh nhân khó thở dữ dội với hemoglobin 3,6 g/dL phải được truyền máu ngay song song với xử trí hô hấp và chuẩn bị hỗ trợ thông khí ngay.",
+      "option_explanations": [
+        "Đúng: barem §III.1 nêu không thấy tím ở bệnh nhân thiếu máu nặng vì không đủ hemoglobin khử để tạo tím; PaO2 bình thường chỉ đo oxy hòa tan, còn máu thiếu hồng cầu nên lượng oxy tới mô vẫn quá ít — phải truyền máu và chuẩn bị hỗ trợ thông khí ngay vì bệnh nhân đang khó thở dữ dội.",
+        "Sai: truyền máu và cho oxy FiO2 100% là đúng hướng, nhưng chuẩn bị hỗ trợ thông khí sau là sai — SpO2 97% chỉ đo độ bão hòa của số hồng cầu ít ỏi, không phản ánh tổng lượng oxy tới mô; bệnh nhân đang khó thở dữ dội.",
+        "Sai: truyền máu và thở oxy là đúng, nhưng chờ tím xuất hiện mới chuẩn bị hỗ trợ thông khí là sai — bệnh nhân thiếu máu nặng không thể tạo ra tím dù thiếu oxy mô nặng, vì không đủ hemoglobin khử.",
+        "Sai: truyền máu và oxy FiO2 100% là đúng hướng, nhưng hỗ trợ thông khí muộn là sai — khó thở dữ dội với hemoglobin 3,6 g/dL đã là thiếu oxy mô nặng cần chuẩn bị hỗ trợ thông khí ngay, không chờ tới lúc muộn."
+      ]
+    },
+    {
+      "id": "SURGR4-19",
+      "type": "vignette",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Rối loạn tim mạch: mạch nhanh, huyết áp tăng do catecholamine; nguy kịch thì tụt huyết áp",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §III.1",
+      "text": "Bệnh nhân nam 75 tuổi bị suy hô hấp cấp do viêm phổi nặng, có tiền sử tăng huyết áp mạn đang dùng thuốc hạ áp. Hiện mạch 136 lần/phút, huyết áp 175/105 mmHg, khó thở dữ dội, SpO2 79% khi thở khí trời và vẫn 79% dù đang thở oxy kính mũi 4 lít/phút, bắt đầu lơ mơ, Glasgow 13 điểm. Quyết định nào sau đây là đúng nhất?",
+      "options": [
+        "Leo thang oxy, đánh giá đường thở ngay, hạ huyết áp ngay",
+        "Leo thang oxy, đánh giá đường thở ngay, hoãn hạ huyết áp",
+        "Hạ huyết áp trước, leo thang oxy, đánh giá đường thở sau",
+        "Hạ huyết áp trước, tiếp tục kính mũi, đánh giá đường thở ngay"
+      ],
+      "correct": 1,
+      "explanation": "Barem §III.1: trong suy hô hấp cấp, mạch nhanh (> 100–140 lần/phút) và huyết áp tăng do tăng tiết catecholamine phản xạ — đây là pha bù trừ, chỉ đến giai đoạn nguy kịch mới tụt huyết áp, loạn nhịp hoặc ngừng tuần hoàn. Mạch 136 lần/phút và huyết áp 175/105 mmHg là pha bù trừ đang duy trì tưới máu mô; hạ huyết áp lúc này có thể làm giảm tưới máu mô đang được duy trì nhờ huyết áp bù trừ, trong khi nó không giải quyết được thiếu oxy. SpO2 79% dù đã thở oxy kính mũi 4 lít/phút kèm lơ mơ cho thấy pha bù trừ đang sụp đổ — phải leo thang oxy và xử trí nguyên nhân hô hấp ngay. Lơ mơ là dấu hiệu nặng của rối loạn ý thức trong suy hô hấp cấp (§III.1) nên phải đánh giá bảo vệ đường thở ngay, không chờ lơ mơ nặng thêm.",
+      "option_explanations": [
+        "Sai: leo thang oxy, xử trí nguyên nhân và đánh giá bảo vệ đường thở ngay đều đúng, nhưng hạ huyết áp ngay vẫn sai — huyết áp tăng là pha bù trừ do catecholamine (§III.1), hạ huyết áp lúc này có thể làm giảm tưới máu mô đang được duy trì nhờ huyết áp bù trừ.",
+        "Đúng: huyết áp 175/105 mmHg là pha bù trừ do catecholamine nên hoãn hạ huyết áp; SpO2 79% dù đã thở oxy kính mũi 4 lít/phút đòi hỏi leo thang oxy và xử trí nguyên nhân ngay, và lơ mơ đòi hỏi đánh giá bảo vệ đường thở ngay.",
+        "Sai: hạ huyết áp trước không giải quyết được thiếu oxy mà còn có thể làm giảm tưới máu mô đang được duy trì nhờ huyết áp bù trừ; đánh giá bảo vệ đường thở sau là trì hoãn khi bệnh nhân đã lơ mơ với Glasgow 13 điểm.",
+        "Sai: đánh giá bảo vệ đường thở ngay là đúng, nhưng hạ huyết áp trước và tiếp tục oxy kính mũi 4 lít/phút đã thất bại (SpO2 vẫn 79%) là sai cả hai trục — phải leo thang oxy và hoãn hạ huyết áp."
+      ]
+    },
+    {
+      "id": "SURGR4-20",
+      "type": "vignette",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Rối loạn thần kinh-ý thức: diễn biến từ hốt hoảng đến lờ đờ, hôn mê, co giật",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §III.1",
+      "text": "Bệnh nhân nữ 64 tuổi bị suy hô hấp cấp do viêm phổi nặng: lúc đầu lo lắng hốt hoảng và vã mồ hôi, sau 90 phút trở nên lờ đờ, lú lẫn, trả lời chậm, Glasgow 11 điểm; SpO2 tụt dần dù đang thở oxy, khí máu cho pH 7,27, PaCO2 68 mmHg, đồng thời đờm nhiều, ho khạc yếu. Quyết định nào sau đây là đúng nhất?",
+      "options": [
+        "Canun miệng–họng, hút đờm, thở oxy, theo dõi thêm",
+        "Mặt nạ túi dự trữ, khí máu ngay, chuẩn bị NIV sau",
+        "Bảo vệ đường thở ngay, hỗ trợ thông khí, hút đờm",
+        "Hút đờm, thở oxy kính mũi, đặt ống khi Glasgow dưới 8"
+      ],
+      "correct": 2,
+      "explanation": "Barem §III.1: rối loạn thần kinh-ý thức là dấu hiệu nặng của suy hô hấp cấp — ban đầu lo lắng hốt hoảng, vã mồ hôi, sau đó lờ đờ, lú lẫn, ngủ gà, hôn mê và co giật do phù não vì tăng CO2 và toan máu nặng. Bệnh nhân đã chuyển từ pha hốt hoảng sang pha lờ đờ, lú lẫn (Glasgow 11) kèm SpO2 tụt dù đang thở oxy nên phải chuẩn bị bảo vệ đường thở và hỗ trợ thông khí ngay. Khí máu pH 7,27, PaCO2 68 mmHg cho thấy toan hô hấp cấp đang diễn ra, càng củng cố nhu cầu hỗ trợ thông khí. Ho khạc yếu kèm đờm nhiều là mất khả năng tự tống xuất đờm — một chỉ định đặt nội khí quản theo barem §IV.1 — nên hút đờm phải đi cùng với chuẩn bị bảo vệ đường thở ngay, không phải chỉ hút đờm rồi chờ. NIV chống chỉ định khi bệnh nhân lơ mơ, Glasgow giảm và không bảo vệ được đường thở; canun miệng–họng giữ đường thở thông nhưng không bảo vệ được đường thở khi ý thức đang suy giảm; và Glasgow dưới 8 điểm chỉ là một trong các chỉ định đặt nội khí quản — chờ tới ngưỡng đó trong khi bệnh nhân đã mất khả năng tống xuất đờm là bỏ lỡ chỉ định đã có.",
+      "option_explanations": [
+        "Sai: đặt canun, hút đờm và cho thở oxy đều là chăm sóc đường thở thật, nhưng canun không bảo vệ được đường thở khi ý thức đang suy giảm; theo dõi thêm rồi mới quyết định là trì hoãn khi Glasgow đã 11 và SpO2 đang tụt.",
+        "Sai: cho oxy và làm khí máu là hợp lý, nhưng chuẩn bị thở máy không xâm nhập (NIV) sau là sai hướng — NIV chống chỉ định ở bệnh nhân lơ mơ không bảo vệ được đường thở, và pH đã 7,27 cho thấy toan hô hấp cấp.",
+        "Đúng: barem §III.1 xếp diễn biến từ hốt hoảng sang lờ đờ, lú lẫn là dấu hiệu nặng do tăng CO2 và toan máu nặng; ho khạc yếu kèm đờm nhiều là mất khả năng tự tống xuất đờm nên phải hút đờm cùng lúc với chuẩn bị bảo vệ đường thở ngay.",
+        "Sai: hút đờm và cho oxy là đúng, nhưng chờ Glasgow rơi dưới 8 điểm mới chuẩn bị đặt nội khí quản là sai — Glasgow dưới 8 chỉ là một chỉ định; bệnh nhân đã mất khả năng tự tống xuất đờm và ý thức đang xấu dần nên chỉ định bảo vệ đường thở đã có."
+      ]
+    },
+    {
+      "id": "SURGR4-21",
+      "type": "vignette",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Phân tầng mức độ Trung bình",
+      "bloom": "Analyze",
       "difficulty": 2,
       "source": "SURG-R4 §III.2",
-      "text": "Bệnh nhân nam 58 tuổi viêm phổi thùy biến chứng suy hô hấp cấp. Kết quả khí máu động mạch ghi nhận: pH 7,18; PaO2 49 mmHg; PaCO2 65 mmHg.\nTheo bảng phân tầng lâm sàng và khí máu trong barem, tình trạng của bệnh nhân xếp vào nhóm nào?\nA. Suy hô hấp cấp mức độ trung bình\nB. Suy hô hấp cấp mức độ nặng\nC. Suy hô hấp cấp mức độ nguy kịch\nD. Suy hô hấp mạn tính còn bù\nPhân tầng mức độ chính xác nhất cho bệnh nhân này là gì?",
+      "text": "Bệnh nhân nam 58 tuổi, viêm phổi nặng, khó thở tăng dần. Khám: tỉnh táo, Glasgow 15 điểm, nói được câu dài, mạch 108 lần/phút, thở 27 lần/phút, tím môi nhẹ, huyết áp 120/80 mmHg. Khí máu động mạch: pH 7,40, PaO2 68 mmHg, PaCO2 48 mmHg. Theo bảng phân tầng mức độ của barem, bệnh nhân này ở mức độ nào và xử trí phù hợp nhất là gì?",
       "options": [
-        "Suy hô hấp cấp mức độ trung bình",
-        "Suy hô hấp cấp mức độ nguy kịch",
-        "Suy hô hấp cấp mức độ nặng",
-        "Suy hô hấp mạn tính còn bù"
+        "Mức độ Nặng — Oxy qua mask, chuẩn bị đặt ống",
+        "Mức độ Trung bình — Oxy qua mask, chuẩn bị đặt ống",
+        "Mức độ Nặng — Oxy kính mũi, theo dõi sát",
+        "Mức độ Trung bình — Oxy kính mũi, theo dõi SpO2 sát"
       ],
-      "correct": 1,
-      "explanation": "Theo Mục III.2 barem: Mức độ nguy kịch có pH < 7,25 (ở đây là 7,18), PaO2 < 55 mmHg (ở đây là 49 mmHg), PaCO2 > 60 mmHg (ở đây là 65 mmHg). Mức độ nặng có pH 7,25-7,35, PaO2 55-60, PaCO2 55-60. Mức độ trung bình có pH 7,35-7,45, PaO2 > 60, PaCO2 45-55.",
+      "correct": 3,
+      "explanation": "Chùm dấu hiệu đều nằm giữa khoảng mức Trung bình của bảng phân tầng barem: Glasgow 15 điểm, mạch 108 lần/phút (100–120), thở 27 lần/phút (25–30), nói được câu dài, tím môi nhẹ, huyết áp bình thường, pH 7,40 (7,35–7,45), PaO2 68 mmHg (> 60), PaCO2 48 mmHg (45–55). Mức Trung bình xử trí bằng oxy liệu pháp và theo dõi sát, chưa có chỉ định đặt nội khí quản.",
       "option_explanations": [
-        "Sai — Mức độ trung bình tương ứng pH 7,35 - 7,45; PaO2 > 60 mmHg; PaCO2 45 - 55 mmHg.",
-        "Đúng — Mức độ nguy kịch tương ứng pH < 7,25; PaO2 < 55 mmHg; PaCO2 > 60 mmHg.",
-        "Sai — Mức độ nặng tương ứng pH 7,25 - 7,35; PaO2 55 - 60 mmHg; PaCO2 55 - 60 mmHg.",
-        "Sai — Suy hô hấp mạn tính còn bù thường có pH máu bình thường hoặc toan nhẹ nhờ tăng giữ bicabonate, không toan cấp pH 7,18."
+        "Sai mức độ: mọi trị số đều nằm trong khoảng Trung bình, chưa chạm ngưỡng Nặng; oxy qua mask và chuẩn bị đặt ống là leo thang quá mức.",
+        "Sai hành động: đúng mức độ Trung bình nhưng oxy qua mask và chuẩn bị đặt ống chưa cần ở mức này.",
+        "Sai mức độ: các trị số chưa đạt ngưỡng Nặng; oxy kính mũi và theo dõi sát vốn là xử trí của mức Trung bình.",
+        "Đúng: chùm dấu hiệu + khí máu đều nằm trong khoảng mức Trung bình; xử trí là oxy kính mũi và theo dõi SpO2 sát."
       ]
     },
     {
-      "id": "SURGR4-B03",
+      "id": "SURGR4-22",
       "type": "vignette",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Phân tầng mức độ theo hô hấp và khả năng nói",
-      "bloom": "vận dụng",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Phân tầng mức độ Nặng",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "SURG-R4 §III.2, §IV.2",
+      "text": "Bệnh nhân nữ 65 tuổi, đợt cấp COPD, tiền sử COPD nhiều năm, từng ứ CO2 mạn, khó thở dữ dội, đã khí dung thuốc giãn phế quản nhưng khó thở không giảm. Khám: kích thích, Glasgow 14 điểm, chỉ nói được từng câu ngắn ngắt quãng, mạch 132 lần/phút, thở 35 lần/phút, tím môi và đầu chi, huyết áp 160/95 mmHg. Khí máu động mạch: pH 7,30, PaO2 58 mmHg, PaCO2 57 mmHg. Theo bảng phân tầng của barem, mức độ và hướng xử trí phù hợp nhất là gì?",
+      "options": [
+        "Mức độ Nguy kịch — Oxy liều thấp có kiểm soát, đặt ống ngay",
+        "Mức độ Nặng — Oxy mask túi dự trữ, chuẩn bị đặt ống",
+        "Mức độ Nguy kịch — Oxy mask túi dự trữ, đặt ống ngay",
+        "Mức độ Nặng — Oxy liều thấp có kiểm soát, chuẩn bị đặt ống"
+      ],
+      "correct": 3,
+      "explanation": "Chùm dấu hiệu đều nằm trong khoảng mức Nặng của bảng phân tầng barem (§III.2): Glasgow 14 điểm, kích thích (13–15), mạch 132 lần/phút (120–140), thở 35 lần/phút (30–40), chỉ nói được câu ngắn ngắt quãng, tím môi và đầu chi, huyết áp tăng cao, pH 7,30 (7,25–7,35), PaO2 58 mmHg (55–60), PaCO2 57 mmHg (55–60) — chưa đạt ngưỡng Nguy kịch (Glasgow vẫn 14, huyết áp tăng chứ không tụt, pH 7,30 chứ không < 7,25). Mức Nặng cần chuẩn bị đặt nội khí quản, chưa phải đặt ngay. Về oxy: bệnh nhân COPD đợt cấp có ứ CO2 mạn nên barem §IV.2 (dòng 81) BẮT BUỘC thở oxy liều thấp có kiểm soát — kính mũi 1–2 lít/phút hoặc mặt nạ Venturi FiO2 ≤ 28–32%, đích SpO2 chỉ 88–92% — để tránh làm mất kích thích hô hấp do thiếu oxy. Mask túi dự trữ FiO2 60–100% là quy tắc cho shunt lớn (ARDS/phù phổi cấp nặng, dòng 82), không phải cho COPD ứ CO2 mạn: dùng FiO2 cao ở đây có thể làm mất kích thích hô hấp và gây ngừng thở.",
+      "option_explanations": [
+        "Sai mức độ và sai bước đặt ống: oxy liều thấp có kiểm soát là đúng cho COPD ứ CO2 mạn, nhưng bệnh nhân chưa đạt ngưỡng Nguy kịch (Glasgow 14, huyết áp tăng chứ không tụt, pH 7,30 chứ không < 7,25) nên đặt ống ngay là leo thang quá mức.",
+        "Sai thành phần oxy: đúng mức độ Nặng và đúng bước chuẩn bị đặt ống, nhưng mask túi dự trữ là quy tắc cho shunt lớn (ARDS/phù phổi cấp nặng), không phải cho COPD ứ CO2 mạn — oxy nồng độ cao có thể làm mất kích thích hô hấp do thiếu oxy và gây ngừng thở.",
+        "Sai cả hai chiều: gán nhầm mức Nguy kịch khi các trị số còn trong khoảng Nặng, và dùng mask túi dự trữ — quy tắc shunt lớn — thay vì oxy liều thấp có kiểm soát cho COPD ứ CO2 mạn.",
+        "Đúng: chùm dấu hiệu + khí máu đều nằm trong khoảng mức Nặng (§III.2); COPD ứ CO2 mạn bắt buộc oxy liều thấp có kiểm soát, đích SpO2 88–92% (§IV.2); mức Nặng chuẩn bị đặt ống chứ chưa đặt ngay."
+      ]
+    },
+    {
+      "id": "SURGR4-23",
+      "type": "vignette",
+      "topic": "Triệu chứng và phân tầng mức độ",
+      "subtopic": "Phân tầng mức độ Nguy kịch",
+      "bloom": "Analyze",
       "difficulty": 2,
       "source": "SURG-R4 §III.2",
-      "text": "Bệnh nhân nữ 52 tuổi nhập viện vì cơn hen phế quản. Khám thấy bệnh nhân lo lắng, thở 28 lần/phút, nói được trọn vẹn câu dài, tím nhẹ ở môi, mạch 112 lần/phút, huyết áp 125/80 mmHg. Khí máu: pH 7,38; PaO2 65 mmHg; PaCO2 48 mmHg.\nTheo bảng phân tầng mức độ suy hô hấp cấp trong barem, bệnh nhân thuộc phân nhóm nào?\nA. Suy hô hấp cấp mức độ trung bình\nB. Suy hô hấp cấp mức độ nặng\nC. Suy hô hấp cấp mức độ nguy kịch\nD. Suy hô hấp mạn tính còn bù\nPhân tầng mức độ phù hợp nhất cho bệnh nhân này là gì?",
+      "text": "Bệnh nhân nữ 71 tuổi, ARDS sau viêm phổi nặng, suy hô hấp tiến triển nhanh trong 3 giờ qua. Khám: lờ đờ, Glasgow 12 điểm, không nói được, mạch 148 lần/phút, thở 44 lần/phút, tím toàn thân, huyết áp 85/50 mmHg và đang tụt dần. Khí máu động mạch: pH 7,21, PaO2 50 mmHg, PaCO2 68 mmHg. Sau khi tăng oxy qua mask, SpO2 đã lên 93% nhưng bệnh nhân vẫn lờ đờ và huyết áp tiếp tục tụt. Đường truyền tĩnh mạch lớn đã có sẵn, thuốc vận mạch đã pha sẵn sàng dùng. Theo bảng phân tầng mức độ của barem, quyết định cấp cứu nào sau đây là đúng nhất lúc này?",
       "options": [
-        "Suy hô hấp cấp mức độ nặng",
-        "Suy hô hấp cấp mức độ trung bình",
-        "Suy hô hấp cấp mức độ nguy kịch",
-        "Suy hô hấp mạn tính còn bù"
+        "Hồi sức tuần hoàn trước, đặt ống sau",
+        "Đặt ống ngay, hồi sức song song",
+        "Thử BiPAP kèm vận mạch song song",
+        "Đặt ống ngay, vận mạch sau khi đặt ống"
       ],
       "correct": 1,
-      "explanation": "Theo Mục III.2 barem: Mức độ trung bình có tần số thở 25-30 lần/phút (ở đây 28), nói được câu dài, tím môi (+), mạch 100-120 (ở đây 112), HA bình thường, pH 7,35-7,45 (ở đây 7,38), PaO2 > 60 mmHg (ở đây 65), PaCO2 45-55 mmHg (ở đây 48).",
+      "explanation": "Chùm dấu hiệu đều vượt ngưỡng mức Nguy kịch của bảng phân tầng barem (§III.2): Glasgow 12 điểm (< 13), mạch 148 lần/phút (> 140), thở 44 lần/phút (> 40), không nói được, tím toàn thân, huyết áp tụt, pH 7,21 (< 7,25), PaO2 50 mmHg (< 55), PaCO2 68 mmHg (> 60). SpO2 lên 93% chỉ nhờ FiO2 cao qua mask, không xóa được các tiêu chí nguy kịch còn lại: lờ đờ, toan hô hấp nặng và huyết áp đang tụt. Xung đột ở đây là hai chiều: pH 7,21 với PaCO2 68 mmHg và lờ đờ đòi đặt nội khí quản ngay, đồng thời huyết áp đang tụt đòi vận mạch — đặt ống có thể làm huyết áp tụt thêm nên vận mạch không được hoãn, nhưng chờ huyết áp lên mới đặt ống thì đường thở không được bảo vệ trong lúc chờ. Cách giải quyết duy nhất đúng cả hai chiều là làm song song: đặt NKQ và thở máy ngay, đồng thời hồi sức tuần hoàn — đường truyền lớn và vận mạch đã pha sẵn nên chạy song song được ngay, không có lý do gì phải làm tuần tự.",
       "option_explanations": [
-        "Sai — Mức độ nặng có thở 30 - 40 lần/phút, nói từng câu ngắn ngắt quãng, tím môi và đầu chi (++), huyết áp tăng cao.",
-        "Đúng — Bệnh nhân thỏa mãn đầy đủ các tiêu chuẩn lâm sàng và khí máu của mức độ trung bình.",
-        "Sai — Mức độ nguy kịch có thở > 40 hoặc < 10 lần/phút, không nói được, tím toàn thân (+++), tụt huyết áp.",
-        "Sai — Bệnh nhân lên cơn hen cấp tính với PaCO2 48 mmHg và toan hô hấp nhẹ, không phải suy hô hấp mạn ổn định."
+        "Sai thứ tự ưu tiên: hồi sức tuần hoàn bằng dịch truyền và vận mạch là cần thiết — đặt ống khi huyết áp đang tụt quả thật có thể làm huyết áp tụt thêm — nhưng phải làm song song với đặt ống, không phải làm trước rồi mới đặt ống; bệnh nhân lờ đờ, không bảo vệ được đường thở, pH 7,21 và PaCO2 68 mmHg đang xấu đi trong lúc chờ huyết áp lên.",
+        "Đúng: chùm dấu hiệu + khí máu đều vượt ngưỡng mức Nguy kịch; SpO2 cải thiện nhờ oxy mask không xóa được chỉ định đặt nội khí quản, và huyết áp tụt cần hồi sức tuần hoàn song song — vận mạch đã pha sẵn nên song song được ngay.",
+        "Sai vì trì hoãn: SpO2 lên 93% chỉ nhờ FiO2 cao qua mask, bệnh nhân lờ đờ không hợp tác được với NIV và không bảo vệ được đường thở; thử BiPAP thêm, dù có kèm vận mạch, vẫn là trì hoãn đặt nội khí quản.",
+        "Sai thứ tự: đặt ống và thở máy ngay là đúng hướng, nhưng vận mạch sau khi đặt ống là sai — huyết áp đang tụt dần, đặt ống có thể làm huyết áp tụt thêm, nên hồi sức tuần hoàn phải chạy song song, không chờ đặt ống xong mới bắt đầu."
       ]
     },
     {
-      "id": "SURGR4-B04",
+      "id": "SURGR4-24",
       "type": "vignette",
-      "topic": "Lâm sàng & Phân tầng mức độ (TB / Nặng / Nguy kịch)",
-      "subtopic": "Đánh giá mức độ nguy kịch tụt huyết áp và thở ngáp",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-R4 §III.2",
-      "text": "Bệnh nhân nam 62 tuổi vào viện vì khó thở dữ dội sau chấn thương ngực kín. Khám thấy bệnh nhân lờ đờ, Glasgow 11 điểm, thở ngáp 8 lần/phút, không thể nói chuyện, tím tái toàn thân, mạch 148 nhịp/phút, huyết áp đo được 75/40 mmHg. Khí máu động mạch: pH 7,18; PaO2 48 mmHg; PaCO2 68 mmHg.\nBệnh nhân này đang ở mức độ suy hô hấp cấp nào?\nA. Mức độ nhẹ\nB. Mức độ trung bình\nC. Mức độ nặng\nD. Mức độ nguy kịch\nPhân tầng mức độ chính xác của bệnh nhân là gì?",
-      "options": [
-        "Mức độ nguy kịch",
-        "Mức độ trung bình",
-        "Mức độ nặng",
-        "Mức độ nhẹ"
-      ],
-      "correct": 0,
-      "explanation": "Bệnh nhân có Glasgow < 13 điểm (11 điểm), nhịp thở < 10 lần/phút (thở ngáp), không nói được, tím toàn thân, tụt huyết áp (75/40 mmHg), pH < 7,25 (7,18), PaO2 < 55 mmHg (48 mmHg), PaCO2 > 60 mmHg (68 mmHg). Đây là tất cả các tiêu chí của mức độ nguy kịch.",
-      "option_explanations": [
-        "Đúng — Mức độ nguy kịch với tụt huyết áp, thở ngáp < 10 lần/phút, toan máu nặng pH < 7,25 và PaO2 < 55 mmHg.",
-        "Sai — Mức độ trung bình có Glasgow 15, nhịp thở 25-30, huyết áp bình thường, pH 7,35-7,45.",
-        "Sai — Mức độ nặng có Glasgow 13-15, nhịp thở 30-40, huyết áp tăng cao, pH 7,25-7,35, PaO2 55-60 mmHg.",
-        "Sai — Không có phân loại mức độ nhẹ trong bảng phân tầng ARF."
-      ]
-    },
-    {
-      "id": "SURGR4-B05",
-      "type": "vignette",
-      "topic": "Khai thông đường thở & Chỉ định nội khí quản",
-      "subtopic": "Khai thông đường thở ban đầu và tư thế bệnh nhân",
-      "bloom": "vận dụng",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Tư thế khai thông đường thở",
+      "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-R4 §IV.1",
-      "text": "Bệnh nhân hôn mê sau chấn thương ngực kín, lưỡi tụt ra sau gây ngáy rít đường thở trên. Thủ thuật khai thông đường dẫn khí ban đầu chuẩn mực theo barem là gì?",
+      "text": "Bệnh nhân nữ 45 tuổi, tai nạn giao thông, hôn mê, nghi ngờ chấn thương cột sống cổ, đang nôn nhiều dịch dạ dày trào liên tục ra miệng, hiện trường không có máy hút. Có hai người hỗ trợ giữ đầu thẳng trục với thân để lật bệnh nhân (log-roll). Khám thấy lưỡi tụt ra sau gây tiếng tắc nghẽn ở họng, đường thở có nguy cơ tắc nghẽn do tụt lưỡi và hít sặc. Bước xử trí tư thế nào sau đây vừa khai thông đường thở vừa an toàn nhất cho bệnh nhân này?",
       "options": [
-        "Ngửa ưỡn cổ tối đa và hút đờm",
-        "Mở khí quản cấp cứu qua sụn nhẫn",
-        "Đặt canun Guedel hoặc Mayo miệng họng",
-        "Chọc kim giải áp khoang màng phổi"
+        "Lật nghiêng an toàn, ưỡn cổ thêm",
+        "Nằm ngửa, ưỡn cổ, nghiêng đầu sang bên",
+        "Nằm ngửa, nâng hàm dưới rồi đặt canun",
+        "Lật nghiêng an toàn, giữ đầu thẳng trục"
       ],
-      "correct": 2,
-      "explanation": "Theo Mục IV.1 barem: Nằm ngửa ưỡn cổ chỉ áp dụng khi KHÔNG có chấn thương cột sống cổ. Khi nghi ngờ chấn thương cột sống cổ, phải cố định cổ thẳng trục, không được ngửa ưỡn cổ tối đa, sử dụng canun Guedel/Mayo miệng - họng để nâng gốc lưỡi chống tụt lưỡi và hút sạch đờm dãi.",
+      "correct": 3,
+      "explanation": "Barem §IV.1: đặt bệnh nhân nằm ngửa ưỡn cổ nếu không có chấn thương cột sống cổ, hoặc nằm nghiêng an toàn để tránh hít sặc dịch nôn. Bệnh nhân này nghi chấn thương cột sống cổ (cấm ưỡn cổ và cấm xoay nghiêng đầu) và đang nôn nhiều (nguy cơ hít sặc), lại không có máy hút tại chỗ nên không hút được dịch nôn. Thứ tự ưu tiên ở đây: ngăn hít sặc thắng mở đường thở bằng jaw-thrust — jaw-thrust là thao tác mở đường thở đúng khi nghi chấn thương cột sống cổ, nhưng làm ở tư thế nằm ngửa trong khi bệnh nhân đang nôn nhiều mà không có máy hút thì dịch nôn vẫn hít sặc, và chờ máy hút tới là trì hoãn. Lật nghiêng an toàn có người giữ đầu thẳng trục với thân (log-roll) vừa để dịch nôn chảy ra ngoài thay vì hít sặc, vừa không xoay vặn cột sống cổ — và phải giữ đầu thẳng trục, không ưỡn cổ thêm dù chỉ nhẹ.",
       "option_explanations": [
-        "Sai — Ưỡn cổ tối đa chống chỉ định tuyệt đối khi chưa loại trừ chấn thương cột sống cổ vì nguy cơ làm tổn thương hoặc đứt tủy cổ.",
-        "Sai — Nằm Trendelenburg làm dồn dịch dạ dày gây sặc vào phổi và làm tăng áp lực nội sọ ở bệnh nhân chấn thương đầu.",
-        "Đúng — Cố định cổ trục thẳng kết hợp canun Guedel miệng - họng giải quyết tụt lưỡi an toàn tuyệt đối cho tủy cổ.",
-        "Sai — Gập cổ ra trước làm gập góc đường thở trên, làm bít tắc đường thở nặng nề hơn và di lệch cột sống cổ."
+        "Sai một chi tiết tinh vi: lật nghiêng an toàn bằng log-roll là đúng, nhưng ưỡn cổ thêm vào vẫn là gập — ngửa cột sống cổ ở bệnh nhân nghi chấn thương cột sống cổ; nghiêng an toàn đúng phải giữ đầu thẳng trục với thân, không ưỡn cổ dù chỉ nhẹ.",
+        "Sai và nguy hiểm: ưỡn cổ để mở đường thở là thao tác đúng khi không có chấn thương cột sống cổ, nhưng ở đây chống chỉ định khi nghi ngờ chấn thương cột sống cổ, và nghiêng đầu sang một bên cũng xoay vặn cột sống cổ; nằm ngửa không ngăn được hít sặc khi bệnh nhân đang nôn nhiều.",
+        "Sai thứ tự ưu tiên: nâng hàm dưới và đặt canun đều là thao tác mở đường thở đúng khi nghi chấn thương cột sống cổ — chính vì vậy nó là near-miss mạnh — nhưng nằm ngửa khi đang nôn nhiều mà không có máy hút thì dịch nôn vẫn hít sặc.",
+        "Đúng: nằm nghiêng an toàn có log-roll giữ đầu thẳng trục vừa tránh hít sặc dịch nôn vừa không cần ưỡn cổ, phù hợp khi nghi chấn thương cột sống cổ và không có máy hút."
       ]
     },
     {
-      "id": "SURGR4-B06",
+      "id": "SURGR4-25",
       "type": "vignette",
-      "topic": "Khai thông đường thở & Chỉ định nội khí quản",
-      "subtopic": "Xử trí cấp cứu tắc nghẽn đường thở do dị vật",
-      "bloom": "vận dụng",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Canun Guedel/Mayo chống tụt lưỡi",
+      "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-R4 §IV.1",
-      "text": "Một người đàn ông 50 tuổi đang ăn tiệc thì đột ngột ôm cổ, trợn mắt, tím tái, không nói được và không thở được (dấu hiệu nghẹt thở kinh điển). Nạn nhân còn tỉnh táo và hoảng loạn.\nThủ thuật cấp cứu cơ học ban đầu nào được nêu trong barem chỉ định ngay cho tình huống này?\nA. Đặt canun Guedel miệng - họng\nB. Thủ thuật Heimlich\nC. Thở máy không xâm nhập CPAP\nD. Đặt ống nội khí quản khẩn cấp\nThủ thuật cơ học giải phóng đường thở tức thì cho tình huống nghẹt dị vật là gì?",
+      "text": "Theo barem, bệnh nhân nữ 62 tuổi, lơ mơ sau xuất huyết não, Glasgow 11 điểm, còn phản xạ ho nhưng không còn phản xạ nôn, thở khò khè kèm tiếng tắc nghẽn ở họng, hàm dưới có răng giả lung lay nhiều, chưa có chấn thương cột sống cổ. Bệnh nhân đang thở oxy kính mũi, SpO2 93%. Dụng cụ nào sau đây là lựa chọn phù hợp nhất để khai thông đường thở lúc này?",
       "options": [
-        "Đặt canun Guedel miệng - họng",
-        "Thở máy không xâm nhập CPAP",
-        "Thủ thuật Heimlich",
-        "Đặt ống nội khí quản khẩn cấp"
+        "Đặt canun miệng–họng trước, lấy răng giả sau",
+        "Lấy răng giả ra trước, đặt canun mũi–họng",
+        "Lấy răng giả ra trước, đặt canun miệng–họng",
+        "Đặt canun mũi–họng trước, lấy răng giả sau"
       ],
       "correct": 2,
-      "explanation": "Theo Mục IV.1 barem: 'Thủ thuật Heimlich nếu nghi ngờ dị vật đường thở'. Đặt canun Guedel chỉ áp dụng cho tụt lưỡi ở người hôn mê; CPAP hoặc đặt NKQ không phải là can thiệp tức thì khi nạn nhân đang nghẹt dị vật cấp tính ngoài cộng đồng / phòng cấp cứu còn tỉnh.",
+      "explanation": "Bệnh nhân lơ mơ, thở khò khè với tiếng tắc nghẽn ở họng — lưỡi tụt ra sau gây tắc nghẽn đường thở trên. Barem §IV.1 liệt kê canun Guedel/Mayo miệng–họng chống tụt lưỡi và không dạy canun mũi–họng; theo barem, dụng cụ chống tụt lưỡi ở ca này là canun Guedel. Điểm quyết định là phải phân biệt hai phản xạ: còn phản xạ ho KHÔNG đồng nghĩa còn phản xạ nôn — ho và nôn là hai phản xạ khác nhau, bệnh nhân còn ho nhưng đã mất phản xạ nôn, nên canun miệng–họng dung nạp được và không gây nôn; lý do của phương án canun mũi–họng ('còn phản xạ ho nên canun miệng dễ gây nôn') nhầm ho với nôn và sai sự kiện vì stem đã cho rõ bệnh nhân không còn phản xạ nôn. Răng giả lung lay phải lấy ra trước khi đặt canun, vì răng giả có thể rơi vào đường thở gây tắc nghẽn thêm hoặc hít sặc. Bệnh nhân còn phản xạ ho, Glasgow 11 điểm, chưa có chỉ định đặt nội khí quản theo §IV.1 (chỉ định khi Glasgow < 8 điểm hoặc mất phản xạ bảo vệ).",
       "option_explanations": [
-        "Sai — Canun Guedel chỉ định chống tụt lưỡi ở bệnh nhân hôn mê, không tống được dị vật bít thanh quản.",
-        "Sai — Thở CPAP áp lực dương không thể tống dị vật mà còn có thể đẩy dị vật bít sâu hơn vào phế quản.",
-        "Đúng — Thủ thuật Heimlich tạo áp lực đột ngột đẩy dị vật đường thở trên ra ngoài theo đúng barem Mục IV.1.",
-        "Sai — Đặt NKQ chỉ đặt ra khi Heimlich thất bại và cần gắp dị vật dưới soi thanh quản trực tiếp."
+        "Sai thứ tự: đặt canun vào miệng khi răng giả còn lung lay có thể làm răng rơi xuống họng gây tắc nghẽn thêm hoặc hít sặc ngay lúc đặt; lấy răng ra trước chỉ mất vài giây và loại bỏ dị vật rơi vào đường thở trước khi đặt dụng cụ.",
+        "Sai theo barem và sai sự kiện: stem đã cho rõ bệnh nhân không còn phản xạ nôn — còn phản xạ ho KHÔNG đồng nghĩa còn phản xạ nôn, ho và nôn là hai phản xạ khác nhau — nên canun mũi–họng không phải dụng cụ barem dạy để chống tụt lưỡi.",
+        "Đúng: lấy răng giả lung lay ra trước để tránh rơi vào đường thở, rồi đặt canun Guedel miệng–họng chống tụt lưỡi theo barem; Guedel dung nạp được vì bệnh nhân không còn phản xạ nôn, dù vẫn còn phản xạ ho — ho và nôn là hai phản xạ khác nhau.",
+        "Sai cả hai chiều: đặt canun trước khi lấy răng giả có thể làm răng rơi vào đường thở, và canun mũi–họng không phải dụng cụ barem dạy để chống tụt lưỡi — barem chỉ dạy canun Guedel/Mayo miệng–họng cho tình huống này."
       ]
     },
     {
-      "id": "SURGR4-B07",
+      "id": "SURGR4-26",
       "type": "vignette",
-      "topic": "Khai thông đường thở & Chỉ định nội khí quản",
-      "subtopic": "5 chỉ định đặt nội khí quản khẩn cấp",
-      "bloom": "vận dụng",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Hút sạch đờm dãi, chất nôn trước khi đặt dụng cụ",
+      "bloom": "Apply",
       "difficulty": 2,
       "source": "SURG-R4 §IV.1",
-      "text": "Bác sĩ trực cấp cứu tiếp nhận 4 bệnh nhân suy hô hấp cấp do các nguyên nhân khác nhau:\n- Bệnh nhân 1: Viêm phế quản co thắt, thở 26 l/p, SpO2 93% với oxy kính mũi 2 l/p\n- Bệnh nhân 2: Đợt cấp COPD tỉnh táo, pH máu 7,36, PaCO2 52 mmHg\n- Bệnh nhân 3: Chấn thương sọ não kín, Glasgow 6 điểm, mất phản xạ nuốt và ho khạc\n- Bệnh nhân 4: Hen phế quản đáp ứng tốt khí dung giãn phế quản, nói câu dài\nBệnh nhân nào có chỉ định đặt ống nội khí quản (Intubation) khẩn cấp theo barem?\nA. Bệnh nhân 1\nB. Bệnh nhân 2\nC. Bệnh nhân 3\nD. Bệnh nhân 4\nBệnh nhân nào có chỉ định đặt nội khí quản khẩn cấp theo tiêu chuẩn chuẩn mực?",
+      "text": "Bệnh nhân nữ 60 tuổi, hôn mê, Glasgow 9 điểm, miệng họng đầy đờm dãi và chất nôn, lưỡi tụt ra sau gây tắc nghẽn, thở ọc ạch, SpO2 chỉ 85% dù đã thở oxy kính mũi, mạch 118 lần/phút, huyết áp 145/85 mmHg. Trình tự khai thông đường thở nào đúng nhất?",
       "options": [
-        "Bệnh nhân 1",
-        "Bệnh nhân 2",
-        "Bệnh nhân 3",
-        "Bệnh nhân 4"
-      ],
-      "correct": 2,
-      "explanation": "Theo Mục IV.1 barem: 5 chỉ định đặt NKQ khẩn cấp gồm: 1. Tắc nghẽn hô hấp trên không xử trí được bằng canun; 2. Mất phản xạ bảo vệ đường thở (Glasgow < 8 điểm); 3. Mất tự tống đờm; 4. Thiếu oxy nặng trơ mask cao; 5. Toan hô hấp cấp pH < 7,25. Bệnh nhân 3 có Glasgow 6 điểm (< 8) và mất phản xạ bảo vệ đường thở nên bắt buộc đặt NKQ ngay.",
-      "option_explanations": [
-        "Sai — Bệnh nhân 1 đáp ứng tốt với oxy kính mũi liều thấp, không có chỉ định đặt NKQ.",
-        "Sai — Bệnh nhân 2 tỉnh táo, toan máu còn bù pH 7,36, chưa có chỉ định đặt NKQ.",
-        "Đúng — Bệnh nhân 3 có Glasgow 6 điểm (< 8 điểm) và mất khả năng bảo vệ đường thở/tự tống xuất đờm dãi, là chỉ định đặt NKQ khẩn cấp.",
-        "Sai — Bệnh nhân 4 hen phế quản đáp ứng tốt với thuốc giãn phế quản, nói được câu dài không cần can thiệp NKQ."
-      ]
-    },
-    {
-      "id": "SURGR4-B08",
-      "type": "vignette",
-      "topic": "Khai thông đường thở & Chỉ định nội khí quản",
-      "subtopic": "Lựa chọn can thiệp đường thở theo mức độ nặng",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-R4 §IV.1",
-      "text": "Tình huống lâm sàng nào sau đây là chỉ định bắt buộc phải đặt ống nội khí quản thở máy cấp cứu theo barem?",
-      "options": [
-        "Thở nhanh 26 lần/phút đáp ứng oxy",
-        "Mất phản xạ bảo vệ đường thở (Glasgow < 8)",
-        "Ứ CO₂ mạn tính còn tỉnh táo",
-        "Tràn khí màng phổi đã dẫn lưu ổn định"
+        "Đặt canun Guedel, hút đờm qua canun, thở oxy",
+        "Hút sạch họng, đặt canun Guedel, thở oxy",
+        "Hút sạch họng, đặt ống ngay, thở oxy",
+        "Thở oxy mask lưu lượng cao, rồi hút"
       ],
       "correct": 1,
-      "explanation": "Theo Mục IV.1: Bệnh nhân có Glasgow 6 điểm (< 8 điểm), mất phản xạ bảo vệ đường thở, mất khả năng tự tống xuất đờm dãi và toan hô hấp nặng pH 7,18 (< 7,25). Đây là các chỉ định tuyệt đối đặt ống nội khí quản khẩn cấp để kiểm soát thông khí nhân tạo.",
+      "explanation": "Barem §IV.1 xếp hút sạch đờm dãi, chất nôn trong họng miệng là bước khai thông đường thở trước khi đặt dụng cụ hay nội khí quản. Bệnh nhân này có cả hai vấn đề cùng lúc: họng miệng đầy dịch và lưỡi tụt ra sau, mà oxy kính mũi đã thất bại (SpO2 chỉ 85%) vì oxy không qua được đường thở đang tắc — tăng oxy trước không sửa được chỗ tắc. Phải hút sạch dịch trước — đặt canun trước sẽ kẹt dịch sau canun, cho oxy trước thì oxy không vào được phổi, đặt nội khí quản trước thì không nhìn được thanh môn vì họng đầy dịch. Chỉ sau khi hút sạch mới đặt canun Guedel giữ đường thở rồi cho thở oxy. Glasgow 9 điểm chưa đạt ngưỡng đặt ống < 8 của barem, và bước canun chưa thử — nhảy thẳng lên đặt ống ngay sau hút là leo thang quá sớm khi canun còn chưa được thử.",
       "option_explanations": [
-        "Sai — Canun Guedel không bảo vệ được đường thở dưới khỏi sặc đờm dãi ở bệnh nhân Glasgow 6 điểm mất phản xạ hầu họng.",
-        "Sai — Mặt nạ thông thường không giải quyết được giảm thông khí phế nang do ức chế trung tâm hô hấp và toan máu pH 7,18.",
-        "Đúng — Đặt NKQ thở máy là biện pháp bắt buộc để bảo vệ đường thở khỏi trào ngược và thông khí đào thải CO2.",
-        "Sai — Nằm nghiêng theo dõi đơn thuần sẽ dẫn đến ngừng thở và ngừng tuần hoàn do toan máu mất bù cực nặng."
+        "Sai thứ tự: SpO2 đang tụt khiến đặt canun trước cho nhanh nghe hợp lý trong cấp cứu, nhưng đặt canun trước khi hút sẽ kẹt đờm dãi và chất nôn sau canun, không làm sạch được đường thở.",
+        "Đúng: hút sạch đờm dãi và chất nôn trong họng miệng là bước phải làm trước, rồi mới đặt canun Guedel giữ đường thở khi lưỡi tụt ra sau, sau đó mới cho thở oxy.",
+        "Sai thứ tự: hút sạch trước là đúng, nhưng đặt ống ngay sau hút là nhảy cóc — Glasgow 9 điểm chưa đạt ngưỡng < 8 của barem, bước canun Guedel chưa thử; đặt ống khi đường thở vừa làm sạch xong mà canun còn chưa thử là leo thang quá sớm.",
+        "Sai thứ tự: thiếu oxy quả thật đe dọa não, nhưng oxy kính mũi đã thất bại vì đường thở vẫn tắc do đờm dãi và tụt lưỡi; cho oxy mask trước mà chưa làm sạch họng miệng thì oxy vẫn không vào được phổi."
       ]
     },
     {
-      "id": "SURGR4-B09",
-      "type": "concept",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Mục tiêu đích oxy máu SpO2 và PaO2",
-      "bloom": "nhớ",
+      "id": "SURGR4-27",
+      "type": "vignette",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Thủ thuật Heimlich khi nghi dị vật đường thở",
+      "bloom": "Analyze",
       "difficulty": 1,
-      "source": "SURG-R4 §IV.2",
-      "text": "Theo barem hồi sức cấp cứu suy hô hấp cấp, mục tiêu đích chung của liệu pháp oxy ở bệnh nhân không có bệnh lý ứ CO2 mạn tính là duy trì các chỉ số ở mức nào?\nA. SpO2 từ 85 - 88% và PaO2 từ 45 - 55 mmHg\nB. SpO2 từ 88 - 92% và PaO2 từ 55 - 60 mmHg\nC. SpO2 từ 92 - 95% và PaO2 từ 60 - 80 mmHg\nD. SpO2 từ 96 - 99% và PaO2 từ 100 - 120 mmHg\nMục tiêu SpO2 và PaO2 chuẩn của liệu pháp oxy là bao nhiêu?",
+      "source": "SURG-R4 §IV.1",
+      "text": "Bệnh nhân nam 52 tuổi, đang ăn cơm thì sặc, ôm lấy cổ, không nói được, không ho ra được tiếng nào. Dị vật vẫn chưa ra. Xử trí đầu tay nào sau đây là phù hợp nhất lúc này?",
       "options": [
-        "SpO2 từ 85 - 88% và PaO2 từ 45 - 55 mmHg",
-        "SpO2 từ 88 - 92% và PaO2 từ 55 - 60 mmHg",
-        "SpO2 từ 92 - 95% và PaO2 từ 60 - 80 mmHg",
-        "SpO2 từ 96 - 99% và PaO2 từ 100 - 120 mmHg"
+        "Móc dị vật bằng ngón tay",
+        "Khuyến khích ho mạnh tiếp",
+        "Làm thủ thuật Heimlich ngay",
+        "Nằm ngửa, ưỡn cổ, hút đờm dãi"
       ],
       "correct": 2,
-      "explanation": "Theo Mục IV.2: Mục tiêu đích của liệu pháp oxy là đảm bảo SpO2 từ 92 – 95% (tương ứng PaO2 từ 60 – 80 mmHg). Không cần thiết nâng SpO2 lên 100% để tránh nguy cơ ngộ độc oxy và xẹp phổi hấp thu.",
+      "explanation": "Ngã rẽ ở đây là tắc một phần hay tắc hoàn toàn — và thí sinh phải tự suy ra từ dấu hiệu, vì stem không kể sẵn diễn biến: bệnh nhân không nói được, không ho ra được tiếng nào, ôm lấy cổ, tức đường thở đã tắc hoàn toàn, ho không còn tống được dị vật nữa. Khuyến khích ho chỉ đúng khi tắc một phần — bệnh nhân còn ho/nói được — nên ở đây là sai. Barem §IV.1 chỉ định thủ thuật Heimlich khi nghi ngờ dị vật đường thở: đứng sau bệnh nhân, ép bụng dứt khoát tạo áp lực đẩy dị vật ra khỏi đường thở, là xử trí đầu tay. Móc dị vật bằng ngón tay khi không nhìn thấy dị vật có thể đẩy dị vật vào sâu hơn và gây tổn thương, không phải xử trí đầu tay. Nằm ngửa ưỡn cổ và hút đờm dãi là bước khai thông đường thở chung của barem §IV.1 cho đờm dãi/dịch nôn, không tống được dị vật rắn đang gây tắc hoàn toàn.",
       "option_explanations": [
-        "Sai — Mức SpO2 85 - 88% vẫn là tình trạng thiếu oxy mô nghiêm trọng cần can thiệp nâng mức oxy.",
-        "Sai — Đích SpO2 88 - 92% là mục tiêu dành riêng cho bệnh nhân COPD có nguy cơ ứ trệ CO2 mạn tính.",
-        "Đúng — Barem quy định mục tiêu đích chung là SpO2 từ 92 - 95% (PaO2 từ 60 - 80 mmHg).",
-        "Sai — Mức PaO2 > 100 mmHg là mức tăng oxy máu quá mức, làm tăng gốc tự do và nguy cơ độc tính oxy."
+        "Sai: móc dị vật bằng ngón tay khi không nhìn thấy dị vật có thể đẩy dị vật vào sâu hơn và gây tổn thương; không phải xử trí đầu tay khi nghi dị vật đường thở.",
+        "Sai: khuyến khích ho chỉ đúng khi tắc một phần — bệnh nhân còn ho/nói được; ở đây bệnh nhân không nói được, không ho ra được tiếng nào, tức tắc hoàn toàn, ho không tống được dị vật.",
+        "Đúng: không nói được + không ho ra tiếng = tắc hoàn toàn; barem §IV.1 chỉ định thủ thuật Heimlich khi nghi ngờ dị vật đường thở — ép bụng dứt khoát là xử trí đầu tay để tống dị vật ra.",
+        "Sai: nằm ngửa ưỡn cổ và hút đờm dãi là bước khai thông chung cho đờm dãi/dịch nôn (§IV.1), không tống được dị vật rắn đang gây tắc hoàn toàn — xử trí đầu tay ở đây là Heimlich."
       ]
     },
     {
-      "id": "SURGR4-B10",
-      "type": "concept",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Liệu pháp oxy trong bất tương xứng V/Q thông thường",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-R4 §IV.2",
-      "text": "Ở bệnh nhân suy hô hấp cấp do cơ chế bất tương xứng thông khí/tưới máu (V/Q không đều) thông thường như viêm phổi hoặc hen phế quản nhẹ, chiến lược oxy ban đầu được khuyến cáo là gì?\nA. Thở oxy kính mũi liều thấp 1 - 4 lít/phút (FiO2 khoảng 0,24 - 0,4)\nB. Thở mặt nạ có túi dự trữ không thở lại lưu lượng 15 lít/phút (FiO2 60 - 95%)\nC. Đặt ống nội khí quản thở máy PEEP cao 15 cmH2O ngay từ đầu\nD. Thở oxy ngắt quãng phối hợp thở khí trời mỗi 15 phút\nPhương thức oxy ban đầu thích hợp nhất cho cơ chế bất tương xứng V/Q là gì?",
-      "options": [
-        "Thở oxy kính mũi liều thấp 1 - 4 lít/phút (FiO2 khoảng 0,24 - 0,4)",
-        "Thở mặt nạ có túi dự trữ không thở lại lưu lượng 15 lít/phút (FiO2 60 - 95%)",
-        "Đặt ống nội khí quản thở máy PEEP cao 15 cmH2O ngay từ đầu",
-        "Thở oxy ngắt quãng phối hợp thở khí trời mỗi 15 phút"
-      ],
-      "correct": 0,
-      "explanation": "Theo Mục IV.2: Bất tương xứng V/Q (Hen, viêm phổi, suy hô hấp thông thường): Bắt đầu bằng oxy kính mũi 1 – 4 lít/phút (FiO2 ≈ 0,24 - 0,4), vì cơ chế này đáp ứng rất tốt khi tăng nhẹ FiO2.",
-      "option_explanations": [
-        "Đúng — Bắt đầu bằng kính mũi 1 - 4 L/phút cung cấp FiO2 24 - 40% là phương pháp hiệu quả và dễ dung nạp nhất cho bất tương xứng V/Q.",
-        "Sai — Mặt nạ túi dự trữ FiO2 60 - 100% chỉ định cho shunt lớn trong phổi (ARDS, phù phổi cấp nặng) hoặc thiếu oxy máu nặng trơ.",
-        "Sai — Đặt NKQ với PEEP cao xâm lấn quá mức không cần thiết cho suy hô hấp do bất tương xứng V/Q còn bù.",
-        "Sai — Thở ngắt quãng không duy trì được nồng độ oxy ổn định trong phế nang và gây dao động SpO2 bất lợi."
-      ]
-    },
-    {
-      "id": "SURGR4-B11",
+      "id": "SURGR4-28",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Chiến lược oxy liệu pháp theo bệnh nguyên",
-      "bloom": "vận dụng",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Chỉ định đặt nội khí quản: tắc nghẽn không xử trí được bằng canun",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.2",
-      "text": "Bệnh nhân đợt cấp COPD có ứ trệ CO₂ mạn tính. Phương thức oxy liệu pháp ban đầu chuẩn mực nhằm tránh làm mất kích thích hô hấp theo barem là gì?",
+      "source": "SURG-R4 §IV.1",
+      "text": "Bệnh nhân nữ 55 tuổi, phù nề thanh quản sau bỏng đường hô hấp trên, đã đặt canun miệng – họng đúng vị trí nhưng vẫn thở rít tăng dần trong 15 phút qua, co kéo cơ hô hấp phụ, SpO2 87% dù thở oxy, hút đờm không thấy đờm ứ đọng. Đường thở trên vẫn tắc nghẽn dù đã dùng canun. Bước tiếp theo phù hợp nhất là gì?",
       "options": [
-        "Thở mặt nạ có túi dự trữ FiO₂ cao",
-        "Thở oxy kính mũi 6-8 L/phút liên tục",
-        "Thở oxy kính mũi 1-2 L/phút hoặc Venturi ≤ 28-32%",
-        "Thở máy không xâm nhập CPAP áp lực cao"
+        "Hút đờm, đặt lại canun thêm lần nữa",
+        "Tăng oxy, chuẩn bị đặt ống, gọi gây mê",
+        "Đặt ống nội khí quản khẩn cấp ngay",
+        "Đổi canun cỡ lớn hơn, đánh giá lại sau"
       ],
       "correct": 2,
-      "explanation": "Theo Mục IV.2 barem: Bệnh nhân COPD đợt cấp có ứ CO2 mạn tính: Bắt buộc thở oxy liều thấp có kiểm soát (kính mũi 1 - 2 lít/phút hoặc mặt nạ Venturi FiO2 <= 28 - 32%, đích SpO2 chỉ cần 88 - 92%) để tránh làm mất kích thích hô hấp do thiếu oxy.",
+      "explanation": "Barem §IV.1: chỉ định đặt ống nội khí quản khẩn cấp đầu tiên là tắc nghẽn đường hô hấp trên không xử trí được bằng canun. Bệnh nhân đã đặt canun đúng vị trí nhưng vẫn thở rít tăng dần, co kéo và SpO2 tiếp tục thấp — canun đã thất bại. Phù nề thanh quản nằm dưới vị trí canun miệng – họng, nên đổi canun lớn hơn vẫn không vượt qua được chỗ tắc; hút đờm đã làm rồi mà không thấy đờm ứ đọng, nên tắc không phải do đờm; tăng oxy kèm chuẩn bị đặt ống và gọi gây mê là bước hỗ trợ thật trước khi đặt ống, nhưng chỉ chuẩn bị mà không đặt thì đường thở vẫn tắc và đang xấu thêm từng phút.",
       "option_explanations": [
-        "Sai — Đây là chiến lược dành cho suy hô hấp do bất tương xứng V/Q thông thường (hen, viêm phổi không ứ CO2 mạn).",
-        "Sai — Đây là chiến lược dành cho shunt trong phổi lớn (ARDS, phù phổi cấp) thiếu oxy trơ.",
-        "Đúng — Đây là chiến lược chuẩn cho COPD ứ CO2 mạn nhằm duy trì SpO2 88-92% an toàn.",
-        "Sai — Bệnh nhân còn tỉnh táo, chưa toan hô hấp nặng mất bù pH < 7,25 nên chưa có chỉ định đặt NKQ ngay."
+        "Sai nguyên nhân: hút đờm và đặt lại canun là bước đúng khi tắc do đờm ứ đọng, nhưng ở đây hút đờm đã làm rồi mà không thấy đờm ứ đọng — nguyên nhân tắc nghẽn là phù nề thanh quản, không phải đờm dãi.",
+        "Sai vì chưa đủ: tăng oxy, chuẩn bị dụng cụ đặt ống và gọi gây mê đều là bước hỗ trợ thật, nhưng chỉ chuẩn bị mà không đặt ống thì đường thở đang tắc vẫn chưa được giải quyết; SpO2 sẽ tiếp tục giảm trong lúc chờ.",
+        "Đúng: tắc nghẽn đường hô hấp trên không xử trí được bằng canun là chỉ định đặt ống nội khí quản khẩn cấp theo barem — canun đã thất bại, và chỗ phù nề nằm dưới vị trí canun nên phải đặt ống để vượt qua.",
+        "Sai tầng tắc: phù nề thanh quản nằm dưới vị trí canun, canun lớn hơn vẫn đặt trên chỗ tắc nên không giải quyết được tắc nghẽn."
       ]
     },
     {
-      "id": "SURGR4-B12",
-      "type": "concept",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Cơ chế ngừng thở khi thở oxy nồng độ cao ở COPD",
-      "bloom": "hiểu",
+      "id": "SURGR4-29",
+      "type": "vignette",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Chỉ định đặt nội khí quản: mất phản xạ bảo vệ đường thở, Glasgow < 8",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.2",
-      "text": "Ở bệnh nhân COPD có tăng CO₂ máu mạn tính, lý do sinh lý bệnh nào giải thích việc thở oxy nồng độ cao có thể làm ngừng thở đột ngột?",
+      "source": "SURG-R4 §IV.1",
+      "text": "Bệnh nhân nữ 68 tuổi, xuất huyết não, hôn mê sâu với Glasgow 7 điểm, hút đờm không gây ho, nuốt không được, nước bọt ứ đọng ở khóe miệng, đờm dãi ứ đọng trong họng, SpO2 vẫn 95% khi thở oxy kính mũi 2 lít/phút, mạch 88 lần/phút, huyết áp 135/85 mmHg. Sau khi hút sạch một lần, tiếng thở khò khè giảm hẳn và SpO2 vẫn giữ 95%, nhưng chỉ 20 phút sau đờm đã ứ lại đầy họng trở lại. Quyết định nào sau đây là phù hợp nhất để bảo vệ đường thở cho bệnh nhân này?",
       "options": [
-        "Do tăng nhạy cảm quá mức với toan máu",
-        "Do kích thích thụ thể áp lực xoang cảnh co thắt",
-        "Do liệt cơ hoành và cơ liên sườn đột ngột",
-        "Do trung tâm hô hấp đã trơ với CO₂ và phụ thuộc thiếu O₂"
+        "Nằm nghiêng an toàn, hút đờm liên tục",
+        "Đặt canun Guedel, hút đờm, theo dõi sát",
+        "Hút đờm thêm lần nữa, đặt ống nếu ứ lại",
+        "Đặt ống nội khí quản khẩn cấp ngay"
       ],
       "correct": 3,
-      "explanation": "Ở người bình thường, PaCO2 tăng kích thích trung tâm hô hấp duy trì thông khí. Ở bệnh nhân COPD ứ CO2 mạn, trung tâm hô hấp bị trơ với PaCO2 cao; động lực duy trì hô hấp chủ yếu dựa vào kích thích của tình trạng thiếu oxy máu (hypoxic drive) qua các hóa thụ thể ở xoang cảnh và quai động mạch chủ. Thở oxy nồng độ cao làm PaO2 tăng vọt sẽ triệt tiêu kích thích này gây ức chế hô hấp và ngừng thở.",
+      "explanation": "Hút đờm không gây ho, nuốt không được, đờm ứ lại ngay sau khi hút sạch — đó chính là mất phản xạ bảo vệ đường thở: đường thở không còn được bảo vệ, đờm và dịch sẽ hít sặc bất cứ lúc nào. Barem §IV.1: mất phản xạ bảo vệ đường thở (Glasgow < 8 điểm) là chỉ định đặt ống nội khí quản khẩn cấp; bệnh nhân Glasgow 7 điểm. Bẫy của ca này là mọi thứ khác đều trông ổn: SpO2 vẫn 95%, mạch và huyết áp ổn định, đờm vừa hút sạch một lần, sau hút tiếng thở êm hơn — nhưng hút sạch một lần không khôi phục được phản xạ ho, nuốt đã mất; đờm ứ lại đầy họng chỉ sau 20 phút chứng minh phản xạ đã mất hẳn. Chờ SpO2 giảm hay chờ hít sặc xảy ra mới đặt thì đã quá muộn — và ngưỡng 'đờm ứ lại' mà phương án chờ đợi đặt ra thì thực ra đã xảy ra rồi.",
       "option_explanations": [
-        "Sai — Trung tâm hô hấp giảm nhạy cảm / trơ với CO2 cao chứ không hề tăng nhạy cảm.",
-        "Sai — Đây là cơ chế điều hòa chức năng, không phải do tổn thương đứt tủy cổ thực thể.",
-        "Sai — Kích thích hô hấp xuất phát từ trung tâm hô hấp ở hành não và thụ thể hóa học, không phải từ cơ hoành.",
-        "Đúng — Trơ với PaCO2 cao và phụ thuộc vào kích thích do thiếu oxy máu qua thụ thể xoang cảnh/quai ĐMC là cơ chế bệnh sinh cốt lõi."
+        "Sai: nằm nghiêng an toàn và hút đờm liên tục giảm nguy cơ hít sặc nhưng không thay thế được phản xạ bảo vệ đường thở đã mất — đờm cũng không tự chảy ra ngoài khi phản xạ ho, nuốt đã mất; đặt ống chỉ khi hít sặc xảy ra là chờ biến cố mới can thiệp.",
+        "Sai: canun, hút đờm và theo dõi sát có vẻ thận trọng — sau hút đờm tiếng thở êm hơn, SpO2 vẫn 95% — nhưng vấn đề ở đây là mất phản xạ bảo vệ đường thở, không phải thiếu oxy; chờ SpO2 giảm mới đặt là chờ đến khi đã hít sặc.",
+        "Sai vì trì hoãn: đờm ứ lại đầy họng chỉ sau 20 phút đã chứng minh phản xạ ho, nuốt đã mất hẳn — hút thêm một lần nữa rồi chờ đờm ứ lại lần nữa là chờ biến cố đã diễn ra lặp lại, trong khi đường thở không còn được bảo vệ và có thể hít sặc bất cứ lúc nào.",
+        "Đúng: Glasgow 7 điểm (< 8) kèm hút đờm không gây ho và nuốt không được là mất phản xạ bảo vệ đường thở — chỉ định đặt nội khí quản khẩn cấp theo barem; đặt ống ngay vừa bảo vệ đường thở đã mất phản xạ vừa hút đờm sạch qua ống."
       ]
     },
     {
-      "id": "SURGR4-B13",
+      "id": "SURGR4-30",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Chiến lược thông khí trong Shunt lớn trong phổi (ARDS)",
-      "bloom": "vận dụng",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Chỉ định đặt nội khí quản: mất khả năng tự tống xuất đờm dãi",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.2",
-      "text": "Bệnh nhân phù phổi cấp nặng có shunt trong phổi lớn trơ với oxy thông thường. Phương thức hỗ trợ thông khí nào sau đây được ưu tiên chỉ định theo barem?",
+      "source": "SURG-R4 §IV.1",
+      "text": "Bệnh nhân nam 72 tuổi, di chứng tai biến mạch não, ho yếu, không tự tống xuất được đờm dãi, đờm ứ đọng gây tắc nghẽn liên tục, đã hút đờm 6 lần trong 2 giờ qua nhưng lần nào đờm cũng ứ lại trong vòng 10 phút, SpO2 tụt dần từ 93% xuống 90% dù thở oxy kính mũi, Glasgow 13 điểm. Can thiệp nào sau đây là phù hợp nhất lúc này?",
       "options": [
-        "Mặt nạ có túi dự trữ không thở lại hoặc CPAP/BiPAP",
-        "Oxy kính mũi liều thấp 1-2 L/phút",
-        "Mặt nạ Venturi kiểm soát FiO₂ 24%",
-        "Cho thở khí trời tự nhiên phòng ngộ độc O₂"
+        "Đặt ống nội khí quản ngay, hút đờm qua ống",
+        "Hút đờm thường xuyên hơn, duy trì oxy kính mũi",
+        "Đặt ống nội khí quản ngay, không hút đờm qua ống",
+        "Nằm nghiêng an toàn, chờ đờm tự thoát ra"
       ],
       "correct": 0,
-      "explanation": "Theo Mục IV.2: Shunt trong phổi lớn (ARDS, phù phổi cấp nặng): Cần thở oxy nồng độ cao qua mặt nạ có túi dự trữ không thở lại, thông khí áp lực dương không xâm nhập (CPAP/BiPAP) hoặc đặt nội khí quản thở máy xâm nhập với thông khí bảo vệ phổi và PEEP cao.",
+      "explanation": "Barem §IV.1: mất khả năng tự tống xuất đờm dãi là một chỉ định đặt ống nội khí quản khẩn cấp. Bệnh nhân ho yếu, đờm ứ đọng gây tắc nghẽn liên tục, hút đờm nhiều lần đã thất bại — 6 lần trong 2 giờ, lần nào đờm cũng ứ lại trong vòng 10 phút, SpO2 tụt dần — đây chính là mất khả năng tự tống xuất đờm dãi, nên cần đặt nội khí quản để kiểm soát và làm sạch đường thở. Glasgow 13 điểm chưa phải ngưỡng đặt ống vì mất phản xạ bảo vệ, nhưng chỉ định ở đây là mất khả năng tống xuất đờm, độc lập với Glasgow. Đặt ống mà không hút đờm qua ống thì ống chỉ giữ đường thở mở chứ không làm sạch đờm đang ứ — chính khả năng hút đờm trực tiếp qua ống mới là lý do đặt ống ở chỉ định này.",
       "option_explanations": [
-        "Sai — Đây là liệu pháp dành cho đợt cấp COPD có ứ CO2 mạn tính.",
-        "Sai — Đây là liệu pháp dành cho suy hô hấp do bất tương xứng V/Q thông thường.",
-        "Đúng — Shunt lớn phế nang xẹp bắt buộc phải dùng áp lực dương (CPAP/BiPAP hoặc NKQ với PEEP cao) để huy động lại phế nang kèm oxy nồng độ cao.",
-        "Sai — Đây là biện pháp dành cho mảng sườn di động, không giải quyết được tổn thương màng phế nang mao mạch trong ARDS."
+        "Đúng: mất khả năng tự tống xuất đờm dãi là chỉ định đặt ống nội khí quản khẩn cấp theo barem — đặt ống vừa kiểm soát đường thở vừa cho phép hút đờm trực tiếp qua ống.",
+        "Sai: hút đờm 6 lần trong 2 giờ đã thất bại — đờm ứ lại trong vòng 10 phút sau mỗi lần hút và SpO2 tụt dần; hút thường xuyên hơn chỉ lặp lại biện pháp đã thất bại với tần suất cao hơn.",
+        "Sai ở chi tiết quyết định: đặt ống ngay là đúng hướng, nhưng đặt ống mà không hút đờm qua ống thì ống chỉ giữ đường thở mở chứ không làm sạch đờm đang ứ — chính khả năng hút đờm qua ống mới là lý do đặt ống ở chỉ định mất khả năng tống xuất đờm này.",
+        "Sai: nằm nghiêng không làm đờm tự thoát ra khi bệnh nhân đã mất khả năng ho khạc."
       ]
     },
     {
-      "id": "SURGR4-B14",
+      "id": "SURGR4-31",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Cấp cứu tràn khí màng phổi áp lực",
-      "bloom": "vận dụng",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Chỉ định đặt nội khí quản: thiếu oxy nặng không đáp ứng oxy mask",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.3",
-      "text": "Bệnh nhân nam 24 tuổi bị tai nạn giao thông chấn thương ngực kín, vào viện trong tình trạng khó thở dữ dội, tím tái, thở 38 lần/phút, mạch 140 lần/phút, huyết áp tụt 75/45 mmHg. Khám thấy lồng ngực bên phải căng phồng bất động, gõ vang trống toàn bộ, rì rào phế nang mất hoàn toàn, khí quản và tim bị đẩy lệch sang bên trái, tĩnh mạch cổ nổi to.\nBiện pháp xử trí cấp cứu tối khẩn cấp tức thì nào là sống còn theo barem?\nA. Chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức\nB. Đặt ống dẫn lưu khoang liên sườn 4 - 5 đường nách giữa hút liên tục ngay từ đầu\nC. Đặt ống dẫn lưu ngực lớn 28 - 32 Fr phối hợp truyền máu khẩn cấp\nD. Tiêm tĩnh mạch Furosemid và truyền tĩnh mạch Nitroglycerin\nCan thiệp tối khẩn cấp ngay lập tức tại giường bệnh là gì?",
+      "source": "SURG-R4 §IV.1",
+      "text": "Bệnh nhân nam 58 tuổi, viêm phổi nặng, thở oxy qua mask túi dự trữ với FiO2 cao, đã thử BiPAP 30 phút nhưng SpO2 không cải thiện, SpO2 chỉ 84%, PaO2 51 mmHg và đang giảm dần, khí máu làm lại sau BiPAP: pH 7,37, PaCO2 45 mmHg — toan hô hấp chưa xuất hiện, tỉnh táo, nói được câu ngắn. Bước leo thang nào sau đây là phù hợp nhất lúc này?",
       "options": [
-        "Đặt ống dẫn lưu ngực lớn 28 - 32 Fr phối hợp truyền máu khẩn cấp",
-        "Đặt ống dẫn lưu khoang liên sườn 4 - 5 đường nách giữa hút liên tục ngay từ đầu",
-        "Chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức",
-        "Tiêm tĩnh mạch Furosemid và truyền tĩnh mạch Nitroglycerin"
+        "Tăng FiO2 lên 100% qua mask, thử thêm",
+        "Tối ưu BiPAP, thử thêm rồi mới đặt ống",
+        "Đặt ống nội khí quản, thở máy xâm nhập ngay",
+        "Chuyển sang CPAP, theo dõi thêm một lúc"
       ],
       "correct": 2,
-      "explanation": "Bệnh nhân bị Tràn khí màng phổi áp lực gây sốc tắc nghẽn nguy kịch. Theo Mục IV.3: Chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức để giải phóng áp lực dương chèn ép tim phổi, sau đó mới đặt ống dẫn lưu KLS 4-5 nách giữa hút liên tục.",
+      "explanation": "Barem §IV.1: thiếu oxy máu nặng không đáp ứng với thở oxy lưu lượng cao qua mask là chỉ định đặt ống nội khí quản khẩn cấp. Bệnh nhân đã thở mask túi dự trữ FiO2 cao, BiPAP thử 30 phút không cải thiện, SpO2 chỉ 84% và PaO2 51 mmHg đang giảm dần — các bước không xâm nhập đã thất bại, phải leo thang lên thở máy xâm nhập. Ngã rẽ của ca này là pH 7,37 và PaCO2 45 mmHg còn bù trừ, dễ đọc thành 'chỉ thiếu oxy, chưa toan nên còn thử được' — nhưng toan hô hấp chỉ là một trong năm chỉ định đặt ống của barem, không phải điều kiện bắt buộc: chỉ định ở đây dựa trên thiếu oxy không đáp ứng oxy mask, không cần chờ toan hô hấp xuất hiện. Cả ba phương án trì hoãn — tối ưu BiPAP rồi thử thêm, đổi sang CPAP, tăng FiO2 qua mask — đều là ở lại với biện pháp không xâm nhập sau khi BiPAP đã thất bại và SpO2 đang giảm dần.",
       "option_explanations": [
-        "Sai — Đây là biện pháp dành cho tràn máu màng phổi nặng tiến triển.",
-        "Sai — Đặt dẫn lưu màng phổi KLS 4-5 nách giữa là bước tiếp theo sau khi đã chọc kim giải áp cấp cứu; chuẩn bị đặt dẫn lưu mất 5-10 phút sẽ làm bệnh nhân tử vong trước khi xong.",
-        "Đúng — Chọc kim lớn KLS 2 đường giữa đòn mất vài giây thực hiện, giải phóng khí áp lực cao cứu bệnh nhân khỏi ngừng tim do chèn ép tim cấp.",
-        "Sai — Đây là phác đồ dành cho phù phổi cấp huyết động (OAP), chống chỉ định ở bệnh nhân đang tụt huyết áp do tràn khí áp lực."
+        "Sai: tăng FiO2 qua mask túi dự trữ là bước thật, nhưng bệnh nhân đã thở mask FiO2 cao mà SpO2 vẫn chỉ 84% và PaO2 đang giảm dần — thử thêm rồi mới đặt ống là trì hoãn can thiệp dứt khoát khi chỉ định đặt ống đã đủ.",
+        "Sai: pH và PaCO2 còn bù trừ là sự thật, nhưng toan hô hấp không phải điều kiện bắt buộc để đặt ống — chỉ định ở đây là thiếu oxy nặng không đáp ứng oxy mask; tối ưu BiPAP rồi thử thêm là trì hoãn khi SpO2 84% và PaO2 đang giảm dần.",
+        "Đúng: thiếu oxy máu nặng không đáp ứng thở oxy lưu lượng cao qua mask là chỉ định đặt nội khí quản khẩn cấp theo barem, dù pH và PaCO2 còn bình thường — các bước không xâm nhập đã thất bại.",
+        "Sai: CPAP duy trì áp lực dương liên tục giúp mở phế nang xẹp — đúng cơ chế — nhưng đổi từ BiPAP sang CPAP vẫn là ở lại với thông khí không xâm nhập sau khi BiPAP đã thất bại và SpO2 đang giảm dần; leo thang đúng lúc này là thở máy xâm nhập."
       ]
     },
     {
-      "id": "SURGR4-B15",
+      "id": "SURGR4-32",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Quy trình xử trí tràn khí màng phổi áp lực",
-      "bloom": "vận dụng",
+      "topic": "Khai thông đường thở và chỉ định đặt nội khí quản",
+      "subtopic": "Chỉ định đặt nội khí quản: giảm thông khí nặng, pH < 7,25",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.3",
-      "text": "Một bệnh nhân bị tràn khí màng phổi áp lực bên phải vừa được bác sĩ cấp cứu chọc kim lớn tại khoang liên sườn 2 đường giữa đòn. Ngay sau khi chọc kim, có luồng khí phụt mạnh ra ngoài, huyết áp bệnh nhân cải thiện từ 70/40 mmHg lên 105/65 mmHg.\nBước can thiệp ngoại khoa triệt để tiếp theo bắt buộc phải thực hiện theo barem là gì?\nA. Rút kim giải áp ra ngay và cho bệnh nhân thở oxy kính mũi 2 L/phút\nB. Đặt ống dẫn lưu khoang liên sườn 4 - 5 đường nách giữa hút liên tục\nC. Mở ngực khẩn cấp qua đường liên sườn 5 để khâu bóng khí rách\nD. Chọc thêm kim thứ hai tại khoang liên sườn 8 - 9 đường nách sau\nCan thiệp ngoại khoa tiếp theo bắt buộc thực hiện là gì?",
+      "source": "SURG-R4 §IV.1",
+      "text": "Bệnh nhân nam 60 tuổi, hội chứng Guillain-Barré tiến triển, yếu cơ hô hấp tăng dần, thở 9 lần/phút, lơ mơ, khí máu động mạch: pH 7,19, PaO2 56 mmHg, PaCO2 80 mmHg. Sau khi tăng oxy kính mũi, SpO2 đã lên 94% nhưng tần số thở và pH không cải thiện. Quyết định xử trí đường thở nào sau đây là phù hợp nhất?",
       "options": [
-        "Rút kim giải áp ra ngay và cho bệnh nhân thở oxy kính mũi 2 L/phút",
-        "Mở ngực khẩn cấp qua đường liên sườn 5 để khâu bóng khí rách",
-        "Đặt ống dẫn lưu khoang liên sườn 4 - 5 đường nách giữa hút liên tục",
-        "Chọc thêm kim thứ hai tại khoang liên sườn 8 - 9 đường nách sau"
+        "Thở BiPAP kèm an thần nhẹ, theo dõi sát",
+        "Đặt ống ngay, thở máy thông khí phút thấp",
+        "Truyền IVIg trước, đặt ống sau đó",
+        "Đặt ống nội khí quản, thở máy xâm nhập ngay"
       ],
-      "correct": 2,
-      "explanation": "Theo Mục IV.3: Tràn khí màng phổi áp lực: Chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức, sau đó đặt ống dẫn lưu màng phổi khoang liên sườn 4 - 5 đường nách giữa hút liên tục.",
+      "correct": 3,
+      "explanation": "Barem §IV.1: giảm thông khí nặng, toan hô hấp cấp với pH < 7,25 là chỉ định đặt ống nội khí quản khẩn cấp. Bệnh nhân thở chỉ 9 lần/phút, PaCO2 80 mmHg, pH 7,19 — giảm thông khí nặng kèm toan hô hấp cấp đã vượt ngưỡng pH < 7,25, nên phải đặt nội khí quản và thở máy xâm nhập ngay. Bẫy của ca này là SpO2 đã lên 94% nhờ FiO2 cao — oxy máu cải thiện không có nghĩa là thông khí đã cải thiện, vì tần số thở và pH vẫn không đổi. Truyền IVIg là điều trị nguyên nhân Guillain-Barré đúng hướng, nhưng tác dụng chậm và không sửa được giảm thông khí đang diễn ra; điều trị nguyên nhân làm song song sau khi đã kiểm soát đường thở, không thay cho đặt nội khí quản. Thở máy ở đây phải tăng thông khí phút để thải CO2 — thở máy với thông khí phút thấp để giữ PaCO2 cao thì toan hô hấp không được giải quyết.",
       "option_explanations": [
-        "Sai — Rút kim mà không đặt ống dẫn lưu ngực sẽ làm tái lập tràn khí áp lực và tái phát trụy mạch ngừng tim.",
-        "Sai — Mở ngực chỉ đặt ra khi dẫn lưu khí thất bại phổi không nở sau thời gian theo dõi hoặc có rách phế quản lớn.",
-        "Đúng — Đặt ống dẫn lưu khoang liên sườn 4 - 5 đường nách giữa hút liên tục là quy trình chuẩn triệt để theo barem.",
-        "Sai — KLS 8 - 9 nách sau là vị trí dẫn lưu dịch thấp, dễ chọc thủng cơ hoành và gan lách, không dùng để dẫn lưu khí tiếp nối."
+        "Sai: BiPAP tăng thông khí phút nghe có thể nâng pH, và tránh được đặt ống là điểm hấp dẫn thật, nhưng giảm thông khí đã nặng, pH 7,19 đã dưới ngưỡng 7,25 và bệnh nhân lơ mơ không bảo vệ được đường thở khi dùng NIV; an thần nhẹ thêm vào còn ức chế hô hấp ở bệnh nhân đang giảm thông khí nặng.",
+        "Sai ở chi tiết quyết định: đặt ống ngay là đúng hướng, nhưng thở máy với thông khí phút thấp để giữ PaCO2 cao thì toan hô hấp pH 7,19 không được giải quyết — mục đích của thở máy ở đây chính là tăng thông khí phút để thải CO2 đang ứ đọng (PaCO2 80 mmHg).",
+        "Sai thứ tự ưu tiên: điều trị Guillain-Barré bằng IVIg là xử trí nguyên nhân đúng hướng — chặn tiến triển liệt cơ hô hấp là mục tiêu thật — nhưng không sửa được giảm thông khí và toan hô hấp cấp đang diễn ra; đặt ống sau IVIg vẫn là trì hoãn bảo vệ đường thở để chờ IVIg có tác dụng.",
+        "Đúng: giảm thông khí nặng với toan hô hấp cấp, pH 7,19 < 7,25 là chỉ định đặt nội khí quản khẩn cấp theo barem."
       ]
     },
     {
-      "id": "SURGR4-B16",
+      "id": "SURGR4-33",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Chỉ định mổ cấp cứu trong tràn máu màng phổi",
-      "bloom": "vận dụng",
+      "topic": "Liệu pháp oxy",
+      "subtopic": "Mục tiêu đích oxy liệu pháp SpO2 92–95%",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.3",
-      "text": "Bệnh nhân tràn máu màng phổi được đặt ống dẫn lưu 32 Fr. Tiêu chuẩn theo dõi lượng máu chảy qua dẫn lưu để chỉ định phẫu thuật mở ngực cầm máu khẩn cấp là gì?",
+      "source": "SURG-R4 §IV.2",
+      "text": "Bệnh nhân nam 70 tuổi, viêm phổi, tiền sử COPD (chưa từng ứ CO2 mạn), đang thở oxy kính mũi 4 lít/phút, SpO2 99%, PaO2 120 mmHg, PaCO2 52 mmHg, tỉnh táo, thở 19 lần/phút, vẫn than khó thở nhẹ và lo lắng, yêu cầu giữ nguyên oxy mạnh. Theo mục tiêu đích oxy liệu pháp của barem, điều chỉnh nào sau đây là phù hợp nhất?",
       "options": [
-        "Máu chảy > 50 ml/giờ trong 5 giờ",
-        "Máu chảy > 200 ml/giờ trong 3 giờ liên tiếp",
-        "Máu chảy > 100 ml/giờ trong 4 giờ",
-        "Máu chảy > 500 ml/giờ trong 1 giờ đầu"
+        "Giảm oxy dần, đích SpO2 92–95%",
+        "Giữ nguyên lưu lượng oxy hiện tại",
+        "Tăng lưu lượng oxy thêm nữa",
+        "Giảm oxy dần, đích SpO2 88–92%"
+      ],
+      "correct": 0,
+      "explanation": "Mục tiêu đích oxy liệu pháp theo barem §IV.2 là SpO2 92–95% (PaO2 60–80 mmHg). Bệnh nhân đang SpO2 99%, PaO2 120 mmHg — đã vượt đích, nên giảm lưu lượng oxy để đưa SpO2 về 92–95%. Tiền sử COPD làm bẫy nặng thêm: thừa oxy có thể làm ứ CO2 nặng hơn (PaCO2 đã 52 mmHg; barem §II.1: thở oxy nồng độ cao có thể ức chế trung tâm hô hấp), nên 'PaO2 cao là an toàn' là lập luận sai ở đây. Cảm giác khó thở nhẹ của bệnh nhân không xóa được đích số: khó thở chủ quan vẫn còn trong khi PaO2 đã 120 mmHg, giảm oxy về đích mới là điều chỉnh đúng — yêu cầu giữ nguyên oxy mạnh của bệnh nhân cũng không đổi đích. Giảm dần về đích, không ngừng oxy hẳn. (Bệnh nhân chưa được xác định ứ CO2 mạn nên áp đích chung 92–95%; nếu là COPD ứ CO2 mạn thì đích còn thấp hơn, 88–92%.)",
+      "option_explanations": [
+        "Đúng: SpO2 99% và PaO2 120 mmHg đã vượt đích 92–95% (PaO2 60–80 mmHg) của barem, nên giảm lưu lượng oxy về đích; giảm dần còn tránh làm PaCO2 52 mmHg tăng thêm ở bệnh nhân COPD.",
+        "Sai: giữ nguyên vì vẫn khó thở nghe nhân văn — khó thở chủ quan vẫn còn và bệnh nhân yêu cầu giữ oxy mạnh — và PaO2 120 mmHg quả thật chưa tới ngưỡng độc oxy cấp, nhưng PaO2 đã vượt đích 60–80 mmHg của barem; duy trì thừa oxy còn làm PaCO2 52 mmHg tăng thêm ở bệnh nhân COPD, và khó thở nhẹ không xóa được đích số.",
+        "Sai: tăng oxy vì còn khó thở đi ngược đích 60–80 mmHg của barem và làm ứ CO2 nặng thêm ở bệnh nhân COPD; 'SpO2 càng cao càng an toàn' là lập luận sai ở đây.",
+        "Sai đích: giảm dần oxy về đích là đúng hướng, nhưng đích 88–92% là đích của COPD ứ CO2 mạn — bệnh nhân này chưa được xác định ứ CO2 mạn (tiền sử COPD chưa từng ứ CO2 mạn) nên áp đích chung 92–95%; tiền sử COPD một mình không đủ để hạ đích."
+      ]
+    },
+    {
+      "id": "SURGR4-34",
+      "type": "vignette",
+      "topic": "Liệu pháp oxy",
+      "subtopic": "Bất tương xứng V/Q: oxy kính mũi 1–4 lít/phút",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §IV.2",
+      "text": "Bệnh nhân nữ 48 tuổi, viêm phổi nặng, SpO2 87% khi thở khí trời, PaCO2 41 mmHg, tỉnh táo, thở 28 lần/phút, nghe phổi có ran ẩm lan tỏa, lo lắng, vã mồ hôi. Theo barem, chiến lược oxy khởi đầu nào sau đây là phù hợp nhất với cơ chế bất tương xứng thông khí/tưới máu?",
+      "options": [
+        "Mặt nạ Venturi, FiO2 ≤ 28–32%",
+        "Oxy kính mũi 1–4 lít/phút, tăng dần",
+        "Oxy kính mũi 1–4 lít/phút, đích 88–92%",
+        "Mặt nạ túi dự trữ, FiO2 60–100%"
       ],
       "correct": 1,
-      "explanation": "Theo Mục IV.3: Tràn máu màng phổi: Mổ nội soi hoặc mở ngực khẩn cấp nếu máu chảy > 200 ml/giờ trong 3 giờ liên tiếp. Ở bệnh nhân này máu chảy 240, 220, 210 ml/h qua 3 giờ liên tiếp chứng tỏ tổn thương mạch máu lớn đang chảy tiến triển, bắt buộc mổ cầm máu khẩn cấp.",
+      "explanation": "Barem §IV.2: cơ chế bất tương xứng thông khí/tưới máu (hen, viêm phổi, suy hô hấp thông thường) bắt đầu bằng oxy kính mũi 1–4 lít/phút (FiO2 khoảng 0,24–0,4) và đáp ứng tốt khi tăng FiO2. Bệnh nhân viêm phổi, PaCO2 bình thường, SpO2 87% — đúng nhóm này, chưa cần mask túi dự trữ hay nội khí quản; mặt nạ Venturi FiO2 ≤ 28–32% là liều kiểm soát dành cho COPD ứ CO2 mạn, không phải khởi đầu cho viêm phổi cấp. Ngã rẽ của ca này là leo thang ngay vì viêm phổi nặng với SpO2 87% hay bắt đầu bậc thang bằng kính mũi: barem xếp viêm phổi vào nhóm bất tương xứng V/Q nên bắt đầu bằng kính mũi 1–4 L, rồi tăng dần theo đáp ứng. Hạ đích xuống 88–92% cũng sai ở đây: đích thấp đó dành cho COPD ứ CO2 mạn, còn PaCO2 41 mmHg của bệnh nhân đang bình thường.",
       "option_explanations": [
-        "Sai — Kẹp ống dẫn lưu làm máu tích tụ chèn ép trung thất và gây tràn máu màng phổi đông nguy hiểm.",
-        "Đúng — Mổ nội soi hoặc mở ngực khẩn cấp là chỉ định tuyệt đối khi dẫn lưu máu > 200 ml/giờ trong 3 giờ liên tiếp.",
-        "Sai — Đổi sang ống nhỏ 16 Fr sẽ gây tắc ống do cục máu đông và không xử lý được mạch máu đang rách.",
-        "Sai — Tiếp tục theo dõi bảo tồn khi đang chảy máu thể hoạt động liên tục sẽ khiến bệnh nhân rơi vào sốc mất máu không hồi phục."
+        "Sai: mặt nạ Venturi FiO2 ≤ 28–32% là liều kiểm soát dành cho COPD ứ CO2 mạn, không phải khởi đầu cho viêm phổi cấp; PaCO2 41 mmHg đang bình thường, không có ứ CO2 mạn để phải kiểm soát chặt — dù ức chế trung tâm hô hấp gây ngừng thở là nguy cơ thật của oxy nồng độ cao.",
+        "Đúng: bất tương xứng V/Q bắt đầu bằng oxy kính mũi 1–4 lít/phút (FiO2 khoảng 0,24–0,4) theo barem, rồi tăng dần theo đáp ứng khi SpO2 chưa đạt đích.",
+        "Sai đích: kính mũi 1–4 lít/phút là đúng liều khởi đầu, nhưng hạ đích xuống 88–92% là sai — đích này dành cho COPD ứ CO2 mạn; PaCO2 41 mmHg của bệnh nhân này đang bình thường, không có ứ CO2 mạn để phải hạ đích.",
+        "Sai: mask túi dự trữ FiO2 60–100% là chiến lược cho shunt lớn; viêm phổi nặng quả thật có thể diễn tiến thành ARDS và SpO2 87% đã thấp khiến leo thang mạnh trông hợp lý, nhưng cơ chế ở đây là bất tương xứng V/Q, đáp ứng tốt khi tăng FiO2 nên bắt đầu bằng kính mũi 1–4 L theo barem."
       ]
     },
     {
-      "id": "SURGR4-B17",
+      "id": "SURGR4-35",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Lựa chọn cỡ ống dẫn lưu trong tràn máu màng phổi",
-      "bloom": "vận dụng",
+      "topic": "Liệu pháp oxy",
+      "subtopic": "COPD ứ CO2 mạn: oxy liều thấp có kiểm soát, đích SpO2 88–92%",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.3",
-      "text": "Bệnh nhân nam 40 tuổi bị gãy 3 xương sườn kèm tràn máu màng phổi lượng trung bình sau va chạm giao thông. Bác sĩ chuẩn bị dụng cụ để đặt ống dẫn lưu màng phổi kín hút liên tục.\nKích thước ống dẫn lưu màng phổi nào sau đây là chuẩn mực theo barem để dẫn lưu máu tránh tắc đông?\nA. Ống dẫn lưu kích thước nhỏ 12 - 16 Fr\nB. Ống dẫn lưu kích thước trung bình 18 - 24 Fr\nC. Ống dẫn lưu kích thước lớn 28 - 32 Fr\nD. Ống dẫn lưu cực lớn kích thước 36 - 40 Fr\nCỡ ống dẫn lưu chuẩn mực được quy định trong tràn máu màng phổi là bao nhiêu?",
+      "source": "SURG-R4 §IV.2",
+      "text": "Bệnh nhân nam 66 tuổi, COPD đợt cấp có ứ CO2 mạn, SpO2 84% khi thở khí trời, PaO2 48 mmHg, PaCO2 68 mmHg, pH 7,28, tỉnh táo, thở 30 lần/phút, tím môi, khó thở dữ dội, gia đình yêu cầu cho thở oxy mạnh cho dễ thở. Chiến lược oxy nào sau đây là phù hợp nhất cho bệnh nhân này?",
       "options": [
-        "Ống dẫn lưu kích thước lớn 28 - 32 Fr",
-        "Ống dẫn lưu kích thước trung bình 18 - 24 Fr",
-        "Ống dẫn lưu kích thước nhỏ 12 - 16 Fr",
-        "Ống dẫn lưu cực lớn kích thước 36 - 40 Fr"
+        "Kính mũi 4 lít/phút, đích SpO2 88–92%",
+        "Kính mũi 1–2 lít/phút, đích SpO2 88–92%",
+        "Kính mũi 1–2 lít/phút, đích SpO2 92–95%",
+        "Kính mũi 4 lít/phút, đích SpO2 92–95%"
       ],
-      "correct": 0,
-      "explanation": "Theo Mục IV.3: Tràn máu màng phổi: Đặt ống dẫn lưu màng phổi kích thước lớn (28 - 32 Fr) để đảm bảo dẫn lưu sạch máu và không bị tắc bởi các cục máu đông hình thành trong khoang màng phổi.",
+      "correct": 1,
+      "explanation": "Barem §IV.2: bệnh nhân COPD đợt cấp có ứ CO2 mạn bắt buộc thở oxy liều thấp có kiểm soát — kính mũi 1–2 lít/phút hoặc mặt nạ Venturi FiO2 ≤ 28–32%, đích SpO2 chỉ 88–92%. Lưới quyết định ở đây là liều oxy × đích SpO2: chỉ có liều thấp 1–2 L phối hợp với đích thấp 88–92% mới đúng cả hai chiều. Kính mũi 4 lít/phút đã vượt liều thấp có kiểm soát 1–2 lít/phút của barem, nên ô đúng đích nhưng sai liều vẫn sai. Bẫy của ca này là cho oxy nồng độ cao để SpO2 lên 92–95% như bệnh nhân thường — áp lực 'cho thở oxy mạnh cho dễ thở' càng đẩy về phía bẫy này; ở COPD ứ CO2 mạn phải giữ đích thấp 88–92%. (Barem diễn giải cổ điển là tránh làm mất kích thích hô hấp do thiếu oxy; guideline hiện hành bổ sung thêm cơ chế bất tương xứng V/Q và hiệu ứng Haldane — nhưng quyết định liều thấp, đích 88–92% là thống nhất.)",
       "option_explanations": [
-        "Đúng — Kích thước lớn 28 - 32 Fr là chuẩn ngoại khoa được quy định nguyên văn trong barem cho tràn máu màng phổi.",
-        "Sai — Cỡ ống 18 - 24 Fr thường dùng cho dịch màng phổi, không phải kích thước chuẩn quy định cho tràn máu màng phổi.",
-        "Sai — Cỡ ống 12 - 16 Fr quá nhỏ, chỉ dùng cho tràn khí màng phổi hoặc tràn dịch thanh dịch, sẽ bị tắc ngay bởi máu đông.",
-        "Sai — Cỡ ống 36 - 40 Fr quá lớn gây chấn thương dập bó mạch thần kinh liên sườn nặng nề và đau đớn không cần thiết."
+        "Sai liều: đích 88–92% đúng nhưng kính mũi 4 lít/phút đã vượt liều thấp có kiểm soát 1–2 lít/phút của barem.",
+        "Đúng: oxy liều thấp có kiểm soát (kính mũi 1–2 lít/phút) với đích SpO2 88–92% là chiến lược bắt buộc cho COPD đợt cấp có ứ CO2 mạn theo barem.",
+        "Sai đích: liều thấp 1–2 L đúng nhưng đích 92–95% là đích của bệnh nhân thường, không phải đích 88–92% cho COPD ứ CO2 mạn — dù SpO2 84% và yêu cầu của gia đình khiến đích cao trông nhân văn hơn.",
+        "Sai cả liều lẫn đích: kính mũi 4 lít/phút đã vượt liều thấp 1–2 lít/phút, với đích 92–95% là chiến lược cho bệnh nhân thường không ứ CO2, không phải cho COPD ứ CO2 mạn."
       ]
     },
     {
-      "id": "SURGR4-B18",
+      "id": "SURGR4-36",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Chiến lược điều trị mảng sườn di động",
-      "bloom": "vận dụng",
+      "topic": "Liệu pháp oxy",
+      "subtopic": "Shunt lớn: oxy FiO2 cao, CPAP/BiPAP hoặc thở máy",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-R4 §IV.3",
-      "text": "Bệnh nhân nam 42 tuổi bị gãy liên tiếp từ xương sườn 4 đến 7 trên hai đường ở thành ngực trước bên trái, tạo mảng sườn di động với hiện tượng hô hấp đảo chiều rõ rệt, đau chói dữ dội khi thở, SpO2 86%, PaO2 54 mmHg.\nChiến lược điều trị chuẩn mực toàn diện nào sau đây được quy định trong barem?\nA. Băng thun ép chặt toàn bộ lồng ngực và cho nằm nghiêng sang bên lành\nB. Giảm đau vùng ngực (gây tê NMC/liên sườn), cố định thành ngực hoặc thở máy cố định trong\nC. Đặt ống dẫn lưu ngực hai bên cỡ 16 Fr kết hợp mở khí quản chủ động\nD. Phẫu thuật kết xương sườn khẩn cấp tại phòng mổ mà không cần giảm đau vùng\nChiến lược điều trị toàn diện chuẩn xác cho mảng sườn di động là gì?",
+      "source": "SURG-R4 §IV.2",
+      "text": "Theo barem, bệnh nhân nữ 58 tuổi, ARDS sau viêm phổi nặng, thở oxy kính mũi 4 lít/phút nhưng SpO2 chỉ 87%, PaO2 54 mmHg, X-quang phổi thâm nhiễm lan tỏa hai bên, tỉnh táo, thở 34 lần/phút. Bước leo thang oxy liệu pháp nào sau đây là phù hợp nhất lúc này?",
       "options": [
-        "Băng thun ép chặt toàn bộ lồng ngực và cho nằm nghiêng sang bên lành",
-        "Phẫu thuật kết xương sườn khẩn cấp tại phòng mổ mà không cần giảm đau vùng",
-        "Đặt ống dẫn lưu ngực hai bên cỡ 16 Fr kết hợp mở khí quản chủ động",
-        "Giảm đau vùng ngực (gây tê NMC/liên sườn), cố định thành ngực hoặc thở máy cố định trong"
+        "Mặt nạ Venturi, FiO2 ≤ 28–32%",
+        "Tăng oxy kính mũi, nằm sấp",
+        "HFNC lưu lượng cao, nằm sấp",
+        "Mask túi dự trữ, FiO2 60–100%"
       ],
       "correct": 3,
-      "explanation": "Theo Mục IV.3: Mảng sườn di động: Giảm đau vùng ngực (gây tê ngoài màng cứng / tê thần kinh liên sườn), cố định thành ngực hoặc thở máy áp lực dương nội khí quản (cố định trong) nhằm triệt tiêu hô hấp đảo chiều và giảm công thở.",
+      "explanation": "Barem §IV.2: shunt trong phổi lớn (ARDS, phù phổi cấp nặng) không đáp ứng với thở oxy đơn thuần, cần oxy nồng độ cao qua mask túi dự trữ (FiO2 60–100%), thông khí áp lực dương không xâm nhập (CPAP/BiPAP) hoặc đặt nội khí quản thở máy xâm nhập với thông khí bảo vệ phổi và PEEP cao. Bệnh nhân ARDS, PaO2 54 mmHg dù đã thở kính mũi 4 lít/phút — bước leo thang đúng lúc này là mask túi dự trữ FiO2 cao, chuẩn bị CPAP/BiPAP hoặc thở máy. Barem liệt kê đặt nội khí quản là phương án thay thế khi mask thất bại, không phải nấc hiện tại: bệnh nhân còn tỉnh táo, chưa có chỉ định §IV.1 nào bắt buộc đặt nội khí quản ngay. HFNC và nằm sấp không nằm trong thang leo thang của barem §IV.2, nên thử HFNC kèm nằm sấp vẫn là trì hoãn nấc mask túi dự trữ mà shunt lớn đang cần.",
       "option_explanations": [
-        "Sai — Băng thun ép chặt lồng ngực làm hạn chế nở phổi bên lành, giảm thông khí phế nang trầm trọng và gây xẹp phổi ứ đọng đờm dãi.",
-        "Sai — Không bao giờ phẫu thuật kết xương khi chưa giảm đau và ổn định thông khí huyết động ban đầu.",
-        "Sai — Bệnh nhân chưa có tràn dịch/khí màng phổi thì không có chỉ định đặt dẫn lưu ngực hai bên hay mở khí quản ngay.",
-        "Đúng — Giảm đau vùng ngực (gây tê ngoài màng cứng/thần kinh liên sườn) kết hợp cố định thành ngực hoặc thở máy cố định trong là chuẩn mực barem."
+        "Sai: mặt nạ Venturi FiO2 ≤ 28–32% làm giảm FiO2 so với kính mũi 4 lít/phút — đi ngược hướng leo thang, dù kiểm soát FiO2 chính xác và tránh thừa oxy nghe thận trọng.",
+        "Sai: tăng kính mũi kèm nằm sấp nghe là bước tăng dần hợp lý khi bệnh nhân còn tỉnh táo và SpO2 chưa thấp — nằm sấp quả thật cải thiện tương xứng thông khí–tưới máu trong ARDS — nhưng kính mũi vẫn là oxy lưu lượng thấp, không đủ cho shunt lớn vốn không đáp ứng oxy đơn thuần; gộp thêm nằm sấp cũng không thay được FiO2 cao và áp lực dương mà shunt lớn cần.",
+        "Sai nấc leo thang theo barem: HFNC lưu lượng cao và nằm sấp là bước bác sĩ thật có thể thử trong ARDS — bệnh nhân tỉnh táo và nằm sấp quả thật cải thiện V/Q — nhưng barem xếp mask túi dự trữ FiO2 60–100% (chuẩn bị CPAP/BiPAP hoặc thở máy) là nấc tiếp theo, và HFNC/nằm sấp không nằm trong thang của barem; trì hoãn nấc này để thử HFNC là chưa đủ cho shunt lớn.",
+        "Đúng: shunt lớn cần oxy nồng độ cao qua mask túi dự trữ FiO2 60–100%, chuẩn bị CPAP/BiPAP hoặc thở máy xâm nhập theo barem."
       ]
     },
     {
-      "id": "SURGR4-B19",
+      "id": "SURGR4-37",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Phác đồ điều trị phù phổi cấp huyết động",
-      "bloom": "vận dụng",
+      "topic": "Xử trí nguyên nhân ngoại khoa",
+      "subtopic": "Tràn khí màng phổi áp lực: chọc kim giải áp rồi dẫn lưu",
+      "bloom": "Analyze",
       "difficulty": 2,
       "source": "SURG-R4 §IV.3",
-      "text": "Bệnh nhân nữ 70 tuổi tiền sử bệnh tim thiếu máu cục bộ và tăng huyết áp, đột ngột lên cơn khó thở dữ dội, ngồi thở dốc, ho khạc bọt hồng, mạch 125 lần/phút, HA 185/105 mmHg, phổi rải rác đầy ran ẩm to nhỏ hạt hai bên dâng nhanh (phù phổi cấp huyết động OAP).\nNhóm thuốc và can thiệp hồi sức ban đầu chuẩn xác nào sau đây được nêu trong barem?\nA. Thở oxy, Furosemid tiêm TM, Nitroglycerin truyền TM, Morphin, giảm hậu gánh\nB. Thở oxy kính mũi liều thấp, truyền nhanh dịch tinh thể Ringer Lactat, tiêm Dopamin\nC. Tiêm bắp Adrenalin, tiêm tĩnh mạch Hydrocortison và khí dung Salbutamol\nD. Kháng sinh phổ rộng liều cao, Heparin tiêm dưới da và thuốc co mạch Noradrenalin\nPhác đồ can thiệp nội khoa chuẩn mực cho phù phổi cấp huyết động trong barem là gì?",
+      "text": "Theo barem, bệnh nhân nam 35 tuổi, chấn thương ngực kín sau tai nạn giao thông, khó thở dữ dội, tiếng rì rào phế nang bên phải nghe rất mờ so với bên trái, tĩnh mạch cổ nổi, huyết áp tụt dần từ 125/80 xuống 85/55 mmHg trong 20 phút, thành ngực phải bầm tím và đau nhiều khi thở, SpO2 89% khi thở oxy qua mask. Xử trí khẩn cấp nào sau đây là phù hợp nhất?",
       "options": [
-        "Thở oxy, Furosemid tiêm TM, Nitroglycerin truyền TM, Morphin, giảm hậu gánh",
-        "Thở oxy kính mũi liều thấp, truyền nhanh dịch tinh thể Ringer Lactat, tiêm Dopamin",
-        "Tiêm bắp Adrenalin, tiêm tĩnh mạch Hydrocortison và khí dung Salbutamol",
-        "Kháng sinh phổ rộng liều cao, Heparin tiêm dưới da và thuốc co mạch Noradrenalin"
+        "Chọc kim giải áp KLS 4–5, đường nách giữa",
+        "Chụp X-quang ngực, rồi chọc kim giải áp",
+        "Đặt ống dẫn lưu màng phổi ngay",
+        "Chọc kim giải áp KLS 2, đường giữa đòn"
       ],
-      "correct": 0,
-      "explanation": "Theo Mục IV.3: Phù phổi cấp huyết động (OAP): Thở oxy, Furosemide tiêm TM, Nitroglycerin truyền tĩnh mạch, Morphine, giảm hậu gánh tim nhằm làm giảm tiền gánh và hậu gánh, giảm áp lực mao mạch phổi bít và đưa nước trở lại mao mạch.",
+      "correct": 3,
+      "explanation": "Chùm dấu hiệu — tiếng rì rào phế nang bên phải rất mờ so với bên trái, tĩnh mạch cổ nổi, huyết áp tụt dần — là tràn khí màng phổi áp lực: khí trong khoang màng phổi đang chèn ép tim phổi. Vết bầm và đau thành ngực phải chỉ cho thấy chấn thương thành ngực, không giải thích được tĩnh mạch cổ nổi kèm huyết áp tụt dần. Theo barem §IV.3, tràn khí màng phổi áp lực xử trí bằng chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức, sau đó đặt ống dẫn lưu màng phổi khoang liên sườn 4-5 đường nách giữa hút liên tục. Chọc kim giải áp là bước cứu mạng ngay lập tức, không được trì hoãn để chụp X-quang hay chuẩn bị dẫn lưu. Guideline mới ưu tiên chọc kim KLS 4–5 đường nách trước, nhưng key theo barem (contract rule 7 — đề thi theo barem). Tràn máu màng phổi cũng gây tụt huyết áp do mất máu, nhưng không gây tĩnh mạch cổ nổi; tĩnh mạch cổ nổi kèm huyết áp tụt dần là chèn ép tim phổi do khí, không phải mất máu.",
       "option_explanations": [
-        "Đúng — Phác đồ chuẩn quy định nguyên văn trong barem gồm: Thở oxy, Furosemide tiêm TM, Nitroglycerin truyền TM, Morphine, giảm hậu gánh tim.",
-        "Sai — Truyền nhanh dịch tinh thể làm tăng thể tích tuần hoàn và áp lực nhĩ trái, làm phù phổi cấp huyết động nặng hơn.",
-        "Sai — Adrenalin và Corticoid là phác đồ của sốc phản vệ, không phải điều trị OAP huyết động tim mạch.",
-        "Sai — Heparin và kháng sinh điều trị thuyên tắc phổi hoặc viêm phổi; thuốc co mạch làm tăng hậu gánh tim gây phù phổi nặng thêm."
+        "Sai vị trí theo barem: chọc kim giải áp là khoang liên sườn 2 đường giữa đòn, còn khoang liên sườn 4–5 đường nách giữa là vị trí đặt ống dẫn lưu — dù vị trí 4–5 dễ chuyển thành dẫn lưu là lý do thật khiến nó được ưu tiên trong guideline mới. (Vị trí KLS 4–5 đường nách giữa là vị trí chọc kim ưu tiên theo guideline mới — nhưng đề thi theo barem.)",
+        "Sai: chọc kim đúng vị trí KLS 2 đường giữa đòn, nhưng chờ chụp X-quang xác nhận mới chọc kim là trì hoãn — tràn khí áp lực là cấp cứu lâm sàng (tĩnh mạch cổ nổi kèm huyết áp tụt dần là chèn ép tim phổi do khí), chờ hình ảnh trong khi huyết áp đang tụt có thể khiến bệnh nhân ngừng tuần hoàn.",
+        "Sai: đặt ống dẫn lưu ngay nghe triệt để hơn chọc kim — dẫn lưu vừa giải áp vừa điều trị, không cần chọc kim trung gian — nhưng dẫn lưu cần thời gian chuẩn bị lâu hơn, trong khi chọc kim giải áp là bước cứu mạng ngay lập tức; bỏ qua chọc kim sẽ trì hoãn giải áp khoang màng phổi đang chèn ép tim phổi.",
+        "Đúng: chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức, rồi dẫn lưu khoang liên sườn 4–5 đường nách giữa hút liên tục theo barem — huyết áp đang tụt cho thấy chèn ép tim phổi cần giải áp ngay."
       ]
     },
     {
-      "id": "SURGR4-B20",
+      "id": "SURGR4-38",
       "type": "vignette",
-      "topic": "Liệu pháp Oxy & Điều trị nguyên nhân ngoại khoa",
-      "subtopic": "Lựa chọn can thiệp cấp cứu theo nguyên nhân ngoại khoa",
-      "bloom": "đánh giá",
-      "difficulty": 3,
+      "topic": "Xử trí nguyên nhân ngoại khoa",
+      "subtopic": "Tràn máu màng phổi: ngưỡng mổ > 200 ml/giờ trong 3 giờ",
+      "bloom": "Apply",
+      "difficulty": 2,
       "source": "SURG-R4 §IV.3",
-      "text": "Một bệnh nhân nam 65 tuổi sau phẫu thuật thay khớp háng ngày thứ 3, đột ngột khó thở dữ dội, SpO2 78%, HA 195/110 mmHg, ho khạc bọt màu hồng, nghe phổi đầy ran ẩm hai phế trường dâng từ đáy lên đỉnh phổi. Bác sĩ xác định bệnh nhân bị phù phổi cấp huyết động (OAP).\nBiện pháp can thiệp nào sau đây là chỉ định đúng đắn nhất theo barem ngoại khoa?\nA. Chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức\nB. Đặt ống dẫn lưu khoang màng phổi kích thước lớn 28 - 32 Fr\nC. Thở oxy, tiêm Furosemid, truyền Nitroglycerin và tiêm Morphine\nD. Gây tê ngoài màng cứng ngực và cố định thành ngực\nCan thiệp hồi sức cấp cứu đúng đắn nhất cho bệnh nhân OAP huyết động là gì?",
+      "text": "Bệnh nhân nữ 52 tuổi, tràn máu màng phổi sau chấn thương ngực, đã đặt ống dẫn lưu màng phổi 32 Fr và hồi sức máu. Lúc đặt dẫn lưu đã hút ra ngay 150 ml máu đọng trong khoang màng phổi, sau đó máu chảy qua dẫn lưu đều 230 ml/giờ trong 3 giờ liên tiếp. Bệnh nhân tỉnh táo, huyết áp 110/70 mmHg sau hồi sức, mạch 105 lần/phút, không khó thở thêm. Tổng lượng máu mất qua dẫn lưu là bao nhiêu và quyết định nào phù hợp nhất?",
       "options": [
-        "Chọc kim giải áp khoang liên sườn 2 đường giữa đòn ngay lập tức",
-        "Đặt ống dẫn lưu khoang màng phổi kích thước lớn 28 - 32 Fr",
-        "Gây tê ngoài màng cứng ngực và cố định thành ngực",
-        "Thở oxy, tiêm Furosemid, truyền Nitroglycerin và tiêm Morphine"
+        "Mổ cầm máu khẩn cấp — tổng 690 ml",
+        "Chưa mổ, theo dõi tiếp — tổng 840 ml",
+        "Mổ cầm máu khẩn cấp — tổng 840 ml",
+        "Chưa mổ, theo dõi tiếp — tổng 690 ml"
       ],
-      "correct": 3,
-      "explanation": "Theo Mục IV.3: Bệnh cảnh khạc đờm bọt hồng, huyết áp tăng cao (195/110 mmHg), ran ẩm dâng nhanh là phù phổi cấp huyết động (OAP). Xử trí đúng gồm: Thở oxy, Furosemide tiêm TM, Nitroglycerin truyền tĩnh mạch, Morphine, giảm hậu gánh tim.",
+      "correct": 2,
+      "explanation": "Tổng lượng máu mất = 150 ml hút ra lúc đặt dẫn lưu + 230 ml/giờ × 3 giờ = 150 + 690 = 840 ml. Barem §IV.3: tràn máu màng phổi đặt dẫn lưu lớn 28–32 Fr, hồi sức máu và mổ nội soi hoặc mở ngực cầm máu khẩn cấp nếu máu chảy > 200 ml/giờ trong 3 giờ liên tiếp. Tốc độ 230 ml/giờ đã vượt ngưỡng 200 ml/giờ trong đủ 3 giờ liên tiếp nên phải mổ cầm máu khẩn cấp — lưới quyết định ở đây là tổng lượng máu (690 ml hay 840 ml) × quyết định (mổ hay chưa mổ); chỉ ô nào tính đủ cả hai khoản (150 ml ban đầu + 230 × 3) và mổ mới đúng cả hai chiều. Huyết áp 110/70 mmHg sau hồi sức máu chỉ cho thấy hồi sức tạm thời có hiệu quả, không xóa được ngưỡng tốc độ chảy máu đã đạt.",
       "option_explanations": [
-        "Sai — Đây là xử trí cấp cứu tràn khí màng phổi áp lực.",
-        "Sai — Đây là xử trí cấp cứu tràn máu màng phổi.",
-        "Sai — Đây là xử trí mảng sườn di động.",
-        "Đúng — Đây là can thiệp chuẩn mực cho phù phổi cấp huyết động OAP theo đúng barem Mục IV.3."
+        "Sai số: 690 ml là 230 × 3 — quên cộng 150 ml máu đọng đã hút ra lúc đặt dẫn lưu; quyết định mổ thì đúng hướng nhưng dựa trên số liệu sai — dù tốc độ 230 ml/giờ quả thật đã vượt ngưỡng 200 ml/giờ.",
+        "Sai quyết định: tính đúng 150 + 230 × 3 = 840 ml nhưng không mổ dù tốc độ 230 ml/giờ đã vượt ngưỡng 200 ml/giờ trong 3 giờ liên tiếp; huyết áp ổn định sau hồi sức máu và không khó thở thêm không xóa được ngưỡng tốc độ chảy máu này.",
+        "Đúng: 150 ml + 230 ml/giờ × 3 giờ = 840 ml, tốc độ 230 ml/giờ vượt ngưỡng 200 ml/giờ trong 3 giờ liên tiếp nên mổ cầm máu khẩn cấp.",
+        "Sai số và sai quyết định: 690 ml là 230 × 3 — quên cộng 150 ml máu đọng đã hút ra lúc đặt dẫn lưu; và dù tính đúng thì tốc độ 230 ml/giờ trong 3 giờ đã đạt ngưỡng mổ — huyết áp ổn định và bệnh nhân tỉnh táo chỉ cho thấy hồi sức tạm thời có hiệu quả."
+      ]
+    },
+    {
+      "id": "SURGR4-39",
+      "type": "vignette",
+      "topic": "Xử trí nguyên nhân ngoại khoa",
+      "subtopic": "Mảng sườn di động: giảm đau là nền tảng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "SURG-R4 §IV.3",
+      "text": "Bệnh nhân nữ 60 tuổi, chấn thương ngực, gãy nhiều xương sườn liên tiếp gây mảng sườn di động, đau ngực dữ dội khi thở, cử động ngực nghịch thường, thở 34 lần/phút, SpO2 89% khi thở oxy kính mũi, tỉnh táo. Đã dùng thuốc giảm đau đường toàn thân nhưng đau không giảm, bệnh nhân đau đến mức không dám ho, đờm bắt đầu ứ lại. Xử trí ưu tiên nhất lúc này là gì?",
+      "options": [
+        "Gây tê ngoài màng cứng, tê thần kinh liên sườn",
+        "Tăng oxy qua mask lưu lượng cao, theo dõi sát",
+        "Băng ép chặt thành ngực bằng băng thun",
+        "Đặt ống nội khí quản, thở máy áp lực dương"
+      ],
+      "correct": 0,
+      "explanation": "Barem §IV.3: xử trí mảng sườn di động gồm giảm đau vùng ngực (gây tê ngoài màng cứng/tê thần kinh liên sườn), cố định thành ngực hoặc thở máy áp lực dương nội khí quản (cố định trong). Giảm đau là nền tảng và là bước ưu tiên ở bệnh nhân còn tỉnh táo, SpO2 89%: đau dữ dội làm bệnh nhân thở nông, không ho khạc được, khiến suy hô hấp nặng thêm; thuốc giảm đau đường toàn thân đã thử mà không giảm đau nên bước tiếp theo là giảm đau vùng bằng gây tê ngoài màng cứng hoặc tê thần kinh liên sườn — khi đau được kiểm soát, nhiều bệnh nhân thở lại được mà chưa cần cố định trong bằng thở máy. Đặt nội khí quản ngay lúc này là leo thang quá sớm: bệnh nhân còn tỉnh táo và đang bù trừ, SpO2 89% chưa phải chỉ định đặt ống ngay. Phân biệt: 'băng ép chặt' bằng băng thun quanh ngực là băng ép hạn chế (restrictive) — hạn chế cử động lồng ngực, làm thông khí kém đi; đó không phải 'cố định thành ngực' trong barem (cố định bằng giảm đau đầy đủ và, khi cần, thở máy áp lực dương nội khí quản — 'cố định trong').",
+      "option_explanations": [
+        "Đúng: giảm đau vùng ngực bằng gây tê ngoài màng cứng hoặc tê thần kinh liên sườn là nền tảng xử trí mảng sườn di động theo barem — giảm đau toàn thân đã thất bại nên chuyển sang giảm đau vùng, khi đau được kiểm soát bệnh nhân mới thở sâu và ho khạc được.",
+        "Sai gốc vấn đề: tăng oxy và theo dõi sát là hỗ trợ hô hấp đúng hướng, nhưng không giảm được cơn đau khiến bệnh nhân không dám ho — đờm vẫn ứ lại trong lúc chờ đau dịu — dù chờ đau dịu để tránh làm đau thêm nghe nhân văn.",
+        "Sai: băng ép chặt thành ngực bằng băng thun quanh ngực hạn chế cử động lồng ngực và làm thông khí kém đi; 'cố định thành ngực' trong barem là cố định bằng giảm đau đầy đủ và, khi cần, thở máy áp lực dương nội khí quản (cố định trong) — không phải băng ép — dù mục đích cố định mảng sườn di động nghe đúng hướng.",
+        "Sai vì quá sớm: đặt nội khí quản thở máy (cố định trong) là bước sau khi giảm đau và các biện pháp bảo tồn không đủ — dù 'cố định trong' là thuật ngữ đúng của barem, SpO2 89% với mảng sườn di động và đờm ứ lại quả thật làm thông khí kém; giảm đau vùng bằng gây tê chưa thử, bệnh nhân còn tỉnh táo và đang bù trừ, SpO2 89% chưa phải chỉ định đặt ống ngay."
+      ]
+    },
+    {
+      "id": "SURGR4-40",
+      "type": "vignette",
+      "topic": "Xử trí nguyên nhân ngoại khoa",
+      "subtopic": "Phù phổi cấp: đánh giá phác đồ, morphine không phải thuốc chính",
+      "bloom": "Evaluate",
+      "difficulty": 2,
+      "source": "SURG-R4 §IV.3",
+      "text": "Bệnh nhân nam 75 tuổi, phù phổi cấp huyết động do suy tim cấp, khó thở dữ dội, SpO2 87% khi thở oxy, huyết áp 175/105 mmHg, nghe phổi ran ẩm hai bên, nước tiểu 15 ml/giờ, creatinin tăng nhẹ. Phác đồ đang dùng gồm 4 thuốc: thở oxy, Furosemide tiêm tĩnh mạch, Nitroglycerin truyền tĩnh mạch và Morphine tiêm tĩnh mạch để giảm khó thở. Bác sĩ trực rà soát lại phác đồ theo ESC 2021 trước khi tiếp tục điều trị. Đề xuất nào sau đây về việc sửa phác đồ là đúng nhất?",
+      "options": [
+        "Loại Morphine, giữ oxy, Furosemide, Nitroglycerin",
+        "Tăng liều Morphine, giữ các thuốc còn lại",
+        "Thay Morphine bằng Midazolam, giữ các thuốc còn lại",
+        "Giữ nguyên phác đồ, giảm liều Morphine"
+      ],
+      "correct": 0,
+      "explanation": "Trụ cột xử trí phù phổi cấp huyết động theo barem là thở oxy, Furosemide tiêm tĩnh mạch và Nitroglycerin truyền tĩnh mạch để giảm tiền gánh/hậu gánh tim. Morphine tuy có tên trong danh sách của barem nhưng KHÔNG phải trụ cột của phác đồ: ESC 2021 không khuyến cáo dùng morphine thường quy trong phù phổi cấp, nên điểm cần sửa trong phác đồ này là bỏ Morphine. Huyết áp 175/105 mmHg là lý do cần Nitroglycerin chứ không phải lý do bỏ nó; nước tiểu 15 ml/giờ và creatinin tăng nhẹ trong phù phổi cấp huyết động thường do tưới máu thận giảm vì suy tim, không phải lý do bỏ Furosemide — lợi tiểu giảm tiền gánh vẫn là trụ cột, bỏ nó làm ứ dịch nặng thêm; giảm liều Morphine một nửa hay thay bằng một thuốc an thần khác vẫn giữ lại một thuốc không phải trụ cột trong phác đồ.",
+      "option_explanations": [
+        "Đúng — đây là điểm sai cần sửa: bỏ Morphine khỏi phác đồ vì Morphine không phải trụ cột, giữ lại 3 trụ cột oxy + Furosemide + Nitroglycerin; ESC 2021 không khuyến cáo morphine thường quy trong phù phổi cấp.",
+        "Sai: tăng liều Morphine đi ngược hướng cần sửa — Morphine không phải trụ cột của phác đồ phù phổi cấp, ESC 2021 không khuyến cáo dùng thường quy; an thần mạnh hơn không thay được 3 trụ cột oxy + Furosemide + Nitroglycerin.",
+        "Sai: thay Morphine bằng một thuốc an thần khác không sửa được điểm sai của phác đồ — vấn đề không phải chọn thuốc an thần nào, mà là thuốc an thần không thuộc phác đồ trụ cột (oxy + Furosemide + Nitroglycerin); ESC 2021 không khuyến cáo morphine thường quy, và đổi sang Midazolam vẫn giữ một thuốc không phải trụ cột trong phác đồ.",
+        "Sai: giảm liều một nửa vẫn giữ lại Morphine trong phác đồ — ESC 2021 không khuyến cáo dùng morphine thường quy, nên sửa đúng là bỏ hẳn chứ không phải giảm liều — dù Morphine liều thấp quả thật giúp giảm lo lắng và khó thở."
       ]
     }
   ]
