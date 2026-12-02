@@ -4,1065 +4,2145 @@
   "id": "bank_surg22_ung_thu_dai_trang",
   "lesson": "SURG-22",
   "group": "Ngoại khoa",
-  "title": "SURG-22: Ung thư đại tràng (Barem — 44 câu phủ 6 bậc Bloom)",
-  "description": "Dịch tễ, polyp, viêm loét ĐT, chế độ ăn, FAP vs Lynch, lâm sàng ĐT phải vs trái, Dukes/Astler-Coller/AJCC 8th, xử trí tắc ruột cấp cứu, Fortrans, cắt nửa ĐT & phòng bục miệng nối.",
-  "updated": "2026-11-12T12:35:22Z",
+  "title": "SURG-22: Ung thư đại tràng (Barem — rebuild 02/12/2026)",
+  "description": "Ung thư đại tràng: yếu tố nguy cơ, giải phẫu bệnh, lâm sàng phải/trái, phân loại Dukes/Astler-Coller/TNM AJCC 8th, tiến triển & biến chứng, điều trị ngoại khoa và điều trị bổ trợ. Rebuild từ barem K04, 89 câu phủ 89 ý.",
+  "updated": "2026-12-02T10:27:00+07:00",
   "questions": [
     {
-      "id": "SURG22-A01",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Dịch tễ học toàn cầu GLOBOCAN 2018",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-22 §1",
-      "text": "Theo số liệu GLOBOCAN 2018 được trích dẫn nguyên văn trong barem bài Ung thư đại tràng, gánh nặng mắc mới và tử vong được ghi nhận như thế nào?\nSố ca mắc mới (tỷ lệ %, thứ hạng) và số ca tử vong (tỷ lệ %, thứ hạng) theo barem là cặp nào sau đây?",
-      "options": [
-        "Hàng thứ 5 về số ca mắc mới (5,8%) và hàng thứ 4 về số ca tử vong (6,1%)",
-        "Hàng thứ 2 về số ca mắc mới (9,2%) và hàng thứ 3 về số ca tử vong (10,0%)",
-        "Hàng thứ 4 về số ca mắc mới (6,1%) và hàng thứ 5 về số ca tử vong (5,8%)",
-        "Hàng thứ 3 về số ca mắc mới (10,0%) và hàng thứ 2 về số ca tử vong (9,2%)"
-      ],
-      "correct": 2,
-      "explanation": "Theo thống kê ung thư toàn cầu 2018 trong giáo trình: Có khoảng 1.096.601 trường hợp mắc mới (6,1%), đứng hàng thứ 4 (sau phổi, vú, tuyến tiền liệt); 551.269 trường hợp tử vong (5,8%), đứng hàng thứ 5 (sau phổi, dạ dày, gan, vú).",
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng tiến triển chậm và di căn muộn hơn các ung thư khác, nên mổ sớm khi u còn khu trú là cơ hội triệt căn tốt nhất; hoãn mổ để u vượt khỏi thành ruột làm mất cơ hội này (barem §1).",
+      "id": "K04-01",
       "option_explanations": [
-        "Sai — Đảo ngược thứ hạng giữa số ca mắc mới (thứ 4) và số ca tử vong (thứ 5).",
-        "Sai — Đây là tỷ lệ và thứ hạng mắc bệnh riêng ở nữ giới (thứ 2 với 9,2%).",
-        "Đúng — Hàng thứ 4 mắc mới (6,1%) và hàng thứ 5 tử vong (5,8%) theo số liệu thống kê toàn cầu GLOBOCAN 2018.",
-        "Sai — Đây là tỷ lệ và thứ hạng mắc bệnh riêng ở nam giới (thứ 3 với 10,0%)."
-      ]
+        "Sai: điều trị nội khoa không triệt căn được u đại tràng.",
+        "Đúng: mổ sớm khi u còn khu trú tận dụng được đặc điểm tiến triển chậm, di căn muộn.",
+        "Sai: hoãn 1 năm để u tiến triển, vượt khỏi thành ruột và di căn.",
+        "Sai: barem không đặt hóa trị trước mổ cho u còn khu trú, chưa di căn."
+      ],
+      "options": [
+        "Chỉ điều trị nội khoa",
+        "Mổ cắt u sớm ngay",
+        "Theo dõi 1 năm rồi mổ",
+        "Hóa trị trước rồi mổ"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §1",
+      "subtopic": "Tiến triển chậm, di căn muộn",
+      "text": "Bệnh nhân nam 62 tuổi, nội soi phát hiện u đại tràng còn khu trú trong thành ruột, chưa có di căn xa. Bệnh nhân băn khoăn vì bệnh tiến triển chậm nên muốn hoãn mổ để theo dõi thêm.\nQuyết định nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-A02",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Dịch tễ học theo giới và địa lý",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-22 §1",
-      "text": "Báo cáo GLOBOCAN 2018 so sánh tỷ lệ mắc chuẩn hóa theo tuổi của ung thư đại trực tràng giữa các khu vực địa lý trên thế giới, ghi nhận sự chênh lệch lớn giữa các vùng phát triển và đang phát triển.\nKhu vực nào sau đây ghi nhận tỷ lệ mắc ung thư đại trực tràng cao nhất thế giới (44,8 ở nam và 32,2 ở nữ trên 100.000 dân)?",
-      "options": [
-        "Tây Phi và Trung Phi",
-        "Đông Á và Nhật Bản",
-        "Úc và New Zealand",
-        "Tây Âu và Bắc Mỹ"
-      ],
+      "bloom": "Apply",
       "correct": 2,
-      "explanation": "Theo thống kê GLOBOCAN 2018: Tỷ lệ mắc cao nhất thế giới là ở Úc, New Zealand (44,8 ở nam và 32,2 ở nữ trên 100.000 dân), thấp nhất là ở Tây Phi (4,5 ở nam và 3,8 ở nữ trên 100.000 dân).",
+      "difficulty": 2,
+      "explanation": "Barem §1: phát hiện và mổ sớm khi ung thư chưa tới lớp thanh mạc thì tỉ lệ sống trên 5 năm đạt 80–90%.",
+      "id": "K04-02",
       "option_explanations": [
-        "Sai — Tây Phi là khu vực có tỷ lệ mắc ung thư đại trực tràng thấp nhất thế giới (4,5 ở nam và 3,8 ở nữ / 100.000 dân).",
-        "Sai — Đông Á là khu vực có tỷ lệ mắc ở mức trung bình cao, không phải vùng có chỉ số cao nhất.",
-        "Đúng — Úc và New Zealand là khu vực có tỷ lệ mắc cao nhất thế giới (44,8 ở nam và 32,2 ở nữ / 100.000 dân).",
-        "Sai — Tây Âu và Bắc Mỹ có tỷ lệ mắc cao nhưng không phải là vùng dẫn đầu theo ghi nhận trong barem."
-      ]
+        "Sai: quá thấp so với tiên lượng khi u chưa tới thanh mạc.",
+        "Sai: thấp hơn mức 80–90% ghi trong barem.",
+        "Đúng: u chưa tới thanh mạc, mổ sớm, sống trên 5 năm 80–90%.",
+        "Sai: gần 100% là phóng đại; barem ghi 80–90%."
+      ],
+      "options": [
+        "Sống trên 5 năm dưới 30%",
+        "Sống trên 5 năm khoảng 50–60%",
+        "Sống trên 5 năm 80–90%",
+        "Sống trên 5 năm gần 100%"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §1",
+      "subtopic": "Tiên lượng khi mổ sớm",
+      "text": "Bệnh nhân nữ 58 tuổi được mổ cắt u đại tràng. Kết quả giải phẫu bệnh: u xâm lấn tới lớp cơ nhưng chưa tới lớp thanh mạc, chưa di căn hạch. Bệnh nhân hỏi về tiên lượng sống còn.\nTư vấn nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-A03",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Tiên lượng sống thêm và dịch tễ học tại Việt Nam",
-      "bloom": "hiểu",
+      "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-22 §1",
-      "text": "Bệnh nhân nam 58 tuổi tình cờ phát hiện u đại tràng qua nội soi tầm soát. Kết quả mô bệnh học sau cắt u triệt căn xác nhận tổn thương ung thư biểu mô tuyến xâm lấn lớp dưới niêm mạc, chưa vượt tới lớp thanh mạc, diện cắt âm tính và chưa di căn hạch.\nTheo dữ liệu ghi nhận trong tài liệu, tiên lượng thời gian sống thêm trên 5 năm của bệnh nhân này đạt khoảng bao nhiêu phần trăm?",
-      "options": [
-        "20% đến 30%",
-        "40% đến 50%",
-        "60% đến 70%",
-        "80% đến 90%"
+      "explanation": "Trên 50% ung thư đại tràng phát sinh trên cơ sở polyp, nên polyp tuyến cần được cắt bỏ qua nội soi để loại trừ nguồn gốc ung thư (barem §2.1).",
+      "id": "K04-03",
+      "option_explanations": [
+        "Sai: thuốc kháng viêm không loại trừ được polyp.",
+        "Sai: cắt nửa đại tràng là quá mức với một polyp chưa ác tính.",
+        "Đúng: cắt polyp loại trừ nguồn gốc của trên 50% ung thư đại tràng.",
+        "Sai: để polyp lại là giữ nguyên nguồn gốc của trên 50% ung thư đại tràng."
       ],
+      "options": [
+        "Dùng thuốc kháng viêm",
+        "Cắt nửa đại tràng",
+        "Cắt polyp qua nội soi",
+        "Theo dõi không can thiệp"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.1",
+      "subtopic": "Polyp và ung thư hoá",
+      "text": "Bệnh nhân nam 55 tuổi, nội soi đại tràng phát hiện một polyp tuyến kích thước 2 cm, chưa có dấu hiệu ác tính rõ. Bệnh nhân hỏi có cần can thiệp gì không.\nXử trí nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Số lượng polyp càng nhiều thì tỉ lệ ung thư hoá càng cao, nên bệnh nhân nhiều polyp cần theo dõi sát hơn (barem §2.1).",
+      "id": "K04-04",
+      "option_explanations": [
+        "Đúng: càng nhiều polyp, tỉ lệ ung thư hoá càng cao.",
+        "Sai: barem cho quan hệ rõ ràng giữa số polyp và tỉ lệ ung thư hoá.",
+        "Sai: một polyp có tỉ lệ ung thư hoá thấp hơn nhiều polyp.",
+        "Sai: nguy cơ không ngang nhau; số polyp quyết định mức độ nguy cơ."
+      ],
+      "options": [
+        "Bệnh nhân nhiều polyp",
+        "Không đánh giá được",
+        "Bệnh nhân một polyp",
+        "Nguy cơ ngang nhau"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.1",
+      "subtopic": "Số lượng polyp và nguy cơ",
+      "text": "Hai bệnh nhân cùng tuổi đến khám: bệnh nhân A có một polyp đại tràng, bệnh nhân B có nhiều polyp đại tràng. Cả hai đều chưa có dấu hiệu ác tính.\nBệnh nhân nào cần theo dõi sát hơn về nguy cơ ung thư hoá?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng có thể phát sinh trên tổn thương của các bệnh đại tràng mạn tính như lỵ amíp, lao, giang mai, thương hàn; triệu chứng mới (máu trong phân, sụt cân) phải nghĩ tới ung thư và nội soi tìm u (barem §2.2).",
+      "id": "K04-05",
+      "option_explanations": [
+        "Sai: X-quang bụng đứng không tìm được u đại tràng.",
+        "Sai: chỉ điều trị lỵ sẽ bỏ sót ung thư phát sinh trên tổn thương mạn tính.",
+        "Đúng: bệnh mạn tính là nền của ung thư; cần nội soi tìm u.",
+        "Sai: theo dõi thêm sẽ làm chậm chẩn đoán ung thư."
+      ],
+      "options": [
+        "Chụp X-quang bụng đứng",
+        "Điều trị lỵ amíp tiếp",
+        "Nội soi đại tràng tìm u",
+        "Theo dõi thêm 1 năm"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.2",
+      "subtopic": "Bệnh đại tràng mạn tính",
+      "text": "Bệnh nhân nam 60 tuổi, tiền sử lỵ amíp mạn tính nhiều năm. Gần đây đi ngoài phân lẫn máu, sụt cân, đau bụng âm ỉ.\nBước tiếp theo nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
       "correct": 3,
-      "explanation": "Ung thư đại tràng tiến triển chậm và di căn muộn hơn so với ung thư dạ dày hay thực quản. Nếu phát hiện và mổ sớm khi ung thư chưa đến lớp thanh mạc thì tỷ lệ sống trên 5 năm đạt tới 80% - 90%.",
+      "difficulty": 2,
+      "explanation": "Viêm loét đại tràng làm tăng nguy cơ ung thư so với người bình thường; khoảng 3–4% bệnh nhân có biến chứng ung thư, nên cần theo dõi sát bằng nội soi định kỳ để phát hiện sớm (barem §2.2).",
+      "id": "K04-06",
       "option_explanations": [
-        "Sai — 20% đến 30% là tỷ lệ sống thêm thường gặp ở giai đoạn muộn hoặc đã có di căn xa.",
-        "Sai — 40% đến 50% là tiên lượng ở nhóm có nhiều hạch di căn xâm lấn rộng ra ngoài mạc treo.",
-        "Sai — 60% đến 70% là tỷ lệ sống thêm của nhóm u đã xâm lấn qua thanh mạc hoặc di căn hạch vùng (giai đoạn III).",
-        "Đúng — Khi phát hiện và mổ sớm khi ung thư chưa đến lớp thanh mạc thì tỷ lệ sống trên 5 năm đạt 80% - 90%."
-      ]
+        "Sai: cắt toàn bộ đại tràng ngay là quá mức khi chưa có bằng chứng ung thư hoá.",
+        "Sai: chỉ dùng thuốc chống viêm không phát hiện được ung thư.",
+        "Sai: ngừng theo dõi sẽ bỏ sót ung thư trên nền viêm loét mạn.",
+        "Đúng: nguy cơ ung thư 3–4% đòi hỏi theo dõi sát bằng nội soi định kỳ."
+      ],
+      "options": [
+        "Cắt toàn bộ đại tràng ngay",
+        "Chỉ dùng thuốc chống viêm",
+        "Ngừng mọi theo dõi định kỳ",
+        "Theo dõi sát bằng nội soi định kỳ"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.2",
+      "subtopic": "Viêm loét đại tràng và ung thư",
+      "text": "Bệnh nhân nữ 45 tuổi, viêm loét đại tràng chảy máu 12 năm nay, hỏi về nguy cơ ung thư và cách theo dõi.\nTư vấn nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-A04",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Polyp đại tràng theo nghiên cứu Shinya và Wolf",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-22 §2.1",
-      "text": "Shinya và Wolf (1979) đã phân tích 5.786 u tuyến đại tràng được loại bỏ qua nội soi để đánh giá nguy cơ ác tính hóa theo số lượng polyp.\nTheo nghiên cứu của Shinya và Wolf, tỷ lệ ung thư hóa khi bệnh nhân có 1 polyp và khi có 3 polyp lần lượt là bao nhiêu?",
-      "options": [
-        "2,8% đối với 1 polyp và 33,3% đối với 3 polyp",
-        "10,0% đối với 1 polyp và 50,0% đối với 3 polyp",
-        "31,3% đối với 1 polyp và 45,6% đối với 3 polyp",
-        "45,6% đối với 1 polyp và 60,0% đối với 3 polyp"
-      ],
+      "bloom": "Understand",
       "correct": 2,
-      "explanation": "Shinya và Wolf (1979) thấy: nếu số lượng polyp là 1 thì tỷ lệ ung thư hoá là 31,3% và nếu số lượng là 3 thì tỷ lệ ung thư hoá là 45,6%.",
+      "difficulty": 2,
+      "explanation": "Manh tràng và xích ma là đoạn ruột gấp khúc gây cản trở sinh lý, phân ứ trệ lâu ngày gây viêm loét niêm mạc mạn tính (barem §2.2).",
+      "id": "K04-07",
       "option_explanations": [
-        "Sai — Tỷ lệ 1/35 (khoảng 2,8%) và 1/3 (khoảng 33,3%) là nhận xét của tác giả A.I. Kozevnhikov.",
-        "Sai — Các con số giả định, không khớp với kết quả nghiên cứu của Shinya và Wolf.",
-        "Đúng — 31,3% cho 1 polyp và 45,6% cho 3 polyp theo công bố của Shinya và Wolf (1979) trên 5.786 u tuyến.",
-        "Sai — 45,6% là tỷ lệ của nhóm có 3 polyp chứ không phải nhóm có 1 polyp."
-      ]
+        "Sai: barem không nêu nhu động mạnh là nguyên nhân.",
+        "Sai: barem không nêu thiếu máu nuôi là nguyên nhân.",
+        "Đúng: đoạn gấp khúc, phân ứ trệ lâu gây viêm loét mạn tính.",
+        "Sai: barem không nêu vi khuẩn có lợi ít là nguyên nhân."
+      ],
+      "options": [
+        "Nhu động mạnh nhất ở hai đoạn này",
+        "Máu nuôi kém nhất ở hai đoạn này",
+        "Đoạn gấp khúc, phân ứ trệ lâu gây viêm mạn",
+        "Vi khuẩn có lợi ít nhất ở hai đoạn này"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.2",
+      "subtopic": "Vị trí tổn thương viêm loét",
+      "text": "Trong buổi giảng về bệnh đại tràng mạn tính, giảng viên hỏi vì sao tổn thương viêm loét của đại tràng thường gặp ở manh tràng và đại tràng xích ma.\nGiải thích nào đúng nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "concept"
     },
     {
-      "id": "SURG22-A05",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Nghiên cứu ung thư hóa polyp của A.I. Kozevnhikov",
-      "bloom": "nhớ",
+      "bloom": "Apply",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-22 §2.1",
-      "text": "Một nghiên cứu tổng kết 958 trường hợp polyp đại tràng được điều trị ngoại khoa và nội soi, phân tích nguy cơ ung thư hóa theo số lượng polyp, nhận thấy nhóm có 1 polyp thì tỷ lệ ác tính là 1/35, trong khi nhóm có nhiều polyp thì tỷ lệ ác tính tăng vọt lên tới 1/3.\nKết luận và số liệu dịch tễ học trên là của tác giả nào sau đây?",
-      "options": [
-        "Burkitt và Reddy",
-        "A. Deinheka",
-        "A.I. Kozevnhikov",
-        "Shinya và Wolf"
+      "explanation": "Ăn ít chất bã, nhiều mỡ và đạm động vật thì dễ bị ung thư đại tràng; lời khuyên đúng là đảo ngược chế độ ăn này (barem §2.3).",
+      "id": "K04-08",
+      "option_explanations": [
+        "Sai: uống nhiều nước không bù được việc ăn ít chất xơ, vốn làm tăng nguy cơ.",
+        "Đúng: tăng chất xơ, giảm mỡ và đạm động vật.",
+        "Sai: ăn đúng giờ, chia nhỏ bữa không thay đổi lượng chất xơ, mỡ hay đạm động vật nên không giảm nguy cơ.",
+        "Sai: tăng mỡ động vật, giảm chất xơ chính là chế độ ăn làm tăng nguy cơ."
       ],
+      "options": [
+        "Uống nhiều nước, ăn ít chất xơ mỗi ngày",
+        "Tăng chất xơ, giảm mỡ và đạm động vật",
+        "Ăn đúng giờ, chia nhỏ thành nhiều bữa",
+        "Tăng mỡ động vật, giảm chất xơ mỗi bữa"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.3",
+      "subtopic": "Chế độ ăn và nguy cơ",
+      "text": "Bệnh nhân nam 50 tuổi, chế độ ăn ít chất xơ, nhiều mỡ và đạm động vật, hỏi cần thay đổi ăn uống thế nào để giảm nguy cơ ung thư đại tràng.\nLời khuyên nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Thức ăn ít bã làm giảm khối lượng phân, gây táo bón, khiến chất gây ung thư tiếp xúc với niêm mạc ruột lâu hơn và cô đặc hơn; đồng thời vi khuẩn yếm khí biến axit mật và cholesterol thành chất gây ung thư (barem §2.3).",
+      "id": "K04-09",
+      "option_explanations": [
+        "Sai: phân ít và táo bón, không phải phân mềm đào thải nhanh.",
+        "Đúng: táo bón kéo dài thời gian tiếp xúc và làm cô đặc chất gây ung thư.",
+        "Sai: ngược lại, chất gây ung thư bị cô đặc hơn, không pha loãng.",
+        "Sai: thời gian tiếp xúc kéo dài ra, không ngắn lại."
+      ],
+      "options": [
+        "Phân mềm đào thải chất gây ung thư nhanh",
+        "Tiếp xúc niêm mạc lâu hơn và cô đặc hơn",
+        "Chất gây ung thư bị pha loãng nhanh",
+        "Thời gian tiếp xúc niêm mạc ngắn lại"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.3",
+      "subtopic": "Cơ chế ăn uống gây ung thư",
+      "text": "Thức ăn ít bã làm giảm khối lượng phân và gây táo bón ở bệnh nhân có nguy cơ ung thư đại tràng.\nHệ quả nào sau đây làm tăng nguy cơ ung thư?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Vi khuẩn yếm khí ở đại tràng phân huỷ đạm thành indol, scatol, piridin — các chất gây ung thư trong thực nghiệm (barem §2.3).",
+      "id": "K04-10",
+      "option_explanations": [
+        "Sai: đây không phải các chất phân huỷ của đạm gây ung thư trong thực nghiệm.",
+        "Sai: đây là các lipid, không phải chất phân huỷ của đạm.",
+        "Sai: đây là các đường, không phải chất phân huỷ của đạm.",
+        "Đúng: indol, scatol, piridin là chất gây ung thư trong thực nghiệm."
+      ],
+      "options": [
+        "Axit lactic, axeton, ure",
+        "Cholesterol, triglycerid",
+        "Glucose, fructose, lactoza",
+        "Indol, scatol, piridin"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.3",
+      "subtopic": "Chất gây ung thư từ đạm",
+      "text": "Bệnh nhân nam 55 tuổi ăn nhiều thịt đỏ, hỏi vì sao đạm động vật lại liên quan tới ung thư đại tràng. Bác sĩ giải thích rằng vi khuẩn yếm khí ở đại tràng phân huỷ đạm thành các chất gây ung thư trong thực nghiệm.\nNhóm chất nào sau đây đúng?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "FAP liên quan đột biến gen APC, chiếm dưới 1% ung thư đại trực tràng và hoá ác 100% nếu không cắt toàn bộ đại tràng trước 40 tuổi (barem §2.4).",
+      "id": "K04-11",
+      "option_explanations": [
+        "Sai: cắt đoạn xích ma bỏ sót polyp khắp khung đại tràng.",
+        "Sai: cắt từng polyp không triệt căn được hàng trăm polyp.",
+        "Sai: chờ đến 50 tuổi là quá muộn; hoá ác 100% nếu không cắt trước 40 tuổi.",
+        "Đúng: cắt toàn bộ đại tràng trước 40 tuổi để ngăn hoá ác 100%."
+      ],
+      "options": [
+        "Cắt đoạn đại tràng xích ma",
+        "Chỉ cắt bỏ từng polyp một",
+        "Theo dõi tới 50 tuổi rồi mới mổ",
+        "Cắt toàn bộ đại tràng trước tuổi 40"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.4",
+      "subtopic": "Polyp gia đình (FAP)",
+      "text": "Bệnh nhân nam 28 tuổi được chẩn đoán bệnh polyp đại tràng gia đình (FAP), đột biến gen APC, nội soi thấy hàng trăm polyp khắp khung đại tràng.\nXử trí nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Hội chứng Lynch (HNPCC) liên quan gen sửa chữa bắt cặp sai DNA (MLH1, MSH2), gen p53, RAS và DCC, chiếm khoảng 5% ung thư đại trực tràng, với ung thư khởi phát sớm và nhiều ung thư trong gia đình (barem §2.4).",
+      "id": "K04-12",
+      "option_explanations": [
+        "Đúng: gen MLH1, MSH2 và ung thư sớm trong gia đình là hội chứng Lynch.",
+        "Sai: viêm loét đại tràng là bệnh viêm mạn, không do gen sửa chữa bắt cặp sai.",
+        "Sai: polyp đơn độc không giải thích được ung thư sớm và tiền sử gia đình.",
+        "Sai: FAP liên quan đột biến gen APC và hàng trăm polyp, không phải gen sửa chữa bắt cặp sai."
+      ],
+      "options": [
+        "Hội chứng Lynch (HNPCC)",
+        "Viêm loét đại tràng",
+        "Polyp đại tràng đơn độc",
+        "Bệnh polyp đại tràng gia đình"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §2.4",
+      "subtopic": "Hội chứng Lynch",
+      "text": "Bệnh nhân nữ 42 tuổi bị ung thư đại tràng. Gia đình có nhiều người mắc ung thư đại trực tràng và ung thư nội mạc tử cung ở tuổi trẻ. Xét nghiệm gen thấy khiếm khuyết gen sửa chữa bắt cặp sai DNA (MLH1, MSH2).\nHội chứng nào phù hợp nhất?",
+      "topic": "Đại cương & Yếu tố nguy cơ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "U hay gặp nhất ở xích ma và manh tràng, mỗi nơi khoảng 25–30% (barem §3.1); kế hoạch cắt đoạn đại tràng, vét hạch cuống mạch mạc treo tràng dưới, nối đại tràng xuống với trực tràng chính là phẫu thuật cắt đoạn xích ma (barem §7.2).",
+      "id": "K04-13",
+      "option_explanations": [
+        "Sai: u manh tràng thuộc cắt nửa đại tràng phải, nối hồi tràng – đại tràng ngang.",
+        "Đúng: cắt đoạn xích ma thì nối đại tràng xuống với trực tràng.",
+        "Sai: u đại tràng ngang thuộc phạm vi cắt nửa đại tràng, miệng nối khác.",
+        "Sai: u đại tràng xuống thuộc cắt nửa đại tràng trái, nối đại tràng ngang với trực tràng."
+      ],
+      "options": [
+        "U ở manh tràng, bên phải",
+        "U ở đại tràng xích ma",
+        "U ở đại tràng ngang",
+        "U ở đại tràng xuống"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §3.1, §7.2",
+      "subtopic": "Vị trí u và phẫu thuật tương ứng",
+      "text": "Bệnh nhân nam 65 tuổi, nội soi phát hiện u đại tràng. U đại tràng hay gặp nhất ở xích ma và manh tràng, mỗi nơi khoảng 25–30%. Kế hoạch mổ: cắt đoạn đại tràng chứa u, vét hạch theo cuống mạch mạc treo tràng dưới, rồi nối đại tràng xuống với trực tràng.\nU ở vị trí nào sau đây thì phù hợp với kế hoạch mổ này?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
       "correct": 2,
-      "explanation": "Theo barem: A.I. Kozevnhikov điều trị 958 trường hợp polyp đại tràng và nhận xét: những trường hợp có 1 polyp thì tỷ lệ ác tính là 1/35, nhiều polyp thì tỷ lệ ác tính là 1/3.",
-      "option_explanations": [
-        "Sai — Burkitt, Wynder và Reddy nghiên cứu về cơ chế chế độ ăn ít xơ nhiều mỡ gây ung thư đại tràng.",
-        "Sai — Deinheka nhận xét trên 50% ung thư đại tràng phát sinh trên nền polyp đại tràng.",
-        "Đúng — A.I. Kozevnhikov là tác giả nghiên cứu 958 trường hợp polyp với tỷ lệ ác tính 1/35 (1 polyp) và 1/3 (nhiều polyp).",
-        "Sai — Shinya và Wolf (1979) nghiên cứu 5.786 u tuyến, tỷ lệ ung thư hóa là 31,3% (1 polyp) và 45,6% (3 polyp)."
-      ]
-    },
-    {
-      "id": "SURG22-A06",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Bệnh đại tràng mạn tính và ung thư hóa",
-      "bloom": "vận dụng",
       "difficulty": 2,
-      "source": "SURG-22 §2.2",
-      "text": "Bệnh nhân nữ 45 tuổi có tiền sử bệnh lý đại tràng mạn tính kéo dài 10 năm với các đợt đi ngoài nhầy máu tái diễn, soi đại tràng thấy tổn thương viêm trợt loét liên tục. Bác sĩ tư vấn về nguy cơ tiến triển ung thư hóa (theo F. Saegesser và D. Waridel ghi nhận khoảng 3% - 4% ca bệnh có biến chứng ung thư).\nBệnh lý đại tràng mạn tính nào sau đây gắn liền với tỷ lệ ung thư hóa 3% - 4% của Saegesser và Waridel?",
-      "options": [
-        "Lao ruột thể loét hồi manh tràng",
-        "Viêm loét đại tràng chảy máu",
-        "Bệnh polyp tuyến gia đình (FAP)",
-        "Nhiễm lỵ amíp đại tràng mạn"
-      ],
-      "correct": 1,
-      "explanation": "Theo Saegesser và Waridel, viêm loét đại tràng chảy máu (chứng viêm loét đại tràng) dễ bị ung thư đại tràng hơn người bình thường, khoảng 3% - 4% bệnh nhân bị biến chứng ung thư.",
+      "explanation": "Khoảng 5% ung thư đại tràng ở nhiều nơi (đồng thì), vì vậy cần kiểm tra kỹ toàn bộ khung đại tràng để tránh bỏ sót u thứ hai (barem §3.1).",
+      "id": "K04-14",
       "option_explanations": [
-        "Sai — Lao ruột là bệnh mạn tính gây tổn thương hồi manh tràng, không gắn với số liệu của Saegesser & Waridel.",
-        "Đúng — Viêm loét đại tràng chảy máu có tỷ lệ ung thư hóa 3% - 4% theo F. Saegesser và D. Waridel.",
-        "Sai — Bệnh polyp tuyến gia đình (FAP) có tỷ lệ hóa ác gần 100% trước 40 tuổi nếu không mổ cắt đại tràng.",
-        "Sai — Lỵ amíp là yếu tố nguy cơ mạn tính nhưng không có tỷ lệ biến chứng ung thư 3% - 4% của Saegesser & Waridel."
-      ]
+        "Sai: không kiểm tra thêm sẽ bỏ sót u đồng thì.",
+        "Sai: chỉ cắt u đã thấy có thể bỏ sót u thứ hai.",
+        "Đúng: khoảng 5% u đồng thì, cần kiểm tra toàn bộ khung đại tràng.",
+        "Sai: X-quang ngực không phát hiện được u đại tràng thứ hai."
+      ],
+      "options": [
+        "Không cần kiểm tra gì thêm",
+        "Chỉ cắt bỏ u đã thấy",
+        "Kiểm tra cả khung đại tràng",
+        "Chụp X-quang ngực thêm"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §3.1",
+      "subtopic": "U đồng thì",
+      "text": "Bệnh nhân nam 60 tuổi, nội soi phát hiện một u ở đại tràng xích ma, sinh thiết xác định ung thư.\nBước nào cần làm thêm trước khi mổ?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-A07",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Cơ chế chế độ ăn uống sinh ung thư",
-      "bloom": "hiểu",
+      "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-22 §2.3",
-      "text": "Trong các nghiên cứu thực nghiệm của Petrov về cơ chế sinh ung thư đại tràng liên quan đến chế độ ăn uống, tác giả đã chứng minh vai trò gây ung thư trực tiếp của nhóm chất nào sinh ra từ quá trình phân hủy đạm trong lòng ruột?",
-      "options": [
-        "Thiamin, riboflavin và cobalamin",
-        "Indol, scatol và piridin",
-        "Histamin, cadaverin và putrescin",
-        "Aflatoxin, ochratoxin và patulin"
-      ],
-      "correct": 1,
-      "explanation": "Các chất phân huỷ của đạm như indol, scatol, piridin là những chất gây ung thư trong thực nghiệm (Petrov). Chế độ ăn ít bã nhiều mỡ đạm làm vi khuẩn yếm khí biến đổi acid mật/cholesterol và ứ trệ các chất phân hủy đạm này.",
+      "explanation": "Thể sùi hay gặp ở đại tràng phải (manh tràng), phát triển lồi vào lòng ruột, dễ chảy máu, ít gây tắc ruột (barem §3.2).",
+      "id": "K04-15",
       "option_explanations": [
-        "Sai — Thiamin, riboflavin là các vitamin nhóm B tan trong nước thiết yếu, không phải chất sinh ung.",
-        "Đúng — Indol, scatol, piridin là các sản phẩm phân hủy đạm gây ung thư thực nghiệm được Petrov chứng minh.",
-        "Sai — Histamin, cadaverin là các amin sinh học trong ngộ độc hoặc phân hủy protein thông thường.",
-        "Sai — Aflatoxin, ochratoxin là độc tố vi nấm liên quan chủ yếu đến ung thư biểu mô tế bào gan."
-      ]
-    },
-    {
-      "id": "SURG22-A08",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Hội chứng polyp tuyến gia đình (FAP)",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-22 §2.4",
-      "text": "Bệnh nhân nam 26 tuổi đến khám vì tiền sử gia đình có bố và bác ruột đều mất vì ung thư đại tràng khi còn trẻ. Nội soi khung đại tràng phát hiện hàng trăm polyp dạng u tuyến rải khắp niêm mạc đại trực tràng, giải phẫu bệnh u tuyến ống-nhung mao, xét nghiệm có đột biến gen APC. Bệnh lý này chiếm dưới 1% tổng số ung thư đại trực tràng.\nChẩn đoán chính xác nhất và thái độ xử trí ngoại khoa bắt buộc trước 40 tuổi là gì?",
-      "options": [
-        "Bệnh polyp đại tràng gia đình (FAP); bắt buộc cắt toàn bộ đại tràng",
-        "Hội chứng Peutz-Jeghers; cắt polyp qua nội soi đại tràng định kỳ",
-        "Viêm loét đại tràng toàn bộ; điều trị nội khoa kéo dài bằng 5-ASA",
-        "Hội chứng Lynch (HNPCC); chỉ định cắt nửa đại tràng phải triệt căn"
+        "Sai: thể thắt nhẫn hay gặp ở đại tràng trái và rất dễ gây tắc ruột.",
+        "Sai: thể loét ăn sâu, dễ thủng hoặc chảy máu rỉ rả, không phải thể lồi vào lòng ruột.",
+        "Sai: barem chỉ nêu 3 thể đại thể (sùi, loét, thắt nhẫn); u nang không phải thể đại thể của ung thư đại tràng.",
+        "Đúng: thể sùi ở đại tràng phải, dễ chảy máu, ít gây tắc ruột."
       ],
-      "correct": 0,
-      "explanation": "Bệnh polyp đại tràng gia đình (FAP) liên quan đột biến gen APC, chiếm <1% ung thư đại trực tràng, 100% sẽ hóa ác nếu không cắt toàn bộ đại tràng trước 40 tuổi.",
-      "option_explanations": [
-        "Đúng — Bệnh polyp đại tràng gia đình (FAP) do đột biến gen APC, 100% hóa ác nếu không cắt toàn bộ đại tràng trước 40 tuổi.",
-        "Sai — Peutz-Jeghers là hội chứng polyp hamartoma kèm đốm sắc tố niêm mạc môi miệng, không liên quan gen APC.",
-        "Sai — Viêm loét đại tràng toàn bộ là bệnh tự miễn mạn tính, không có hàng trăm u tuyến đột biến gen APC.",
-        "Sai — Hội chứng Lynch (HNPCC) liên quan gen sửa chữa bắt cặp sai MLH1/MSH2, chiếm 5% ung thư đại trực tràng."
-      ]
-    },
-    {
-      "id": "SURG22-A09",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Hội chứng Lynch (HNPCC)",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-22 §2.4",
-      "text": "Một người bệnh nam 36 tuổi được chẩn đoán ung thư đại tràng góc gan. Khai thác phả hệ phát hiện mẹ mắc ung thư nội mạc tử cung năm 43 tuổi, chị gái mắc ung thư đại tràng năm 34 tuổi. Phân tích di truyền phân tử xác định khiếm khuyết ở hệ thống gen sửa chữa ghép cặp sai DNA (mismatch repair genes).\nGen nào sau đây là gen đột biến đặc trưng nhất của hội chứng ung thư đại tràng di truyền này?",
-      "options": [
-        "Gen RET",
-        "MLH1 và MSH2",
-        "Gen APC",
-        "Gen BRCA1"
-      ],
-      "correct": 1,
-      "explanation": "Hội chứng Lynch (HNPCC) chiếm khoảng 5% ung thư đại trực tràng, liên quan đến các gen sửa chữa bắt cặp sai DNA (MLH1, MSH2), gen p53, RAS và DCC.",
-      "option_explanations": [
-        "Sai — Gen RET liên quan đến hội chứng đa u tuyến nội tiết tuýp 2 (MEN 2) và ung thư tuyến giáp thể tủy.",
-        "Đúng — MLH1 và MSH2 là các gen sửa chữa bắt cặp sai DNA đặc trưng trong hội chứng Lynch (HNPCC).",
-        "Sai — Gen APC bị đột biến trong bệnh polyp đại tràng gia đình (FAP).",
-        "Sai — Gen BRCA1 liên quan đến hội chứng ung thư vú và ung thư buồng trứng di truyền."
-      ]
-    },
-    {
-      "id": "SURG22-A10",
-      "type": "concept",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Phân bố vị trí giải phẫu ung thư đại tràng",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-22 §3.1",
-      "text": "Theo tổng hợp số liệu giải phẫu bệnh trong tài liệu, các tác giả ghi nhận ung thư có thể phát sinh ở bất kỳ vị trí nào trên khung đại tràng từ manh tràng đến đại tràng xích ma.\nĐoạn ruột nào sau đây có tỷ lệ mắc ung thư cao nhất trên khung đại tràng, cùng với manh tràng chiếm khoảng 25% - 30% mỗi nơi?",
-      "options": [
-        "Đại tràng xích ma",
-        "Góc đại tràng phải (góc gan)",
-        "Góc đại tràng trái (góc lách)",
-        "Đoạn giữa đại tràng ngang"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem: Vị trí thường gặp nhiều nhất là ở đại tràng xích ma và manh tràng, mỗi nơi khoảng 25% - 30%, sau đó là ở những nơi khác của đại tràng.",
-      "option_explanations": [
-        "Đúng — Đại tràng xích ma là vị trí thường gặp nhất cùng với manh tràng (chiếm khoảng 25% - 30% mỗi nơi).",
-        "Sai — Góc gan là vị trí ít gặp hơn nhiều so với đại tràng xích ma và manh tràng.",
-        "Sai — Góc lách có tỷ lệ mắc thấp hơn so với đại tràng xích ma.",
-        "Sai — Đại tràng ngang ít gặp hơn nhiều, chỉ chiếm khoảng 6,8% đến 14% tùy theo nghiên cứu của từng tác giả."
-      ]
-    },
-    {
-      "id": "SURG22-A11",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Ung thư đồng thì khung đại tràng",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-22 §3.1",
-      "text": "Bệnh nhân nam 62 tuổi chuẩn bị phẫu thuật cắt nửa đại tràng phải do u biểu mô tuyến manh tràng. Phẫu thuật viên chỉ định nội soi toàn bộ khung đại tràng hoặc chụp cắt lớp vi tính đánh giá kỹ toàn bộ khung ruột nhằm tránh bỏ sót khối u thứ hai xuất hiện cùng lúc.\nTỷ lệ ung thư đại tràng xuất hiện đồng thì (ở nhiều nơi cùng một lúc) được ghi nhận trong barem là bao nhiêu?",
-      "options": [
-        "Khoảng 5%",
-        "Khoảng 50%",
-        "Khoảng 15%",
-        "Khoảng 30%"
-      ],
-      "correct": 0,
-      "explanation": "Ung thư thường ở một chỗ, nhưng có khoảng 5% ở nhiều nơi (đồng thì). Cần kiểm tra kỹ toàn bộ khung đại tràng để tránh bỏ sót u thứ hai.",
-      "option_explanations": [
-        "Đúng — Khoảng 5% ung thư đại tràng xuất hiện ở nhiều nơi đồng thì trên khung đại tràng.",
-        "Sai — 50% là tỷ lệ ung thư đại tràng phát sinh trên nền polyp theo Deinheka.",
-        "Sai — 15% là tỷ lệ quá cao so với tỷ lệ u đại tràng đồng thì được ghi nhận trong barem.",
-        "Sai — 30% là tỷ lệ u thường gặp tại riêng vị trí manh tràng hoặc đại tràng xích ma."
-      ]
-    },
-    {
-      "id": "SURG22-A12",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Đặc điểm đại thể thể sùi đại tràng phải",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-22 §3.2",
-      "text": "Bệnh nhân nam 63 tuổi nội soi phát hiện tổn thương lớn chiếm 1/2 chu vi manh tràng, bề mặt gồ ghề nham nhở đội sùi lồi hẳn vào lòng ruột, tổ chức mủn nát rỉ máu nhẹ khi chạm dụng cụ nhưng lòng đại tràng không bị chít hẹp hay tắc nghẽn.\nThể giải phẫu bệnh đại thể của khối u này là gì?",
-      "options": [
-        "Thể sùi",
-        "Thể loét",
-        "Thể polyp cuống",
-        "Thể thắt nhẫn"
-      ],
-      "correct": 0,
-      "explanation": "Thể sùi (u sùi): Hay gặp ở đại tràng phải (manh tràng), phát triển lồi vào lòng ruột, dễ chảy máu, ít gây tắc ruột.",
-      "option_explanations": [
-        "Đúng — Thể sùi phát triển lồi vào lòng ruột, dễ chảy máu, hay gặp ở manh tràng và ít gây tắc ruột.",
-        "Sai — Thể loét có bờ nham nhở, ăn sâu vào thành ruột, dễ gây thủng hoặc chảy máu rỉ rả.",
-        "Sai — Thể polyp có cuống là u tuyến lành tính hoặc ung thư tại chỗ có cuống biệt lập.",
-        "Sai — Thể thắt nhẫn hay gặp ở đại tràng trái, xâm lấn xơ chai siết hẹp lòng ruột như chiếc nhẫn gây tắc ruột."
-      ]
-    },
-    {
-      "id": "SURG22-A13",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Đặc điểm đại thể thể thắt nhẫn đại tràng trái",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-22 §3.2",
-      "text": "Bệnh nhân nữ 68 tuổi vào viện vì hội chứng bán tắc ruột tái diễn nhiều đợt. Chụp cắt lớp vi tính bụng thấy thành đại tràng xuống dày co thắt xơ chai siết hẹp khẩu kính lòng ruột như chiếc nhẫn, các quai ruột phía trên giãn ứ hơi phân rõ rệt.\nThể tổn thương đại thể của khối u đại tràng trái này là gì?",
       "options": [
         "Thể thắt nhẫn",
-        "Thể bờ loét",
-        "Thể nhung mao",
-        "Thể u sùi"
+        "U thể loét",
+        "Thể u nang",
+        "U thể sùi"
       ],
-      "correct": 0,
-      "explanation": "Thể thắt nhẫn (thể thâm nhiễm co thắt): Hay gặp ở đại tràng trái (đại tràng xuống và xích ma), làm hẹp lòng ruột như chiếc nhẫn siết lại, rất dễ gây biến chứng tắc ruột.",
-      "option_explanations": [
-        "Đúng — Thể thắt nhẫn (thâm nhiễm co thắt) đặc trưng ở ĐT trái, làm hẹp lòng ruột như chiếc nhẫn siết lại gây tắc ruột.",
-        "Sai — Thể bờ loét ăn sâu vào thành ruột, dễ thủng hoặc chảy máu rỉ rả kéo dài.",
-        "Sai — Thể nhung mao là dạng giải phẫu bệnh vi thể của u tuyến nhung mao, không phải thể đại thể thắt hẹp lòng ruột.",
-        "Sai — Thể u sùi hay gặp ở ĐT phải, u phát triển lồi vào lòng ruột và ít gây tắc ruột."
-      ]
+      "source": "K04_ung_thu_dai_trang_barem.md §3.2",
+      "subtopic": "Thể sùi",
+      "text": "Bệnh nhân nam 68 tuổi, sờ thấy khối u ở hố chậu phải, thiếu máu nhược sắc nặng do chảy máu rỉ rả kéo dài, không có dấu hiệu tắc ruột.\nThể đại thể nào phù hợp nhất?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-A14",
-      "type": "concept",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Đặc điểm đại thể thể loét",
-      "bloom": "hiểu",
+      "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-22 §3.2",
-      "text": "Trong 3 thể giải phẫu bệnh đại thể của ung thư đại tràng được mô tả trong tài liệu giảng dạy (thể sùi, thể loét, thể thắt nhẫn).\nThể loét có những đặc điểm hình thái và nguy cơ biến chứng ngoại khoa đặc thù nào sau đây?",
-      "options": [
-        "Tạo thành vòng xơ cứng siết chặt chu vi thành ruột làm hẹp lòng ruột như chiếc nhẫn và gây tắc ruột sớm",
-        "Phát triển lồi hẳn vào trong lòng ruột tạo khối u sùi lớn chiếm lòng manh tràng và ít gây biến chứng tắc ruột",
-        "Bờ nham nhở, ăn sâu vào thành ruột, dễ gây biến chứng thủng ruột hoặc chảy máu rỉ rả kéo dài",
-        "Tổn thương dạng polyp cuống dài nhẵn bóng, khu trú ở niêm mạc đại tràng và hiếm khi xâm lấn qua lớp cơ"
+      "explanation": "Thể loét có bờ nham nhở, ăn sâu vào thành ruột, dễ gây thủng hoặc chảy máu rỉ rả (barem §3.2).",
+      "id": "K04-16",
+      "option_explanations": [
+        "Sai: barem chỉ nêu 3 thể đại thể (sùi, loét, thắt nhẫn); u nang không phải thể đại thể của ung thư đại tràng.",
+        "Sai: thể thắt nhẫn làm hẹp lòng ruột, dễ gây tắc ruột.",
+        "Sai: thể sùi lồi vào lòng ruột, dễ chảy máu, ít gây tắc ruột và thủng.",
+        "Đúng: thể loét bờ nham nhở, ăn sâu, dễ thủng."
       ],
+      "options": [
+        "Thể u nang",
+        "Thể thắt nhẫn",
+        "U thể sùi",
+        "U thể loét"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §3.2",
+      "subtopic": "Thể loét",
+      "text": "Bệnh nhân nữ 55 tuổi, u đại tràng với bờ nham nhở, ăn sâu vào thành ruột, vào viện vì viêm phúc mạc do thủng u.\nThể đại thể nào phù hợp nhất?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Thể thắt nhẫn (thâm nhiễm co thắt) hay gặp ở đại tràng trái (đại tràng xuống và xích ma), làm hẹp lòng ruột như chiếc nhẫn siết lại, rất dễ gây biến chứng tắc ruột (barem §3.2).",
+      "id": "K04-17",
+      "option_explanations": [
+        "Sai: barem chỉ nêu 3 thể đại thể (sùi, loét, thắt nhẫn); u nang không phải thể đại thể của ung thư đại tràng.",
+        "Sai: thể loét ăn sâu, dễ thủng hoặc chảy máu rỉ rả.",
+        "Sai: thể sùi hay gặp ở đại tràng phải, ít gây tắc ruột.",
+        "Đúng: thể thắt nhẫn ở đại tràng trái, hẹp lòng ruột, rất dễ tắc ruột."
+      ],
+      "options": [
+        "Thể u nang",
+        "U thể loét",
+        "U thể sùi",
+        "Thể thắt nhẫn"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §3.2",
+      "subtopic": "Thể thắt nhẫn",
+      "text": "Bệnh nhân nữ 60 tuổi, u đại tràng xuống, táo bón tăng dần rồi tắc ruột hoàn toàn, nội soi thấy lòng ruột hẹp như chiếc nhẫn siết lại.\nThể đại thể nào phù hợp nhất?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
       "correct": 2,
-      "explanation": "Thể loét: Bờ nham nhở, ăn sâu vào thành ruột, dễ gây thủng hoặc chảy máu rỉ rả.",
+      "difficulty": 2,
+      "explanation": "Đau bụng là triệu chứng thường gặp nhất của ung thư đại tràng, chiếm 70–80% (barem §4.1).",
+      "id": "K04-18",
       "option_explanations": [
-        "Sai — Co thắt siết hẹp vòng quanh thành ruột gây tắc ruột sớm là đặc điểm của thể thắt nhẫn.",
-        "Sai — Khối u sùi lồi lớn ít gây tắc ruột là đặc trưng của thể sùi đại tràng phải.",
-        "Đúng — Bờ nham nhở, ăn sâu thành ruột, dễ gây thủng hoặc chảy máu rỉ rả theo mô tả giải phẫu bệnh thể loét.",
-        "Sai — Polyp cuống dài nhẵn bóng là tổn thương u tuyến tiền ung thư, không phải ung thư thể loét."
-      ]
+        "Sai: sờ thấy khối u gặp ở khoảng 60% bệnh nhân, ít hơn đau bụng.",
+        "Sai: gầy sút cân không phải triệu chứng thường gặp nhất.",
+        "Đúng: đau bụng là triệu chứng thường gặp nhất (70–80%).",
+        "Sai: sốt đơn thuần ít gặp hơn đau bụng."
+      ],
+      "options": [
+        "Sờ thấy khối u bụng",
+        "Gầy sút cân nhanh",
+        "Đau bụng kéo dài",
+        "Sốt đơn thuần kéo dài"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §4.1",
+      "subtopic": "Triệu chứng thường gặp nhất",
+      "text": "Một bệnh nhân nam 58 tuổi đến khám vì một triệu chứng kéo dài đã 2 tháng. Khi khai thác bệnh sử, triệu chứng nào sau đây khiến bác sĩ nghĩ tới ung thư đại tràng trước tiên?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-A15",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Tính chất đau bụng ĐT phải vs ĐT trái",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-22 §4.1",
-      "text": "Bệnh nhân nam 60 tuổi vào viện vì những cơn đau quặn bụng từng cơn dọc theo khung đại tràng bên trái, mỗi cơn đau có tiếng sôi bụng ùng ục, sau khi trung tiện được thì cảm giác đau dịu hẳn (hội chứng Koenig điển hình).\nVị trí khối u đại tràng phù hợp nhất với hội chứng Koenig này là đoạn nào?",
-      "options": [
-        "Đại tràng trái",
-        "Đại tràng phải",
-        "Ruột thừa",
-        "Manh tràng"
-      ],
+      "bloom": "Analyze",
       "correct": 0,
-      "explanation": "Đại tràng trái: Đau quặn cơn theo khung đại tràng, kèm theo sôi bụng, trung tiện được thì đỡ đau (hội chứng Koenig). Đại tràng phải: Đau âm ỉ mơ hồ ở hố chậu phải hoặc hạ sườn phải, dễ nhầm viêm ruột thừa mạn.",
-      "option_explanations": [
-        "Đúng — Đại tràng trái gây đau quặn cơn, sôi bụng, trung tiện được thì đỡ đau (hội chứng Koenig).",
-        "Sai — Đại tràng phải biểu hiện bằng đau âm ỉ mơ hồ ở hố chậu phải hoặc hạ sườn phải.",
-        "Sai — Ruột thừa viêm cấp đau chuyển về hố chậu phải có phản ứng thành bụng, không có hội chứng Koenig mạn tính.",
-        "Sai — Manh tràng là thuộc đại tràng phải, u thường đau tức âm ỉ hố chậu phải dễ nhầm ruột thừa mạn."
-      ]
-    },
-    {
-      "id": "SURG22-A16",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Rối loạn lưu thông tiêu hóa",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-22 §4.2",
-      "text": "Bệnh nhân nữ 59 tuổi đi khám vì thay đổi tính chất phân kéo dài: phân lỏng nát xen kẽ từng đợt táo bón ngắn ngày kèm nhiều chất nhầy, xảy ra do hiện tượng ứ đọng, lên men vi khuẩn thối rữa và tăng tiết chất nhầy phản ứng của niêm mạc ruột tại chỗ.\nRối loạn lưu thông tiêu hóa kiểu tiêu chảy hoặc phân lỏng xen kẽ táo bón này là triệu chứng đặc trưng của khối u ở vị trí nào?",
-      "options": [
-        "Đại tràng trái",
-        "Đại tràng phải",
-        "Ống hậu môn",
-        "Đại tràng xích ma"
-      ],
-      "correct": 1,
-      "explanation": "Ung thư đại tràng phải: Tiêu chảy hoặc phân lỏng xen kẽ táo bón do hiện tượng ứ đọng, lên men thối rữa và tăng tiết chất nhầy của ruột. Ung thư đại tràng trái: Táo bón nổi bật do lòng ruột nhỏ, phân thành khuôn đặc và u thể thắt nhẫn làm hẹp ruột.",
-      "option_explanations": [
-        "Sai — Đại tràng trái có triệu chứng táo bón nổi bật và tiến triển do u thắt nhẫn siết hẹp phân đóng khuôn.",
-        "Đúng — Đại tràng phải có đặc trưng phân lỏng/tiêu chảy xen kẽ táo bón do ứ đọng, lên men thối rữa và tăng tiết chất nhầy.",
-        "Sai — Ống hậu môn gây triệu chứng mót rặn, đau rát hậu môn và phân dẹt chứ không có ứ trệ lên men phân lỏng manh tràng.",
-        "Sai — Đại tràng xích ma thuộc đại tràng trái, triệu chứng chủ đạo là táo bón và hội chứng Koenig."
-      ]
-    },
-    {
-      "id": "SURG22-A17",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Tính chất phân lẫn máu ĐT phải vs ĐT trái",
-      "bloom": "đánh giá",
-      "difficulty": 2,
-      "source": "SURG-22 §4.3",
-      "text": "Bệnh nhân nam 67 tuổi vào viện với triệu chứng đi ngoài phân có máu kéo dài: máu thường lẫn sâu vào trong lòng khuôn phân, phân có màu đỏ sẫm hoặc màu bã cà phê do chảy máu rỉ rả từ lâu, dẫn đến tình trạng thiếu máu nhược sắc nặng mà không thấy máu tươi rõ rệt.\nĐặc điểm tính chất phân lẫn máu này chỉ điểm khối u nằm ở vị trí nào trên khung đại tràng?",
-      "options": [
-        "Đại tràng trái",
-        "Đại tràng xích ma",
-        "Đoạn bóng trực tràng",
-        "Đại tràng phải"
-      ],
-      "correct": 3,
-      "explanation": "Đại tràng phải: Máu thường lẫn sâu trong phân, phân màu đỏ xẫm hoặc màu bã cà phê, chảy máu rỉ rả kéo dài dẫn đến thiếu máu nhược sắc nặng mà không nhìn thấy máu tươi rõ rệt. Đại tràng trái: Phân thường bọc máu đỏ tươi hoặc đỏ bầm kèm chất nhầy mủ.",
-      "option_explanations": [
-        "Sai — Đại tràng trái: phân thường bọc máu đỏ tươi hoặc đỏ bầm kèm chất nhầy mủ ở mặt ngoài khuôn phân.",
-        "Sai — Đại tràng xích ma thuộc đại tràng trái, phân bọc máu đỏ tươi/bầm bên ngoài chứ không lẫn sâu màu bã cà phê.",
-        "Sai — Bóng trực tràng: máu đỏ tươi ra ngoài theo phân hoặc nhỏ giọt sau khi đại tiện kèm mót rặn.",
-        "Đúng — Đại tràng phải: máu lẫn sâu trong phân màu đỏ sẫm hoặc bã cà phê gây thiếu máu nhược sắc nặng."
-      ]
-    },
-    {
-      "id": "SURG22-A18",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Khám sờ thấy u bụng",
-      "bloom": "đánh giá",
-      "difficulty": 2,
-      "source": "SURG-22 §4.4",
-      "text": "Trong khám lâm sàng bệnh nhân nghi ngờ ung thư đại tràng, triệu chứng sờ thấy khối u bụng gặp ở khoảng 60% bệnh nhân. Bác sĩ thăm khám ghi nhận sờ thấy một khối u chắc, ít di động tại vùng hố chậu rất rõ ràng do đoạn ruột này nằm nông và khối u phát triển dạng thể sùi kích thước lớn.\nĐoạn đại tràng nào sau đây có đặc điểm giải phẫu và bệnh học giúp dễ sờ thấy khối u nhất trên thành bụng?",
-      "options": [
-        "Góc lách (đại tràng trái)",
-        "Đại tràng xuống sâu",
-        "Đại tràng xích ma thấp",
-        "Manh tràng (đại tràng phải)"
-      ],
-      "correct": 3,
-      "explanation": "Sờ thấy u gặp ở khoảng 60% bệnh nhân. Ung thư đại tràng phải rất dễ sờ thấy khối u (ở hố chậu phải hoặc mạng sườn phải) do manh tràng nông và khối u thể sùi kích thước lớn. Đại tràng trái khó sờ hơn vì u nhỏ thâm nhiễm và nằm sâu sau phúc mạc hoặc bị hạ sườn/mào chậu che lấp.",
-      "option_explanations": [
-        "Sai — Góc lách nằm sâu dưới vòm hoành và cung sườn trái nên rất khó sờ thấy trên lâm sàng.",
-        "Sai — Đại tràng xuống nằm sâu sau phúc mạc và u thể thắt nhẫn kích thước nhỏ nên khó sờ thấy.",
-        "Sai — Đại tràng xích ma đoạn thấp nằm sâu trong hố chậu bé nên khó sờ nắn qua thành bụng.",
-        "Đúng — Manh tràng (ĐT phải) rất dễ sờ thấy u do manh tràng nằm nông và u thể sùi có kích thước lớn."
-      ]
-    },
-    {
-      "id": "SURG22-A19",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Hội chứng thiếu máu đặc trưng ĐT phải",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-22 §4.5",
-      "text": "Bệnh nhân nam 66 tuổi đến viện khám chuyên khoa huyết học vì mệt mỏi nhiều, hoa mắt, chóng mặt khi gắng sức và da xanh xao rõ rệt. Xét nghiệm công thức máu: Hồng cầu 2,8 T/L, Hemoglobin 68 g/L, MCV 69 fl, MCH 21 pg (thiếu máu nhược sắc hồng cầu nhỏ nặng), test máu ẩn trong phân dương tính. Bệnh nhân hầu như không có triệu chứng đau bụng hay táo bón rõ rệt.\nVị trí tổn thương u đường tiêu hóa nào cần được ưu tiên tầm soát nội soi đầu tiên?",
-      "options": [
-        "Bóng trực tràng đoạn giữa",
-        "Đại tràng trái đoạn xích ma",
-        "Đoạn nối trực tràng - hậu môn",
-        "Đại tràng phải vùng manh tràng"
-      ],
-      "correct": 3,
-      "explanation": "Thiếu máu là dấu hiệu đặc trưng nổi bật của ung thư đại tràng phải. Bệnh nhân thường đến khám vì xanh xao mệt mỏi, hoa mắt chóng mặt dù chưa rõ triệu chứng tiêu hóa, do khối u thể sùi rỉ máu kéo dài tạo tình trạng thiếu máu nhược sắc nặng.",
-      "option_explanations": [
-        "Sai — Bóng trực tràng đoạn giữa biểu hiện chủ yếu bằng hội chứng trực tràng (đi ngoài nhiều lần, phân dẹt, mót rặn).",
-        "Sai — Đại tràng trái đoạn xích ma thường biểu hiện nổi bật bằng táo bón tiến triển và đau quặn cơn theo khung đại tràng.",
-        "Sai — Đoạn nối trực tràng - ống hậu môn thường gây triệu chứng đi ngoài ra máu đỏ tươi bọc phân và kích thích đau rát hậu môn.",
-        "Đúng — Đại tràng phải vùng manh tràng: u thể sùi rỉ máu kéo dài dẫn tới thiếu máu nhược sắc nặng là dấu hiệu lâm sàng đặc trưng."
-      ]
-    },
-    {
-      "id": "SURG22-A20",
-      "type": "concept",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Sốt đơn thuần theo Peltekallio",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-22 §4.5",
-      "text": "Năm 1965, Peltekallio công bố nghiên cứu về triệu chứng sốt đơn thuần do hoại tử u hoặc nhiễm trùng quanh u ở bệnh nhân ung thư đại tràng (dễ nhầm với sốt thương hàn hoặc nhiễm trùng ổ bụng).\nTheo tác giả Peltekallio (1965), tỷ lệ bệnh nhân ung thư đại tràng có triệu chứng sốt đơn thuần là bao nhiêu?",
-      "options": [
-        "Khoảng 25% đến 30%",
-        "Khoảng 16% đến 18%",
-        "Khoảng 3% đến 4%",
-        "Khoảng 46% đến 48%"
-      ],
-      "correct": 1,
-      "explanation": "Theo Peltekallio (1965), khoảng 16% - 18% bệnh nhân ung thư đại tràng có sốt đơn thuần do hoại tử u hoặc nhiễm trùng quanh u, dễ chẩn đoán nhầm với sốt thương hàn, nhiễm trùng ổ bụng.",
-      "option_explanations": [
-        "Sai — 25% đến 30% là tỷ lệ phân bố vị trí u tại manh tràng hoặc đại tràng xích ma.",
-        "Đúng — Khoảng 16% - 18% bệnh nhân có sốt đơn thuần theo công bố của Peltekallio (1965).",
-        "Sai — 3% đến 4% là tỷ lệ biến chứng ung thư ở bệnh nhân viêm loét đại tràng mạn tính theo Saegesser & Waridel.",
-        "Sai — 46% đến 48% là tỷ lệ biến chứng tắc ruột gặp ở ung thư đại tràng trái."
-      ]
-    },
-    {
-      "id": "SURG22-A21",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Chẩn đoán phân biệt lâm sàng ĐT phải vs ĐT trái",
-      "bloom": "sáng tạo",
       "difficulty": 3,
-      "source": "SURG-22 §4.1, §4.2, §4.3, §4.4, §4.5",
-      "text": "Bệnh nhân nam 64 tuổi đi khám vì xanh xao, sụt 4 kg trong 2 tháng, đau âm ỉ mơ hồ ở vùng hố chậu phải, đại tiện phân lỏng nát xen kẽ những đợt táo bón ngắn ngày có nhầy, khám sờ thấy một khối chắc kích thước 5 cm ở hố chậu phải, xét nghiệm Hemoglobin 72 g/L (thiếu máu nhược sắc nặng do máu lẫn sâu màu bã cà phê rỉ rả kéo dài).\nHội chứng lâm sàng trên định hướng chính xác nhất tới khối u ở vị trí nào?",
-      "options": [
-        "Đại tràng ngang",
-        "Đại tràng phải",
-        "Trực tràng thấp",
-        "Đại tràng trái"
-      ],
-      "correct": 1,
-      "explanation": "Đại tràng phải: Đau âm ỉ hố chậu phải / hạ sườn phải; phân lỏng xen kẽ táo bón; máu lẫn sâu trong phân màu đỏ sẫm/bã cà phê gây thiếu máu nhược sắc nặng; khối u thể sùi lớn ở manh tràng nông nên rất dễ sờ thấy u (khoảng 60%).",
+      "explanation": "Ung thư đại tràng phải gây đau âm ỉ mơ hồ ở hố chậu phải hoặc hạ sườn phải, dễ nhầm với viêm ruột thừa mạn hoặc viêm túi mật; đau kéo dài không đáp ứng điều trị viêm ruột thừa mạn kèm thiếu máu phải nghĩ tới ung thư đại tràng phải (barem §4.1).",
+      "id": "K04-19",
       "option_explanations": [
-        "Sai — Đại tràng ngang: u thường biểu hiện bán tắc ruột muộn hơn hoặc sờ thấy u vùng thượng vị di động theo nhịp thở.",
-        "Đúng — Đại tràng phải biểu hiện điển hình: đau âm ỉ hố chậu phải, phân lỏng xen kẽ táo bón, thiếu máu nặng, sờ thấy khối u hố chậu phải.",
-        "Sai — Trực tràng thấp: biểu hiện bằng mót rặn, đi ngoài nhiều lần trong ngày, phân dẹt dính máu đỏ tươi ngoài rìa.",
-        "Sai — Đại tràng trái: đau quặn cơn (Koenig), táo bón tiến triển, phân bọc máu đỏ tươi/bầm, u thắt nhẫn khó sờ."
-      ]
+        "Đúng: đau âm ỉ mơ hồ hố chậu phải, nhầm viêm ruột thừa mạn, kèm thiếu máu.",
+        "Sai: viêm đại tràng co thắt không gây thiếu máu và đau khu trú kéo dài như vậy.",
+        "Sai: viêm ruột thừa mạn đã điều trị không đỡ; đau âm ỉ kéo dài kèm thiếu máu gợi ý ung thư.",
+        "Sai: viêm túi mật thường đau hạ sườn phải theo cơn, không giải thích được thiếu máu kéo dài."
+      ],
+      "options": [
+        "Ung thư đại tràng phải",
+        "Viêm đại tràng co thắt",
+        "Viêm ruột thừa mạn",
+        "Viêm túi mật mạn"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §4.1",
+      "subtopic": "Đau bụng đại tràng phải",
+      "text": "Bệnh nhân nam 55 tuổi, đau âm ỉ mơ hồ ở hố chậu phải nhiều tháng, đã điều trị viêm ruột thừa mạn không đỡ, kèm thiếu máu nhẹ.\nChẩn đoán nào cần nghĩ tới nhất?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-A22",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Lâm sàng ĐT phải vs trái",
-      "subtopic": "Chẩn đoán phân biệt lâm sàng ĐT trái",
-      "bloom": "sáng tạo",
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng trái gây đau quặn cơn theo khung đại tràng, kèm sôi bụng, trung tiện được thì đỡ đau (hội chứng Koenig) (barem §4.1).",
+      "id": "K04-20",
+      "option_explanations": [
+        "Đúng: đau quặn theo khung đại tràng, đỡ khi trung tiện là hội chứng Koenig của ung thư đại tràng trái.",
+        "Sai: đại tràng phải gây đau âm ỉ mơ hồ, không phải đau quặn cơn theo khung đại tràng.",
+        "Sai: viêm tụy gây đau thượng vị lan ra sau lưng, không có hội chứng Koenig.",
+        "Sai: ung thư dạ dày gây đau vùng thượng vị, không theo khung đại tràng."
+      ],
+      "options": [
+        "Ung thư ở đại tràng trái",
+        "Ung thư ở đại tràng phải",
+        "Viêm tụy mạn tính",
+        "Ung thư ở dạ dày"
+      ],
+      "source": "K04_ung_thu_dai_trang_barem.md §4.1",
+      "subtopic": "Đau bụng đại tràng trái (Koenig)",
+      "text": "Bệnh nhân nữ 58 tuổi, đau quặn từng cơn theo khung đại tràng, sôi bụng, mỗi lần trung tiện được thì đỡ đau.\nChẩn đoán nào phù hợp nhất?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng trái thường gây táo bón vì lòng ruột bên trái nhỏ, phân đã thành khuôn đặc, và u thể thắt nhẫn (thâm nhiễm co thắt) làm hẹp lòng ruột như chiếc nhẫn siết lại.",
+      "id": "K04-21",
+      "option_explanations": [
+        "Sai: hoại tử u gây nhiễm trùng quanh u là cơ chế gây sốt, không phải cơ chế gây táo bón.",
+        "Sai: u sùi lồi vào lòng ruột, dễ chảy máu, ít gây tắc ruột là thể hay gặp ở đại tràng phải, không giải thích táo bón.",
+        "Sai: đây là cơ chế gây tiêu chảy xen kẽ táo bón ở ung thư đại tràng phải, không phải nguyên nhân táo bón ở đại tràng trái.",
+        "Đúng: lòng đại tràng trái nhỏ, phân đã thành khuôn đặc, u thể thắt nhẫn hẹp lòng ruột nên táo bón nổi bật."
+      ],
+      "options": [
+        "Hoại tử u gây nhiễm trùng quanh khối u",
+        "U sùi lồi vào lòng ruột gây chảy máu rỉ rả",
+        "Ứ đọng phân gây lên men thối rữa và tăng tiết chất nhầy",
+        "Lòng ruột hẹp dần do u thâm nhiễm co thắt"
+      ],
+      "source": "K04 barem §4.2",
+      "subtopic": "Táo bón ở ung thư đại tràng trái",
+      "text": "Bệnh nhân nam 62 tuổi đến khám vì táo bón tăng dần trong 3 tháng, đau quặn từng cơn theo khung đại tràng, trung tiện được thì đỡ đau. Nội soi đại tràng thấy u ở đại tràng xích ma.\nCơ chế nào sau đây giải thích đúng nhất tình trạng táo bón nổi bật ở bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
       "difficulty": 3,
-      "source": "SURG-22 §3.2, §4.1, §4.2, §4.3",
-      "text": "Bệnh nhân nữ 66 tuổi đến viện vì các cơn đau quặn bụng từng cơn kèm sôi bụng, trung tiện được thì đỡ đau rõ rệt (hội chứng Koenig), kèm theo tình trạng táo bón tiến triển nặng dần trong vài tháng qua, khi đại tiện quan sát thấy khuôn phân có vệt máu đỏ tươi hoặc đỏ bầm bọc ở phía ngoài kèm chất nhầy mủ.\nBệnh cảnh lâm sàng này chỉ điểm tổn thương ung thư thể thắt nhẫn tại đoạn giải phẫu nào?",
-      "options": [
-        "Manh tràng",
-        "Đại tràng phải",
-        "Đoạn cuối hồi tràng",
-        "Đại tràng trái"
-      ],
-      "correct": 3,
-      "explanation": "Ung thư đại tràng trái thể thắt nhẫn: Khối u siết hẹp lòng ruột gây đau bụng quặn cơn, sôi bụng, trung tiện được thì đỡ đau (hội chứng Koenig), kèm theo táo bón kéo dài do phân đóng khuôn bị cản trở, phân thường bọc máu đỏ tươi hoặc đỏ bầm kèm chất nhầy mủ.",
+      "explanation": "Tiêu chảy hoặc phân lỏng xen kẽ táo bón thường gặp ở ung thư đại tràng phải do ứ đọng, lên men thối rữa và tăng tiết chất nhầy của ruột; bệnh cảnh này dễ chẩn đoán nhầm với lỵ hoặc viêm đại tràng co thắt, và việc điều trị lỵ không đỡ cùng đau âm ỉ hố chậu phải càng gợi ý ung thư đại tràng phải.",
+      "id": "K04-22",
       "option_explanations": [
-        "Sai — Manh tràng là thuộc đại tràng phải, u thể sùi lớn rỉ máu gây thiếu máu nhược sắc, không có hội chứng Koenig điển hình.",
-        "Sai — Đại tràng phải biểu hiện: đau âm ỉ hố chậu phải, phân lỏng xen kẽ táo bón, máu lẫn sâu màu bã cà phê, thiếu máu nặng.",
-        "Sai — Đoạn cuối hồi tràng là ruột non, tổn thương u u hạt ruột thừa hoặc Crohn gây tắc ruột non, không có phân bọc máu khuôn táo bón.",
-        "Đúng — Đại tràng trái thể thắt nhẫn biểu hiện kinh điển: hội chứng Koenig, táo bón tiến triển, phân bọc máu đỏ tươi hoặc đỏ bầm."
-      ]
+        "Sai: ung thư đại tràng trái thường gây táo bón, đau quặn theo khung đại tràng và phân bọc máu đỏ tươi, không phải phân lỏng xen kẽ táo bón.",
+        "Đúng: phân lỏng xen kẽ táo bón do ứ đọng, lên men thối rữa và tăng tiết nhầy, kèm đau âm ỉ hố chậu phải, là bệnh cảnh điển hình của ung thư đại tràng phải.",
+        "Sai: lỵ là chẩn đoán nhầm kinh điển của bệnh cảnh này, nhưng điều trị lỵ không đỡ và đau âm ỉ hố chậu phải kéo dài không phù hợp với lỵ đơn thuần.",
+        "Sai: viêm đại tràng co thắt cũng là chẩn đoán nhầm thường gặp, nhưng không giải thích được diễn tiến kéo dài và đau khu trú hố chậu phải."
+      ],
+      "options": [
+        "Ung thư đại tràng trái",
+        "Ung thư đại tràng phải",
+        "Lỵ amíp mạn tính",
+        "Viêm đại tràng co thắt"
+      ],
+      "source": "K04 barem §4.2",
+      "subtopic": "Tiêu chảy xen kẽ táo bón ở ung thư đại tràng phải",
+      "text": "Bệnh nhân nữ 58 tuổi đến khám vì phân lỏng xen kẽ táo bón kéo dài, đau âm ỉ mơ hồ ở hố chậu phải, từng điều trị theo hướng lỵ nhưng không đỡ.\nChẩn đoán nào sau đây cần nghĩ tới đầu tiên ở bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-B01",
-      "type": "concept",
-      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, AJCC 8th)",
-      "subtopic": "Phân loại Dukes 1932",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-22 §5.1",
-      "text": "Bệnh nhân nam 62 tuổi được phẫu thuật cắt nửa đại tràng trái do u đại tràng xuống. Kết quả mô bệnh học ghi nhận tế bào ung thư đã xâm lấn qua lớp cơ ra ngoài thành đại tràng nhưng 15 hạch nạo vét đều âm tính, không có di căn xa.\nTheo phân loại Dukes (1932), khối u này thuộc giai đoạn nào?",
-      "options": [
-        "Giai đoạn Dukes A",
-        "Giai đoạn Dukes D",
-        "Giai đoạn Dukes C",
-        "Giai đoạn Dukes B"
-      ],
-      "correct": 3,
-      "explanation": "Theo phân loại Dukes (1932): Dukes A u còn giới hạn ở thành đại tràng chưa di căn hạch; Dukes B u đã ra thành ngoài nhưng chưa có di căn hạch vùng; Dukes C u có di căn hạch vùng bất kể mức xâm lấn thành; Dukes D đã có di căn xa.",
-      "option_explanations": [
-        "Sai — Dukes A là khối u còn giới hạn ở thành đại tràng và chưa có di căn hạch vùng.",
-        "Sai — Dukes D chỉ trường hợp đã xuất hiện di căn xa ngoài ổ hạch vùng.",
-        "Sai — Dukes C chỉ khối u đã di căn hạch vùng (dù u đã xâm lấn ra ngoài thành hay chưa).",
-        "Đúng — Dukes B chỉ khối u đã phát triển ra thành ngoài đại tràng nhưng chưa có di căn hạch vùng."
-      ]
-    },
-    {
-      "id": "SURG22-B02",
-      "type": "vignette",
-      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, AJCC 8th)",
-      "subtopic": "Phân loại Astler-Coller 1954",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-22 §5.2",
-      "text": "Bệnh nhân nữ 58 tuổi sau mổ cắt nửa đại tràng phải vì u manh tràng có kết quả giải phẫu bệnh: khối u xâm lấn tới lớp thanh mạc, xét nghiệm thấy có 2 hạch thuộc nhóm trung gian có tế bào ác tính, chưa phát hiện tổn thương thứ phát tại các tạng khác.\nTheo phân loại Astler - Coller (1954), bệnh nhân được xếp vào nhóm nào sau đây?",
-      "options": [
-        "Nhóm Astler-Coller B1",
-        "Nhóm Astler-Coller B2",
-        "Nhóm Astler-Coller C1",
-        "Nhóm Astler-Coller C2"
-      ],
-      "correct": 3,
-      "explanation": "Theo Astler - Coller (1954): Mac C2 là khối u xâm lấn tới lớp thanh mạc có di căn hạch nhóm trung gian, hoặc khối u vượt quá lớp thanh mạc có di căn hạch cạnh đại tràng.",
-      "option_explanations": [
-        "Sai — Mac B1 là khối u chưa vượt quá lớp cơ và hoàn toàn chưa có di căn hạch vùng.",
-        "Sai — Mac B2 là khối u đã vượt quá lớp cơ nhưng chưa có di căn hạch vùng.",
-        "Sai — Mac C1 là khối u chưa vượt quá lớp thanh mạc và chỉ có di căn hạch cạnh trực tràng/đại tràng.",
-        "Đúng — Mac C2 là khối u xâm lấn tới lớp thanh mạc có di căn hạch nhóm trung gian (hoặc u vượt quá thanh mạc có di căn hạch cạnh đại tràng)."
-      ]
-    },
-    {
-      "id": "SURG22-B03",
-      "type": "vignette",
-      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, AJCC 8th)",
-      "subtopic": "Phân loại T theo AJCC 8th",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-22 §5.3",
-      "text": "Bệnh nhân nam 65 tuổi được mổ cắt đoạn đại tràng xích ma. Bác sĩ giải phẫu bệnh mô tả vi thể: tế bào biểu mô tuyến ác tính xâm lấn qua lớp cơ tới lớp dưới thanh mạc và mô mỡ quanh đại tràng vùng không có phúc mạc phủ, chưa xuyên qua lá phúc mạc tạng, không dính cơ quan lân cận.\nTheo hệ thống AJCC 8th (2017), phân loại T của khối u này là gì?",
-      "options": [
-        "Giai đoạn T2",
-        "Giai đoạn T3",
-        "Giai đoạn T4a",
-        "Giai đoạn T4b"
-      ],
-      "correct": 1,
-      "explanation": "Theo AJCC 8th (2017): T2 là u xâm lấn lớp cơ; T3 là u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc hoặc mô quanh đại tràng không có phúc mạc che phủ; T4a là u xâm lấn xuyên qua phúc mạc tạng; T4b là u trực tiếp xâm lấn hoặc dính cơ quan kế cận.",
-      "option_explanations": [
-        "Sai — T2 là u chỉ mới xâm lấn vào lớp cơ thành ruột, chưa đi tới lớp dưới thanh mạc.",
-        "Đúng — T3 là u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc hoặc mô quanh đại tràng không có phúc mạc che phủ.",
-        "Sai — T4a là khối u xâm lấn xuyên thủng qua lớp phúc mạc tạng (thanh mạc).",
-        "Sai — T4b là khối u xâm lấn trực tiếp hoặc dính vào các cơ quan, cấu trúc kế cận."
-      ]
-    },
-    {
-      "id": "SURG22-B04",
-      "type": "concept",
-      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, AJCC 8th)",
-      "subtopic": "Phân loại N theo AJCC 8th",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-22 §5.3",
-      "text": "Kết quả giải phẫu bệnh sau mổ ung thư đại tràng ghi nhận: không tìm thấy hạch lympho di căn thực sự trong số 16 hạch nạo vét, nhưng có các nốt lắng đọng u nằm rời rạc trong mô mỡ dưới thanh mạc và mạc treo.\nTheo phân loại TNM của AJCC 8th (2017), tình trạng này được xếp vào phân nhóm nào sau đây?",
-      "options": [
-        "Phân nhóm N1a",
-        "Phân nhóm N1b",
-        "Phân nhóm N1c",
-        "Phân nhóm N2a"
-      ],
-      "correct": 2,
-      "explanation": "Theo AJCC 8th (2017): N1a là di căn 1 hạch vùng; N1b là di căn 2-3 hạch vùng; N1c là nốt lắng đọng u ở mô dưới thanh mạc/mạc treo không có hạch; N2a là di căn 4-6 hạch vùng.",
-      "option_explanations": [
-        "Sai — N1a là di căn vào đúng 1 hạch bạch huyết vùng.",
-        "Sai — N1b là di căn vào từ 2 đến 3 hạch bạch huyết vùng.",
-        "Đúng — N1c định nghĩa là nốt lắng đọng u ở mô dưới thanh mạc hoặc mạc treo mà không có di căn hạch thực sự.",
-        "Sai — N2a là di căn vào từ 4 đến 6 hạch bạch huyết vùng."
-      ]
-    },
-    {
-      "id": "SURG22-B05",
-      "type": "vignette",
-      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, AJCC 8th)",
-      "subtopic": "Đối chiếu giai đoạn lâm sàng AJCC 8th",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-22 §5.3",
-      "text": "Bệnh nhân nữ 60 tuổi mổ ung thư đại tràng góc gan, kết quả mô bệnh học sau mổ kết luận: pT4a N2a M0 (khối u xâm lấn qua phúc mạc tạng, di căn 5/18 hạch vùng, chưa có di căn xa).\nTheo hệ thống phân loại của AJCC 8th (2017), khối u của bệnh nhân tương ứng với giai đoạn lâm sàng nào sau đây?",
-      "options": [
-        "Giai đoạn I (T1-T2 N0 M0)",
-        "Giai đoạn II (T3-T4 N0 M0)",
-        "Giai đoạn III (mọi T, N1-N2, M0)",
-        "Giai đoạn IV (mọi T, mọi N, M1)"
-      ],
-      "correct": 2,
-      "explanation": "Theo AJCC 8th: Mọi T kèm N1-N2, M0 đều thuộc Giai đoạn III (tương đương Dukes C / Mac C1, C2). Giai đoạn I là T1-T2 N0 M0; Giai đoạn II là T3-T4 N0 M0; Giai đoạn IV là mọi T, mọi N, M1.",
-      "option_explanations": [
-        "Sai — Giai đoạn I là khối u T1-T2 N0 M0 (chưa di căn hạch, giới hạn ở thành ruột).",
-        "Sai — Giai đoạn II là khối u T3-T4 N0 M0 (u đã ra ngoài cơ hoặc thanh mạc nhưng chưa di căn hạch vùng).",
-        "Đúng — Khi có di căn hạch vùng (N2a, M0), bất kể mức độ T, khối u được xếp vào Giai đoạn III.",
-        "Sai — Giai đoạn IV chỉ áp dụng khi đã xuất hiện di căn xa M1."
-      ]
-    },
-    {
-      "id": "SURG22-B06",
-      "type": "vignette",
-      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, AJCC 8th)",
-      "subtopic": "Phân loại M1c theo AJCC 8th",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-22 §5.3",
-      "text": "Bệnh nhân nam 54 tuổi vào viện vì đau bụng, gầy sút cân. Chụp CT scanner ổ bụng phát hiện khối u đại tràng góc lách, đồng thời thấy nhiều nốt gieo rắc kích thước 0,5 - 1 cm rải rác trên bề mặt phúc mạc thành và mạc nối lớn, không thấy u ở nhu mô gan hay phổi.\nTheo AJCC 8th (2017), phân nhóm di căn xa của bệnh nhân này được phân loại là gì?",
-      "options": [
-        "Phân nhóm M0",
-        "Phân nhóm M1a",
-        "Phân nhóm M1c",
-        "Phân nhóm M1b"
-      ],
-      "correct": 2,
-      "explanation": "Theo AJCC 8th (2017): M0 là chưa có di căn xa; M1a là di căn xa tới 1 cơ quan (gan, phổi, buồng trứng...); M1b là di căn xa tới >1 cơ quan; M1c là di căn phúc mạc đơn độc hoặc kèm theo tạng khác.",
-      "option_explanations": [
-        "Sai — M0 là chưa có bằng chứng di căn xa ngoài vùng hạch bạch huyết.",
-        "Sai — M1a là di căn xa khu trú ở duy nhất 1 cơ quan đặc (như một thùy gan hoặc nhu mô phổi đơn độc).",
-        "Đúng — M1c trong AJCC 8th được định nghĩa riêng cho tình trạng di căn gieo rắc phúc mạc.",
-        "Sai — M1b là di căn xa lan tràn từ 2 cơ quan đặc trở lên."
-      ]
-    },
-    {
-      "id": "SURG22-B07",
-      "type": "concept",
-      "topic": "Biến chứng & Xử trí cấp cứu",
-      "subtopic": "Tỷ lệ tắc ruột theo vị trí đại tràng",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-22 §6.1",
-      "text": "Biến chứng tắc ruột gặp ở khoảng 30% bệnh nhân ung thư đại tràng. Theo barem giáo trình, tỷ lệ xảy ra biến chứng tắc ruột tại các vị trí đại tràng trái, đại tràng ngang và đại tràng phải lần lượt là bao nhiêu?",
-      "options": [
-        "Đại tràng trái 46% - 48%, đại tràng ngang 33%, đại tràng phải 18%",
-        "Đại tràng trái 18%, đại tràng ngang 33%, đại tràng phải 46% - 48%",
-        "Đại tràng trái 33%, đại tràng ngang 18%, đại tràng phải 46% - 48%",
-        "Đại tràng trái 60%, đại tràng ngang 25%, đại tràng phải 15%"
-      ],
+      "bloom": "Apply",
       "correct": 0,
-      "explanation": "Biến chứng tắc ruột gặp ở khoảng 30% ung thư đại tràng. Gặp ở đại tràng trái nhiều nhất (46% - 48%), sau đó đến đại tràng ngang (33%) và ít nhất ở đại tràng phải (18%).",
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng phải gây chảy máu rỉ rả kéo dài: máu lẫn sâu trong phân, phân màu đỏ xẫm hoặc màu bã cà phê, dẫn đến thiếu máu nhược sắc nặng mà không nhìn thấy máu tươi rõ rệt.",
+      "id": "K04-23",
       "option_explanations": [
-        "Đúng — Tắc ruột đại tràng trái chiếm 46% - 48%, đại tràng ngang 33%, và đại tràng phải 18%.",
-        "Sai — Số liệu bị đảo ngược; đại tràng trái có tỷ lệ tắc cao nhất chứ không phải thấp nhất.",
-        "Sai — Số liệu hoán đổi sai tỷ lệ giữa đại tràng trái và đại tràng ngang.",
-        "Sai — Các con số không đúng với số liệu nghiên cứu thống kê được nêu trong barem."
-      ]
+        "Đúng: manh tràng thuộc đại tràng phải, nơi máu rỉ rả lẫn sâu trong phân gây phân đỏ xẫm và thiếu máu nhược sắc nặng.",
+        "Sai: u đại tràng xích ma thuộc đại tràng trái, thường gây phân bọc máu đỏ tươi kèm chất nhầy mủ, không phải máu đỏ xẫm lẫn sâu trong phân.",
+        "Sai: u trực tràng thường gây máu đỏ tươi bọc ngoài phân, nhìn thấy rõ, không gây thiếu máu nhược sắc nặng âm thầm như bệnh cảnh này.",
+        "Sai: đại tràng xuống thuộc đại tràng trái, thường gây phân bọc máu đỏ tươi hoặc đỏ bầm, không phải máu đỏ xẫm như bã cà phê."
+      ],
+      "options": [
+        "Khối u ở manh tràng",
+        "Khối u ở đại tràng xích ma",
+        "Khối u ở trực tràng",
+        "Khối u ở đại tràng xuống"
+      ],
+      "source": "K04 barem §4.3",
+      "subtopic": "Chảy máu rỉ rả và thiếu máu ở ung thư đại tràng phải",
+      "text": "Bệnh nhân nam 65 tuổi đến khám vì xanh xao, mệt mỏi, hoa mắt chóng mặt kéo dài. Xét nghiệm cho thấy thiếu máu nhược sắc nặng. Phân có màu đỏ xẫm như bã cà phê, không thấy máu tươi rõ rệt.\nVị trí khối u nào sau đây phù hợp nhất với bệnh cảnh này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-B08",
-      "type": "vignette",
-      "topic": "Biến chứng & Xử trí cấp cứu",
-      "subtopic": "Xử trí cấp cứu tắc ruột đại tràng phải",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-22 §6.1",
-      "text": "Bệnh nhân nam 67 tuổi vào viện trong tình trạng tắc ruột hoàn toàn do u sùi lớn gây bít tắc lòng manh tràng. Thể trạng bệnh nhân còn tương đối tốt, mạch 80 lần/phút, huyết áp 120/80 mmHg, bụng chướng nhiều nhưng không có viêm phúc mạc.\nPhương án phẫu thuật cấp cứu tối ưu được khuyến cáo trong trường hợp này là gì?",
-      "options": [
-        "Cắt u đưa hai đầu làm hậu môn nhân tạo",
-        "Cắt nửa đại tràng phải nối ngay thì đầu",
-        "Phẫu thuật cắt đoạn đại tràng Hartmann",
-        "Phẫu thuật ba thì kinh điển Schloffer"
-      ],
+      "bloom": "Apply",
       "correct": 1,
-      "explanation": "Trong tắc ruột đại tràng phải, nếu toàn trạng cho phép, chỉ định chuẩn là cắt nửa đại tràng phải và nối hồi - đại tràng ngang ngay thì đầu. Nếu bệnh nhân quá yếu hoặc viêm phúc mạc nặng mới cắt u đưa 2 đầu ra ngoài. Hartmann và Schloffer dùng cho đại tràng trái.",
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng trái gây phân bọc máu đỏ tươi hoặc đỏ bầm kèm chất nhầy mủ, vì u ở gần hậu môn nên máu chưa bị biến đổi nhiều và bám ngoài khuôn phân.",
+      "id": "K04-24",
       "option_explanations": [
-        "Sai — Cắt u đưa 2 đầu ra ngoài làm hậu môn nhân tạo chỉ áp dụng khi bệnh nhân quá kiệt sức hoặc viêm phúc mạc nặng.",
-        "Đúng — Với toàn trạng cho phép, phẫu thuật chuẩn là cắt nửa đại tràng phải và nối hồi - đại tràng ngang ngay thì đầu.",
-        "Sai — Phẫu thuật Hartmann là cắt u đưa đầu trên làm hậu môn nhân tạo đóng mỏm dưới, chỉ định cho tắc ruột đại tràng trái.",
-        "Sai — Phẫu thuật Schloffer là phẫu thuật 3 thì chỉ định cho tắc ruột đại tràng trái, không dùng cho đại tràng phải."
-      ]
+        "Sai: máu lẫn sâu trong phân, màu đỏ xẫm là đặc điểm của ung thư đại tràng phải.",
+        "Đúng: phân bọc máu đỏ tươi kèm chất nhầy mủ là đặc điểm phân lẫn máu của ung thư đại tràng trái.",
+        "Sai: phân lỏng xen kẽ táo bón do ứ đọng lên men là rối loạn lưu thông của ung thư đại tràng phải.",
+        "Sai: u đại tràng trái thường gây chảy máu, phân không thể bình thường và không lẫn máu."
+      ],
+      "options": [
+        "Máu lẫn sâu trong phân, màu đỏ xẫm",
+        "Phân bọc máu đỏ tươi kèm chất nhầy mủ",
+        "Phân lỏng xen kẽ táo bón do ứ đọng lên men",
+        "Phân bình thường, không lẫn máu"
+      ],
+      "source": "K04 barem §4.3",
+      "subtopic": "Phân lẫn máu ở ung thư đại tràng trái",
+      "text": "Bệnh nhân nữ 60 tuổi có u đại tràng trái đã xác định qua nội soi, kèm đau quặn theo khung đại tràng và táo bón tăng dần.\nĐặc điểm phân nào sau đây phù hợp nhất với vị trí u của bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-B09",
-      "type": "vignette",
-      "topic": "Biến chứng & Xử trí cấp cứu",
-      "subtopic": "Kỹ thuật nối hồi - đại tràng ngang",
-      "bloom": "hiểu",
+      "bloom": "Understand",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-22 §6.1 & §7.2",
-      "text": "Trong phẫu thuật cấp cứu cắt nửa đại tràng phải do tắc ruột u manh tràng được nối ngay thì đầu, phẫu thuật viên lựa chọn kỹ thuật khâu nối hồi tràng - đại tràng ngang. Tác giả nào đã mô tả kỹ thuật nối tận - bên hoặc bên - bên này trong barem giáo trình?",
-      "options": [
-        "Kỹ thuật Quénu",
-        "Kỹ thuật Schloffer",
-        "Kỹ thuật Hartmann",
-        "Kỹ thuật Dudley - Radilipffe"
+      "explanation": "Sờ thấy khối u bụng gặp ở khoảng 60% bệnh nhân ung thư đại tràng: u đại tràng phải rất dễ sờ thấy do manh tràng nông và khối u thể sùi lớn, còn u đại tràng trái khó sờ thấy hơn vì u nhỏ thâm nhiễm, nằm sâu (barem §4.4).",
+      "id": "K04-25",
+      "option_explanations": [
+        "Sai: u đại tràng phải rất dễ sờ thấy, không phải dấu hiệu hiếm gặp.",
+        "Đúng: sờ thấy khối u bụng gặp ở khoảng 60% bệnh nhân — u phải dễ sờ thấy, u trái khó sờ thấy hơn.",
+        "Sai: u đại tràng trái thường khó sờ thấy, không phải lúc nào cũng sờ thấy u.",
+        "Sai: sờ thấy khối u là dấu hiệu thực thể có giá trị chẩn đoán."
       ],
+      "options": [
+        "Hiếm gặp, dưới 10% bệnh nhân",
+        "Thường gặp, khoảng 60% bệnh nhân",
+        "Luôn gặp ở mọi bệnh nhân",
+        "Không có giá trị chẩn đoán"
+      ],
+      "source": "K04 barem §4.4",
+      "subtopic": "Sờ thấy khối u bụng",
+      "text": "Bệnh nhân nam 60 tuổi có u đại tràng phải, khám bụng sờ thấy một khối u chắc ở hố chậu phải. Một bệnh nhân khác có u đại tràng trái, khám bụng không sờ thấy khối u.\nNhận định nào sau đây đúng nhất về dấu hiệu sờ thấy khối u bụng trong ung thư đại tràng?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng phải rất dễ sờ thấy khối u vì manh tràng nằm nông và khối u thể sùi có kích thước lớn, lồi vào lòng ruột.",
+      "id": "K04-26",
+      "option_explanations": [
+        "Sai: hạ sườn và mào chậu che lấp khối u là lý do khối u đại tràng trái khó sờ thấy.",
+        "Sai: u thể sùi ở đại tràng phải ít gây tắc ruột, không phải lý do khối u dễ sờ thấy.",
+        "Sai: u nhỏ thâm nhiễm nằm sâu sau phúc mạc là lý do khối u đại tràng trái khó sờ thấy.",
+        "Đúng: manh tràng nông, u thể sùi kích thước lớn nên khối u đại tràng phải rất dễ sờ thấy."
+      ],
+      "options": [
+        "Hạ sườn và mào chậu che lấp khối u",
+        "U gây tắc ruột hoàn toàn từ sớm",
+        "U nhỏ thâm nhiễm nằm sâu sau phúc mạc",
+        "Manh tràng nông và u thể sùi kích thước lớn"
+      ],
+      "source": "K04 barem §4.4",
+      "subtopic": "Khối u đại tràng phải dễ sờ thấy",
+      "text": "Bệnh nhân nam 55 tuổi có khối u ở hố chậu phải sờ thấy rõ trên khám bụng, kèm đau âm ỉ mơ hồ vùng hạ sườn phải.\nVì sao khối u ở bệnh nhân này rất dễ sờ thấy trên lâm sàng?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
       "correct": 0,
-      "explanation": "Trong cắt nửa đại tràng phải nối hồi - đại tràng ngang ngay thì đầu, có thể nối tận - bên hoặc bên - bên theo tác giả Quénu. Hartmann và Schloffer dùng cho đại tràng trái; Dudley-Radilipffe là phương pháp rửa ruột trong mổ.",
-      "option_explanations": [
-        "Đúng — Quénu là tác giả mô tả kỹ thuật khâu nối hồi tràng - đại tràng ngang (tận - bên hoặc bên - bên).",
-        "Sai — Kỹ thuật Schloffer là phẫu thuật 3 thì kinh điển dùng cho tắc ruột đại tràng trái.",
-        "Sai — Kỹ thuật Hartmann là cắt u đại tràng trái, đưa đầu trên làm hậu môn nhân tạo và đóng kín mỏm dưới.",
-        "Sai — Dudley - Radilipffe là tên phương pháp rửa sạch lòng đại tràng trên bàn mổ (on-table lavage)."
-      ]
-    },
-    {
-      "id": "SURG22-B10",
-      "type": "vignette",
-      "topic": "Biến chứng & Xử trí cấp cứu",
-      "subtopic": "Xử trí tắc ruột đại tràng trái - Hartmann",
-      "bloom": "phân tích",
       "difficulty": 2,
-      "source": "SURG-22 §6.1",
-      "text": "Bệnh nhân nữ 72 tuổi vào viện vì đau quặn bụng, bí trung đại tiện 3 ngày do khối u thể thắt nhẫn ở đại tràng xích ma gây tắc ruột hoàn toàn. Phẫu thuật viên tiến hành cắt bỏ đoạn ruột chứa u, đưa đầu trên ra làm hậu môn nhân tạo và khâu đóng kín mỏm dưới trực tràng.\nPhương án xử trí cấp cứu này mang tên phẫu thuật nào sau đây?",
-      "options": [
-        "Phẫu thuật nối ngay theo Quénu",
-        "Phẫu thuật ba thì Schloffer",
-        "Phẫu thuật cắt đoạn Hartmann",
-        "Rửa ruột Dudley - Radilipffe"
+      "explanation": "Ung thư đại tràng trái khó sờ thấy khối u hơn vì u nhỏ thâm nhiễm, nằm sâu sau phúc mạc hoặc bị hạ sườn và mào chậu che lấp.",
+      "id": "K04-27",
+      "option_explanations": [
+        "Đúng: u đại tràng trái nhỏ, thâm nhiễm, nằm sâu sau phúc mạc nên khó sờ thấy trên khám bụng.",
+        "Sai: chảy máu rỉ rả kéo dài gây thiếu máu, không giải thích được việc không sờ thấy khối u.",
+        "Sai: vị trí cao hay tắc ruột sớm không phải lý do khiến khối u không sờ thấy được.",
+        "Sai: manh tràng nông và u thể sùi lớn là lý do khối u đại tràng phải dễ sờ thấy, ngược với bệnh cảnh này."
       ],
-      "correct": 2,
-      "explanation": "Phẫu thuật Hartmann: Cắt đoạn đại tràng có u, đưa đầu trên ra làm hậu môn nhân tạo vĩnh viễn hoặc tạm thời, đóng kín đầu dưới (mỏm trực tràng). Nối lại ở thì sau.",
-      "option_explanations": [
-        "Sai — Kỹ thuật Quénu là kỹ thuật khâu nối hồi - đại tràng ngang trong cắt nửa đại tràng phải.",
-        "Sai — Phẫu thuật Schloffer là phẫu thuật 3 thì (thì 1 làm hậu môn nhân tạo trên u, thì 2 cắt u và nối, thì 3 đóng hậu môn nhân tạo).",
-        "Đúng — Cắt đoạn đại tràng có u, đưa đầu trên ra ngoài làm hậu môn nhân tạo và đóng kín mỏm dưới trực tràng chính là phẫu thuật Hartmann.",
-        "Sai — Dudley - Radilipffe là phương pháp bơm rửa đại tràng trên bàn mổ, không phải kỹ thuật cắt đóng mỏm ruột."
-      ]
-    },
-    {
-      "id": "SURG22-B11",
-      "type": "concept",
-      "topic": "Biến chứng & Xử trí cấp cứu",
-      "subtopic": "Phẫu thuật 3 thì Schloffer",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-22 §6.1",
-      "text": "Trong cấp cứu tắc ruột do ung thư đại tràng trái, bệnh nhân được tiến hành can thiệp bước đầu bằng cách mở hậu môn nhân tạo ở đoạn ruột phía trên u để giải áp; dự kiến sau khi ổn định sẽ phẫu thuật cắt bỏ đoạn u và nối lại ở thì 2, sau đó đóng hậu môn nhân tạo ở thì 3.\nChiến lược điều trị ngoại khoa này thuộc về phẫu thuật nào sau đây?",
       "options": [
-        "Phẫu thuật nối ngay theo Quénu",
-        "Phẫu thuật cắt đoạn Hartmann",
-        "Phẫu thuật ba thì Schloffer",
-        "Rửa ruột Dudley - Radilipffe"
+        "U nhỏ thâm nhiễm, nằm sâu sau phúc mạc",
+        "U gây chảy máu rỉ rả kéo dài",
+        "U ở vị trí cao nên gây tắc ruột sớm",
+        "Manh tràng nông và u thể sùi kích thước lớn"
       ],
-      "correct": 2,
-      "explanation": "Phẫu thuật 3 thì Schloffer gồm: Thì 1 làm hậu môn nhân tạo trên u; Thì 2 cắt đoạn ruột có u và nối; Thì 3 đóng hậu môn nhân tạo.",
-      "option_explanations": [
-        "Sai — Quénu là kỹ thuật nối hồi - đại tràng ngang trong mổ đại tràng phải.",
-        "Sai — Phẫu thuật Hartmann cắt u ngay ở thì đầu, đưa đầu trên ra ngoài và đóng mỏm trực tràng.",
-        "Đúng — Phẫu thuật Schloffer là quy trình 3 thì: thì 1 mở hậu môn nhân tạo trên u $\\rightarrow$ thì 2 cắt u và nối $\\rightarrow$ thì 3 đóng hậu môn nhân tạo.",
-        "Sai — Dudley - Radilipffe là phương pháp rửa ruột trong mổ để làm miệng nối ngay thì đầu."
-      ]
+      "source": "K04 barem §4.4",
+      "subtopic": "Khối u đại tràng trái khó sờ thấy",
+      "text": "Bệnh nhân nữ 63 tuổi có u đại tràng xích ma đã xác định, kèm táo bón và đau quặn theo khung đại tràng, nhưng khám bụng nhiều lần đều không sờ thấy khối u.\nGiải thích nào sau đây đúng nhất cho việc không sờ thấy khối u ở bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
     },
     {
-      "id": "SURG22-B12",
-      "type": "vignette",
-      "topic": "Biến chứng & Xử trí cấp cứu",
-      "subtopic": "Rò đại tràng - bàng quang",
-      "bloom": "phân tích",
+      "bloom": "Apply",
+      "correct": 0,
       "difficulty": 2,
-      "source": "SURG-22 §6.2",
-      "text": "Bệnh nhân nam 59 tuổi vào viện vì đái buốt và quan sát thấy nước tiểu có cặn đục lợn cợn màu nâu sẫm, thỉnh thoảng thấy có bọt khí sủi tăm khi đi tiểu (tiểu ra hơi). Bệnh nhân có khối u đại tràng xích ma tiến triển xâm lấn tiểu khung.\nTổn thương bệnh lý nào sau đây giải thích phù hợp nhất cho các triệu chứng trên?",
+      "explanation": "Thiếu máu là dấu hiệu đặc trưng nổi bật của ung thư đại tràng phải: bệnh nhân đến khám vì xanh xao mệt mỏi, hoa mắt chóng mặt dù chưa rõ triệu chứng tiêu hoá, do khối u chảy máu rỉ rả kéo dài.",
+      "id": "K04-28",
+      "option_explanations": [
+        "Đúng: thiếu máu nổi bật, đến khám vì xanh xao mệt mỏi dù chưa rõ triệu chứng tiêu hoá, là bệnh cảnh điển hình của ung thư đại tràng phải.",
+        "Sai: trĩ chảy máu gây máu đỏ tươi nhìn thấy rõ khi đi ngoài, không gây thiếu máu nhược sắc nặng mà không thấy máu tươi.",
+        "Sai: ung thư đại tràng trái thường biểu hiện trước bằng rối loạn lưu thông và phân lẫn máu đỏ tươi, không phải thiếu máu âm thầm nổi bật.",
+        "Sai: viêm dạ dày cấp tính gây đau thượng vị và triệu chứng tiêu hoá rõ, không gây thiếu máu nhược sắc kéo dài âm thầm như bệnh cảnh này."
+      ],
       "options": [
-        "Tắc ruột do thắt nhẫn lòng ruột",
+        "Ung thư đại tràng phải",
+        "Trĩ nội chảy máu",
+        "Ung thư đại tràng trái",
+        "Viêm dạ dày cấp tính"
+      ],
+      "source": "K04 barem §4.5",
+      "subtopic": "Thiếu máu là dấu hiệu nổi bật của ung thư đại tràng phải",
+      "text": "Bệnh nhân nữ 57 tuổi đến khám vì xanh xao, mệt mỏi, hoa mắt chóng mặt kéo dài, chưa thấy rõ triệu chứng tiêu hoá. Xét nghiệm cho thấy thiếu máu nhược sắc.\nChẩn đoán nào sau đây cần nghĩ tới đầu tiên ở bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Ung thư đại tràng gây gầy sút cân nhanh không rõ nguyên nhân, đây là một triệu chứng toàn thân của bệnh, xuất hiện cùng các rối loạn tiêu hoá mà không nhất thiết phải đợi đến khi di căn xa.",
+      "id": "K04-29",
+      "option_explanations": [
+        "Sai: sụt cân nhanh không rõ nguyên nhân có thể gặp ngay trong diễn tiến của ung thư đại tràng, không chỉ khi đã di căn xa.",
+        "Sai: sụt cân nhanh không rõ nguyên nhân gợi ý bệnh ác tính, không loại trừ ung thư đại tràng.",
+        "Đúng: gầy sút cân nhanh không rõ nguyên nhân là triệu chứng toàn thân của ung thư đại tràng.",
+        "Sai: bệnh nhân ăn uống vẫn bình thường nên sụt cân không thể giải thích chỉ bằng chán ăn đơn thuần."
+      ],
+      "options": [
+        "Chỉ xuất hiện khi đã di căn xa",
+        "Giúp loại trừ ung thư đại tràng",
+        "Là triệu chứng toàn thân của ung thư",
+        "Chỉ do chán ăn đơn thuần gây ra"
+      ],
+      "source": "K04 barem §4.5",
+      "subtopic": "Gầy sút cân nhanh không rõ nguyên nhân",
+      "text": "Bệnh nhân nam 59 tuổi đến khám vì sụt cân nhanh 6 kg trong 2 tháng mà không rõ nguyên nhân, ăn uống vẫn bình thường, không sốt, kèm rối loạn thói quen đại tiện mới xuất hiện.\nNhận định nào sau đây đúng nhất về tình trạng sụt cân của bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Ung thư đại tràng có thể gây sốt đơn thuần do hoại tử u hoặc nhiễm trùng quanh u, dễ chẩn đoán nhầm với sốt thương hàn hoặc nhiễm trùng ổ bụng; điều trị thương hàn không đỡ, cấy máu âm tính, kèm sụt cân, rối loạn đại tiện và thiếu máu nhược sắc càng gợi ý ung thư đại tràng.",
+      "id": "K04-30",
+      "option_explanations": [
+        "Đúng: sốt đơn thuần do hoại tử u hoặc nhiễm trùng quanh u, dễ nhầm với thương hàn, kèm sụt cân và rối loạn đại tiện là bệnh cảnh của ung thư đại tràng.",
+        "Sai: viêm gan virus cấp gây sốt kèm vàng da và rối loạn chức năng gan, không phù hợp với bệnh cảnh này.",
+        "Sai: lao phổi hoạt động gây sốt kéo dài nhưng thường kèm triệu chứng hô hấp, không giải thích được rối loạn đại tiện và thiếu máu nhược sắc.",
+        "Sai: thương hàn là chẩn đoán nhầm kinh điển, nhưng điều trị thương hàn không đỡ và cấy máu âm tính không ủng hộ chẩn đoán này."
+      ],
+      "options": [
+        "Ung thư đại tràng",
+        "Viêm gan virus cấp",
+        "Lao phổi hoạt động",
+        "Sốt thương hàn"
+      ],
+      "source": "K04 barem §4.5",
+      "subtopic": "Sốt đơn thuần do hoại tử u",
+      "text": "Bệnh nhân nam 52 tuổi sốt kéo dài 3 tuần, đã điều trị theo hướng thương hàn nhưng không đỡ, cấy máu âm tính, kèm sụt cân, phân lúc lỏng lúc táo và thiếu máu nhược sắc.\nChẩn đoán nào sau đây cần nghĩ tới đầu tiên ở bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng (phải/trái)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Xác định giai đoạn ung thư đại tràng cần dựa vào chụp cắt lớp vi tính và cộng hưởng từ; một số trường hợp có thể dùng PET/CT để xác định di căn xa, chứ PET/CT không phải phương tiện cơ bản cho mọi bệnh nhân ngay từ đầu.",
+      "id": "K04-31",
+      "option_explanations": [
+        "Sai: khám lâm sàng đơn thuần không xác định được mức xâm lấn thành ruột, di căn hạch và di căn xa.",
+        "Đúng: chụp cắt lớp vi tính và cộng hưởng từ là phương tiện cơ bản để xác định giai đoạn ung thư đại tràng.",
+        "Sai: X-quang bụng không chuẩn bị không đủ để xác định mức xâm lấn và di căn để phân giai đoạn.",
+        "Sai: PET/CT chỉ dùng trong một số trường hợp để xác định di căn xa, không phải phương tiện cơ bản cho mọi bệnh nhân."
+      ],
+      "options": [
+        "Chỉ khám lâm sàng đơn thuần",
+        "Chụp cắt lớp vi tính và cộng hưởng từ",
+        "X-quang bụng không chuẩn bị",
+        "PET/CT cho mọi bệnh nhân ngay từ đầu"
+      ],
+      "source": "K04 barem §5",
+      "subtopic": "Phương tiện xác định giai đoạn",
+      "text": "Bệnh nhân nam 64 tuổi đã được chẩn đoán xác định ung thư đại tràng qua sinh thiết, cần xác định giai đoạn bệnh trước khi quyết định điều trị.\nPhương tiện chẩn đoán hình ảnh nào sau đây là cơ bản để xác định giai đoạn bệnh?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Hiện nay sử dụng bản phân loại TNM của AJCC 8th năm 2017 cho ung thư đại trực tràng; Dukes và Astler-Coller là các phân loại cũ hơn, vẫn có giá trị đối chiếu nhưng không phải bản đang dùng.",
+      "id": "K04-32",
+      "option_explanations": [
+        "Đúng: bản phân loại TNM của AJCC 8th năm 2017 là bản đang sử dụng cho ung thư đại trực tràng.",
+        "Sai: phân loại Astler-Coller (Mac) là phân loại sửa đổi từ Dukes, không phải bản phân loại TNM đang dùng hiện nay.",
+        "Sai: barem không nêu phân loại của Tổ chức Y tế Thế giới làm bản phân loại TNM đang dùng cho ung thư đại trực tràng.",
+        "Sai: phân loại Dukes là phân loại lịch sử, không phải bản phân loại TNM đang dùng hiện nay."
+      ],
+      "options": [
+        "Phân loại TNM của AJCC 8th năm 2017",
+        "Phân loại Astler-Coller",
+        "Phân loại của Tổ chức Y tế Thế giới",
+        "Phân loại Dukes cổ điển"
+      ],
+      "source": "K04 barem §5.3",
+      "subtopic": "Bản phân loại TNM đang dùng",
+      "text": "Bệnh nhân nữ 61 tuổi đã mổ cắt đoạn đại tràng do ung thư, kết quả giải phẫu bệnh ghi rõ mức xâm lấn thành ruột, số hạch di căn và tình trạng di căn xa.\nĐể phân giai đoạn TNM cho bệnh nhân này, nên dùng bản phân loại nào hiện nay?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Dukes A là ung thư còn giới hạn ở thành đại tràng nhưng chưa có di căn hạch.",
+      "id": "K04-33",
+      "option_explanations": [
+        "Đúng: u còn giới hạn trong thành đại tràng, chưa có di căn hạch là Dukes A.",
+        "Sai: Dukes B là u đã ra thành ngoài nhưng chưa có di căn hạch vùng.",
+        "Sai: Dukes C là u đã có di căn hạch, dù đã ra hay chưa ra thành ngoài.",
+        "Sai: Dukes D là đã có di căn xa."
+      ],
+      "options": [
+        "Dukes A",
+        "Dukes B",
+        "Dukes C",
+        "Dukes D"
+      ],
+      "source": "K04 barem §5.1",
+      "subtopic": "Dukes A",
+      "text": "Kết quả giải phẫu bệnh sau mổ của một bệnh nhân ung thư đại tràng ghi: khối u còn giới hạn trong thành đại tràng, chưa có di căn hạch vùng.\nPhân loại Dukes nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Dukes B là u đã ra thành ngoài nhưng chưa có di căn hạch vùng.",
+      "id": "K04-34",
+      "option_explanations": [
+        "Sai: Dukes A là ung thư còn giới hạn ở thành đại tràng, chưa có di căn hạch.",
+        "Đúng: u đã ra thành ngoài nhưng chưa có di căn hạch vùng là Dukes B.",
+        "Sai: Dukes C là u đã có di căn hạch, dù đã ra hay chưa ra thành ngoài.",
+        "Sai: Dukes D là đã có di căn xa."
+      ],
+      "options": [
+        "Dukes A",
+        "Dukes B",
+        "Dukes C",
+        "Dukes D"
+      ],
+      "source": "K04 barem §5.1",
+      "subtopic": "Dukes B",
+      "text": "Kết quả giải phẫu bệnh sau mổ của một bệnh nhân ung thư đại tràng ghi: khối u đã xâm lấn ra ngoài thành đại tràng, chưa có di căn hạch vùng.\nPhân loại Dukes nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Dukes C là u đã ra, hoặc chưa ra thành ngoài nhưng có di căn hạch; ở đây u chưa ra thành ngoài nhưng đã có di căn hạch nên vẫn xếp Dukes C, và chính di căn hạch là yếu tố quyết định.",
+      "id": "K04-35",
+      "option_explanations": [
+        "Sai: Dukes A là u còn giới hạn ở thành đại tràng và chưa có di căn hạch.",
+        "Sai: Dukes B là u đã ra thành ngoài nhưng chưa có di căn hạch vùng.",
+        "Đúng: u chưa ra thành ngoài nhưng đã có di căn hạch vẫn là Dukes C, vì di căn hạch quyết định phân loại này.",
+        "Sai: Dukes D là đã có di căn xa, không phải di căn hạch vùng."
+      ],
+      "options": [
+        "Dukes A",
+        "Dukes B",
+        "Dukes C",
+        "Dukes D"
+      ],
+      "source": "K04 barem §5.1",
+      "subtopic": "Dukes C",
+      "text": "Kết quả giải phẫu bệnh sau mổ của một bệnh nhân ung thư đại tràng ghi: khối u còn giới hạn trong thành đại tràng, nhưng đã có di căn hạch vùng.\nPhân loại Dukes nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Dukes D là đã có di căn xa; ở đây bệnh nhân đã có di căn gan nên xếp Dukes D, bất kể mức xâm lấn thành ruột và di căn hạch vùng.",
+      "id": "K04-36",
+      "option_explanations": [
+        "Sai: Dukes A là u còn giới hạn ở thành đại tràng, chưa có di căn hạch.",
+        "Sai: Dukes B là u đã ra thành ngoài nhưng chưa có di căn hạch vùng và chưa có di căn xa.",
+        "Sai: Dukes C là u có di căn hạch nhưng chưa có di căn xa.",
+        "Đúng: đã có di căn xa (di căn gan) là Dukes D."
+      ],
+      "options": [
+        "Dukes A",
+        "Dukes B",
+        "Dukes C",
+        "Dukes D"
+      ],
+      "source": "K04 barem §5.1",
+      "subtopic": "Dukes D",
+      "text": "Bệnh nhân nam 66 tuổi ung thư đại tràng, chụp cắt lớp vi tính phát hiện di căn gan, kết quả giải phẫu bệnh ghi khối u đã xâm lấn ra ngoài thành đại tràng kèm di căn hạch vùng.\nPhân loại Dukes nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Mac A là khối u giới hạn đến niêm mạc, chưa có di căn hạch vùng.",
+      "id": "K04-37",
+      "option_explanations": [
+        "Đúng: khối u giới hạn đến niêm mạc là Mac A.",
+        "Sai: Mac B1 là khối u chưa vượt quá lớp cơ, chưa có di căn hạch vùng.",
+        "Sai: Mac B2 là khối u vượt quá lớp cơ, chưa có di căn hạch vùng.",
+        "Sai: Mac C1 là khối u chưa vượt quá lớp thanh mạc nhưng đã có di căn hạch cạnh trực tràng."
+      ],
+      "options": [
+        "Mac A",
+        "Mac B1",
+        "Mac B2",
+        "Mac C1"
+      ],
+      "source": "K04 barem §5.2",
+      "subtopic": "Mac A theo Astler-Coller",
+      "text": "Kết quả giải phẫu bệnh sau mổ của một bệnh nhân ung thư đại tràng ghi: khối u giới hạn đến lớp niêm mạc, chưa có di căn hạch vùng.\nPhân loại Mac (Astler-Coller) nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Mac B1 là khối u chưa vượt quá lớp cơ, chưa có di căn hạch vùng.",
+      "id": "K04-38",
+      "option_explanations": [
+        "Sai: Mac A là khối u giới hạn đến niêm mạc.",
+        "Đúng: khối u chưa vượt quá lớp cơ, chưa có di căn hạch vùng là Mac B1.",
+        "Sai: Mac B2 là khối u vượt quá lớp cơ, chưa có di căn hạch vùng.",
+        "Sai: Mac C1 là khối u chưa vượt quá lớp thanh mạc nhưng đã có di căn hạch cạnh trực tràng."
+      ],
+      "options": [
+        "Mac A",
+        "Mac B1",
+        "Mac B2",
+        "Mac C1"
+      ],
+      "source": "K04 barem §5.2",
+      "subtopic": "Mac B1 theo Astler-Coller",
+      "text": "Kết quả giải phẫu bệnh sau mổ của một bệnh nhân ung thư đại tràng ghi: khối u chưa vượt quá lớp cơ, chưa có di căn hạch vùng.\nPhân loại Mac (Astler-Coller) nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Mac B2 là khối u vượt quá lớp cơ, chưa có di căn hạch vùng; điểm khác với Mac B1 nằm ở chỗ u đã vượt quá lớp cơ.",
+      "id": "K04-39",
+      "option_explanations": [
+        "Sai: Mac A là khối u giới hạn đến niêm mạc.",
+        "Sai: Mac B1 là khối u chưa vượt quá lớp cơ, chưa có di căn hạch vùng.",
+        "Đúng: khối u vượt quá lớp cơ, chưa có di căn hạch vùng là Mac B2.",
+        "Sai: Mac C1 là khối u chưa vượt quá lớp thanh mạc nhưng đã có di căn hạch cạnh trực tràng."
+      ],
+      "options": [
+        "Mac A",
+        "Mac B1",
+        "Mac B2",
+        "Mac C1"
+      ],
+      "source": "K04 barem §5.2",
+      "subtopic": "Mac B2 theo Astler-Coller",
+      "text": "Kết quả giải phẫu bệnh sau mổ của một bệnh nhân ung thư đại tràng ghi: khối u đã vượt quá lớp cơ, chưa có di căn hạch vùng.\nPhân loại Mac (Astler-Coller) nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Mac C1 là khối u chưa vượt quá lớp thanh mạc, có di căn hạch cạnh trực tràng; yếu tố quyết định là đã có di căn hạch trong khi u chưa vượt quá thanh mạc, nên không còn thuộc nhóm B.",
+      "id": "K04-40",
+      "option_explanations": [
+        "Sai: Mac B2 là khối u vượt quá lớp cơ nhưng chưa có di căn hạch vùng, trong khi bệnh nhân này đã có di căn hạch.",
+        "Đúng: khối u chưa vượt quá lớp thanh mạc, có di căn hạch cạnh trực tràng là Mac C1.",
+        "Sai: Mac C2 là u xâm lấn tới lớp thanh mạc kèm hạch nhóm trung gian, hoặc u vượt quá thanh mạc kèm hạch cạnh đại tràng.",
+        "Sai: Mac D là đã có di căn xa, không phải di căn hạch vùng."
+      ],
+      "options": [
+        "Mac B2",
+        "Mac C1",
+        "Mac C2",
+        "Mac D"
+      ],
+      "source": "K04 barem §5.2",
+      "subtopic": "Mac C1 theo Astler-Coller",
+      "text": "Kết quả giải phẫu bệnh sau mổ của một bệnh nhân ung thư đại tràng ghi: khối u chưa vượt quá lớp thanh mạc, đã có di căn hạch cạnh trực tràng.\nPhân loại Mac (Astler-Coller) nào sau đây phù hợp với bệnh nhân này?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Mac C2 là khối u xâm lấn tới lớp thanh mạc kèm di căn hạch nhóm trung gian, hoặc khối u vượt quá lớp thanh mạc kèm di căn hạch cạnh đại tràng. Trường hợp này u tới thanh mạc và có hạch nhóm trung gian nên là Mac C2.",
+      "id": "K04-41",
+      "option_explanations": [
+        "Mac B2 là u vượt quá lớp cơ nhưng chưa có di căn hạch vùng — sai vì bệnh nhân đã có di căn hạch nhóm trung gian.",
+        "Mac C1 là u chưa vượt quá lớp thanh mạc kèm di căn hạch cạnh trực tràng — sai vì u đã xâm lấn tới lớp thanh mạc và hạch thuộc nhóm trung gian, không phải hạch cạnh trực tràng.",
+        "Đúng: u xâm lấn tới lớp thanh mạc kèm di căn hạch nhóm trung gian là định nghĩa của Mac C2.",
+        "Mac D là đã có di căn xa — sai vì bệnh nhân chưa có di căn xa."
+      ],
+      "options": [
+        "Mac B2",
+        "Mac C1",
+        "Mac C2",
+        "Mac D"
+      ],
+      "source": "Barem K04 §5.2 Astler-Coller",
+      "subtopic": "Astler-Coller: Mac C2",
+      "text": "Bệnh nhân nam 62 tuổi được mổ cắt đoạn đại tràng xích ma vì u. Kết quả giải phẫu bệnh: khối u xâm lấn tới lớp thanh mạc, có di căn hạch nhóm trung gian, chưa có di căn xa.\nTheo phân loại Astler-Coller, trường hợp này thuộc loại nào?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Mac D là đã có di căn xa. Bệnh nhân có di căn gan nên thuộc Mac D, bất kể mức xâm lấn tại chỗ hay tình trạng hạch vùng.",
+      "id": "K04-42",
+      "option_explanations": [
+        "Mac B2 là u vượt quá lớp cơ nhưng chưa có di căn hạch vùng — sai vì đã có di căn xa ở gan.",
+        "Mac C1 là u chưa vượt quá lớp thanh mạc kèm di căn hạch cạnh trực tràng — sai vì đã có di căn xa ở gan.",
+        "Mac C2 là u tới hoặc vượt thanh mạc kèm di căn hạch — sai vì di căn gan là di căn xa, không phải di căn hạch vùng.",
+        "Đúng: có di căn xa (gan) là định nghĩa của Mac D."
+      ],
+      "options": [
+        "Mac B2",
+        "Mac C1",
+        "Mac C2",
+        "Mac D"
+      ],
+      "source": "Barem K04 §5.2 Astler-Coller",
+      "subtopic": "Astler-Coller: Mac D",
+      "text": "Bệnh nhân nữ 55 tuổi có u đại tràng xuống; chụp cắt lớp vi tính phát hiện di căn gan.\nTheo phân loại Astler-Coller, trường hợp này thuộc loại nào?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "T0 là không có bằng chứng u nguyên phát. Ở đây đoạn ruột đã được đánh giá đầy đủ bằng giải phẫu bệnh và không thấy u, nên là T0, khác với Tx là không đánh giá được u nguyên phát.",
+      "id": "K04-43",
+      "option_explanations": [
+        "Tx là không đánh giá được u nguyên phát — sai vì ở đây u đã được đánh giá và kết luận không còn bằng chứng u.",
+        "Đúng: không có bằng chứng u nguyên phát là định nghĩa của T0.",
+        "Tis là ung thư tại chỗ, còn khu trú trong biểu mô hoặc màng đáy — sai vì vẫn có tế bào ung thư tại chỗ, trong khi ở đây không còn bằng chứng u.",
+        "T1 là u xâm lấn lớp dưới niêm mạc — sai vì không còn bằng chứng u nguyên phát."
+      ],
+      "options": [
+        "Loại Tx",
+        "Loại T0",
+        "Loại Tis",
+        "Loại T1"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: Tx và T0",
+      "text": "Bệnh nhân nam 70 tuổi đã cắt polyp đại tràng qua nội soi, sau đó được cắt đoạn đại tràng. Kết quả giải phẫu bệnh đoạn ruột cắt ra không còn bằng chứng u nguyên phát, hạch vùng âm tính.\nPhân loại T cho u nguyên phát trong trường hợp này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Tis là ung thư tại chỗ (carcinoma in situ): tế bào ung thư còn trong biểu mô hoặc màng đáy, chưa xâm lấn xuống dưới.",
+      "id": "K04-44",
+      "option_explanations": [
+        "Đúng: ung thư chỉ trong biểu mô, chưa qua màng đáy là định nghĩa của Tis.",
+        "T1 là u xâm lấn lớp dưới niêm mạc — sai vì tổn thương chưa vượt qua màng đáy.",
+        "T2 là u xâm lấn lớp cơ — sai vì tổn thương chưa tới lớp cơ.",
+        "T3 là u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc — sai vì tổn thương chưa tới lớp cơ."
+      ],
+      "options": [
+        "Loại Tis",
+        "Loại T1",
+        "Loại T2",
+        "Loại T3"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: Tis",
+      "text": "Kết quả giải phẫu bệnh một polyp đại tràng cắt qua nội soi: tế bào ung thư chỉ khu trú trong biểu mô, chưa vượt qua màng đáy.\nPhân loại T cho tổn thương này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "T1 là u xâm lấn lớp dưới niêm mạc. U đã vượt qua màng đáy vào lớp dưới niêm mạc nhưng chưa tới lớp cơ nên là T1.",
+      "id": "K04-45",
+      "option_explanations": [
+        "Tis là ung thư tại chỗ, còn trong biểu mô hoặc màng đáy — sai vì u đã xâm lấn xuống lớp dưới niêm mạc.",
+        "Đúng: u xâm lấn lớp dưới niêm mạc là định nghĩa của T1.",
+        "T2 là u xâm lấn lớp cơ — sai vì u chưa tới lớp cơ.",
+        "T3 là u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc — sai vì u chưa tới lớp cơ."
+      ],
+      "options": [
+        "Loại Tis",
+        "Loại T1",
+        "Loại T2",
+        "Loại T3"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: T1",
+      "text": "Giải phẫu bệnh sau cắt đoạn đại tràng: khối u xâm lấn lớp dưới niêm mạc, chưa tới lớp cơ.\nPhân loại T cho khối u này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "T2 là u xâm lấn lớp cơ. U đã vào lớp cơ nhưng chưa xuyên qua lớp cơ nên là T2.",
+      "id": "K04-46",
+      "option_explanations": [
+        "T1 là u xâm lấn lớp dưới niêm mạc — sai vì u đã vào tới lớp cơ.",
+        "Đúng: u xâm lấn lớp cơ là định nghĩa của T2.",
+        "T3 là u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc — sai vì u chưa xuyên qua lớp cơ.",
+        "T4a là u xâm lấn xuyên qua phúc mạc tạng (thanh mạc) — sai vì u chưa xuyên qua lớp cơ."
+      ],
+      "options": [
+        "Loại T1",
+        "Loại T2",
+        "Loại T3",
+        "Loại T4a"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: T2",
+      "text": "Giải phẫu bệnh sau cắt đoạn đại tràng: khối u xâm lấn lớp cơ của thành đại tràng, chưa xuyên qua lớp cơ.\nPhân loại T cho khối u này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "T3 là u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc hoặc mô quanh đại tràng không có phúc mạc che phủ. U đã qua lớp cơ nhưng chưa qua thanh mạc nên là T3.",
+      "id": "K04-47",
+      "option_explanations": [
+        "T2 là u xâm lấn lớp cơ — sai vì u đã xuyên qua lớp cơ.",
+        "Đúng: u xuyên qua lớp cơ tới lớp dưới thanh mạc là định nghĩa của T3.",
+        "T4a là u xâm lấn xuyên qua phúc mạc tạng (thanh mạc) — sai vì u chưa xuyên qua thanh mạc.",
+        "T4b là u trực tiếp xâm lấn hoặc dính vào cơ quan, cấu trúc kế cận — sai vì u chưa tới thanh mạc và chưa dính cơ quan kế cận."
+      ],
+      "options": [
+        "Loại T2",
+        "Loại T3",
+        "Loại T4a",
+        "Loại T4b"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: T3",
+      "text": "Giải phẫu bệnh sau cắt đoạn đại tràng: khối u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc, chưa xuyên qua thanh mạc.\nPhân loại T cho khối u này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "T4a là u xâm lấn xuyên qua phúc mạc tạng (thanh mạc). U đã qua thanh mạc nhưng chưa dính cơ quan kế cận nên là T4a, chưa phải T4b.",
+      "id": "K04-48",
+      "option_explanations": [
+        "Đúng: u xâm lấn xuyên qua phúc mạc tạng (thanh mạc) là định nghĩa của T4a.",
+        "T3 là u xuyên qua lớp cơ tới lớp dưới thanh mạc — sai vì u đã xuyên qua thanh mạc.",
+        "T4b là u trực tiếp xâm lấn hoặc dính vào cơ quan, cấu trúc kế cận — sai vì u chưa dính cơ quan kế cận.",
+        "T2 là u xâm lấn lớp cơ — sai vì u đã xuyên qua thanh mạc."
+      ],
+      "options": [
+        "Loại T4a",
+        "Loại T3",
+        "Loại T4b",
+        "Loại T2"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: T4a",
+      "text": "Trong mổ thấy khối u đại tràng đã xâm lấn xuyên qua phúc mạc tạng (thanh mạc), chưa dính vào cơ quan kế cận. Giải phẫu bệnh xác nhận u xâm lấn qua thanh mạc.\nPhân loại T cho khối u này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "T4b là u trực tiếp xâm lấn hoặc dính vào các cơ quan, cấu trúc kế cận. U đã xâm lấn vào bàng quang — một cơ quan kế cận — nên là T4b, nặng hơn T4a chỉ xuyên qua thanh mạc.",
+      "id": "K04-49",
+      "option_explanations": [
+        "T2 là u xâm lấn lớp cơ — sai vì u đã xâm lấn ra ngoài đại tràng vào bàng quang.",
+        "T3 là u xuyên qua lớp cơ tới lớp dưới thanh mạc — sai vì u đã xâm lấn vào cơ quan kế cận.",
+        "T4a là u xâm lấn xuyên qua phúc mạc tạng (thanh mạc) — sai vì u không chỉ qua thanh mạc mà đã xâm lấn trực tiếp vào bàng quang.",
+        "Đúng: u trực tiếp xâm lấn cơ quan kế cận (bàng quang) là định nghĩa của T4b."
+      ],
+      "options": [
+        "Loại T2",
+        "Loại T3",
+        "Loại T4a",
+        "Loại T4b"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: T4b",
+      "text": "Trong mổ thấy khối u đại tràng xích ma dính chặt trực tiếp vào bàng quang. Giải phẫu bệnh xác nhận u xâm lấn vào thành bàng quang.\nPhân loại T cho khối u này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nx là không đánh giá được hạch vùng. Hạch không được nạo vét và không đánh giá được nên là Nx; N0 chỉ dùng khi hạch đã được đánh giá và không có di căn.",
+      "id": "K04-50",
+      "option_explanations": [
+        "Đúng: không đánh giá được hạch vùng là định nghĩa của Nx.",
+        "N0 là không di căn hạch vùng — sai vì hạch chưa hề được đánh giá, không thể kết luận không có di căn.",
+        "N1 là di căn 1–3 hạch vùng — sai vì không có bằng chứng di căn hạch.",
+        "N2 là di căn từ 4 hạch vùng trở lên — sai vì không có bằng chứng di căn hạch."
+      ],
+      "options": [
+        "Loại Nx",
+        "Loại N0",
+        "Loại N1",
+        "Loại N2"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: Nx và N0",
+      "text": "Bệnh nhân được cắt đoạn đại tràng vì u, nhưng trong mổ không nạo vét hạch vùng nên giải phẫu bệnh không đánh giá được tình trạng hạch.\nPhân loại N cho trường hợp này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "N1 là di căn 1–3 hạch vùng; trong đó N1a là 1 hạch, N1b là 2–3 hạch. Bệnh nhân di căn 2 hạch nên là N1b.",
+      "id": "K04-51",
+      "option_explanations": [
+        "N1a là di căn 1 hạch vùng — sai vì bệnh nhân có 2 hạch di căn.",
+        "Đúng: di căn 2 hạch vùng thuộc N1b (2–3 hạch).",
+        "N2a là di căn 4–6 hạch vùng — sai vì chỉ có 2 hạch di căn.",
+        "N2b là di căn từ 7 hạch vùng trở lên — sai vì chỉ có 2 hạch di căn."
+      ],
+      "options": [
+        "Loại N1a",
+        "Loại N1b",
+        "Loại N2a",
+        "Loại N2b"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: N1",
+      "text": "Giải phẫu bệnh sau cắt nửa đại tràng phải: di căn 2 hạch vùng, chưa có di căn xa.\nPhân loại N chi tiết cho trường hợp này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "N2 là di căn từ 4 hạch vùng trở lên; trong đó N2a là 4–6 hạch, N2b là từ 7 hạch trở lên. Bệnh nhân di căn 5 hạch nên là N2a.",
+      "id": "K04-52",
+      "option_explanations": [
+        "N1a là di căn 1 hạch vùng — sai vì bệnh nhân có 5 hạch di căn.",
+        "N1b là di căn 2–3 hạch vùng — sai vì bệnh nhân có 5 hạch di căn.",
+        "Đúng: di căn 5 hạch vùng thuộc N2a (4–6 hạch).",
+        "N2b là di căn từ 7 hạch vùng trở lên — sai vì chỉ có 5 hạch di căn."
+      ],
+      "options": [
+        "Loại N1a",
+        "Loại N1b",
+        "Loại N2a",
+        "Loại N2b"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: N2",
+      "text": "Giải phẫu bệnh sau cắt nửa đại tràng trái: di căn 5 hạch vùng, chưa có di căn xa.\nPhân loại N chi tiết cho trường hợp này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "M1 là di căn xa; trong đó M1a là di căn 1 cơ quan, M1b là di căn hơn 1 cơ quan, M1c là di căn phúc mạc. Bệnh nhân chỉ có di căn phúc mạc nên là M1c.",
+      "id": "K04-53",
+      "option_explanations": [
+        "M0 là chưa có di căn xa — sai vì đã có di căn phúc mạc.",
+        "M1a là di căn 1 cơ quan — sai vì di căn phúc mạc được xếp riêng thành M1c, không tính như di căn 1 cơ quan.",
+        "M1b là di căn hơn 1 cơ quan — sai vì chỉ có di căn phúc mạc, không có di căn nhiều cơ quan.",
+        "Đúng: di căn phúc mạc là định nghĩa của M1c."
+      ],
+      "options": [
+        "Loại M0",
+        "Loại M1a",
+        "Loại M1b",
+        "Loại M1c"
+      ],
+      "source": "Barem K04 §5.3 TNM/AJCC",
+      "subtopic": "TNM: M1",
+      "text": "Chụp cắt lớp vi tính sau mổ ung thư đại tràng: có nốt di căn phúc mạc, không thấy di căn ở gan, phổi hay cơ quan khác.\nPhân loại M cho trường hợp này là gì?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Giai đoạn 0 theo AJCC 8th là Tis N0 M0: ung thư tại chỗ, hạch vùng âm tính, không di căn xa. Trường hợp này đủ cả ba điều kiện nên là giai đoạn 0.",
+      "id": "K04-54",
+      "option_explanations": [
+        "Đúng: Tis N0 M0 là giai đoạn 0 theo AJCC 8th.",
+        "Giai đoạn I là T1–T2 N0 M0 — sai vì u chưa xâm lấn tới lớp dưới niêm mạc hay lớp cơ.",
+        "Giai đoạn II là T3–T4 N0 M0 — sai vì u chưa xâm lấn qua lớp cơ.",
+        "Giai đoạn III là mọi T, N1–N2, M0 — sai vì hạch vùng âm tính, không có di căn hạch."
+      ],
+      "options": [
+        "Giai đoạn 0",
+        "Giai đoạn I",
+        "Giai đoạn II",
+        "Giai đoạn III"
+      ],
+      "source": "Barem K04 §5.3 AJCC 8th",
+      "subtopic": "AJCC 8th: giai đoạn 0",
+      "text": "Giải phẫu bệnh sau cắt polyp đại tràng: ung thư tại chỗ, chỉ khu trú trong biểu mô; hạch vùng âm tính; không có di căn xa.\nTheo AJCC 8th, trường hợp này thuộc giai đoạn lâm sàng nào?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Giai đoạn I theo AJCC 8th là T1–T2 N0 M0, tương đương Dukes A / Mac A, B1. Trường hợp này T2 N0 M0 nên là giai đoạn I.",
+      "id": "K04-55",
+      "option_explanations": [
+        "Giai đoạn 0 là Tis N0 M0 — sai vì u đã xâm lấn tới lớp cơ, không còn là ung thư tại chỗ.",
+        "Đúng: T2 N0 M0 là giai đoạn I theo AJCC 8th.",
+        "Giai đoạn II là T3–T4 N0 M0 — sai vì u chưa xuyên qua lớp cơ.",
+        "Giai đoạn III là mọi T, N1–N2, M0 — sai vì hạch vùng âm tính."
+      ],
+      "options": [
+        "Giai đoạn 0",
+        "Giai đoạn I",
+        "Giai đoạn II",
+        "Giai đoạn III"
+      ],
+      "source": "Barem K04 §5.3 AJCC 8th",
+      "subtopic": "AJCC 8th: giai đoạn I",
+      "text": "Giải phẫu bệnh sau cắt đoạn đại tràng: u xâm lấn lớp cơ (T2), hạch vùng âm tính (N0), không di căn xa (M0).\nTheo AJCC 8th, trường hợp này thuộc giai đoạn lâm sàng nào?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Giai đoạn II theo AJCC 8th là T3–T4 N0 M0, tương đương Dukes B / Mac B2. Trường hợp này T3 N0 M0 nên là giai đoạn II.",
+      "id": "K04-56",
+      "option_explanations": [
+        "Giai đoạn I là T1–T2 N0 M0 — sai vì u đã xuyên qua lớp cơ tới lớp dưới thanh mạc.",
+        "Đúng: T3 N0 M0 là giai đoạn II theo AJCC 8th.",
+        "Giai đoạn III là mọi T, N1–N2, M0 — sai vì hạch vùng âm tính.",
+        "Giai đoạn IV là mọi T, mọi N, M1 — sai vì không có di căn xa."
+      ],
+      "options": [
+        "Giai đoạn I",
+        "Giai đoạn II",
+        "Giai đoạn III",
+        "Giai đoạn IV"
+      ],
+      "source": "Barem K04 §5.3 AJCC 8th",
+      "subtopic": "AJCC 8th: giai đoạn II",
+      "text": "Giải phẫu bệnh sau cắt đoạn đại tràng: u xâm lấn xuyên qua lớp cơ tới lớp dưới thanh mạc (T3), hạch vùng âm tính (N0), không di căn xa (M0).\nTheo AJCC 8th, trường hợp này thuộc giai đoạn lâm sàng nào?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Giai đoạn III theo AJCC 8th là mọi T, N1–N2, M0, tương đương Dukes C / Mac C1, C2. Chỉ cần có di căn hạch vùng (N1–N2) mà chưa có di căn xa thì đã là giai đoạn III, bất kể T là bao nhiêu.",
+      "id": "K04-57",
+      "option_explanations": [
+        "Giai đoạn I là T1–T2 N0 M0 — sai vì đã có di căn hạch vùng.",
+        "Giai đoạn II là T3–T4 N0 M0 — sai vì đã có di căn hạch vùng (N2).",
+        "Đúng: mọi T, N1–N2, M0 là giai đoạn III theo AJCC 8th.",
+        "Giai đoạn IV là mọi T, mọi N, M1 — sai vì không có di căn xa."
+      ],
+      "options": [
+        "Giai đoạn I",
+        "Giai đoạn II",
+        "Giai đoạn III",
+        "Giai đoạn IV"
+      ],
+      "source": "Barem K04 §5.3 AJCC 8th",
+      "subtopic": "AJCC 8th: giai đoạn III",
+      "text": "Giải phẫu bệnh sau cắt đoạn đại tràng: u xâm lấn xuyên qua lớp cơ (T3), di căn 5 hạch vùng (N2), không di căn xa (M0).\nTheo AJCC 8th, trường hợp này thuộc giai đoạn lâm sàng nào?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Giai đoạn IV theo AJCC 8th là mọi T, mọi N, M1, tương đương Dukes D / Mac D. Chỉ cần có di căn xa (M1) thì đã là giai đoạn IV, bất kể T và N.",
+      "id": "K04-58",
+      "option_explanations": [
+        "Giai đoạn I là T1–T2 N0 M0 — sai vì đã có di căn xa.",
+        "Giai đoạn II là T3–T4 N0 M0 — sai vì đã có di căn xa.",
+        "Giai đoạn III là mọi T, N1–N2, M0 — sai vì đã có di căn xa (M1), không phải M0.",
+        "Đúng: mọi T, mọi N, M1 là giai đoạn IV theo AJCC 8th."
+      ],
+      "options": [
+        "Giai đoạn I",
+        "Giai đoạn II",
+        "Giai đoạn III",
+        "Giai đoạn IV"
+      ],
+      "source": "Barem K04 §5.3 AJCC 8th",
+      "subtopic": "AJCC 8th: giai đoạn IV",
+      "text": "Bệnh nhân u đại tràng xích ma; chụp cắt lớp vi tính phát hiện di căn gan (M1).\nTheo AJCC 8th, trường hợp này thuộc giai đoạn lâm sàng nào?",
+      "topic": "Phân loại giai đoạn (Dukes, Astler-Coller, TNM/AJCC)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Tắc ruột là biến chứng của ung thư đại tràng, gặp ở đại tràng trái nhiều hơn đại tràng phải; u xích ma thể thắt nhẫn làm hẹp lòng ruột gây tắc. Bụng chướng, đau quặn theo khung đại tràng, nôn, không trung tiện và không đi ngoài là bệnh cảnh tắc ruột điển hình.",
+      "id": "K04-59",
+      "option_explanations": [
+        "Thủng u gây viêm phúc mạc toàn thể biểu hiện đau bụng dữ dội và viêm phúc mạc — sai vì bệnh nhân không có dấu hiệu viêm phúc mạc.",
+        "Rò đại tràng vào bàng quang biểu hiện tiểu ra hơi và phân trong nước tiểu — sai vì bệnh nhân không có triệu chứng tiết niệu.",
+        "Chảy máu tiêu hoá dữ dội do hoại tử u ít gặp hơn chảy máu rỉ rả — sai vì bệnh nhân không có biểu hiện xuất huyết tiêu hoá.",
+        "Đúng: u xích ma hẹp lòng ruột kèm bụng chướng, nôn, không trung tiện là tắc ruột; tắc ruột gặp ở đại tràng trái nhiều hơn."
+      ],
+      "options": [
         "Thủng u gây viêm phúc mạc toàn thể",
-        "Chảy máu hoại tử u rỉ rả kéo dài",
-        "Rò u vào lòng bàng quang"
+        "Rò đại tràng vào bàng quang",
+        "Chảy máu tiêu hoá dữ dội do hoại tử u",
+        "Tắc ruột do u chèn ép lòng đại tràng"
       ],
-      "correct": 3,
-      "explanation": "Theo barem mục 6.2: Biến chứng rò đại tràng vào bàng quang biểu hiện điển hình bằng triệu chứng tiểu ra hơi (pneumaturia) và phân trong nước tiểu (fecaluria).",
+      "source": "Barem K04 §6.1 Biến chứng tắc ruột",
+      "subtopic": "Biến chứng tắc ruột",
+      "text": "Bệnh nhân nam 68 tuổi có u đại tràng xích ma, đến viện vì bụng chướng dần, đau quặn theo khung đại tràng, nôn nhiều, 2 ngày không trung tiện và không đi ngoài được.\nBiến chứng nào sau đây phù hợp nhất với bệnh cảnh này?",
+      "topic": "Tiến triển & Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Tắc ruột do ung thư đại tràng phải, nếu toàn trạng cho phép thì cắt nửa đại tràng phải và nối hồi – đại tràng ngang ngay thì đầu (nối tận-bên hoặc bên-bên theo Quénu). Bệnh nhân toàn trạng tốt, không viêm phúc mạc nặng nên nối ngay thì đầu được.",
+      "id": "K04-60",
       "option_explanations": [
-        "Sai — Tắc ruột biểu hiện bằng đau quặn cơn, nôn, bí trung đại tiện và chướng bụng.",
-        "Sai — Thủng u gây hội chứng viêm phúc mạc toàn thể với đau dữ dội và co cứng thành bụng.",
-        "Sai — Chảy máu rỉ rả kéo dài gây thiếu máu nhược sắc hoặc phân đen/máu bầm, không gây tiểu ra hơi.",
-        "Đúng — Rò u vào bàng quang tạo đường thông khí và cặn phân từ ruột sang dòng nước tiểu (tiểu ra hơi, phân trong nước tiểu)."
+        "Phẫu thuật Hartmann là phương án cho tắc ruột đại tràng trái, không nối ngay thì đầu vì tỉ lệ bục miệng nối rất cao — sai vì đây là tắc ruột đại tràng phải.",
+        "Cắt u, đưa 2 đầu ra ngoài làm hậu môn nhân tạo, nối lại thì 2 là phương án khi bệnh nhân quá yếu hoặc viêm phúc mạc nặng — sai vì bệnh nhân toàn trạng tốt.",
+        "Đúng: tắc ruột đại tràng phải, toàn trạng cho phép thì cắt nửa đại tràng phải và nối hồi – đại tràng ngang ngay thì đầu.",
+        "Phẫu thuật 3 thì là phương án cho tắc ruột đại tràng trái — sai vì đây là tắc ruột đại tràng phải và toàn trạng cho phép nối ngay."
+      ],
+      "options": [
+        "Cắt đoạn đại tràng có u, làm hậu môn nhân tạo (Hartmann)",
+        "Cắt u, đưa 2 đầu ra ngoài làm hậu môn nhân tạo, nối lại thì 2",
+        "Cắt nửa đại tràng phải, nối hồi – đại tràng ngang ngay thì đầu",
+        "Làm hậu môn nhân tạo trên u, cắt u thì 2, đóng hậu môn thì 3"
+      ],
+      "source": "Barem K04 §6.1 Biến chứng tắc ruột",
+      "subtopic": "Xử trí tắc ruột đại tràng phải",
+      "text": "Bệnh nhân nam 58 tuổi vào viện vì tắc ruột do u manh tràng. Toàn trạng còn tốt, không có dấu hiệu viêm phúc mạc nặng, huyết động ổn định.\nPhương án mổ thì đầu phù hợp nhất cho bệnh nhân này là gì?",
+      "topic": "Tiến triển & Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "id": "K04-61",
+      "type": "vignette",
+      "topic": "Tiến triển & Biến chứng",
+      "subtopic": "Tắc ruột đại tràng phải ở bệnh nhân yếu, viêm phúc mạc nặng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §6.1",
+      "text": "Bệnh nhân nam 72 tuổi, ung thư đại tràng phải gây tắc ruột, toàn trạng suy kiệt, huyết áp thấp, bụng chướng căng kèm dấu hiệu viêm phúc mạc nặng.\nPhương án xử trí cấp cứu nào sau đây phù hợp nhất?",
+      "options": [
+        "Cắt u, đưa 2 đầu ra ngoài, nối lại ở thì 2",
+        "Làm hậu môn nhân tạo trên u, cắt u thì sau",
+        "Cắt đoạn có u, đưa đầu trên ra, đóng đầu dưới",
+        "Cắt nửa đại tràng phải và nối ngay thì đầu"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §6.1, tắc ruột do ung thư đại tràng phải mà bệnh nhân quá yếu hoặc viêm phúc mạc nặng thì cắt u, đưa 2 đầu ra ngoài làm hậu môn nhân tạo, nối lại ở thì 2; không nối ngay thì đầu trong tình trạng này.",
+      "option_explanations": [
+        "Đúng: cắt u, đưa 2 đầu ra ngoài làm hậu môn nhân tạo và nối lại thì 2 là xử trí barem nêu cho tắc ruột đại tràng phải ở bệnh nhân quá yếu hoặc viêm phúc mạc nặng.",
+        "Làm hậu môn nhân tạo trên u rồi cắt u thì sau là thì 1 của phẫu thuật 3 thì (Schloffer) cho tắc ruột đại tràng trái, không phải phương án cho đại tràng phải ở đây.",
+        "Đưa đầu trên ra và đóng kín đầu dưới là phẫu thuật Hartmann cho tắc ruột đại tràng trái, không phải phương án barem nêu cho đại tràng phải ở bệnh nhân yếu.",
+        "Nối ngay thì đầu chỉ áp dụng khi toàn trạng cho phép; bệnh nhân này quá yếu và viêm phúc mạc nặng nên không nối ngay được."
       ]
     },
     {
-      "id": "SURG22-B13",
-      "type": "concept",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Chuẩn bị ruột bằng Fortrans",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-22 §7.1",
-      "text": "Trong chuẩn bị bệnh nhân trước mổ phiên ung thư đại tràng, một gói thuốc tẩy ruột Fortrans tiêu chuẩn (chứa Polyethyleneglycol 4000 cùng các muối điện giải) có khối lượng hoạt chất chính là bao nhiêu?",
+      "id": "K04-62",
+      "type": "vignette",
+      "topic": "Tiến triển & Biến chứng",
+      "subtopic": "Tắc ruột đại tràng trái: không nối ngay thì đầu",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K04 §6.1",
+      "text": "Bệnh nhân nữ 65 tuổi, ung thư đại tràng xích ma gây tắc ruột hoàn toàn, bụng chướng nhiều, phân ứ đọng bẩn trong lòng đại tràng trái, thành ruột mỏng.\nPhương án mổ nào sau đây phù hợp nhất?",
       "options": [
-        "Khối lượng 32 gam",
-        "Khối lượng 96 gam",
-        "Khối lượng 64 gam",
-        "Khối lượng 128 gam"
+        "Cắt u, đưa 2 đầu ra ngoài, nối thì 2",
+        "Cắt toàn bộ đại tràng, nối ngay thì đầu",
+        "Cắt đoạn đại tràng có u và nối ngay thì đầu",
+        "Cắt u, mổ 2 hoặc 3 thì, không nối ngay thì đầu"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.1, tắc ruột đại tràng trái có thành ruột mỏng, ứ đọng nhiều phân bẩn và vi khuẩn nên không nên nối ngay thì đầu vì tỉ lệ bục miệng nối rất cao; thường mổ 2 hoặc 3 thì.",
+      "option_explanations": [
+        "Đưa 2 đầu ra ngoài làm hậu môn nhân tạo rồi nối lại thì 2 là phương án barem nêu cho tắc ruột đại tràng phải ở bệnh nhân yếu, không phải cho đại tràng trái.",
+        "Cắt toàn bộ đại tràng kèm nối ngay thì đầu vẫn là nối ngay trên đại tràng trái bẩn và mỏng nên vẫn chịu nguy cơ bục miệng nối rất cao, không phải phương án barem nêu.",
+        "Nối ngay thì đầu ở đại tràng trái đang tắc là sai vì thành ruột mỏng và phân bẩn làm tỉ lệ bục miệng nối rất cao.",
+        "Đúng: cắt u và mổ nhiều thì, không nối ngay thì đầu là xử trí barem nêu cho tắc ruột do ung thư đại tràng trái."
+      ]
+    },
+    {
+      "id": "K04-63",
+      "type": "vignette",
+      "topic": "Tiến triển & Biến chứng",
+      "subtopic": "Phẫu thuật Hartmann trong tắc ruột đại tràng trái",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §6.1",
+      "text": "Bệnh nhân nam 58 tuổi, ung thư đại tràng xích ma gây tắc ruột, phẫu thuật viên quyết định mổ nhiều thì theo phương pháp Hartmann.\nPhương án mổ nào sau đây mô tả đúng phẫu thuật Hartmann?",
+      "options": [
+        "Làm hậu môn nhân tạo trên u, cắt u thì sau",
+        "Cắt đoạn đại tràng có u và nối ngay thì đầu",
+        "Cắt u, đưa 2 đầu ra ngoài, nối lại thì 2",
+        "Cắt đoạn có u, đưa đầu trên ra, đóng đầu dưới"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.1, phẫu thuật Hartmann là cắt đoạn đại tràng có u, đưa đầu trên ra làm hậu môn nhân tạo vĩnh viễn hoặc tạm thời, đóng kín đầu dưới (mỏm trực tràng); nối lại ở thì sau.",
+      "option_explanations": [
+        "Làm hậu môn nhân tạo trên u rồi cắt u thì sau là thì 1 của phẫu thuật 3 thì (Schloffer), không phải Hartmann.",
+        "Nối ngay thì đầu trái với nguyên tắc của Hartmann và trái với khuyến cáo không nối ngay trong tắc ruột đại tràng trái.",
+        "Đưa 2 đầu ra ngoài rồi nối lại thì 2 là phương án cho tắc ruột đại tràng phải ở bệnh nhân yếu, không phải Hartmann.",
+        "Đúng: cắt đoạn có u, đưa đầu trên ra làm hậu môn nhân tạo, đóng kín đầu dưới (mỏm trực tràng) và nối lại thì sau chính là phẫu thuật Hartmann."
+      ]
+    },
+    {
+      "id": "K04-64",
+      "type": "vignette",
+      "topic": "Tiến triển & Biến chứng",
+      "subtopic": "Phẫu thuật 3 thì (Schloffer): thì 1",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §6.1",
+      "text": "Bệnh nhân nữ 70 tuổi, ung thư đại tràng xuống gây tắc ruột, phẫu thuật viên quyết định mổ theo phẫu thuật 3 thì (Schloffer).\nThì 1 của phẫu thuật này là gì?",
+      "options": [
+        "Nối đại tràng với trực tràng",
+        "Cắt đoạn đại tràng có u và nối",
+        "Đóng hậu môn nhân tạo lại",
+        "Làm hậu môn nhân tạo trên u"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.1, phẫu thuật 3 thì (Schloffer) gồm: thì 1 làm hậu môn nhân tạo trên u, thì 2 cắt đoạn ruột có u và nối, thì 3 đóng hậu môn nhân tạo.",
+      "option_explanations": [
+        "Nối đại tràng với trực tràng thuộc thì 2, sau khi đã làm hậu môn nhân tạo giải áp ở thì 1.",
+        "Cắt đoạn ruột có u kèm nối là thì 2 của phẫu thuật 3 thì, không phải thì 1.",
+        "Đóng hậu môn nhân tạo là thì 3, bước cuối cùng sau khi đã cắt u và nối.",
+        "Đúng: thì 1 của phẫu thuật 3 thì (Schloffer) là làm hậu môn nhân tạo trên u để giải áp trước khi cắt u ở thì sau."
+      ]
+    },
+    {
+      "id": "K04-65",
+      "type": "vignette",
+      "topic": "Tiến triển & Biến chứng",
+      "subtopic": "Thủng u gây viêm phúc mạc",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem K04 §6.2",
+      "text": "Bệnh nhân nam 60 tuổi đã biết ung thư đại tràng, đột ngột đau bụng dữ dội, bụng cứng như gỗ, ấn đau khắp bụng, sốt cao, mạch nhanh.\nBiến chứng nào sau đây phù hợp nhất?",
+      "options": [
+        "Rò đại tràng vào bàng quang",
+        "Chảy máu tiêu hoá do hoại tử u",
+        "Tắc ruột do khối u đại tràng",
+        "Thủng u gây viêm phúc mạc toàn thể"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.2, thủng u gây viêm phúc mạc biểu hiện bằng đau bụng dữ dội, viêm phúc mạc toàn thể hoặc áp xe quanh u; bụng cứng và đau khắp bụng phù hợp với viêm phúc mạc toàn thể.",
+      "option_explanations": [
+        "Rò vào bàng quang biểu hiện bằng tiểu ra hơi và phân trong nước tiểu, không gây viêm phúc mạc toàn thể.",
+        "Chảy máu do hoại tử u biểu hiện bằng đi ngoài ra máu, không phải bằng bụng cứng và đau khắp bụng.",
+        "Tắc ruột gây chướng bụng, nôn và bí trung tiện chứ không gây bụng cứng như gỗ với đau khắp bụng như viêm phúc mạc toàn thể.",
+        "Đúng: đau bụng dữ dội đột ngột kèm bụng cứng, ấn đau khắp bụng là biểu hiện thủng u gây viêm phúc mạc toàn thể theo barem."
+      ]
+    },
+    {
+      "id": "K04-66",
+      "type": "vignette",
+      "topic": "Tiến triển & Biến chứng",
+      "subtopic": "Chảy máu tiêu hoá do hoại tử u",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K04 §6.2",
+      "text": "Bệnh nhân nữ 55 tuổi, ung thư đại tràng đã chẩn đoán, đột ngột đi ngoài ra máu đỏ lượng lớn nhiều lần trong vài giờ, hoa mắt, huyết áp tụt, hemoglobin giảm nhanh.\nNguyên nhân chảy máu nào sau đây phù hợp nhất?",
+      "options": [
+        "Chảy máu dữ dội do hoại tử u",
+        "Chảy máu rỉ rả kéo dài do thể loét",
+        "Tắc ruột do u thể thắt nhẫn gây hẹp",
+        "Thủng u gây viêm phúc mạc toàn thể"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §6.2, chảy máu tiêu hoá do hoại tử u có thể chảy máu dữ dội, nhưng ít gặp hơn chảy máu rỉ rả; cơn chảy máu ồ ạt cấp tính với tụt huyết áp phù hợp với chảy máu dữ dội do hoại tử u.",
+      "option_explanations": [
+        "Đúng: chảy máu lượng lớn đột ngột kèm tụt huyết áp phù hợp với chảy máu dữ dội do hoại tử u mà barem mô tả.",
+        "Chảy máu rỉ rả do thể loét diễn tiến kéo dài, gây thiếu máu mạn tính chứ không gây chảy máu ồ ạt cấp tính với tụt huyết áp trong vài giờ.",
+        "Tắc ruột do u thể thắt nhẫn gây chướng bụng, nôn và bí trung tiện chứ không gây chảy máu ồ ạt cấp tính.",
+        "Thủng u gây viêm phúc mạc biểu hiện bằng đau bụng dữ dội và bụng cứng, không phải bằng đi ngoài ra máu lượng lớn."
+      ]
+    },
+    {
+      "id": "K04-67",
+      "type": "vignette",
+      "topic": "Tiến triển & Biến chứng",
+      "subtopic": "Rò đại tràng vào bàng quang",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §6.2",
+      "text": "Bệnh nhân nam 62 tuổi, ung thư đại tràng xích ma, nhiều tháng nay viêm đường tiết niệu tái phát, nước tiểu có bọt khí và lẫn các hạt phân.\nRò đại tràng vào cơ quan nào sau đây phù hợp nhất?",
+      "options": [
+        "Thủng u gây áp xe quanh u",
+        "Rò đại tràng vào âm đạo",
+        "Rò đại tràng vào bàng quang",
+        "Rò đại tràng ra thành bụng"
       ],
       "correct": 2,
-      "explanation": "Theo barem mục 7.1: Gói Fortrans chứa Polyethyleneglycol 4000 có khối lượng 64g, kết hợp Natri sulfat, Natri bicarbonat, Natri clorua, Kali clorua.",
+      "explanation": "Theo barem §6.2, rò đại tràng vào bàng quang biểu hiện bằng tiểu ra hơi và phân trong nước tiểu; bọt khí và hạt phân trong nước tiểu phù hợp với rò đại tràng – bàng quang.",
       "option_explanations": [
-        "Sai — Khối lượng 32 gam chỉ bằng một nửa hàm lượng chuẩn của gói Fortrans.",
-        "Sai — Khối lượng 96 gam không đúng với quy cách đóng gói dược dụng chuẩn.",
-        "Đúng — Barem ghi rõ: Fortrans chứa Polyethyleneglycol 4000: 64g.",
-        "Sai — Khối lượng 128 gam tương đương liều lượng của 2 gói Fortrans gộp lại."
+        "Thủng u gây áp xe quanh u biểu hiện bằng đau và viêm phúc mạc khu trú, không gây bọt khí và phân trong nước tiểu.",
+        "Rò vào âm đạo gây ra phân qua đường âm đạo, không gây bọt khí và phân trong nước tiểu.",
+        "Đúng: tiểu ra hơi và phân trong nước tiểu là biểu hiện barem nêu của rò đại tràng vào bàng quang.",
+        "Rò ra thành bụng gây rò phân qua da thành bụng, không gây bọt khí và phân trong nước tiểu."
       ]
     },
     {
-      "id": "SURG22-B14",
-      "type": "concept",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "So sánh Fortrans với Manitol 10%",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-22 §7.1",
-      "text": "Bệnh nhân được chỉ định chuẩn bị đại tràng trước mổ phiên. Bác sĩ giải thích lý do lựa chọn dung dịch Fortrans thay vì dung dịch Manitol 10% kinh điển trước đây. Dung dịch Manitol 10% có nhược điểm nào sau đây so với Fortrans theo barem giáo trình?",
-      "options": [
-        "Tăng đông máu và huyết khối tĩnh mạch cửa",
-        "Làm giảm thể tích lòng ruột và teo niêm mạc",
-        "Gây co thắt mạch mạc treo và hoại tử ruột",
-        "Gây rối loạn điện giải và phù nề niêm mạc"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem mục 7.1: Fortrans không gây rối loạn nước điện giải và không làm phù nề niêm mạc ruột như Manitol 10%. Manitol 10% gây rối loạn nước điện giải và làm phù nề niêm mạc ruột.",
-      "option_explanations": [
-        "Sai — Manitol không gây cơ chế tăng đông hay huyết khối tĩnh mạch cửa trong quá trình rửa ruột.",
-        "Sai — Manitol là dung dịch ưu trương kéo nước vào lòng ruột làm ruột căng dãn ứ dịch chứ không làm teo niêm mạc.",
-        "Sai — Manitol không có cơ chế gây co thắt mạch mạc treo trực tiếp hay hoại tử thiếu máu thành ruột.",
-        "Đúng — Barem ghi rõ Manitol 10% gây rối loạn nước điện giải và làm phù nề niêm mạc ruột (trong khi Fortrans không gây các biến chứng này)."
-      ]
-    },
-    {
-      "id": "SURG22-B15",
-      "type": "concept",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Rửa ruột trên bàn mổ Dudley - Radilipffe",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-22 §7.1",
-      "text": "Trong phẫu thuật cấp cứu tắc ruột đại tràng khi phẫu thuật viên cân nhắc làm miệng nối ngay thì đầu, kỹ thuật đưa ống thông qua manh tràng hoặc ruột thừa để bơm rửa sạch lòng khung đại tràng trước khi khâu nối mang tên phương pháp nào sau đây?",
-      "options": [
-        "Phương pháp nối Quénu",
-        "Phẫu thuật cắt Hartmann",
-        "Phẫu thuật Schloffer",
-        "Rửa ruột Dudley - Radilipffe"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem mục 7.1: Rửa đại tràng trong mổ (On-table lavage) khi mổ cấp cứu tắc ruột cần nối ngay, đưa ống thông qua manh tràng/ruột thừa bơm rửa sạch khung đại tràng trước khi khâu nối mang tên phương pháp Dudley - Radilipffe.",
-      "option_explanations": [
-        "Sai — Quénu là kỹ thuật khâu nối hồi - đại tràng ngang tận - bên hoặc bên - bên.",
-        "Sai — Hartmann là phẫu thuật cắt u đại tràng trái làm hậu môn nhân tạo và đóng mỏm trực tràng.",
-        "Sai — Schloffer là phẫu thuật 3 thì (làm HMNT trên u $\\rightarrow$ cắt u và nối $\\rightarrow$ đóng HMNT).",
-        "Đúng — Dudley - Radilipffe là phương pháp bơm rửa sạch lòng đại tràng trên bàn mổ qua manh tràng hoặc ruột thừa."
-      ]
-    },
-    {
-      "id": "SURG22-B16",
+      "id": "K04-68",
       "type": "vignette",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Phạm vi cắt nửa đại tràng phải",
-      "bloom": "vận dụng",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Chuẩn bị trước mổ phiên: bồi phụ nước điện giải, truyền máu",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-22 §7.2",
-      "text": "Bệnh nhân nam 63 tuổi được chỉ định phẫu thuật cắt nửa đại tràng phải triệt căn do ung thư biểu mô tuyến đại tràng lên. Để đảm bảo tính triệt căn về mặt ung thư học, phạm vi cắt bỏ ruột non kèm theo ở đoạn cuối hồi tràng cần đạt mốc độ dài nào sau đây?",
+      "source": "Barem K04 §7.1",
+      "text": "Bệnh nhân nam 66 tuổi, ung thư đại tràng, chuẩn bị mổ phiên, da xanh, mệt nhiều, xét nghiệm cho thấy thiếu máu nặng và mất nước điện giải.\nChuẩn bị trước mổ nào sau đây cần ưu tiên?",
       "options": [
-        "Cắt bỏ đoạn dài 20 đến 30 cm",
-        "Cắt bỏ đoạn dài 5 đến 10 cm",
-        "Cắt bỏ đoạn dài 50 đến 60 cm",
-        "Cắt bỏ đoạn dài 80 đến 100 cm"
+        "Dùng kháng sinh đường ruột dự phòng",
+        "Làm sạch đại tràng bằng Fortrans",
+        "Bồi phụ điện giải và truyền máu",
+        "Ăn không bã 2–3 ngày trước mổ"
       ],
-      "correct": 0,
-      "explanation": "Theo barem mục 7.2: Phạm vi cắt nửa đại tràng phải gồm 20 - 30 cm đoạn cuối hồi tràng, toàn bộ manh tràng, đại tràng lên, góc gan và nửa phải đại tràng ngang, nạo vét hạch dọc động mạch hồi - đại tràng, đại tràng phải và nhánh phải động mạch đại tràng giữa.",
+      "correct": 2,
+      "explanation": "Theo barem §7.1, trước mổ phiên ung thư đại tràng cần bồi phụ nước điện giải và truyền máu nếu thiếu máu nặng; đây là bước xử trí trực tiếp tình trạng thiếu máu nặng và mất nước điện giải của bệnh nhân này.",
       "option_explanations": [
-        "Đúng — Barem quy định phạm vi cắt bỏ ruột non kèm theo là 20 - 30 cm đoạn cuối hồi tràng.",
-        "Sai — Chiều dài 5 - 10 cm là quá ngắn, không đảm bảo vét sạch chặng hạch mạc treo hồi - manh tràng.",
-        "Sai — Chiều dài 50 - 60 cm là quá dài không cần thiết, làm mất nhiều diện tích hấp thu muối mật và vitamin B12.",
-        "Sai — Chiều dài 80 - 100 cm cắt bỏ gần như toàn bộ hồi tràng dẫn đến hội chứng ruột ngắn suy dinh dưỡng nặng."
+        "Kháng sinh đường ruột dự phòng nhiễm khuẩn, không sửa được thiếu máu nặng và mất nước điện giải.",
+        "Fortrans làm sạch đại tràng, không sửa được thiếu máu nặng và mất nước điện giải.",
+        "Đúng: bồi phụ nước điện giải và truyền máu nếu thiếu máu nặng là bước chuẩn bị trước mổ phiên barem nêu cho tình trạng này.",
+        "Ăn không bã là bước làm sạch đại tràng, không sửa được thiếu máu nặng và mất nước điện giải."
       ]
     },
     {
-      "id": "SURG22-B17",
+      "id": "K04-69",
       "type": "vignette",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Cắt nửa đại tràng trái và mạch máu",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-22 §7.2",
-      "text": "Bệnh nhân nữ 56 tuổi được mổ cắt nửa đại tràng trái triệt căn do khối u biểu mô tuyến ở góc lách và đại tràng xuống. Để nạo vét triệt để toàn bộ chuỗi hạch bạch huyết vùng, cuống mạch máu giải phẫu nào sau đây bắt buộc phải được thắt tận gốc?",
-      "options": [
-        "Động mạch hồi - đại tràng",
-        "Động mạch mạc treo tràng dưới",
-        "Động mạch mạc treo tràng trên",
-        "Thân động mạch tạng chính"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 7.2: Phẫu thuật cắt nửa đại tràng trái cắt từ 1/3 ngoài đại tràng ngang đến hết đại tràng xích ma, thắt gốc động mạch mạc treo tràng dưới, vét hạch tương ứng.",
-      "option_explanations": [
-        "Sai — Động mạch hồi - đại tràng cấp máu cho nửa đại tràng phải, được thắt trong cắt nửa đại tràng phải.",
-        "Đúng — Cắt nửa đại tràng trái yêu cầu thắt gốc động mạch mạc treo tràng dưới và nạo vét toàn bộ chuỗi hạch tương ứng.",
-        "Sai — Động mạch mạc treo tràng trên cấp máu cho toàn bộ ruột non và đại tràng phải, thắt gốc sẽ gây hoại tử toàn bộ ruột.",
-        "Sai — Động mạch thân tạng cấp máu cho các tạng tầng trên mạc treo đại tràng ngang (dạ dày, gan, lách), không thuộc phẫu trường đại tràng trái."
-      ]
-    },
-    {
-      "id": "SURG22-B18",
-      "type": "vignette",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Chỉ định cắt toàn bộ đại tràng",
-      "bloom": "đánh giá",
-      "difficulty": 3,
-      "source": "SURG-22 §7.2",
-      "text": "Bệnh nhân nam 28 tuổi có hội chứng đa polyp tuyến gia đình (FAP) với hàng trăm polyp rải rác từ manh tràng đến trực tràng, kết quả sinh thiết có loạn sản nặng. Phẫu thuật viên chỉ định cắt toàn bộ đại tràng và trực tràng.\nPhương pháp tái tạo lưu thông ruột bằng cách tạo túi chứa hồi tràng nối ống hậu môn mang tên viết tắt nào sau đây?",
-      "options": [
-        "Phẫu thuật cắt đoạn theo Hartmann",
-        "Tạo túi chứa hồi tràng kiểu IPAA",
-        "Làm miệng nối tận bên theo Quénu",
-        "Phẫu thuật dẫn lưu ngoài kiểu Brooke"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 7.2: Cắt toàn bộ đại tràng cắt luôn trực tràng tạo túi chứa hồi tràng hình chữ J (IPAA - Ileal Pouch-Anal Anastomosis) hoặc dẫn lưu túi Kock / mở thông hồi tràng kiểu Brooke.",
-      "option_explanations": [
-        "Sai — Hartmann là phẫu thuật cắt đoạn ruột làm hậu môn nhân tạo và đóng mỏm trực tràng.",
-        "Đúng — IPAA (Ileal Pouch-Anal Anastomosis) là kỹ thuật tạo túi chứa hồi tràng hình chữ J nối với ống hậu môn sau cắt toàn bộ đại trực tràng.",
-        "Sai — Quénu là kỹ thuật nối hồi - đại tràng ngang sau cắt nửa đại tràng phải.",
-        "Sai — Brooke là phương pháp mở thông hồi tràng ra da vĩnh viễn (dẫn lưu ngoài), không tạo túi chứa nội tại nối ống hậu môn."
-      ]
-    },
-    {
-      "id": "SURG22-B19",
-      "type": "vignette",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Tai biến trong mổ đại tràng phải vs trái",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-22 §7.3",
-      "text": "Trong thì giải phóng mạc Toldt phải để hạ đại tràng lên và góc gan trong phẫu thuật cắt nửa đại tràng phải, hai cấu trúc giải phẫu quan trọng nằm ngay sau phúc mạc rất dễ bị tổn thương nếu không bộc lộ cẩn thận là gì?",
-      "options": [
-        "Niệu quản phải và đoạn tá tràng D2",
-        "Niệu quản trái và nhu mô cực dưới lách",
-        "Động mạch chủ bụng và cuống thận trái",
-        "Ống ngực và thân tĩnh mạch cửa chính"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem mục 7.3: Cắt nửa đại tràng phải dễ làm tổn thương niệu quản phải và tá tràng đoạn D2 (phải bộc lộ rõ niệu quản trước khi giải phóng mạc Toldt phải). Cắt nửa đại tràng trái dễ làm tổn thương niệu quản trái và rách nhu mô lách.",
-      "option_explanations": [
-        "Đúng — Niệu quản phải và đoạn tá tràng D2 nằm sát sau mạc Toldt phải, là hai cấu trúc dễ tổn thương nhất khi mổ đại tràng phải.",
-        "Sai — Niệu quản trái và nhu mô lách là hai cấu trúc dễ tổn thương trong phẫu thuật cắt nửa đại tràng trái khi hạ góc lách.",
-        "Sai — Động mạch chủ bụng và cuống thận trái nằm ở cạnh cột sống và rốn thận trái, không nằm trực tiếp sau mạc Toldt phải.",
-        "Sai — Ống ngực nằm trong trung thất sau và tĩnh mạch cửa nằm ở cuống gan, không liên quan đến thì giải phóng mạc Toldt phải."
-      ]
-    },
-    {
-      "id": "SURG22-B20",
-      "type": "concept",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Tỷ lệ bục miệng nối đại tràng",
-      "bloom": "nhớ",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Làm sạch đại tràng: chế độ ăn không bã 2–3 ngày",
+      "bloom": "Apply",
       "difficulty": 1,
-      "source": "SURG-22 §7.3",
-      "text": "Bục miệng nối là một biến chứng ngoại khoa nặng nề sau phẫu thuật cắt nối đại tràng. Theo barem giáo trình, tỷ lệ bục miệng nối sau phẫu thuật cắt nửa đại tràng phải và cắt nửa đại tràng trái lần lượt là bao nhiêu?",
+      "source": "Barem K04 §7.1",
+      "text": "Bệnh nhân nữ 59 tuổi, ung thư đại tràng, mổ phiên dự kiến sau 3 ngày nữa, phẫu thuật viên dặn chế độ ăn để làm sạch đại tràng trước mổ.\nChế độ ăn trước mổ nào sau đây là đúng?",
       "options": [
-        "Cắt nửa đại tràng phải là 1,2% - 2,5%; cắt nửa đại tràng trái là 3,0% - 4,5%",
-        "Cắt nửa đại tràng phải là 5,8% - 14,6%; cắt nửa đại tràng trái là 4,6% - 11,6%",
-        "Cắt nửa đại tràng phải là 18,5% - 25,0%; cắt nửa đại tràng trái là 20,0% - 30,0%",
-        "Cắt nửa đại tràng phải là 4,6% - 11,6%; cắt nửa đại tràng trái là 5,8% - 14,6%"
+        "Nhịn ăn hoàn toàn 2–3 ngày trước mổ",
+        "Ăn không bã trong 7 ngày trước mổ",
+        "Ăn không bã 2–3 ngày trước mổ",
+        "Ăn nhiều chất xơ 2–3 ngày trước mổ"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §7.1, làm sạch đại tràng trước mổ gồm chế độ ăn không bã 2–3 ngày trước mổ.",
+      "option_explanations": [
+        "Nhịn ăn hoàn toàn không phải chế độ barem nêu; barem dặn ăn không bã chứ không nhịn ăn.",
+        "Thời gian barem nêu là 2–3 ngày trước mổ, không phải 7 ngày.",
+        "Đúng: chế độ ăn không bã 2–3 ngày trước mổ là bước làm sạch đại tràng barem nêu.",
+        "Ăn nhiều chất xơ làm tăng khối lượng phân, ngược với yêu cầu làm sạch đại tràng trước mổ."
+      ]
+    },
+    {
+      "id": "K04-70",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Fortrans: cách pha và uống",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §7.1",
+      "text": "Bệnh nhân nam 63 tuổi, mổ phiên ung thư đại tràng vào ngày mai, chiều nay được chỉ định uống thuốc tẩy ruột Fortrans để làm sạch đại tràng.\nCách pha và uống Fortrans nào sau đây là đúng?",
+      "options": [
+        "Uống 2–3 gói pha chung 1 lít nước, trong 2–3 giờ",
+        "Uống 1 gói pha 1 lít nước, trong 2–3 giờ",
+        "Uống 2–3 gói, mỗi gói 1 lít nước, trong 2–3 giờ",
+        "Uống 2–3 gói, mỗi gói pha 1 lít nước, trong 12 giờ"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §7.1, Fortrans (Polyethyleneglycol 4000 64 g mỗi gói) được pha mỗi gói trong 1 lít nước, uống 2–3 gói trong 2–3 giờ vào chiều trước ngày mổ.",
+      "option_explanations": [
+        "Mỗi gói phải pha riêng trong 1 lít nước, không pha chung 2–3 gói trong 1 lít nước.",
+        "Liều barem nêu là 2–3 gói, không phải 1 gói.",
+        "Đúng: mỗi gói pha trong 1 lít nước, uống 2–3 gói trong 2–3 giờ vào chiều trước ngày mổ là cách dùng Fortrans barem nêu.",
+        "Thời gian uống barem nêu là 2–3 giờ, không phải 12 giờ."
+      ]
+    },
+    {
+      "id": "K04-71",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Fortrans không gây rối loạn điện giải, không phù nề niêm mạc như Manitol 10%",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K04 §7.1",
+      "text": "Bệnh nhân nữ 74 tuổi, ung thư đại tràng, cần làm sạch đại tràng trước mổ phiên, phẫu thuật viên lo ngại thuốc tẩy ruột gây rối loạn nước điện giải và phù nề niêm mạc ruột.\nThuốc tẩy ruột nào sau đây phù hợp nhất?",
+      "options": [
+        "Chỉ ăn không bã, không dùng thuốc tẩy",
+        "Dùng Fortrans làm sạch đại tràng trước mổ",
+        "Mổ ngay, không làm sạch đại tràng",
+        "Dùng Manitol 10% làm sạch đại tràng"
       ],
       "correct": 1,
-      "explanation": "Theo barem mục 7.3: Tỷ lệ bục miệng nối: cắt nửa đại tràng phải là 5,8% - 14,6%, cắt nửa đại tràng trái là 4,6% - 11,6%.",
+      "explanation": "Theo barem §7.1, Fortrans không gây rối loạn nước điện giải và không làm phù nề niêm mạc ruột như Manitol 10%, nên là thuốc tẩy ruột phù hợp khi lo ngại hai tác dụng không mong muốn này.",
       "option_explanations": [
-        "Sai — Tỷ lệ này quá thấp, không đúng với y văn được ghi nhận trong tài liệu giảng dạy.",
-        "Đúng — Barem ghi rõ: cắt nửa đại tràng phải là 5,8% - 14,6%, cắt nửa đại tràng trái là 4,6% - 11,6%.",
-        "Sai — Tỷ lệ này quá cao so với tỷ lệ bục miệng nối thực tế trong phẫu thuật tiêu hóa.",
-        "Sai — Các con số bị hoán đổi ngược vị trí giữa đại tràng phải và đại tràng trái."
+        "Chỉ ăn không bã mà không dùng thuốc tẩy thì đại tràng chưa được làm sạch đầy đủ theo quy trình barem nêu.",
+        "Đúng: Fortrans không gây rối loạn nước điện giải và không làm phù nề niêm mạc ruột như Manitol 10%.",
+        "Mổ phiên mà không làm sạch đại tràng bỏ qua bước chuẩn bị barem yêu cầu, làm tăng nguy cơ nhiễm trùng miệng nối.",
+        "Manitol 10% chính là thuốc gây rối loạn nước điện giải và phù nề niêm mạc ruột mà barem nêu để đối chiếu với Fortrans."
       ]
     },
     {
-      "id": "SURG22-B21",
+      "id": "K04-72",
       "type": "vignette",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "3 nguyên tắc sống còn tránh bục miệng nối",
-      "bloom": "đánh giá",
-      "difficulty": 3,
-      "source": "SURG-22 §7.3",
-      "text": "Trong thì chuẩn bị mép diện cắt trước khi khâu nối đại tràng, phẫu thuật viên thực hiện bóc tách mạc treo và thanh mạc ruột. Theo nguyên tắc sống còn về cung cấp máu tốt để đề phòng bục miệng nối, khoảng cách bóc tách thanh mạc tối đa cho phép không được vượt quá mốc nào sau đây?",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Kháng sinh đường ruột dự phòng trước mổ đại tràng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §7.1",
+      "text": "Bệnh nhân nam 57 tuổi, ung thư đại tràng, đã ăn không bã và uống Fortrans làm sạch đại tràng, chuẩn bị mổ phiên vào ngày mai.\nBước chuẩn bị nào sau đây dự phòng nhiễm khuẩn?",
       "options": [
-        "Không bóc tách vượt quá 1 cm",
-        "Không bóc tách vượt quá 3 cm",
-        "Không bóc tách vượt quá 5 cm",
-        "Không bóc tách vượt quá 7 cm"
+        "Bồi phụ nước điện giải trước mổ",
+        "Dùng kháng sinh đường ruột dự phòng",
+        "Truyền máu nếu thiếu máu nặng trước mổ",
+        "Làm sạch đại tràng bằng Fortrans"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §7.1, dùng kháng sinh đường ruột dự phòng nhiễm khuẩn trước mổ đại tràng (Neomycin, Metronidazol) là bước dự phòng nhiễm khuẩn trong quy trình chuẩn bị.",
+      "option_explanations": [
+        "Bồi phụ nước điện giải sửa rối loạn nước điện giải, không phải bước dự phòng nhiễm khuẩn.",
+        "Đúng: kháng sinh đường ruột dự phòng (Neomycin, Metronidazol) là bước dự phòng nhiễm khuẩn barem nêu.",
+        "Truyền máu xử trí thiếu máu nặng, không phải bước dự phòng nhiễm khuẩn.",
+        "Làm sạch đại tràng bằng Fortrans là bước làm sạch ruột, bệnh nhân này đã thực hiện; bước dự phòng nhiễm khuẩn riêng là kháng sinh đường ruột."
+      ]
+    },
+    {
+      "id": "K04-73",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Rửa đại tràng trong mổ trước khi nối ngay",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem K04 §7.1",
+      "text": "Bệnh nhân nam 61 tuổi, ung thư đại tràng phải gây tắc ruột, toàn trạng còn tốt, phẫu thuật viên quyết định cắt nửa đại tràng phải và nối hồi – đại tràng ngang ngay thì đầu, nhưng khung đại tràng còn nhiều phân ứ đọng.\nTrước khi khâu nối, phẫu thuật viên nên làm gì?",
+      "options": [
+        "Hoãn nối lại, đưa 2 đầu ra ngoài",
+        "Làm hậu môn nhân tạo trên u, cắt u sau",
+        "Rửa đại tràng trong mổ qua manh tràng",
+        "Nối ngay thì đầu, không rửa đại tràng"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §7.1, khi mổ cấp cứu tắc ruột cần nối ngay thì rửa đại tràng trong mổ (on-table lavage): đưa ống thông qua manh tràng/ruột thừa bơm rửa sạch khung đại tràng trước khi khâu nối (phương pháp Dudley-Radilipffe).",
+      "option_explanations": [
+        "Hoãn nối và đưa 2 đầu ra ngoài là phương án cho bệnh nhân quá yếu hoặc viêm phúc mạc nặng, không phải cho bệnh nhân toàn trạng còn tốt đã quyết định nối ngay.",
+        "Làm hậu môn nhân tạo trên u rồi cắt u thì sau là thì 1 của phẫu thuật 3 thì cho tắc ruột đại tràng trái, không phải bước chuẩn bị cho nối ngay ở đây.",
+        "Đúng: rửa đại tràng trong mổ qua ống thông đặt qua manh tràng/ruột thừa, bơm rửa sạch khung đại tràng trước khi khâu nối.",
+        "Nối ngay trên khung đại tràng còn đầy phân ứ đọng mà không rửa sẽ làm tăng nguy cơ nhiễm trùng và bục miệng nối."
+      ]
+    },
+    {
+      "id": "K04-74",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Cắt nửa đại tràng phải: chỉ định theo vị trí u",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem K04 §7.2",
+      "text": "Bệnh nhân nữ 64 tuổi, ung thư ở đại tràng góc gan đã sinh thiết xác định, chưa di căn xa, phẫu thuật viên lên kế hoạch mổ triệt căn.\nPhẫu thuật triệt căn nào sau đây phù hợp nhất?",
+      "options": [
+        "Cắt nửa đại tràng phải",
+        "Cắt nửa đại tràng trái",
+        "Cắt toàn bộ đại tràng",
+        "Cắt đoạn đại tràng xích ma"
       ],
       "correct": 0,
-      "explanation": "Theo barem mục 7.3: Nguyên tắc 1 về cung cấp máu tốt ghi rõ: mép diện cắt phải hồng hào, máu động mạch phun thành tia, không bóc tách thanh mạc quá xa mép nối (> 1cm). Bóc tách > 1cm làm thiếu máu hoại tử diện khâu nối gây bục.",
+      "explanation": "Theo barem §7.2, cắt nửa đại tràng phải chỉ định khi u ở manh tràng, đại tràng lên, đại tràng góc gan hoặc 1/3 phải đại tràng ngang; u góc gan thuộc chỉ định này.",
       "option_explanations": [
-        "Đúng — Barem ghi rõ quy tắc: không bóc tách thanh mạc quá xa mép nối (> 1cm) để đảm bảo tuần hoàn mao mạch nuôi dưỡng viền mép cắt.",
-        "Sai — Khoảng cách 3 cm là quá xa, làm triệt tiêu nguồn mạch máu nuôi dưỡng vi thể dẫn đến hoại tử vô mạch mép nối.",
-        "Sai — Khoảng cách 5 cm làm thiếu máu một đoạn ruột dài gây nguy cơ bục rò miệng nối cực kỳ cao.",
-        "Sai — Khoảng cách 7 cm hoàn toàn phá hủy hệ thống mạch máu màng đáy của thành ruột tại vị trí khâu nối."
+        "Đúng: u ở đại tràng góc gan là chỉ định của cắt nửa đại tràng phải.",
+        "Cắt nửa đại tràng trái chỉ định cho u ở góc lách, đại tràng xuống hoặc đại tràng xích ma cao, không phải u góc gan.",
+        "Cắt toàn bộ đại tràng chỉ định cho đa polyp gia đình, hội chứng Lynch đa u hoặc viêm loét đại tràng toàn bộ ung thư hoá, không phải cho một u góc gan đơn độc.",
+        "Cắt đoạn đại tràng xích ma chỉ định cho u xích ma, không phải u góc gan."
       ]
     },
     {
-      "id": "SURG22-B22",
+      "id": "K04-75",
       "type": "vignette",
-      "topic": "Điều trị ngoại khoa & Bổ trợ",
-      "subtopic": "Hóa chất bổ trợ & Thuốc điều trị đích",
-      "bloom": "sáng tạo",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Cắt nửa đại tràng phải: phạm vi cắt bỏ",
+      "bloom": "Apply",
       "difficulty": 3,
-      "source": "SURG-22 §7.4",
-      "text": "Bệnh nhân nam 52 tuổi sau phẫu thuật cắt nửa đại tràng trái có kết quả giải phẫu bệnh pT3 N1b M0 (giai đoạn III). Bệnh nhân được chỉ định hóa trị bổ trợ. Phác đồ hóa chất bổ trợ chuẩn kết hợp 5-FU/Leucovorin với Oxaliplatin theo barem giáo trình có tên gọi là gì?",
+      "source": "Barem K04 §7.2",
+      "text": "Bệnh nhân nam 56 tuổi, ung thư manh tràng, phẫu thuật viên thực hiện cắt nửa đại tràng phải triệt căn kèm nạo vét hạch.\nTrong mổ, cần cắt bỏ bao nhiêu cm đoạn cuối hồi tràng?",
       "options": [
-        "Phác đồ CHOP hoặc R-CHOP",
-        "Phác đồ AC hoặc Paclitaxel",
-        "Phác đồ BEP hoặc EP chuẩn",
-        "Phác đồ FOLFOX4 hoặc CAPOX"
+        "Dưới 10 cm đoạn cuối hồi tràng",
+        "10–20 cm đoạn cuối hồi tràng",
+        "20–30 cm đoạn cuối hồi tràng",
+        "Trên 30 cm đoạn cuối hồi tràng"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §7.2, cắt nửa đại tràng phải cắt bỏ 20–30 cm đoạn cuối hồi tràng, toàn bộ manh tràng, đại tràng lên, góc gan và nửa phải đại tràng ngang, kèm nạo vét hạch dọc động mạch hồi – đại tràng, động mạch đại tràng phải và nhánh phải động mạch đại tràng giữa.",
+      "option_explanations": [
+        "Sai: dưới 10 cm đoạn cuối hồi tràng chưa đạt phạm vi 20–30 cm barem nêu cho cắt nửa đại tràng phải.",
+        "Sai: 10–20 cm đoạn cuối hồi tràng vẫn chưa đạt phạm vi 20–30 cm barem nêu.",
+        "Đúng: cắt nửa đại tràng phải cắt bỏ 20–30 cm đoạn cuối hồi tràng, cùng toàn bộ manh tràng, đại tràng lên, góc gan và nửa phải đại tràng ngang.",
+        "Sai: trên 30 cm đoạn cuối hồi tràng vượt quá phạm vi 20–30 cm barem nêu."
+      ]
+    },
+    {
+      "id": "K04-76",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Cắt nửa đại tràng phải: lập lại lưu thông",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §7.2",
+      "text": "Bệnh nhân nữ 60 tuổi vừa được cắt nửa đại tràng phải triệt căn vì ung thư manh tràng, hai đầu ruột đã được cắt bỏ xong và cần lập lại lưu thông tiêu hoá.\nLập lại lưu thông bằng cách nối nào?",
+      "options": [
+        "Nối đại tràng ngang với trực tràng",
+        "Nối đại tràng xuống với trực tràng",
+        "Nối hồi tràng với trực tràng",
+        "Nối hồi tràng với đại tràng ngang"
       ],
       "correct": 3,
-      "explanation": "Theo barem mục 7.4: Hóa chất bổ trợ sau mổ dùng phác đồ chứa 5-FU/Leucovorin kết hợp Oxaliplatin (FOLFOX4 hoặc CAPOX) cho giai đoạn III (có di căn hạch) hoặc giai đoạn II có nguy cơ cao.",
+      "explanation": "Theo barem §7.2, sau cắt nửa đại tràng phải, lập lại lưu thông bằng nối hồi tràng – đại tràng ngang (tận – tận, tận – bên hoặc bên – bên).",
       "option_explanations": [
-        "Sai — CHOP và R-CHOP là các phác đồ dùng trong điều trị u lympho ác tính không Hodgkin.",
-        "Sai — AC (Adriamycin/Cyclophosphamide) và Paclitaxel là các phác đồ dùng trong ung thư vú.",
-        "Sai — BEP (Bleomycin/Etoposide/Cisplatin) là phác đồ điều trị ung thư tinh hoàn tế bào mầm.",
-        "Đúng — FOLFOX4 và CAPOX là hai phác đồ hóa trị chuẩn chứa Oxaliplatin kết hợp 5-FU/Leucovorin (hoặc Capecitabine) cho ung thư đại tràng giai đoạn III."
+        "Nối đại tràng ngang với trực tràng là cách lập lại lưu thông sau cắt nửa đại tràng trái, không phải sau cắt nửa đại tràng phải.",
+        "Nối đại tràng xuống với trực tràng là cách lập lại lưu thông sau cắt đoạn đại tràng xích ma, không phải sau cắt nửa đại tràng phải.",
+        "Nối hồi tràng với trực tràng là cách lập lại lưu thông sau cắt toàn bộ đại tràng, không phải sau cắt nửa đại tràng phải.",
+        "Đúng: sau cắt nửa đại tràng phải, nối hồi tràng với đại tràng ngang để lập lại lưu thông."
       ]
+    },
+    {
+      "id": "K04-77",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Cắt nửa đại tràng trái: chỉ định theo vị trí u",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K04 §7.2",
+      "text": "Bệnh nhân nam 59 tuổi, ung thư ở đại tràng xuống đã sinh thiết xác định, chưa di căn xa, phẫu thuật viên lên kế hoạch mổ triệt căn.\nPhẫu thuật triệt căn nào sau đây phù hợp nhất?",
+      "options": [
+        "Cắt nửa đại tràng phải",
+        "Cắt đoạn đại tràng xích ma",
+        "Cắt nửa đại tràng trái",
+        "Cắt toàn bộ đại tràng"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §7.2, cắt nửa đại tràng trái chỉ định khi u ở góc lách, đại tràng xuống hoặc đại tràng xích ma cao; u đại tràng xuống thuộc chỉ định này.",
+      "option_explanations": [
+        "Cắt nửa đại tràng phải chỉ định cho u ở manh tràng, đại tràng lên, góc gan hoặc 1/3 phải đại tràng ngang, không phải u đại tràng xuống.",
+        "Cắt đoạn đại tràng xích ma chỉ định cho u xích ma, không phải u đại tràng xuống.",
+        "Đúng: u ở đại tràng xuống là chỉ định của cắt nửa đại tràng trái.",
+        "Cắt toàn bộ đại tràng chỉ định cho đa polyp gia đình, hội chứng Lynch đa u hoặc viêm loét đại tràng toàn bộ ung thư hoá, không phải cho một u đại tràng xuống đơn độc."
+      ]
+    },
+    {
+      "id": "K04-78",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Cắt nửa đại tràng trái: phạm vi cắt bỏ",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem K04 §7.2",
+      "text": "Bệnh nhân nữ 67 tuổi, ung thư đại tràng xuống, phẫu thuật viên thực hiện cắt nửa đại tràng trái triệt căn kèm thắt gốc động mạch mạc treo tràng dưới và vét hạch tương ứng.\nPhạm vi cắt bỏ nào sau đây là đúng?",
+      "options": [
+        "Cắt từ 1/3 ngoài đại tràng ngang đến hết xích ma",
+        "Cắt từ góc lách đến hết đại tràng xích ma",
+        "Cắt từ 1/3 ngoài đại tràng ngang đến đại tràng xuống",
+        "Cắt từ manh tràng đến nửa phải đại tràng ngang"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §7.2, cắt nửa đại tràng trái cắt từ 1/3 ngoài đại tràng ngang đến hết đại tràng xích ma, thắt gốc động mạch mạc treo tràng dưới, vét hạch tương ứng; sau đó nối đại tràng ngang với trực tràng.",
+      "option_explanations": [
+        "Đúng: phạm vi cắt nửa đại tràng trái từ 1/3 ngoài đại tràng ngang đến hết đại tràng xích ma.",
+        "Cắt từ góc lách đến hết xích ma bỏ sót đoạn 1/3 ngoài đại tràng ngang mà barem yêu cầu cắt trong cắt nửa đại tràng trái.",
+        "Cắt đến hết đại tràng xuống bỏ sót đại tràng xích ma mà barem yêu cầu cắt đến hết trong cắt nửa đại tràng trái.",
+        "Cắt từ manh tràng đến nửa phải đại tràng ngang là phạm vi cắt nửa đại tràng phải, không phải cắt nửa đại tràng trái."
+      ]
+    },
+    {
+      "id": "K04-79",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Cắt đoạn đại tràng xích ma: bờ an toàn và vét hạch",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K04 §7.2",
+      "text": "Bệnh nhân nam 62 tuổi, ung thư đại tràng xích ma, phẫu thuật viên quyết định cắt đoạn đại tràng xích ma triệt căn rồi nối đại tràng xuống với trực tràng.\nPhương án cắt bỏ nào sau đây là đúng?",
+      "options": [
+        "Bờ an toàn 2 cm, không vét hạch mạc treo tràng dưới",
+        "Bờ an toàn trên 5 cm, vét hạch cuống mạc treo tràng dưới",
+        "Bờ an toàn 2 cm, vét hạch cuống mạc treo tràng dưới",
+        "Bờ an toàn trên 5 cm, không vét hạch mạc treo tràng dưới"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §7.2, cắt đoạn đại tràng xích ma phải cắt u cách bờ an toàn trên 5 cm, vét hạch cuống mạch mạc treo tràng dưới, rồi nối đại tràng xuống với trực tràng.",
+      "option_explanations": [
+        "Bờ an toàn 2 cm chưa đạt ngưỡng trên 5 cm và bỏ vét hạch, sai cả hai yêu cầu của barem.",
+        "Đúng: bờ an toàn trên 5 cm kèm vét hạch cuống mạc treo tràng dưới là phương án barem nêu cho cắt đoạn đại tràng xích ma.",
+        "Bờ an toàn 2 cm chưa đạt ngưỡng trên 5 cm barem yêu cầu, dù có vét hạch.",
+        "Bờ an toàn đạt trên 5 cm nhưng bỏ vét hạch cuống mạc treo tràng dưới là thiếu bước triệt căn barem yêu cầu."
+      ]
+    },
+    {
+      "id": "K04-80",
+      "type": "vignette",
+      "topic": "Điều trị ngoại khoa",
+      "subtopic": "Cắt toàn bộ đại tràng: chỉ định",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K04 §7.2",
+      "text": "Bệnh nhân nam 45 tuổi, hội chứng Lynch, nội soi thấy nhiều khối u cùng lúc ở manh tràng và đại tràng xích ma, chưa di căn xa.\nPhẫu thuật nào sau đây phù hợp nhất?",
+      "options": [
+        "Cắt đoạn đại tràng xích ma",
+        "Cắt nửa đại tràng phải",
+        "Cắt nửa đại tràng trái",
+        "Cắt toàn bộ đại tràng"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §7.2, cắt toàn bộ đại tràng chỉ định khi đa polyp gia đình (FAP), hội chứng Lynch đa u hoặc viêm loét đại tràng toàn bộ ung thư hoá; bệnh nhân Lynch có nhiều u ở cả hai bên đại tràng thuộc chỉ định này.",
+      "option_explanations": [
+        "Cắt đoạn đại tràng xích ma chỉ lấy được một u, bỏ sót u manh tràng và các polyp/u khác của khung đại tràng.",
+        "Cắt nửa đại tràng phải chỉ lấy được u manh tràng, bỏ sót u xích ma ở bệnh nhân Lynch đa u.",
+        "Cắt nửa đại tràng trái chỉ lấy được u xích ma, bỏ sót u manh tràng ở bệnh nhân Lynch đa u.",
+        "Đúng: hội chứng Lynch đa u là chỉ định cắt toàn bộ đại tràng theo barem."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bệnh nhân FAP phải cắt toàn bộ đại tràng, nhưng trực tràng còn lành và được giữ lại nên lập lại lưu thông bằng nối hồi tràng – trực tràng (§7.2). Tạo túi hồi tràng hình chữ J hay mở thông hồi tràng kiểu Brooke đều đi kèm cắt luôn trực tràng, chỉ đặt ra khi trực tràng cũng phải cắt bỏ; nối hồi tràng với đại tràng ngang thì không thể vì đã cắt toàn bộ đại tràng.",
+      "id": "K04-81",
+      "option_explanations": [
+        "Đúng: trực tràng được giữ lại nên nối hồi tràng với trực tràng.",
+        "Sai ở ca này: mở thông hồi tràng kiểu Brooke đòi hỏi cắt luôn trực tràng, trong khi trực tràng còn lành.",
+        "Sai ở ca này: đã cắt toàn bộ đại tràng nên không còn đại tràng ngang để nối; đoạn ruột còn lại phía dưới là trực tràng.",
+        "Sai ở ca này: tạo túi hồi tràng hình chữ J đòi hỏi cắt luôn trực tràng, trong khi trực tràng còn lành."
+      ],
+      "options": [
+        "Nối hồi tràng với trực tràng.",
+        "Mở thông hồi tràng kiểu Brooke.",
+        "Nối hồi tràng với đại tràng ngang.",
+        "Tạo túi hồi tràng hình chữ J."
+      ],
+      "source": "K04 barem §7.2 — Cắt toàn bộ đại tràng",
+      "subtopic": "Cắt toàn bộ đại tràng — lập lại lưu thông",
+      "text": "Một bệnh nhân 32 tuổi bị bệnh polyp đại tràng gia đình (FAP) được chỉ định cắt toàn bộ đại tràng. Trực tràng không có polyp hay ung thư và được giữ lại.\nPhương án lập lại lưu thông nào sau đây phù hợp nhất?",
+      "topic": "Điều trị ngoại khoa",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Cắt nửa đại tràng phải dễ làm tổn thương niệu quản phải và tá tràng đoạn D2, vì vậy phải bộc lộ rõ niệu quản trước khi giải phóng mạc Toldt phải (§7.3). Niệu quản trái, góc lách và động mạch mạc treo tràng dưới thuộc về phía đại tràng trái, không phải cấu trúc cần bộc lộ trong thì này.",
+      "id": "K04-82",
+      "option_explanations": [
+        "Sai bên: thắt gốc động mạch mạc treo tràng dưới thuộc phạm vi cắt nửa đại tràng trái.",
+        "Sai bên: niệu quản trái là cấu trúc nguy cơ của cắt nửa đại tràng trái, không phải của mổ bên phải.",
+        "Đúng: bộc lộ rõ niệu quản phải trước khi giải phóng mạc Toldt phải để tránh tổn thương niệu quản phải và tá tràng D2.",
+        "Sai bên: hạ góc lách là thao tác của cắt nửa đại tràng trái, kèm nguy cơ rách nhu mô lách."
+      ],
+      "options": [
+        "Thắt gốc động mạch mạc treo tràng dưới.",
+        "Bộc lộ rõ niệu quản trái trước.",
+        "Bộc lộ rõ niệu quản phải trước.",
+        "Hạ góc lách và bộc lộ lách trước."
+      ],
+      "source": "K04 barem §7.3 — Tai biến trong mổ",
+      "subtopic": "Cắt nửa đại tràng phải — tai biến trong mổ",
+      "text": "Trong mổ cắt nửa đại tràng phải vì ung thư manh tràng, phẫu thuật viên sắp giải phóng mạc Toldt phải để di động đại tràng lên.\nBước nào sau đây cần làm trước để tránh tổn thương niệu quản phải và tá tràng đoạn D2?",
+      "topic": "Điều trị ngoại khoa",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Cắt nửa đại tràng trái dễ làm tổn thương niệu quản trái và rách nhu mô lách khi hạ góc lách (§7.3). Niệu quản phải và tá tràng đoạn D2 là cặp cấu trúc nguy cơ của cắt nửa đại tràng phải, không phải bên trái.",
+      "id": "K04-83",
+      "option_explanations": [
+        "Sai cả hai: niệu quản phải và tá tràng D2 là cấu trúc nguy cơ của cắt nửa đại tràng phải.",
+        "Sai một nửa: niệu quản trái đúng nhưng tá tràng D2 thuộc về mổ bên phải.",
+        "Đúng: cắt nửa đại tràng trái đe dọa niệu quản trái và nhu mô lách khi hạ góc lách.",
+        "Sai một nửa: lách đúng nhưng niệu quản phải thuộc về mổ bên phải."
+      ],
+      "options": [
+        "Niệu quản phải và tá tràng đoạn D2.",
+        "Niệu quản trái và tá tràng đoạn D2.",
+        "Niệu quản trái và lách.",
+        "Niệu quản phải và lách."
+      ],
+      "source": "K04 barem §7.3 — Tai biến trong mổ",
+      "subtopic": "Cắt nửa đại tràng trái — tai biến trong mổ",
+      "text": "Bệnh nhân ung thư đại tràng xuống được mổ cắt nửa đại tràng trái. Trong mổ, phẫu thuật viên cần đề phòng tổn thương cặp cấu trúc nào sau đây?",
+      "topic": "Điều trị ngoại khoa",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Tắc ruột đại tràng trái có thành ruột mỏng, ứ đọng nhiều phân bẩn và vi khuẩn nên không nên nối ngay thì đầu vì tỉ lệ bục miệng nối rất cao; thường mổ 2 hoặc 3 thì (§6.1). Khi u còn cắt được thì làm phẫu thuật Hartmann: cắt đoạn đại tràng có u, đưa đầu trên ra làm hậu môn nhân tạo, đóng kín đầu dưới, nối lại ở thì sau. Tỉ lệ bục miệng nối theo barem là 5,8–14,6% ở cắt nửa đại tràng phải và 4,6–11,6% ở cắt nửa đại tràng trái (§7.3), cho thấy bục miệng nối là biến chứng phải tính tới khi quyết định nối ngay.",
+      "id": "K04-84",
+      "option_explanations": [
+        "Sai: đại tràng trái tắc ruột có thành mỏng và phân bẩn ứ đọng nên nối ngay thì đầu có tỉ lệ bục miệng nối rất cao.",
+        "Sai vị trí: cắt nửa đại tràng phải với nối hồi – đại tràng ngang là xử trí tắc ruột đại tràng phải, không phải u xích ma.",
+        "Đúng: phẫu thuật Hartmann — cắt u, đưa đầu trên ra làm hậu môn nhân tạo, đóng kín đầu dưới, nối lại thì sau.",
+        "Sai ở ca này: làm hậu môn nhân tạo trên u mà chưa cắt u là thì 1 của phẫu thuật 3 thì, dành cho trường hợp chưa cắt được u ngay; ở đây u còn cắt được."
+      ],
+      "options": [
+        "Cắt đoạn đại tràng có u và nối ngay thì đầu.",
+        "Cắt nửa đại tràng phải, nối hồi tràng với đại tràng ngang.",
+        "Cắt u, đưa đầu trên ra làm hậu môn nhân tạo, đóng đầu dưới.",
+        "Làm hậu môn nhân tạo trên u, để lại u chưa cắt."
+      ],
+      "source": "K04 barem §6.1 — Biến chứng tắc ruột; §7.3 — Tỉ lệ bục miệng nối",
+      "subtopic": "Tắc ruột đại tràng trái — không nối ngay thì đầu",
+      "text": "Một bệnh nhân nam 68 tuổi vào viện vì tắc ruột do ung thư đại tràng xích ma. Thành ruột mỏng, ứ đọng nhiều phân bẩn; khối u còn cắt được và toàn trạng cho phép cắt u.\nPhương án xử trí nào sau đây phù hợp nhất?",
+      "topic": "Điều trị ngoại khoa",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nguyên tắc thứ 1 đề phòng bục miệng nối là cung cấp máu tốt: mép diện cắt phải hồng hào, máu động mạch phun thành tia, không bóc tách thanh mạc quá xa mép nối (trên 1 cm) (§7.3). Mép nhợt nhạt, không có máu phun thành tia nghĩa là tưới máu chưa đủ, phải cắt thêm tới khi đạt tiêu chuẩn rồi mới nối.",
+      "id": "K04-85",
+      "option_explanations": [
+        "Đúng: cắt thêm tới khi mép hồng hào, máu động mạch phun thành tia mới đủ tiêu chuẩn tưới máu để nối.",
+        "Sai: dẫn lưu ổ bụng thuộc nguyên tắc không nhiễm trùng, không sửa được tình trạng mép nối thiếu máu.",
+        "Sai: bóc tách thanh mạc quá 1 cm khỏi mép nối làm hỏng thêm tưới máu, vi phạm đúng nguyên tắc này.",
+        "Sai: độ dài đoạn ruột không thay thế được tiêu chuẩn tưới máu; nối trên mép thiếu máu dễ bục."
+      ],
+      "options": [
+        "Cắt thêm tới khi mép hồng hào, máu phun thành tia.",
+        "Đặt dẫn lưu ổ bụng rồi nối ngay như thường lệ.",
+        "Bóc tách thanh mạc thêm 2 cm để mép nối di động hơn.",
+        "Nối ngay, đoạn ruột đã cắt ra đủ dài."
+      ],
+      "source": "K04 barem §7.3 — Đề phòng bục chỉ miệng nối",
+      "subtopic": "Đề phòng bục miệng nối — cung cấp máu tốt",
+      "text": "Trong mổ cắt đoạn đại tràng, phẫu thuật viên kiểm tra mép diện cắt trước khi nối: mép nhợt nhạt, không thấy máu động mạch phun thành tia.\nXử trí nào sau đây đúng với nguyên tắc đề phòng bục miệng nối?",
+      "topic": "Điều trị ngoại khoa",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Nguyên tắc thứ 2 đề phòng bục miệng nối là không bị căng: giải phóng đại tràng rộng rãi, miệng nối nằm tự nhiên không chịu lực co kéo (§7.3). Miệng nối đang căng phải được giải phóng thêm cho tới khi nằm tự nhiên, không khâu cố trên nền còn căng.",
+      "id": "K04-86",
+      "option_explanations": [
+        "Sai: khâu tăng cường không loại bỏ lực căng; miệng nối vẫn chịu co kéo nên vẫn dễ bục.",
+        "Đúng: giải phóng đại tràng rộng rãi để miệng nối nằm tự nhiên, không chịu lực co kéo.",
+        "Sai: bóc tách thanh mạc xa mép nối làm hỏng tưới máu, vi phạm nguyên tắc cung cấp máu tốt.",
+        "Sai: cắt ngắn thêm đoạn ruột làm miệng nối càng căng hơn."
+      ],
+      "options": [
+        "Khâu thêm mũi tăng cường rồi để miệng nối chịu căng.",
+        "Giải phóng rộng rãi, miệng nối nằm tự nhiên.",
+        "Bóc tách thanh mạc xa mép nối để giải phóng thêm ruột.",
+        "Cắt ngắn thêm đoạn ruột để miệng nối gọn lại hơn."
+      ],
+      "source": "K04 barem §7.3 — Đề phòng bục chỉ miệng nối",
+      "subtopic": "Đề phòng bục miệng nối — không bị căng",
+      "text": "Sau khi cắt đoạn đại tràng xích ma, miệng nối đại tràng xuống – trực tràng bị căng, không nằm tự nhiên.\nXử trí nào sau đây đúng với nguyên tắc đề phòng bục miệng nối?",
+      "topic": "Điều trị ngoại khoa",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nguyên tắc thứ 3 đề phòng bục miệng nối là không nhiễm trùng: ruột được chuẩn bị thật sạch, vô trùng tuyệt đối trong mổ, dẫn lưu ổ bụng đúng quy cách (§7.3). Kháng sinh đường ruột chỉ là một phần của chuẩn bị trước mổ (§7.1), không thay thế được việc làm sạch ruột; bỏ dẫn lưu cũng vi phạm nguyên tắc này.",
+      "id": "K04-87",
+      "option_explanations": [
+        "Đúng: ruột chuẩn bị thật sạch, vô trùng tuyệt đối trong mổ, dẫn lưu ổ bụng đúng quy cách.",
+        "Sai: nối ngay mà không dẫn lưu bỏ qua một phần của nguyên tắc không nhiễm trùng.",
+        "Sai: kháng sinh không thay thế được việc chuẩn bị ruột thật sạch.",
+        "Sai: dẫn lưu ổ bụng đúng quy cách là yêu cầu của nguyên tắc này, không phải thứ cần bỏ."
+      ],
+      "options": [
+        "Ruột sạch, vô trùng tuyệt đối, dẫn lưu đúng quy cách.",
+        "Nối ngay không dẫn lưu để rút ngắn thời gian mổ.",
+        "Dùng kháng sinh liều cao thay cho việc rửa sạch ruột.",
+        "Không đặt dẫn lưu ổ bụng để tránh nhiễm trùng ngược dòng."
+      ],
+      "source": "K04 barem §7.3 — Đề phòng bục chỉ miệng nối",
+      "subtopic": "Đề phòng bục miệng nối — không nhiễm trùng",
+      "text": "Bệnh nhân mổ cấp cứu cắt đoạn đại tràng vì tắc ruột; ruột chưa được chuẩn bị sạch, ổ bụng có nguy cơ nhiễm khuẩn.\nBước nào sau đây đúng với nguyên tắc đề phòng bục miệng nối về nhiễm trùng?",
+      "topic": "Điều trị ngoại khoa",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Hóa chất bổ trợ sau mổ ung thư đại tràng dùng phác đồ chứa 5-FU/Leucovorin kết hợp Oxaliplatin (FOLFOX4 hoặc CAPOX) cho giai đoạn III (có di căn hạch) hoặc giai đoạn II có nguy cơ cao (§7.4). Bệnh nhân này giai đoạn III, có di căn hạch nên thuộc nhóm được chỉ định hóa chất bổ trợ phối hợp Oxaliplatin.",
+      "id": "K04-88",
+      "option_explanations": [
+        "Sai: giai đoạn III có di căn hạch là nhóm được chỉ định hóa chất bổ trợ, không chỉ theo dõi.",
+        "Sai: phác đồ bổ trợ theo barem phải kết hợp Oxaliplatin, không dùng 5-FU/Leucovorin đơn thuần.",
+        "Sai: điều trị đích không thay thế hóa chất bổ trợ trong chỉ định này.",
+        "Đúng: phác đồ chứa 5-FU/Leucovorin kết hợp Oxaliplatin (FOLFOX4 hoặc CAPOX) cho giai đoạn III có di căn hạch."
+      ],
+      "options": [
+        "Không hóa chất bổ trợ, chỉ theo dõi sau mổ.",
+        "Hóa chất bổ trợ chỉ 5-FU/Leucovorin đơn thuần.",
+        "Điều trị đích đơn thuần thay cho hóa chất bổ trợ sau mổ.",
+        "Hóa chất 5-FU/Leucovorin kết hợp Oxaliplatin."
+      ],
+      "source": "K04 barem §7.4 — Điều trị bổ trợ",
+      "subtopic": "Hóa chất bổ trợ sau mổ",
+      "text": "Bệnh nhân 55 tuổi sau mổ cắt nửa đại tràng phải vì ung thư đại tràng; giải phẫu bệnh: ung thư đã di căn hạch vùng, chưa có di căn xa (giai đoạn III).\nĐiều trị bổ trợ nào sau đây phù hợp nhất?",
+      "topic": "Điều trị bổ trợ & Theo dõi",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Điều trị đích ung thư đại tràng gồm kháng thể kháng VEGF (Bevacizumab) hoặc kháng EGFR (Cetuximab đối với gen KRAS/NRAS tự nhiên/hoang dại) (§7.4). Điều kiện gen tự nhiên gắn riêng với kháng EGFR: Cetuximab chỉ được chỉ định khi KRAS/NRAS hoang dại, còn Bevacizumab không bị ràng buộc bởi tình trạng gen này.",
+      "id": "K04-89",
+      "option_explanations": [
+        "Sai: kháng EGFR không được chỉ định khi KRAS/NRAS đột biến; điều kiện của nó là gen tự nhiên.",
+        "Sai: kháng VEGF dùng được cả khi KRAS/NRAS đột biến, nên nó không phải thuốc chỉ định riêng khi gen tự nhiên.",
+        "Sai: kháng VEGF dùng được ở bệnh nhân KRAS/NRAS tự nhiên nhưng không phải nhờ điều kiện gen này — nó không bị ràng buộc bởi tình trạng KRAS/NRAS.",
+        "Đúng: kháng EGFR (Cetuximab) chỉ được chỉ định khi gen KRAS/NRAS tự nhiên (hoang dại)."
+      ],
+      "options": [
+        "Kháng thể kháng EGFR khi KRAS/NRAS đột biến.",
+        "Kháng thể kháng VEGF khi KRAS/NRAS đột biến.",
+        "Kháng thể kháng VEGF khi KRAS/NRAS tự nhiên.",
+        "Kháng thể kháng EGFR khi KRAS/NRAS tự nhiên."
+      ],
+      "source": "K04 barem §7.4 — Điều trị bổ trợ",
+      "subtopic": "Điều trị đích theo gen KRAS/NRAS",
+      "text": "Bệnh nhân ung thư đại tràng di căn được xét nghiệm gen KRAS/NRAS.\nĐiều trị đích nào sau đây chỉ được chỉ định khi gen KRAS/NRAS tự nhiên (hoang dại)?",
+      "topic": "Điều trị bổ trợ & Theo dõi",
+      "type": "vignette"
     }
   ]
 }

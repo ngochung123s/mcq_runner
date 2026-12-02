@@ -4,1065 +4,2313 @@
   "id": "bank_surg21_ung_thu_da_day",
   "lesson": "SURG-21",
   "group": "Ngoại khoa",
-  "title": "SURG-21: Ung thư dạ dày (Barem — 44 câu phủ 6 bậc Bloom)",
-  "description": "Dịch tễ, nguy cơ (HP, tiền ung thư, Gauser/p53), đại thể (Linitis plastica), TNM, lâm sàng, cận lâm sàng (CA 72-4, EUS), R0/R1/R2, D2, ELF, HER2 và tiên lượng.",
-  "updated": "2026-11-12T13:00:15Z",
+  "title": "SURG-21: Ung thư dạ dày",
+  "description": "96 câu hỏi trắc nghiệm (vignette + khái niệm) về ung thư dạ dày: yếu tố nguy cơ, giải phẫu bệnh & TNM, lâm sàng, cận lâm sàng, chẩn đoán, điều trị và tiên lượng theo barem K02 (UICC 1992).",
+  "updated": "2026-12-02T03:08:45Z",
   "questions": [
     {
-      "id": "SURG21-A01",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Dịch tễ học ung thư dạ dày tại Việt Nam",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §1.1",
-      "text": "Theo số liệu thống kê dịch tễ học toàn cầu và trong nước, tổn thương ác tính dạ dày giữ vị trí thứ bậc nào trong các khối u nội tạng ổ bụng?",
-      "options": [
-        "Đứng hàng thứ 1 ở nam giới và đứng hàng thứ 2 ở nữ giới",
-        "Đứng hàng đầu trong các ung thư đường tiêu hóa",
-        "Đứng hàng thứ 2 ở nam giới và đứng hàng thứ 4 ở nữ giới",
-        "Đứng hàng thứ 3 ở nam giới và đứng hàng thứ 1 ở nữ giới"
-      ],
-      "correct": 1,
-      "explanation": "Tại Việt Nam, ung thư dạ dày gặp nhiều ở cả 2 giới: đứng thứ 2 ở nam giới (sau ung thư phế quản) và đứng thứ 2 ở nữ giới (sau ung thư vú).",
-      "option_explanations": [
-        "Sai — ung thư phế quản mới là loại đứng hàng thứ 1 ở nam giới tại Việt Nam.",
-        "Đúng — theo barem, ung thư dạ dày đứng thứ 2 ở nam (sau ung thư phế quản) và thứ 2 ở nữ (sau ung thư vú).",
-        "Sai — ở nữ giới ung thư dạ dày đứng thứ 2 (sau ung thư vú), không phải thứ 4.",
-        "Sai — ung thư dạ dày đứng thứ 2 ở cả nam và nữ, vị trí thứ 1 ở nữ thuộc về ung thư vú."
-      ]
-    },
-    {
-      "id": "SURG21-A02",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Tần suất mắc bệnh và độ tuổi theo địa dư",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §1.1",
-      "text": "Số liệu dịch tễ học giai đoạn 1993–1995 trong giáo trình ghi nhận tần suất mắc ung thư dạ dày ở nam giới là 25,7/100.000 dân và ở nữ giới là 12,5/100.000 dân.\nSố liệu mắc bệnh chuẩn theo giới trên phản ánh đặc trưng dịch tễ học của địa phương hoặc quốc gia nào sau đây?",
-      "options": [
-        "Quần thể dân cư tại TP. Hồ Chí Minh",
-        "Quần thể dân cư tại khu vực Hà Nội",
-        "Quần thể cư dân tại đất nước Nhật Bản",
-        "Quần thể cư dân tại đất nước Hoa Kỳ"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 1.1: Tần suất mắc UTDD của Hà Nội (1993-1995) là 25,7/100.000 ở nam và 12,5/100.000 ở nữ. Tại TP.HCM (1997), tỷ lệ ở nam là 18,8/100.000 và nữ là 7,3/100.000. Tại Nhật Bản là 69/100.000. Tại Mỹ nam là 5/100.000 và nữ là 2,3/100.000.",
-      "option_explanations": [
-        "Sai — TP. Hồ Chí Minh có tần suất mắc thấp hơn: nam 18,8/100.000 và nữ 7,3/100.000 dân (1997).",
-        "Đúng — số liệu nam 25,7/100.000 và nữ 12,5/100.000 là số liệu ghi nhận tại Hà Nội (1993-1995).",
-        "Sai — Nhật Bản có tần suất mắc cao vượt trội: 69/100.000 dân với tuổi trung bình 55.",
-        "Sai — Hoa Kỳ có tần suất mắc thấp: nam 5/100.000 và nữ 2,3/100.000 dân."
-      ]
-    },
-    {
-      "id": "SURG21-A03",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Yếu tố môi trường và thay đổi dịch tễ khi di cư",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-21 §1.1 & §1.2",
-      "text": "Bác sĩ dịch tễ học phân tích các số liệu dịch tễ ung thư dạ dày tại Hoa Kỳ được ghi nhận trong giáo trình: tỷ lệ mắc ở người Mỹ gốc da đen và da đỏ cao gấp 2 lần so với người Mỹ da trắng, và người Nhật Bản di cư sang Mỹ có tỷ lệ mắc giảm thấp theo môi trường mới.\nĐặc điểm tỷ lệ mắc bệnh cao gấp 2 lần giữa các nhóm người Mỹ da màu so với người da trắng phản ánh vai trò của yếu tố nào sau đây?",
-      "options": [
-        "Yếu tố môi trường dinh dưỡng",
-        "Yếu tố vi khuẩn HP mạn tính",
-        "Yếu tố chủng tộc giữa các nhóm chuẩn",
-        "Yếu tố tiền sử gia tộc đột biến"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem mục 1.1: Tần suất mắc bệnh có liên quan đến chủng tộc (người Mỹ gốc da đen, da đỏ và gốc Tây Ban Nha tỷ lệ ung thư gấp 2 lần so với người Mỹ da trắng). Hiện tượng người Nhật di cư sang Mỹ giảm tỷ lệ mắc phản ánh yếu tố môi trường.",
-      "option_explanations": [
-        "Sai — yếu tố môi trường mới phản ánh qua việc người Nhật di cư sang Mỹ có tỷ lệ mắc giảm thấp.",
-        "Sai — vi khuẩn HP là yếu tố vi sinh hàng đầu tại Việt Nam (nhiễm khoảng 70% dân số).",
-        "Đúng — barem mục 1.1 nêu rõ: tần suất mắc bệnh có liên quan đến chủng tộc (người da đen, da đỏ, gốc Tây Ban Nha gấp 2 lần người da trắng).",
-        "Sai — tiền sử gia tộc và đột biến gen (như gen p53, dòng họ Gauser, Napoléon) là yếu tố di truyền nội sinh."
-      ]
-    },
-    {
-      "id": "SURG21-A04",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Bệnh lý tiền ung thư và nguy cơ sau mổ cắt dạ dày",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §1.2 & §6.4",
-      "text": "Một bệnh nhân nam 62 tuổi từng phẫu thuật cắt 2/3 dạ dày do loét tá tràng. Theo giáo trình, thời gian sau phẫu thuật xuất hiện nguy cơ ung thư mỏm cụt dạ dày cao là bao lâu?",
-      "options": [
-        "Sau phẫu thuật 1 đến 2 năm",
-        "Sau phẫu thuật 10 đến 15 năm",
-        "Sau phẫu thuật 3 đến 5 năm",
-        "Sau phẫu thuật 25 đến 30 năm"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 1.2: Bệnh lý dạ dày tiền ung thư (yếu tố thuận lợi) gồm viêm teo dạ dày mạn tính, vô toan, thiếu máu ác tính Biermer, u tuyến (polyp) dạ dày, người từng phẫu thuật cắt đoạn dạ dày sau 10-15 năm. Cắt dây thần kinh X không thuộc cơ địa tiền ung thư kinh điển (Câu hỏi lượng giá 2).",
-      "option_explanations": [
-        "Sai — cắt dây thần kinh X không làm tăng nguy cơ sinh ung (đáp án ngoại trừ của Câu hỏi lượng giá 2).",
-        "Sai — theo dõi sau cắt dạ dày triệt căn 5 năm là tiên lượng sống thêm trong điều trị ung thư (mục 6.4).",
-        "Đúng — barem ghi rõ: người từng phẫu thuật cắt đoạn dạ dày sau 10-15 năm là bệnh lý dạ dày tiền ung thư.",
-        "Sai — điều trị diệt trừ HP giúp giảm thiểu nguy cơ tiến triển viêm teo, không phải là cơ địa tiền ung thư."
-      ]
-    },
-    {
-      "id": "SURG21-A05",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Cơ địa tiền ung thư kinh điển (Lượng giá Câu 2)",
-      "bloom": "đánh giá",
-      "difficulty": 2,
-      "source": "SURG-21 §1.2 & Câu hỏi lượng giá 2",
-      "text": "Một hội đồng lâm sàng đang thẩm định danh mục theo dõi định kỳ tầm soát ung thư dạ dày cho các đối tượng bệnh lý dạ dày mạn tính. Hồ sơ ghi nhận 4 bệnh nhân có tiền sử can thiệp hoặc bệnh lý đường tiêu hóa trên.\nTheo kinh điển và câu hỏi lượng giá của bài học, tình trạng nào sau đây KHÔNG thuộc nhóm cơ địa tiền ung thư dễ tiến triển thành ung thư dạ dày?",
-      "options": [
-        "Tiền sử từng phẫu thuật cắt dây thần kinh X điều trị loét",
-        "Tiền sử từng phẫu thuật cắt đoạn dạ dày sau 10 đến 15 năm",
-        "Tiền sử viêm teo dạ dày mạn tính kèm tình trạng vô toan dịch vị",
-        "Tiền sử mắc bệnh thiếu máu ác tính Biermer kèm teo niêm mạc"
-      ],
-      "correct": 0,
-      "explanation": "Theo Câu hỏi lượng giá 2 và mục 1.2 trong barem: Những người cắt đoạn dạ dày, viêm dạ dày mạn tính, thiếu máu ác tính Biermer, teo niêm mạc đáy vị đều là cơ địa dễ mắc ung thư dạ dày. Người cắt dây thần kinh X không thuộc nhóm cơ địa tiền ung thư kinh điển này.",
-      "option_explanations": [
-        "Đúng — cắt dây thần kinh X không làm tăng nguy cơ sinh ung kinh điển và chính là đáp án ngoại trừ trong Câu hỏi lượng giá 2.",
-        "Sai — cắt đoạn dạ dày sau 10-15 năm là cơ địa tiền ung thư kinh điển có trong barem.",
-        "Sai — viêm teo dạ dày mạn tính kèm vô toan là tổn thương tiền ung thư đã được khẳng định.",
-        "Sai — bệnh thiếu máu ác tính Biermer gây teo niêm mạc đáy vị nặng và là yếu tố tiền ung thư rõ rệt."
-      ]
-    },
-    {
-      "id": "SURG21-A06",
-      "type": "concept",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Căn nguyên và yếu tố nguy cơ (Lượng giá Câu 1)",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §1.2 & Câu hỏi lượng giá 1",
-      "text": "Dưới đây đều là những yếu tố nguy cơ của ung thư dạ dày được thảo luận trong bài học và hệ thống câu hỏi lượng giá:\n1. Thịt cá ướp muối hoặc xông khói.\n2. Hút nhiều thuốc lá.\n3. Uống nhiều rượu.\n4. Uống nước có chứa nhiều nitrate.\nYếu tố nào sau đây là quan niệm không đúng về nguồn lây và KHÔNG phải yếu tố nguy cơ ung thư dạ dày theo Câu hỏi lượng giá 1?",
-      "options": [
-        "Thịt cá ướp muối xông khói",
-        "Uống nước chứa nhiều nitrate",
-        "Hút thuốc lá và uống rượu bia",
-        "Uống nước có nhiều vi khuẩn HP chuẩn"
-      ],
+      "bloom": "Analyze",
       "correct": 3,
-      "explanation": "Theo Câu hỏi lượng giá 1 nguyên văn: Các yếu tố nguy cơ gồm thịt cá ướp muối/xông khói, hút nhiều thuốc lá, uống nhiều rượu, uống nước chứa nhiều nitrate. Đáp án ngoại trừ là 'Uống nước có nhiều Helicobacter pylori' vì HP lây truyền qua đường miệng-miệng hoặc phân-miệng.",
-      "option_explanations": [
-        "Sai — thịt cá ướp muối hoặc xông khói là phương án A (yếu tố nguy cơ thật).",
-        "Sai — uống nước chứa nhiều nitrate là phương án D (yếu tố nguy cơ thật).",
-        "Sai — hút nhiều thuốc lá (B) và uống nhiều rượu (C) là các yếu tố nguy cơ thật được liệt kê trong câu hỏi.",
-        "Đúng — phương án E nguyên văn là 'Uống nước có nhiều Helicobacter pylori' (đáp án ngoại trừ vì vi khuẩn HP lây qua đường miệng-miệng hoặc phân-miệng)."
-      ]
-    },
-    {
-      "id": "SURG21-A07",
-      "type": "concept",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Tỷ lệ phân bố vị trí khối u dạ dày",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §2.1",
-      "text": "Theo số liệu giải phẫu bệnh trong bài giảng, vị trí khối u ung thư dạ dày chiếm tỷ lệ dưới 10% (< 10%) là vị trí nào sau đây?",
-      "options": [
-        "Vùng hang và môn vị của dạ dày",
-        "Vùng bờ cong nhỏ của dạ dày",
-        "Vùng tâm vị của dạ dày",
-        "Vùng bờ cong lớn của dạ dày"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem mục 2.1: Vùng hang và môn vị chiếm 50-60% (chiếm đa số); Bờ cong nhỏ chiếm 25-30%; Vùng tâm vị chiếm < 10%; Vùng bờ cong lớn rất ít gặp.",
-      "option_explanations": [
-        "Sai — vùng hang và môn vị chiếm tỷ lệ cao nhất với 50-60% (chiếm đa số).",
-        "Đúng — bờ cong nhỏ là vị trí chiếm tỷ lệ 25-30% các trường hợp.",
-        "Sai — vùng tâm vị chiếm tỷ lệ dưới 10% các trường hợp.",
-        "Sai — vùng bờ cong lớn là vị trí rất ít gặp khối u nhất."
-      ]
-    },
-    {
-      "id": "SURG21-A08",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Các thể tổn thương đại thể (Lượng giá Câu 3)",
-      "bloom": "hiểu",
       "difficulty": 2,
-      "source": "SURG-21 §2.2 & Câu hỏi lượng giá 3",
-      "text": "Bệnh nhân nam, 60 tuổi, được nội soi dạ dày phát hiện tổn thương ung thư hang vị có đặc điểm: bờ gồ cao nham nhở, đáy cứng và bề mặt có nhiều ổ hoại tử bẩn; thành dạ dày xung quanh chưa bị thâm nhiễm xơ chai toàn bộ.\nĐặc điểm đại thể này mô tả chính xác thể giải phẫu bệnh nào của ung thư dạ dày?",
-      "options": [
-        "Thể u sùi lồi trong lòng dạ dày",
-        "Thể loét bờ nham nhở đáy hoại tử chuẩn",
-        "Thể thâm nhiễm cứng thành dạ dày",
-        "Thể sarcoma nguồn gốc trung mô"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 2.2 và Câu hỏi lượng giá 3: Thể loét có bờ nham nhở, đáy cứng, hoại tử; Thể u (sùi) lồi vào lòng dạ dày như súp lơ; Thể thâm nhiễm cứng (Linitis plastica) làm thành dạ dày dày cứng như ống cao su, mất nếp niêm mạc.",
+      "explanation": "Người Nhật di cư sang Mỹ có tỉ lệ mắc ung thư dạ dày giảm thấp theo môi trường mới, cho thấy yếu tố môi trường giữ vai trò quan trọng — nguy cơ thay đổi theo nơi sống chứ không cố định theo chủng tộc.",
+      "id": "K02-01",
       "option_explanations": [
-        "Sai — thể u (sùi) khối u phát triển lồi vào lòng dạ dày như súp lơ.",
-        "Đúng — thể loét đặc trưng bởi bờ nham nhở, đáy cứng, hoại tử.",
-        "Sai — thể thâm nhiễm cứng (Linitis plastica) thành dạ dày dày cứng như ống cao su, mất các nếp niêm mạc.",
-        "Sai — ung thư tổ chức liên kết là loại mô học vi thể (chiếm 10%), không phải thể đại thể này."
-      ]
+        "Sai: nếu di truyền quyết định thì nhóm di cư vẫn giữ tỉ lệ cao như nhóm ở lại Nhật Bản.",
+        "Sai: nhóm máu A chỉ làm tăng nguy cơ chung, không giải thích được sự khác biệt giữa hai nhóm cùng chủng tộc.",
+        "Sai: tuổi không giải thích được sự khác biệt vì hai nhóm so sánh đều gồm người trưởng thành.",
+        "Đúng: tỉ lệ bệnh giảm theo môi trường mới chứng tỏ môi trường giữ vai trò quan trọng."
+      ],
+      "options": [
+        "Yếu tố di truyền chủng tộc",
+        "Nhóm máu của người bệnh",
+        "Độ tuổi của người bệnh",
+        "Yếu tố môi trường sống"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Yếu tố môi trường — di cư",
+      "text": "Một bác sĩ y tế công cộng so sánh tỉ lệ ung thư dạ dày ở người Nhật sống tại Nhật Bản với người Nhật đã di cư sang Mỹ nhiều năm. Nhóm di cư sang Mỹ có tỉ lệ mắc bệnh thấp hơn hẳn nhóm ở lại Nhật Bản.\nĐiều giải thích nào sau đây phù hợp nhất với quan sát này?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
     },
     {
-      "id": "SURG21-A09",
-      "type": "concept",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Định nghĩa phân loại mức độ xâm lấn u nguyên phát (T)",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §2.3",
-      "text": "Trong bảng phân loại giai đoạn ung thư dạ dày theo hệ thống TNM nêu trong barem, các mức độ xâm lấn thành dạ dày của u nguyên phát được xác định từ T1 đến T4.\nKý hiệu nào sau đây tương ứng với mức độ khối u đã xâm lấn xuống lớp cơ của thành dạ dày?",
-      "options": [
-        "Khối u phân loại giai đoạn T2",
-        "Khối u phân loại giai đoạn T1",
-        "Khối u phân loại giai đoạn T3",
-        "Khối u phân loại giai đoạn T4"
-      ],
+      "bloom": "Apply",
       "correct": 0,
-      "explanation": "Theo barem mục 2.3: T1 là u khu trú ở lớp niêm mạc và dưới niêm mạc; T2 là u xâm lấn xuống lớp cơ; T3 là u xâm lấn lan tới lớp thanh mạc; T4 là u xâm lấn xuyên qua thanh mạc vào các cấu trúc/tổ chức lân cận.",
-      "option_explanations": [
-        "Đúng — T2 là u xâm lấn xuống lớp cơ của thành dạ dày.",
-        "Sai — T1 là u khu trú ở lớp niêm mạc và dưới niêm mạc.",
-        "Sai — T3 là u xâm lấn lan tới lớp thanh mạc dạ dày.",
-        "Sai — T4 là u xâm lấn xuyên qua thanh mạc vào các cấu trúc lân cận."
-      ]
-    },
-    {
-      "id": "SURG21-A10",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Phân loại hạch vùng N1 và N2 theo mốc giải phẫu",
-      "bloom": "hiểu",
       "difficulty": 2,
-      "source": "SURG-21 §2.3",
-      "text": "Bệnh nhân nam, 55 tuổi, phẫu thuật cắt dạ dày do ung thư. Kết quả giải phẫu bệnh ghi nhận khối u xâm lấn lớp cơ, kèm theo 2 hạch di căn nằm ở mạc nối nhỏ dọc bờ cong nhỏ, cách bờ khối u 2,5 cm; các chặng hạch quanh trục mạch lớn không có tế bào ác tính.\nTheo barem phân loại hạch vùng TNM, tổn thương hạch của bệnh nhân này được xếp vào phân nhóm nào?",
-      "options": [
-        "Tổn thương hạch phân nhóm N0",
-        "Tổn thương hạch phân nhóm N1",
-        "Tổn thương hạch phân nhóm N2",
-        "Tổn thương hạch phân nhóm N3"
+      "explanation": "Thức ăn hun khói, thức ăn khô và thực phẩm bảo quản nhiều muối liên quan chặt chẽ đến ung thư dạ dày; giảm nhóm thực phẩm này là thay đổi có ý nghĩa nhất.",
+      "id": "K02-02",
+      "option_explanations": [
+        "Đúng: giảm thức ăn hun khói và ướp muối loại bỏ yếu tố nguy cơ chính trong chế độ ăn của ông.",
+        "Sai: thức ăn khô cũng thuộc nhóm thực phẩm liên quan chặt chẽ đến ung thư dạ dày, ăn thêm làm tăng nguy cơ.",
+        "Sai: tỏi và hành không được giáo trình nêu là yếu tố bảo vệ chống ung thư dạ dày; chúng không loại bỏ yếu tố nguy cơ chính trong chế độ ăn của ông.",
+        "Sai: giữ nguyên chế độ ăn giàu thực phẩm hun khói, ướp muối là giữ nguyên yếu tố nguy cơ."
       ],
-      "correct": 1,
-      "explanation": "Theo barem mục 2.3: N0 là không có di căn hạch vùng; N1 là di căn hạch cạnh dạ dày cách u không quá 3 cm dọc theo bờ cong nhỏ và bờ cong lớn; N2 là di căn hạch vùng vượt quá u > 3 cm (dọc ĐM vành vị, thân tạng, lách, gan chung); N3 là di căn hạch xa (dọc ĐM chủ bụng, mạc treo ruột, sau tá đầu tụy, cuống gan). Ở đây hạch cách u 2,5 cm nên là N1.",
-      "option_explanations": [
-        "Sai — N0 là không có di căn hạch vùng (ở bệnh nhân này đã có 2 hạch dương tính).",
-        "Đúng — N1 là di căn hạch cạnh dạ dày cách u không quá 3 cm dọc bờ cong nhỏ và bờ cong lớn.",
-        "Sai — N2 là hạch di căn vượt quá khối u > 3 cm hoặc nằm dọc theo các trục động mạch lớn.",
-        "Sai — N3 là di căn hạch xa (dọc ĐM chủ bụng, mạc treo ruột, sau tá đầu tụy, cuống gan)."
-      ]
+      "options": [
+        "Giảm thức ăn hun khói và ướp muối",
+        "Ăn thêm nhiều thực phẩm khô",
+        "Tăng cường ăn tỏi và hành mỗi ngày",
+        "Giữ nguyên chế độ ăn hiện tại"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Chế độ ăn — thực phẩm hun khói, ướp muối",
+      "text": "Một người đàn ông 52 tuổi thường xuyên ăn cá hun khói, thịt ướp muối và thực phẩm khô bảo quản. Ông hỏi bác sĩ thay đổi ăn uống nào giúp giảm nguy cơ ung thư dạ dày nhất.\nBác sĩ nên khuyên ông điều gì?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
     },
     {
-      "id": "SURG21-A11",
-      "type": "calc",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Xác định giai đoạn kết hợp TNM (Giai đoạn Ib)",
-      "bloom": "vận dụng",
+      "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-21 §2.3",
-      "text": "Bệnh nhân nam, 52 tuổi, được phẫu thuật cắt dạ dày điều trị ung thư bờ cong nhỏ. Kết quả xét nghiệm giải phẫu bệnh sau mổ xác định: tế bào ung thư xâm lấn tới lớp dưới niêm mạc (T1), phát hiện 1 hạch di căn nằm cách bờ khối u 2 cm ở bờ cong nhỏ (N1), không có di căn xa (M0).\nCăn cứ bảng ghép giai đoạn kết hợp TNM trong barem, bệnh nhân này thuộc giai đoạn bệnh nào?",
+      "explanation": "Thức ăn chứa nhiều Nitrosamin, Nitrates, Nitrites liên quan chặt chẽ đến ung thư dạ dày.",
+      "id": "K02-03",
+      "option_explanations": [
+        "Sai: vitamin C (cam, chanh) có thể trung hòa các chất gây ung thư — đây là yếu tố bảo vệ, không phải yếu tố cần hạn chế.",
+        "Sai: canxi trong sữa không phải nhóm chất gây ung thư dạ dày được nêu trong giáo trình.",
+        "Sai: chất xơ trong rau xanh không phải nhóm chất gây ung thư dạ dày được nêu trong giáo trình.",
+        "Đúng: Nitrosamin, nitrat và nitrit trong thực phẩm ướp, bảo quản liên quan chặt chẽ đến ung thư dạ dày."
+      ],
       "options": [
-        "Giai đoạn Ib",
+        "Vitamin C trong trái cây tươi",
+        "Canxi trong sữa và chế phẩm sữa",
+        "Chất xơ trong rau xanh",
+        "Nitrosamin, nitrat và nitrit"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Chế độ ăn — Nitrosamin, nitrat, nitrit",
+      "text": "Một bệnh nhân thường ăn thịt ướp, xúc xích và thực phẩm bảo quản. Bác sĩ giải thích rằng một nhóm chất trong các thực phẩm này liên quan chặt chẽ đến ung thư dạ dày và cần hạn chế nhất.\nNhóm chất nào sau đây cần hạn chế nhất?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Thức ăn chứa nhiều vitamin C (cam, chanh) có thể trung hòa các chất gây ung thư — yếu tố bảo vệ chống ung thư dạ dày.",
+      "id": "K02-04",
+      "option_explanations": [
+        "Sai: thực phẩm ướp nhiều muối là yếu tố nguy cơ, không có tác dụng trung hòa chất gây ung thư.",
+        "Sai: thịt cá hun khói là thực phẩm liên quan chặt chẽ đến ung thư dạ dày, không phải thực phẩm bảo vệ.",
+        "Sai: thức ăn khô bảo quản lâu cũng thuộc nhóm thực phẩm liên quan đến ung thư dạ dày.",
+        "Đúng: cam, chanh giàu vitamin C có thể trung hòa các chất gây ung thư."
+      ],
+      "options": [
+        "Thực phẩm ướp nhiều muối",
+        "Thịt cá hun khói, xông khói",
+        "Thức ăn khô bảo quản lâu",
+        "Cam, chanh giàu vitamin C"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Chế độ ăn — vitamin C bảo vệ",
+      "text": "Một bệnh nhân hỏi bác sĩ loại thực phẩm nào có thể giúp trung hòa các chất gây ung thư dạ dày.\nBác sĩ nên giới thiệu thực phẩm nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo giáo trình, tại Việt Nam sự gia tăng tỉ lệ ung thư dạ dày chủ yếu do các loại hóa chất độc hại tồn dư trong thực phẩm hàng ngày.",
+      "id": "K02-05",
+      "option_explanations": [
+        "Sai: nhóm máu A làm tăng nguy cơ cá thể, không giải thích sự gia tăng tỉ lệ trong cộng đồng.",
+        "Đúng: giáo trình nêu sự gia tăng tỉ lệ ung thư dạ dày tại Việt Nam chủ yếu do hóa chất độc hại tồn dư trong thực phẩm hàng ngày.",
+        "Sai: tính chất di truyền trong gia đình là yếu tố nguy cơ chung, không phải nguyên nhân chính của sự gia tăng tỉ lệ tại Việt Nam.",
+        "Sai ở câu này: nhiễm HP là yếu tố hàng đầu (mạnh nhất) tại Việt Nam, nhưng khi hỏi về xu hướng tăng theo thời gian, giáo trình nêu nguyên nhân chính của sự gia tăng là hóa chất độc hại tồn dư trong thực phẩm."
+      ],
+      "options": [
+        "Nhóm máu A trong cộng đồng",
+        "Hóa chất độc tồn dư trong thực phẩm",
+        "Tính chất di truyền trong gia đình",
+        "Nhiễm Helicobacter pylori"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Yếu tố nguy cơ tại Việt Nam — hóa chất tồn dư",
+      "text": "Tại Việt Nam, tỉ lệ ung thư dạ dày đang gia tăng theo thời gian. Một cán bộ y tế dự phòng cần xác định yếu tố nào đang thúc đẩy XU HƯỚNG TĂNG này — chứ không phải yếu tố nguy cơ mạnh nhất nói chung — để đề xuất biện pháp can thiệp.\nTheo giáo trình, yếu tố nào là nguyên nhân chính của xu hướng tăng tỉ lệ ung thư dạ dày tại Việt Nam?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Nhiễm Helicobacter pylori làm tăng nguy cơ mắc ung thư dạ dày và là yếu tố hàng đầu tại Việt Nam; khoảng 70% dân số nhiễm HP.",
+      "id": "K02-06",
+      "option_explanations": [
+        "Sai: nhóm máu A có tỉ lệ ung thư dạ dày cao hơn, nhưng không phải yếu tố hàng đầu tại Việt Nam.",
+        "Sai: béo phì làm tăng nguy cơ gấp 2 lần, nhưng không phải yếu tố hàng đầu tại Việt Nam.",
+        "Sai: đột biến gen p53 là yếu tố gen liên quan, nhưng không phải yếu tố hàng đầu tại Việt Nam.",
+        "Đúng: HP là yếu tố hàng đầu tại Việt Nam, khoảng 70% dân số nhiễm HP."
+      ],
+      "options": [
+        "Mang nhóm máu A từ khi sinh",
+        "Tình trạng béo phì kéo dài",
+        "Đột biến gen ức chế khối u p53",
+        "Nhiễm vi khuẩn Helicobacter pylori"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Helicobacter pylori — yếu tố hàng đầu tại Việt Nam",
+      "text": "Một bệnh nhân 45 tuổi ở Việt Nam hỏi bác sĩ yếu tố nào làm tăng nguy cơ ung thư dạ dày mạnh nhất tại Việt Nam.\nBác sĩ nên trả lời yếu tố nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Béo phì làm tăng nguy cơ mắc ung thư dạ dày cao gấp 2 lần.",
+      "id": "K02-07",
+      "option_explanations": [
+        "Sai: béo phì làm tăng chứ không làm giảm nguy cơ ung thư dạ dày.",
+        "Sai: béo phì có làm tăng nguy cơ, không phải không ảnh hưởng.",
+        "Đúng: béo phì làm tăng nguy cơ mắc ung thư dạ dày cao gấp 2 lần.",
+        "Sai: mức tăng theo giáo trình là gấp 2 lần, không phải gấp 5 lần."
+      ],
+      "options": [
+        "Giảm một nửa",
+        "Không tăng nguy cơ",
+        "Tăng gấp 2 lần",
+        "Tăng gấp 5 lần"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Béo phì",
+      "text": "Một bệnh nhân béo phì hỏi bác sĩ mức độ béo phì làm tăng nguy cơ ung thư dạ dày như thế nào.\nBác sĩ nên tư vấn mức tăng nguy cơ nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Viêm teo dạ dày mạn tính là bệnh lý dạ dày tiền ung thư (yếu tố thuận lợi), vì vậy cần theo dõi định kỳ để phát hiện sớm ung thư.",
+      "id": "K02-08",
+      "option_explanations": [
+        "Sai: viêm teo dạ dày mạn là bệnh lý tiền ung thư nên cần theo dõi, không thể bỏ qua.",
+        "Đúng: viêm teo dạ dày mạn tính là bệnh lý tiền ung thư, cần theo dõi định kỳ.",
+        "Sai: viêm teo dạ dày mạn tính là bệnh lý mạn tính tiền ung thư, không điều trị như viêm dạ dày cấp.",
+        "Sai: bệnh lý tiền ung thư cần theo dõi, không phải chỉ định cắt toàn bộ dạ dày dự phòng."
+      ],
+      "options": [
+        "Không cần theo dõi gì thêm nữa",
+        "Theo dõi định kỳ bệnh tiền ung thư",
+        "Điều trị như viêm dạ dày cấp",
+        "Cắt bỏ toàn bộ dạ dày ngay"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Bệnh lý tiền ung thư — viêm teo dạ dày mạn",
+      "text": "Một bệnh nhân 55 tuổi được sinh thiết dạ dày kết quả viêm teo dạ dày mạn tính. Ông hỏi bác sĩ tình trạng này có ý nghĩa gì với nguy cơ ung thư dạ dày.\nBác sĩ nên tư vấn và xử trí thế nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Vô toan là yếu tố thuận lợi cho ung thư dạ dày — tức làm tăng nguy cơ, cùng nhóm với viêm teo dạ dày mạn tính, thiếu máu ác tính Biermer và u tuyến dạ dày.",
+      "id": "K02-09",
+      "option_explanations": [
+        "Sai: vô toan làm tăng nguy cơ, không loại trừ nguy cơ.",
+        "Sai: vô toan có liên quan — là một yếu tố thuận lợi cho ung thư dạ dày.",
+        "Sai: vô toan không làm giảm nguy cơ; nó là yếu tố thuận lợi.",
+        "Đúng: vô toan là yếu tố thuận lợi, làm tăng nguy cơ ung thư dạ dày."
+      ],
+      "options": [
+        "Vô toan loại trừ nguy cơ ung thư dạ dày",
+        "Vô toan không liên quan đến ung thư dạ dày",
+        "Vô toan làm giảm nguy cơ ung thư dạ dày",
+        "Vô toan làm tăng nguy cơ ung thư dạ dày"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Bệnh lý tiền ung thư — vô toan",
+      "text": "Một bệnh nhân được chẩn đoán vô toan (achlorhydria) sau khi xét nghiệm dịch vị. Bác sĩ cần tư vấn cho bệnh nhân về mối liên quan giữa vô toan và ung thư dạ dày.\nTư vấn nào sau đây là đúng?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Thiếu máu ác tính Biermer là yếu tố thuận lợi cho ung thư dạ dày, vì vậy bệnh nhân cần được theo dõi dạ dày bên cạnh điều trị thiếu máu.",
+      "id": "K02-10",
+      "option_explanations": [
+        "Sai: Biermer là yếu tố thuận lợi cho ung thư dạ dày nên dạ dày cần được quan tâm.",
+        "Đúng: thiếu máu ác tính Biermer là yếu tố thuận lợi cho ung thư dạ dày nên cần theo dõi dạ dày.",
+        "Sai: nguy cơ ung thư dạ dày không hết khi điều trị thiếu máu; Biermer vẫn là yếu tố thuận lợi.",
+        "Sai: chỉ theo dõi thiếu máu là bỏ sót nguy cơ ung thư dạ dày đi kèm bệnh Biermer."
+      ],
+      "options": [
+        "Không cần quan tâm đến dạ dày",
+        "Cần theo dõi dạ dày định kỳ",
+        "Nguy cơ ung thư dạ dày đã hết",
+        "Chỉ cần theo dõi thiếu máu"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Bệnh lý tiền ung thư — thiếu máu Biermer",
+      "text": "Một bệnh nhân nữ 60 tuổi bị thiếu máu ác tính Biermer đang điều trị vitamin B12. Bà hỏi bác sĩ ngoài thiếu máu, bệnh này còn nguy cơ gì khác.\nBác sĩ nên tư vấn thế nào về nguy cơ ung thư dạ dày?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "U tuyến (polyp) dạ dày là yếu tố thuận lợi cho ung thư dạ dày.",
+      "id": "K02-11",
+      "option_explanations": [
+        "Sai: không chỉ polyp đại tràng; u tuyến dạ dày cũng là yếu tố thuận lợi cho ung thư dạ dày.",
+        "Sai: u tuyến dạ dày có liên quan — là yếu tố thuận lợi cho ung thư dạ dày.",
+        "Đúng: u tuyến (polyp) dạ dày là yếu tố thuận lợi cho ung thư dạ dày.",
+        "Sai: polyp dạ dày làm tăng nguy cơ, không bảo vệ khỏi ung thư dạ dày."
+      ],
+      "options": [
+        "Chỉ polyp đại tràng mới liên quan đến ung thư",
+        "Polyp dạ dày không liên quan đến ung thư",
+        "U tuyến dạ dày là yếu tố thuận lợi cho ung thư",
+        "Polyp dạ dày bảo vệ khỏi ung thư dạ dày"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Bệnh lý tiền ung thư — u tuyến dạ dày",
+      "text": "Một bệnh nhân 58 tuổi nội soi dạ dày phát hiện một u tuyến (polyp) dạ dày. Ông hỏi polyp này có liên quan gì đến ung thư dạ dày không.\nBác sĩ nên trả lời thế nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Người từng phẫu thuật cắt đoạn dạ dày có nguy cơ ung thư dạ dày sau 10–15 năm; bệnh nhân này đã 12 năm và có triệu chứng gợi ý, nên nội soi dạ dày kiểm tra mỏm cắt là bước cần làm trước tiên — nội soi là phương pháp chẩn đoán chính xác nhất.",
+      "id": "K02-12",
+      "option_explanations": [
+        "Đúng: sau cắt đoạn dạ dày 10–15 năm có nguy cơ ung thư mỏm cắt; 12 năm đã nằm trong khoảng nguy cơ và có triệu chứng nên cần nội soi kiểm tra.",
+        "Sai: chờ thêm 5 năm sẽ vượt quá khoảng nguy cơ 10–15 năm trong khi bệnh nhân đã có triệu chứng.",
+        "Sai: cho thuốc kháng acid kéo dài mà không nội soi sẽ bỏ lỡ ung thư mỏm cắt đang trong khoảng thời gian nguy cơ.",
+        "Sai: X-quang bụng không chuẩn bị không đánh giá được niêm mạc mỏm cắt; nội soi mới là phương pháp chẩn đoán chính xác nhất."
+      ],
+      "options": [
+        "Nội soi dạ dày kiểm tra mỏm cắt",
+        "Chờ thêm 5 năm nữa mới tầm soát",
+        "Cho thuốc kháng acid kéo dài nhiều tháng",
+        "Chụp X-quang bụng không chuẩn bị"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Bệnh lý tiền ung thư — sau cắt đoạn dạ dày",
+      "text": "Một bệnh nhân 62 tuổi đã cắt đoạn dạ dày cách đây 12 năm vì loét dạ dày. Nay ông xuất hiện đau thượng vị kéo dài và sụt cân.\nBác sĩ nên nghĩ đến nguy cơ nào và làm gì trước tiên?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nhóm máu A có tỉ lệ ung thư dạ dày cao hơn các nhóm máu khác.",
+      "id": "K02-13",
+      "option_explanations": [
+        "Đúng: nhóm máu A có tỉ lệ ung thư dạ dày cao hơn các nhóm máu khác.",
+        "Sai: giáo trình nêu nhóm máu A cao hơn, không phải nhóm O.",
+        "Sai: giáo trình nêu nhóm máu A cao hơn, không phải nhóm B.",
+        "Sai: nhóm máu A có tỉ lệ cao hơn chứ không thấp hơn các nhóm máu khác."
+      ],
+      "options": [
+        "Nhóm A có tỉ lệ cao hơn các nhóm khác",
+        "Nhóm O có tỉ lệ cao hơn nhóm A",
+        "Nhóm B có tỉ lệ cao hơn nhóm A",
+        "Nhóm A có tỉ lệ thấp hơn các nhóm khác"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Yếu tố di truyền — nhóm máu A",
+      "text": "Một bệnh nhân nhóm máu A hỏi bác sĩ nhóm máu của mình có ảnh hưởng gì đến nguy cơ ung thư dạ dày không.\nBác sĩ nên trả lời thế nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Ung thư dạ dày có tính chất di truyền trong gia đình; người có cha và anh trai mắc bệnh thuộc nhóm nguy cơ cao hơn.",
+      "id": "K02-14",
+      "option_explanations": [
+        "Sai: ung thư dạ dày có tính chất di truyền trong gia đình nên nguy cơ của ông tăng lên.",
+        "Sai: giáo trình không giới hạn di truyền chỉ qua dòng họ bên mẹ.",
+        "Đúng: ung thư dạ dày có tính chất di truyền trong gia đình.",
+        "Sai: tính chất gia đình là yếu tố riêng, không phụ thuộc vào việc cùng nhóm máu."
+      ],
+      "options": [
+        "Nguy cơ không tăng, bệnh không di truyền",
+        "Chỉ di truyền qua dòng họ bên mẹ",
+        "Nguy cơ tăng do bệnh có tính gia đình",
+        "Nguy cơ chỉ tăng nếu cùng nhóm máu"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Yếu tố di truyền — tính chất gia đình",
+      "text": "Một người đàn ông 48 tuổi có cha và anh trai đều mắc ung thư dạ dày. Ông lo lắng về nguy cơ của bản thân và hỏi bác sĩ.\nBác sĩ nên tư vấn thế nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Đột biến gen ức chế khối u p53 là yếu tố gen liên quan đến ung thư dạ dày.",
+      "id": "K02-15",
+      "option_explanations": [
+        "Sai: BRCA1 là gen liên quan chủ yếu đến ung thư vú và buồng trứng, không phải gen được nêu cho ung thư dạ dày trong giáo trình.",
+        "Sai: gen APC liên quan đến đa polyp tuyến gia đình và ung thư đại tràng, không phải gen được nêu cho ung thư dạ dày trong giáo trình.",
+        "Sai: gen CFTR liên quan đến bệnh xơ nang, không phải gen được nêu cho ung thư dạ dày trong giáo trình.",
+        "Đúng: đột biến gen ức chế khối u p53 là yếu tố gen liên quan đến ung thư dạ dày."
+      ],
+      "options": [
+        "Gen ung thư vú BRCA1",
+        "Gen đa polyp tuyến APC",
+        "Gen xơ nang CFTR",
+        "Gen ức chế khối u p53"
+      ],
+      "source": "Barem K02 §1.2 Nguyên nhân và yếu tố nguy cơ",
+      "subtopic": "Yếu tố gen — đột biến p53",
+      "text": "Một bệnh nhân có nhiều người thân mắc ung thư dạ dày được tư vấn di truyền. Bác sĩ giải thích rằng một đột biến gen ức chế khối u có liên quan đến ung thư dạ dày.\nGen nào sau đây được nhắc đến trong giáo trình?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Hút nhiều thuốc lá là yếu tố nguy cơ của ung thư dạ dày.",
+      "id": "K02-16",
+      "option_explanations": [
+        "Sai: uống cà phê buổi sáng không phải yếu tố nguy cơ ung thư dạ dày được nêu trong giáo trình.",
+        "Đúng: hút nhiều thuốc lá là yếu tố nguy cơ của ung thư dạ dày.",
+        "Sai: ăn nhiều rau xanh không làm tăng nguy cơ ung thư dạ dày.",
+        "Sai: tập thể dục đều đặn không làm tăng nguy cơ ung thư dạ dày."
+      ],
+      "options": [
+        "Uống cà phê buổi sáng",
+        "Hút nhiều thuốc lá",
+        "Ăn nhiều rau xanh",
+        "Tập thể dục đều đặn"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 1",
+      "subtopic": "Yếu tố nguy cơ — hút thuốc lá",
+      "text": "Một người đàn ông 50 tuổi hút 2 bao thuốc lá mỗi ngày và hỏi bác sĩ thói quen nào của mình làm tăng nguy cơ ung thư dạ dày.\nBác sĩ nên chỉ ra thói quen nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Uống nhiều rượu là yếu tố nguy cơ của ung thư dạ dày; ngừng uống rượu là biện pháp giảm nguy cơ phù hợp nhất.",
+      "id": "K02-17",
+      "option_explanations": [
+        "Sai: uống nhiều rượu là yếu tố nguy cơ của ung thư dạ dày, không phải không liên quan.",
+        "Sai: đổi sang rượu nhẹ vẫn duy trì thói quen uống rượu — yếu tố nguy cơ không được loại bỏ.",
+        "Đúng: uống nhiều rượu là yếu tố nguy cơ của ung thư dạ dày nên ngừng uống rượu là lời khuyên phù hợp nhất.",
+        "Sai: uống rượu không giúp tiêu hóa tốt hơn; uống nhiều rượu là yếu tố nguy cơ của ung thư dạ dày."
+      ],
+      "options": [
+        "Rượu không liên quan đến dạ dày",
+        "Chỉ uống rượu nhẹ, bỏ rượu mạnh",
+        "Ngừng uống rượu hoàn toàn",
+        "Uống rượu giúp tiêu hóa tốt hơn"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 1",
+      "subtopic": "Yếu tố nguy cơ — uống rượu",
+      "text": "Một bệnh nhân nam 55 tuổi uống nhiều rượu mỗi ngày, nay xuất hiện đau thượng vị kéo dài. Bác sĩ tư vấn về yếu tố nguy cơ và biện pháp giảm nguy cơ.\nLời khuyên nào sau đây là phù hợp nhất?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Teo niêm mạc vùng đáy vị là cơ địa theo kinh điển rất dễ mắc ung thư dạ dày.",
+      "id": "K02-18",
+      "option_explanations": [
+        "Sai: cắt dây thần kinh X KHÔNG thuộc nhóm cơ địa dễ mắc ung thư dạ dày theo kinh điển.",
+        "Sai: loét tá tràng không thuộc nhóm cơ địa dễ mắc ung thư dạ dày theo kinh điển.",
+        "Đúng: teo niêm mạc vùng đáy vị là cơ địa theo kinh điển rất dễ mắc ung thư dạ dày.",
+        "Sai: viêm dạ dày cấp không thuộc nhóm cơ địa kinh điển; yếu tố được nêu là viêm dạ dày mạn tính và teo niêm mạc."
+      ],
+      "options": [
+        "Cắt dây thần kinh X thuộc nhóm cơ địa dễ mắc",
+        "Loét tá tràng thuộc nhóm cơ địa dễ mắc",
+        "Teo niêm mạc đáy vị thuộc nhóm cơ địa dễ mắc",
+        "Viêm dạ dày cấp thuộc nhóm cơ địa dễ mắc"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 2",
+      "subtopic": "Cơ địa kinh điển — teo niêm mạc đáy vị",
+      "text": "Một bệnh nhân được sinh thiết dạ dày thấy teo niêm mạc vùng đáy vị. Khi xếp bệnh nhân vào nhóm cơ địa dễ mắc ung thư dạ dày theo kinh điển, bác sĩ nên kết luận thế nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Các cơ địa theo kinh điển rất dễ mắc ung thư dạ dày gồm: đã cắt đoạn dạ dày, viêm dạ dày mạn tính, thiếu máu ác tính Biermer, teo niêm mạc vùng đáy vị — cắt dây thần kinh X không thuộc nhóm này.",
+      "id": "K02-19",
+      "option_explanations": [
+        "Sai ở câu này: viêm dạ dày mạn tính thuộc nhóm cơ địa dễ mắc, nên không phải đáp án cần tìm.",
+        "Sai ở câu này: đã cắt đoạn dạ dày thuộc nhóm cơ địa dễ mắc, nên không phải đáp án cần tìm.",
+        "Sai ở câu này: thiếu máu ác tính Biermer thuộc nhóm cơ địa dễ mắc, nên không phải đáp án cần tìm.",
+        "Đúng: những người đã cắt dây thần kinh X KHÔNG thuộc nhóm cơ địa dễ mắc ung thư dạ dày theo kinh điển."
+      ],
+      "options": [
+        "Viêm dạ dày mạn tính",
+        "Đã cắt đoạn dạ dày",
+        "Thiếu máu ác tính Biermer",
+        "Đã cắt dây thần kinh X"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 2",
+      "subtopic": "Cơ địa kinh điển — cắt dây X không thuộc nhóm",
+      "text": "Một bác sĩ đang lập danh sách các cơ địa theo kinh điển rất dễ mắc ung thư dạ dày để tầm soát.\nCơ địa nào sau đây KHÔNG thuộc nhóm này?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Helicobacter pylori lây truyền qua đường miệng-miệng hoặc phân-miệng, không phải do uống nước có chứa nhiều HP.",
+      "id": "K02-20",
+      "option_explanations": [
+        "Đúng: HP lây truyền qua đường miệng-miệng hoặc phân-miệng.",
+        "Sai: HP không lây do uống nước có chứa nhiều HP; đường lây là miệng-miệng hoặc phân-miệng.",
+        "Sai: HP không lây qua đường máu.",
+        "Sai: HP không lây qua đường hô hấp."
+      ],
+      "options": [
+        "Đường miệng-miệng hoặc phân-miệng",
+        "Uống nước có chứa nhiều vi khuẩn HP",
+        "Đường máu qua truyền máu",
+        "Đường hô hấp qua giọt bắn"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 1",
+      "subtopic": "Helicobacter pylori — đường lây truyền",
+      "text": "Một bệnh nhân nhiễm Helicobacter pylori hỏi bác sĩ vi khuẩn này lây truyền bằng đường nào để phòng tránh cho người thân trong gia đình.\nBác sĩ nên trả lời đường lây nào?",
+      "topic": "Yếu tố nguy cơ & Bệnh lý tiền ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Theo barem §2.1, vùng hang và môn vị là vị trí hay gặp nhất của ung thư dạ dày, chiếm 50–60% các trường hợp; bờ cong nhỏ đứng thứ hai với 25–30%.",
+      "id": "K02-21",
+      "option_explanations": [
+        "Sai cả vị trí và tỉ lệ: bờ cong nhỏ chiếm 25–30% và chỉ đứng thứ hai.",
+        "Sai tỉ lệ: hang và môn vị chiếm 50–60%, không phải 25–30% (đó là tỉ lệ của bờ cong nhỏ).",
+        "Sai vị trí: 50–60% là tỉ lệ của hang và môn vị, còn bờ cong nhỏ chỉ chiếm 25–30%.",
+        "Đúng: hang và môn vị chiếm 50–60%, là vị trí hay gặp nhất."
+      ],
+      "options": [
+        "Bờ cong nhỏ — 25–30%",
+        "Hang và môn vị — 25–30%",
+        "Bờ cong nhỏ — 50–60%",
+        "Hang và môn vị — 50–60%"
+      ],
+      "source": "Barem K02 §2.1 Vị trí khối u",
+      "subtopic": "Vị trí khối u",
+      "text": "Một bệnh nhân nam 55 tuổi được chẩn đoán ung thư dạ dày qua nội soi sinh thiết. Khi tư vấn cho bệnh nhân về vị trí thường gặp của khối u, bác sĩ cần cho biết cặp vị trí – tỉ lệ nào sau đây là đúng cho vị trí hay gặp nhất?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.1, bờ cong nhỏ là vị trí hay gặp thứ hai của ung thư dạ dày, chiếm 25–30%; vị trí hay gặp nhất là hang và môn vị (50–60%), còn vùng tâm vị chiếm dưới 10%.",
+      "id": "K02-22",
+      "option_explanations": [
+        "Sai vị trí và tỉ lệ: vùng tâm vị chiếm dưới 10%, không phải 50–60%.",
+        "Sai vị trí: 25–30% là tỉ lệ của bờ cong nhỏ, còn vùng tâm vị chiếm dưới 10%.",
+        "Sai tỉ lệ: bờ cong nhỏ chiếm 25–30%, còn 50–60% là tỉ lệ của hang và môn vị.",
+        "Đúng: bờ cong nhỏ chiếm 25–30%, đứng thứ hai sau hang và môn vị."
+      ],
+      "options": [
+        "Vùng tâm vị — 50–60%",
+        "Vùng tâm vị — 25–30%",
+        "Bờ cong nhỏ — 50–60%",
+        "Bờ cong nhỏ — 25–30%"
+      ],
+      "source": "Barem K02 §2.1 Vị trí khối u",
+      "subtopic": "Vị trí khối u",
+      "text": "Trong buổi đi buồng, giảng viên hỏi một sinh viên: một bệnh nhân ung thư dạ dày có khối u ở bờ cong nhỏ; vị trí này chiếm tỉ lệ bao nhiêu và đứng thứ mấy về tần suất? Cặp vị trí – tỉ lệ nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.1, vùng tâm vị chiếm dưới 10% các trường hợp ung thư dạ dày; bờ cong nhỏ chiếm 25–30% và đứng thứ hai.",
+      "id": "K02-23",
+      "option_explanations": [
+        "Đúng: vùng tâm vị chiếm dưới 10% các trường hợp.",
+        "Sai vị trí: dưới 10% là tỉ lệ của vùng tâm vị, còn bờ cong nhỏ chiếm 25–30%.",
+        "Sai vị trí: 25–30% là tỉ lệ của bờ cong nhỏ, không phải của vùng tâm vị.",
+        "Sai tỉ lệ: vùng tâm vị chiếm dưới 10%, còn 25–30% là tỉ lệ của bờ cong nhỏ."
+      ],
+      "options": [
+        "Vùng tâm vị — dưới 10%",
+        "Bờ cong nhỏ — dưới 10%",
+        "Bờ cong nhỏ — 25–30%",
+        "Vùng tâm vị — 25–30%"
+      ],
+      "source": "Barem K02 §2.1 Vị trí khối u",
+      "subtopic": "Vị trí khối u",
+      "text": "Một bệnh nhân nữ 60 tuổi được chẩn đoán ung thư dạ dày vùng tâm vị, khối u gây nuốt nghẹn. Khi tư vấn về tần suất của vị trí này, cặp vị trí – tỉ lệ nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.1, vùng bờ cong lớn rất ít gặp ung thư dạ dày; vị trí hay gặp nhất là hang và môn vị (50–60%), thứ hai là bờ cong nhỏ (25–30%), vùng tâm vị chiếm dưới 10%.",
+      "id": "K02-24",
+      "option_explanations": [
+        "Sai: vị trí hay gặp nhất là hang và môn vị, không phải bờ cong lớn.",
+        "Sai: vị trí hay gặp thứ hai là bờ cong nhỏ, còn vùng tâm vị chiếm dưới 10%.",
+        "Đúng: bờ cong lớn rất ít gặp ung thư dạ dày.",
+        "Sai: vị trí hay gặp nhất là hang và môn vị, còn vùng tâm vị chiếm dưới 10%."
+      ],
+      "options": [
+        "Bờ cong lớn — hay gặp nhất",
+        "Vùng tâm vị — hay gặp thứ hai",
+        "Bờ cong lớn — rất ít gặp",
+        "Vùng tâm vị — hay gặp nhất"
+      ],
+      "source": "Barem K02 §2.1 Vị trí khối u",
+      "subtopic": "Vị trí khối u",
+      "text": "Một bệnh nhân được chẩn đoán ung thư dạ dày với khối u nằm ở bờ cong lớn. Khi giảng viên hỏi về mức độ thường gặp của vị trí này, cặp vị trí – mức độ nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.2, thể u (thể sùi) là khối u phát triển lồi vào lòng dạ dày như súp lơ; thể loét có bờ nham nhở, đáy cứng, hoại tử; thể thâm nhiễm cứng làm thành dạ dày dày cứng như ống cao su, mất các nếp niêm mạc.",
+      "id": "K02-25",
+      "option_explanations": [
+        "Đúng: thể u (thể sùi) phát triển lồi vào lòng dạ dày như súp lơ.",
+        "Sai: thể sùi loét là thể phối hợp vừa sùi vừa loét, không phải khối sùi đơn thuần lồi vào lòng dạ dày.",
+        "Sai: thể loét có bờ nham nhở, đáy cứng, hoại tử, không phải khối sùi lồi vào lòng dạ dày.",
+        "Sai: thể thâm nhiễm cứng làm thành dạ dày dày cứng như ống cao su, mất các nếp niêm mạc."
+      ],
+      "options": [
+        "Ung thư dạ dày thể u (thể sùi)",
+        "Ung thư dạ dày thể sùi loét",
+        "Ung thư dạ dày thể loét",
+        "Ung thư dạ dày thể thâm nhiễm cứng"
+      ],
+      "source": "Barem K02 §2.2 Thể đại thể",
+      "subtopic": "Thể đại thể",
+      "text": "Trong lúc mổ, phẫu thuật viên thấy khối u dạ dày lồi vào trong lòng dạ dày như súp lơ, bề mặt sùi. Thể đại thể nào sau đây phù hợp nhất với mô tả này?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.2, thể loét có bờ nham nhở, đáy cứng, hoại tử; thể u lồi vào lòng dạ dày như súp lơ; thể thâm nhiễm cứng làm thành dạ dày dày cứng như ống cao su.",
+      "id": "K02-26",
+      "option_explanations": [
+        "Sai: thể sùi loét là thể phối hợp vừa sùi vừa loét, còn đây là ổ loét đơn thuần với bờ nham nhở, đáy cứng, hoại tử.",
+        "Sai: thể u phát triển lồi vào lòng dạ dày như súp lơ, không phải ổ loét.",
+        "Đúng: thể loét có bờ nham nhở, đáy cứng, hoại tử.",
+        "Sai: thể thâm nhiễm cứng làm thành dạ dày dày cứng như ống cao su, mất các nếp niêm mạc."
+      ],
+      "options": [
+        "Ung thư dạ dày thể sùi loét",
+        "Ung thư dạ dày thể u (thể sùi)",
+        "Ung thư dạ dày thể loét",
+        "Ung thư dạ dày thể thâm nhiễm cứng"
+      ],
+      "source": "Barem K02 §2.2 Thể đại thể",
+      "subtopic": "Thể đại thể",
+      "text": "Nội soi dạ dày thấy một ổ loét lớn ở hang vị, bờ nham nhở, đáy cứng và có hoại tử. Sinh thiết xác định ung thư. Thể đại thể nào sau đây phù hợp nhất với mô tả này?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.2, thể thâm nhiễm cứng (Linitis plastica) làm thành dạ dày dày cứng như ống cao su, mất các nếp niêm mạc; thể u lồi vào lòng dạ dày như súp lơ; thể loét có bờ nham nhở, đáy cứng, hoại tử.",
+      "id": "K02-27",
+      "option_explanations": [
+        "Sai: thể loét thâm nhiễm là thể phối hợp có ổ loét kèm thâm nhiễm, không phải toàn bộ thành dạ dày dày cứng như ống cao su.",
+        "Sai: thể u phát triển lồi vào lòng dạ dày như súp lơ.",
+        "Sai: thể loét có bờ nham nhở, đáy cứng, hoại tử.",
+        "Đúng: thể thâm nhiễm cứng (Linitis plastica) làm thành dạ dày dày cứng như ống cao su, mất các nếp niêm mạc."
+      ],
+      "options": [
+        "Ung thư dạ dày thể loét thâm nhiễm",
+        "Ung thư dạ dày thể u (thể sùi)",
+        "Ung thư dạ dày thể loét",
+        "Ung thư dạ dày thể thâm nhiễm cứng"
+      ],
+      "source": "Barem K02 §2.2 Thể đại thể",
+      "subtopic": "Thể đại thể",
+      "text": "Trong lúc mổ, phẫu thuật viên thấy thành dạ dày dày cứng như ống cao su, mất các nếp niêm mạc, dạ dày không giãn nở được. Thể đại thể nào sau đây phù hợp nhất với mô tả này?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Khối u vừa loét vừa thâm nhiễm thuộc thể loét thâm nhiễm; theo barem §7 Câu 3, ngoài 3 thể đại thể kinh điển (thể u, thể loét, thể thâm nhiễm cứng), ung thư dạ dày còn có thể loét thâm nhiễm và thể sùi loét.",
+      "id": "K02-28",
+      "option_explanations": [
+        "Sai: thể loét là một trong 3 thể kinh điển, chỉ mô tả ổ loét đơn thuần, không phải hình thái phối hợp vừa loét vừa thâm nhiễm.",
+        "Đúng: tổn thương vừa loét vừa thâm nhiễm là thể loét thâm nhiễm, một trong hai thể bổ sung ngoài 3 thể kinh điển.",
+        "Sai: thể thâm nhiễm cứng là một trong 3 thể kinh điển, chỉ mô tả thành dạ dày dày cứng, không phải hình thái phối hợp vừa loét vừa thâm nhiễm.",
+        "Sai: thể sùi loét là hình thái phối hợp sùi và loét, không phải loét và thâm nhiễm."
+      ],
+      "options": [
+        "Ung thư dạ dày thể loét",
+        "Ung thư dạ dày thể loét thâm nhiễm",
+        "Ung thư dạ dày thể thâm nhiễm cứng",
+        "Ung thư dạ dày thể sùi loét"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 3",
+      "subtopic": "Thể đại thể",
+      "text": "Một báo cáo giải phẫu bệnh mô tả khối u dạ dày có hình thái phối hợp, vừa loét vừa thâm nhiễm.\nKhối u này thuộc thể đại thể nào của ung thư dạ dày?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.3, Tx là không đánh giá được u nguyên phát, còn T0 là không có u nguyên phát; trường hợp này chưa đánh giá được u nên xếp Tx.",
+      "id": "K02-29",
+      "option_explanations": [
+        "Đúng: Tx là không đánh giá được u nguyên phát.",
+        "Sai ý nghĩa: Tx là không đánh giá được u nguyên phát, không phải không có u nguyên phát.",
+        "Sai ký hiệu: không đánh giá được u nguyên phát là Tx, không phải T0.",
+        "Sai ký hiệu: không có u nguyên phát là T0, nhưng trường hợp này chỉ là chưa đánh giá được u."
+      ],
+      "options": [
+        "Tx — không đánh giá được u nguyên phát",
+        "Tx — không có u nguyên phát",
+        "T0 — không đánh giá được u nguyên phát",
+        "T0 — không có u nguyên phát"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — T",
+      "subtopic": "TNM — T",
+      "text": "Một bệnh nhân được nội soi nhưng không lấy được sinh thiết và các xét nghiệm hình ảnh không đánh giá được khối u nguyên phát. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – ý nghĩa nào sau đây là đúng cho trường hợp này?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.3, Tis là ung thư biểu mô tại chỗ, u khu trú ở lớp niêm mạc, chưa tới màng đáy / lớp dưới niêm mạc; T1 là u khu trú ở lớp niêm mạc và dưới niêm mạc.",
+      "id": "K02-30",
+      "option_explanations": [
+        "Đúng: Tis là ung thư biểu mô tại chỗ, khu trú ở lớp niêm mạc, chưa tới màng đáy / lớp dưới niêm mạc.",
+        "Sai mức xâm lấn: Tis chưa xâm lấn xuống lớp cơ; xâm lấn lớp cơ là T2.",
+        "Sai ký hiệu: u khu trú ở lớp niêm mạc và dưới niêm mạc là T1, còn Tis chỉ khu trú ở lớp niêm mạc, chưa tới lớp dưới niêm mạc.",
+        "Sai cả ký hiệu và mức xâm lấn: xâm lấn lớp cơ là T2, không phải T1."
+      ],
+      "options": [
+        "Tis — khu trú ở lớp niêm mạc",
+        "Tis — xâm lấn xuống lớp cơ",
+        "T1 — khu trú ở lớp niêm mạc",
+        "T1 — xâm lấn xuống lớp cơ"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — T",
+      "subtopic": "TNM — T",
+      "text": "Kết quả giải phẫu bệnh sau sinh thiết cho thấy ung thư biểu mô tại chỗ, khối u khu trú ở lớp niêm mạc, chưa tới màng đáy và lớp dưới niêm mạc. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – mức xâm lấn nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.3, T1 là u khu trú ở lớp niêm mạc và dưới niêm mạc; T2 là u xâm lấn xuống lớp cơ.",
+      "id": "K02-31",
+      "option_explanations": [
+        "Sai mức xâm lấn: trường hợp này chưa xâm lấn lớp cơ; xâm lấn lớp cơ là T2.",
+        "Sai ký hiệu: u khu trú ở niêm mạc và dưới niêm mạc là T1, không phải T2.",
+        "Sai cả ký hiệu và mức xâm lấn: T1 không xâm lấn lớp cơ; xâm lấn lớp cơ là T2.",
+        "Đúng: T1 là u khu trú ở lớp niêm mạc và dưới niêm mạc."
+      ],
+      "options": [
+        "T2 — xâm lấn xuống lớp cơ",
+        "T2 — niêm mạc và dưới niêm mạc",
+        "T1 — xâm lấn xuống lớp cơ",
+        "T1 — niêm mạc và dưới niêm mạc"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — T",
+      "subtopic": "TNM — T",
+      "text": "Kết quả giải phẫu bệnh cho thấy khối u khu trú ở lớp niêm mạc và lớp dưới niêm mạc, chưa xâm lấn lớp cơ. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – mức xâm lấn nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.3, T2 là u xâm lấn xuống lớp cơ; T1 chỉ khu trú ở niêm mạc và dưới niêm mạc; T3 là u xâm lấn lan tới lớp thanh mạc.",
+      "id": "K02-32",
+      "option_explanations": [
+        "Sai ký hiệu: T3 là u xâm lấn lan tới lớp thanh mạc, không phải xâm lấn lớp cơ.",
+        "Sai ký hiệu: T1 chỉ khu trú ở niêm mạc và dưới niêm mạc, chưa xâm lấn lớp cơ.",
+        "Sai mức xâm lấn: u chưa lan tới lớp thanh mạc; lan tới thanh mạc là T3.",
+        "Đúng: T2 là u xâm lấn xuống lớp cơ."
+      ],
+      "options": [
+        "T3 — xâm lấn xuống lớp cơ",
+        "T1 — xâm lấn xuống lớp cơ",
+        "T2 — lan tới lớp thanh mạc",
+        "T2 — xâm lấn xuống lớp cơ"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — T",
+      "subtopic": "TNM — T",
+      "text": "Trong lúc mổ, phẫu thuật viên thấy khối u đã xâm lấn xuống lớp cơ của thành dạ dày nhưng chưa lan tới lớp thanh mạc. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – mức xâm lấn nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.3, T3 là u xâm lấn lan tới lớp thanh mạc; T4 là u xâm lấn xuyên qua thanh mạc vào các cấu trúc / tổ chức lân cận.",
+      "id": "K02-33",
+      "option_explanations": [
+        "Sai mức xâm lấn: u chưa xuyên qua thanh mạc; xuyên qua thanh mạc vào tạng lân cận là T4.",
+        "Đúng: T3 là u xâm lấn lan tới lớp thanh mạc.",
+        "Sai ký hiệu: lan tới lớp thanh mạc là T3, không phải T4.",
+        "Sai cả ký hiệu và mức xâm lấn: xuyên qua thanh mạc là T4, còn u này mới lan tới thanh mạc."
+      ],
+      "options": [
+        "T3 — xuyên qua thanh mạc",
+        "T3 — lan tới lớp thanh mạc",
+        "T4 — lan tới lớp thanh mạc",
+        "T4 — xuyên qua thanh mạc"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — T",
+      "subtopic": "TNM — T",
+      "text": "Kết quả giải phẫu bệnh sau mổ cho thấy khối u đã xâm lấn lan tới lớp thanh mạc nhưng chưa xuyên qua thanh mạc. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – mức xâm lấn nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo barem §2.3, T4 là u xâm lấn xuyên qua thanh mạc vào các cấu trúc / tổ chức lân cận (như đuôi tụy); T3 chỉ lan tới lớp thanh mạc, chưa xuyên qua.",
+      "id": "K02-34",
+      "option_explanations": [
+        "Sai cả ký hiệu và mức xâm lấn: lan tới thanh mạc là T3, còn u này đã xuyên qua thanh mạc vào đuôi tụy.",
+        "Đúng: T4 là u xâm lấn xuyên qua thanh mạc vào các cấu trúc / tổ chức lân cận.",
+        "Sai ký hiệu: xuyên qua thanh mạc vào tạng lân cận là T4, không phải T3.",
+        "Sai mức xâm lấn: u đã xuyên qua thanh mạc, không còn chỉ lan tới thanh mạc."
+      ],
+      "options": [
+        "T3 — lan tới lớp thanh mạc",
+        "T4 — xuyên qua thanh mạc vào tạng lân cận",
+        "T3 — xuyên qua thanh mạc vào tạng lân cận",
+        "T4 — lan tới lớp thanh mạc"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — T",
+      "subtopic": "TNM — T",
+      "text": "Chụp CT cho thấy khối u dạ dày đã xuyên qua thanh mạc và xâm lấn vào đuôi tụy. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – mức xâm lấn nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.3, N0 là không có di căn hạch vùng; N1 là di căn hạch cạnh dạ dày cách u không quá 3 cm.",
+      "id": "K02-35",
+      "option_explanations": [
+        "Đúng: N0 là không có di căn hạch vùng.",
+        "Sai ký hiệu: không có di căn hạch vùng là N0, không phải N1.",
+        "Sai cả ký hiệu và tình trạng: không có hạch nào di căn, còn di căn hạch cạnh dạ dày là N1.",
+        "Sai: N1 là di căn hạch cạnh dạ dày, nhưng trường hợp này không có hạch nào di căn nên phải xếp N0."
+      ],
+      "options": [
+        "N0 — không có di căn hạch vùng",
+        "N1 — không có di căn hạch vùng",
+        "N0 — di căn hạch cạnh dạ dày",
+        "N1 — di căn hạch cạnh dạ dày"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — N",
+      "subtopic": "TNM — N",
+      "text": "Sau mổ cắt dạ dày kèm nạo vét hạch, kết quả giải phẫu bệnh cho thấy không có hạch vùng nào di căn. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – tình trạng hạch nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo barem §2.3, N1 là di căn hạch cạnh dạ dày cách u không quá 3 cm dọc theo bờ cong nhỏ và bờ cong lớn; hạch này cách u 2 cm nên xếp N1. N2 là di căn hạch vùng đã vượt quá u nguyên phát trên 3 cm.",
+      "id": "K02-36",
+      "option_explanations": [
+        "Sai cả ký hiệu và khoảng cách: hạch chỉ cách u 2 cm, không phải trên 3 cm; di căn hạch vùng trên 3 cm là N2.",
+        "Sai ký hiệu: hạch cạnh dạ dày cách u không quá 3 cm là N1, không phải N2.",
+        "Đúng: N1 là di căn hạch cạnh dạ dày cách u không quá 3 cm; hạch này cách u 2 cm.",
+        "Sai cả ký hiệu và khoảng cách: hạch cách u 2 cm, còn N2 là hạch vùng cách u trên 3 cm."
+      ],
+      "options": [
+        "N1 — hạch vùng cách u trên 3 cm",
+        "N2 — hạch cạnh dạ dày cách u không quá 3 cm",
+        "N1 — hạch cạnh dạ dày cách u không quá 3 cm",
+        "N2 — hạch vùng cách u trên 3 cm"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — N",
+      "subtopic": "TNM — N",
+      "text": "Trong lúc mổ, phẫu thuật viên thấy một hạch di căn nằm sát dạ dày dọc bờ cong nhỏ, cách khối u nguyên phát 2 cm. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – vị trí hạch nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Theo barem §2.3, N2 là di căn hạch vùng đã vượt quá u nguyên phát trên 3 cm, gồm các hạch dọc theo động mạch vành vị, động mạch thân tạng, động mạch lách, động mạch gan chung; hạch dọc động mạch lách cách u 4 cm nên xếp N2.",
+      "id": "K02-37",
+      "option_explanations": [
+        "Đúng: N2 là di căn hạch vùng trên 3 cm, gồm hạch dọc động mạch lách.",
+        "Sai ký hiệu: hạch dọc động mạch lách cách u trên 3 cm là N2, không phải N1.",
+        "Sai cả ký hiệu và vị trí: hạch này nằm dọc động mạch lách và cách u 4 cm, không phải hạch cạnh dạ dày trong 3 cm.",
+        "Sai vị trí: hạch cạnh dạ dày trong 3 cm là N1, còn hạch dọc động mạch lách cách u 4 cm là N2."
+      ],
+      "options": [
+        "N2 — hạch dọc động mạch lách, cách u trên 3 cm",
+        "N1 — hạch dọc động mạch lách, cách u trên 3 cm",
+        "N1 — hạch cạnh dạ dày, cách u không quá 3 cm",
+        "N2 — hạch cạnh dạ dày, cách u không quá 3 cm"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — N",
+      "subtopic": "TNM — N",
+      "text": "Chụp CT cho thấy một hạch di căn dọc theo động mạch lách, cách khối u nguyên phát 4 cm. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – vị trí hạch nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Theo barem §2.3, N3 là di căn hạch xa, gồm hạch dọc động mạch chủ bụng, hạch mạc treo ruột, hạch sau tá tràng – đầu tụy, hạch cuống gan, dây chằng gan – tá tràng; hạch dọc động mạch lách thuộc nhóm N2.",
+      "id": "K02-38",
+      "option_explanations": [
+        "Đúng: N3 là di căn hạch xa, gồm hạch dọc động mạch chủ bụng.",
+        "Sai vị trí: hạch dọc động mạch lách thuộc nhóm N2, còn hạch trong trường hợp này nằm dọc động mạch chủ bụng.",
+        "Sai cả ký hiệu và vị trí: hạch dọc động mạch lách là N2, không phải hạch dọc động mạch chủ bụng.",
+        "Sai ký hiệu: hạch dọc động mạch chủ bụng là hạch xa, xếp N3, không phải N2."
+      ],
+      "options": [
+        "N3 — hạch dọc động mạch chủ bụng",
+        "N3 — hạch dọc động mạch lách",
+        "N2 — hạch dọc động mạch lách",
+        "N2 — hạch dọc động mạch chủ bụng"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — N",
+      "subtopic": "TNM — N",
+      "text": "Chụp CT cho thấy một hạch di căn nằm dọc động mạch chủ bụng. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – vị trí hạch nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §2.3, M1 là có di căn xa (gan, phúc mạc, phổi, buồng trứng [u Krukenberg], hạch trên đòn [hạch Troisier]); M0 là không có di căn xa.",
+      "id": "K02-39",
+      "option_explanations": [
+        "Sai cả ký hiệu và tình trạng: bệnh nhân đã có di căn gan nên không thể xếp M0.",
+        "Sai ký hiệu: có di căn xa là M1, không phải M0.",
+        "Sai tình trạng: M1 là có di căn xa, không phải không có di căn xa.",
+        "Đúng: M1 là có di căn xa; gan là một vị trí di căn xa của ung thư dạ dày."
+      ],
+      "options": [
+        "M0 — không có di căn xa",
+        "M0 — có di căn xa",
+        "M1 — không có di căn xa",
+        "M1 — có di căn xa"
+      ],
+      "source": "Barem K02 §2.3 Phân loại TNM — M",
+      "subtopic": "TNM — M",
+      "text": "Chụp CT bụng cho thấy khối u dạ dày kèm một ổ di căn ở gan. Theo phân loại trong giáo trình / barem (UICC 1992), cặp ký hiệu – tình trạng di căn xa nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo barem §2.3, ung thư biểu mô tại chỗ khu trú ở niêm mạc là Tis, không di căn hạch là N0, không di căn xa là M0; Tis N0 M0 là giai đoạn 0. Giai đoạn Ia là T1 N0 M0, Ib là T1 N1 M0 hoặc T2 N0 M0.",
+      "id": "K02-40",
+      "option_explanations": [
+        "Sai: giai đoạn Ia là T1 N0 M0, còn u này mới ở mức Tis (tại chỗ, chưa tới lớp dưới niêm mạc).",
+        "Sai: giai đoạn Ib là T1 N1 M0 hoặc T2 N0 M0, còn u này là Tis N0 M0.",
+        "Sai: giai đoạn II gồm T1 N2 M0, T2 N1 M0 hoặc T3 N0 M0, đều xâm lấn sâu hơn Tis.",
+        "Đúng: Tis N0 M0 là giai đoạn 0."
+      ],
+      "options": [
         "Giai đoạn Ia",
+        "Giai đoạn Ib",
+        "Giai đoạn II",
+        "Giai đoạn 0"
+      ],
+      "source": "Barem K02 §2.3 Phân chia giai đoạn TNM kết hợp",
+      "subtopic": "Giai đoạn TNM kết hợp",
+      "text": "Một bệnh nhân ung thư dạ dày có kết quả giải phẫu bệnh là ung thư biểu mô tại chỗ khu trú ở lớp niêm mạc, không có di căn hạch vùng và không có di căn xa. Theo phân loại trong giáo trình / barem (UICC 1992), giai đoạn nào sau đây là đúng?",
+      "topic": "Giải phẫu bệnh & TNM",
+      "type": "vignette"
+    },
+    {
+      "id": "K02-41",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Giai đoạn — Ia",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem K02 §2.3 Phân chia giai đoạn TNM kết hợp",
+      "text": "Nam 58 tuổi mổ cắt đoạn dạ dày vì ung thư dạ dày. Kết quả giải phẫu bệnh: u khu trú ở lớp niêm mạc và dưới niêm mạc, không có hạch di căn vùng, không có di căn xa.\nTheo phân loại trong giáo trình / barem (UICC 1992), bệnh nhân này thuộc giai đoạn nào?",
+      "options": [
+        "Giai đoạn Ia",
+        "Giai đoạn Ib",
         "Giai đoạn II",
         "Giai đoạn IIIa"
       ],
       "correct": 0,
-      "explanation": "Theo barem mục 2.3: Giai đoạn 0: Tis N0 M0; Giai đoạn Ia: T1 N0 M0; Giai đoạn Ib: T1 N1 M0 hoặc T2 N0 M0; Giai đoạn II: T1 N2 M0, T2 N1 M0, hoặc T3 N0 M0; Giai đoạn IIIa: T2 N2 M0, T3 N1 M0, hoặc T4 N0 M0. Bệnh nhân có T1 N1 M0 nên thuộc giai đoạn Ib.",
+      "explanation": "U khu trú ở niêm mạc và dưới niêm mạc là T1, N0, M0 — theo barem đó là giai đoạn Ia.",
       "option_explanations": [
-        "Đúng — Giai đoạn Ib bao gồm hai tổ hợp: T1 N1 M0 hoặc T2 N0 M0. Bệnh nhân này là T1 N1 M0.",
-        "Sai — Giai đoạn Ia tương ứng với T1 N0 M0 (hoàn toàn chưa có di căn hạch).",
-        "Sai — Giai đoạn II bao gồm T1 N2 M0, T2 N1 M0, hoặc T3 N0 M0.",
-        "Sai — Giai đoạn IIIa bao gồm T2 N2 M0, T3 N1 M0, hoặc T4 N0 M0."
+        "Đúng: T1 N0 M0 là giai đoạn Ia theo bảng phân chia giai đoạn của barem.",
+        "Sai: Ib cần T1 N1 M0 hoặc T2 N0 M0; ở đây không có hạch di căn và u chưa tới lớp cơ.",
+        "Sai: giai đoạn II cần T1 N2 M0, T2 N1 M0 hoặc T3 N0 M0.",
+        "Sai: IIIa cần T2 N2 M0, T3 N1 M0 hoặc T4 N0 M0."
       ]
     },
     {
-      "id": "SURG21-A12",
-      "type": "calc",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Xác định giai đoạn kết hợp TNM (Giai đoạn II)",
-      "bloom": "vận dụng",
+      "id": "K02-42",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Giai đoạn — Ib",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-21 §2.3",
-      "text": "Bệnh nhân nam, 60 tuổi, vào viện vì sụt cân. Kết quả phẫu thuật và mô bệnh học kết luận: khối u hang vị xâm lấn xuống lớp cơ thành dạ dày (T2), phát hiện hạch di căn nằm ở mạc nối nhỏ cách u 1,5 cm (N1), các xét nghiệm hình ảnh không thấy tổn thương thứ phát xa (M0).\nĐối chiếu bảng ghép giai đoạn TNM trong barem giáo trình, giai đoạn lâm sàng của bệnh nhân là gì?",
+      "source": "Barem K02 §2.3 Phân chia giai đoạn TNM kết hợp",
+      "text": "Nữ 62 tuổi mổ cắt đoạn dạ dày vì ung thư dạ dày. Kết quả giải phẫu bệnh: u xâm lấn xuống lớp cơ, không có hạch di căn vùng, không có di căn xa.\nTheo phân loại trong giáo trình / barem (UICC 1992), bệnh nhân này thuộc giai đoạn nào?",
+      "options": [
+        "Giai đoạn 0",
+        "Giai đoạn Ia",
+        "Giai đoạn Ib",
+        "Giai đoạn IIIa"
+      ],
+      "correct": 2,
+      "explanation": "U xâm lấn tới lớp cơ là T2, N0, M0 — theo barem đó là giai đoạn Ib.",
+      "option_explanations": [
+        "Sai: giai đoạn 0 là Tis N0 M0, tức ung thư tại chỗ chưa xâm lấn.",
+        "Sai: Ia là T1 N0 M0; u ở đây đã xâm lấn xuống lớp cơ nên là T2, không còn T1.",
+        "Đúng: T2 N0 M0 là một trong hai công thức của giai đoạn Ib theo barem.",
+        "Sai: giai đoạn IIIa cần T2 N2 M0, T3 N1 M0 hoặc T4 N0 M0; u ở đây mới tới lớp cơ và chưa có hạch di căn."
+      ]
+    },
+    {
+      "id": "K02-43",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Giai đoạn — II",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §2.3 Phân chia giai đoạn TNM kết hợp",
+      "text": "Nam 65 tuổi mổ cắt đoạn dạ dày vì ung thư dạ dày. Kết quả giải phẫu bệnh: u xâm lấn lan tới lớp thanh mạc, không có hạch di căn vùng, không có di căn xa.\nTheo phân loại trong giáo trình / barem (UICC 1992), bệnh nhân này thuộc giai đoạn nào?",
+      "options": [
+        "Giai đoạn Ib",
+        "Giai đoạn II",
+        "Giai đoạn IIIa",
+        "Giai đoạn IV"
+      ],
+      "correct": 1,
+      "explanation": "U lan tới thanh mạc là T3, N0, M0 — theo barem đó là giai đoạn II.",
+      "option_explanations": [
+        "Sai: Ib chỉ gồm T1 N1 M0 hoặc T2 N0 M0; u đã tới thanh mạc nên là T3.",
+        "Đúng: T3 N0 M0 là một trong ba công thức của giai đoạn II theo barem.",
+        "Sai: IIIa cần T2 N2 M0, T3 N1 M0 hoặc T4 N0 M0; ở đây chưa có hạch di căn.",
+        "Sai: giai đoạn IV cần T4 N2 M0 hoặc bất kỳ T, bất kỳ N kèm M1."
+      ]
+    },
+    {
+      "id": "K02-44",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Giai đoạn — IIIa",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K02 §2.3 Phân chia giai đoạn TNM kết hợp",
+      "text": "Nữ 60 tuổi mổ cắt đoạn dạ dày vì ung thư dạ dày. Kết quả giải phẫu bệnh: u xâm lấn lan tới lớp thanh mạc, có hạch di căn cạnh dạ dày cách u không quá 3 cm, không có di căn xa.\nTheo phân loại trong giáo trình / barem (UICC 1992), bệnh nhân này thuộc giai đoạn nào?",
       "options": [
         "Giai đoạn II",
-        "Giai đoạn Ib",
         "Giai đoạn IIIa",
-        "Giai đoạn IIIb"
+        "Giai đoạn IIIb",
+        "Giai đoạn IV"
       ],
-      "correct": 0,
-      "explanation": "Bệnh nhân có T2 N1 M0. Barem mục 2.3 quy định Giai đoạn II gồm: T1 N2 M0, T2 N1 M0, hoặc T3 N0 M0.",
+      "correct": 1,
+      "explanation": "U tới thanh mạc là T3; hạch cạnh dạ dày trong vòng 3 cm là N1; M0 — T3 N1 M0 là giai đoạn IIIa theo barem.",
       "option_explanations": [
-        "Đúng — Giai đoạn II bao gồm tổ hợp T2 N1 M0, T1 N2 M0, hoặc T3 N0 M0.",
-        "Sai — Giai đoạn Ib là T1 N1 M0 hoặc T2 N0 M0 (nếu T2 thì phải là N0).",
-        "Sai — Giai đoạn IIIa gồm T2 N2 M0, T3 N1 M0, hoặc T4 N0 M0 (nếu T2 thì phải là N2).",
-        "Sai — Giai đoạn IIIb gồm T3 N2 M0 hoặc T4 N1 M0."
+        "Sai: giai đoạn II gồm T1 N2 M0, T2 N1 M0 hoặc T3 N0 M0; ở đây đã có hạch N1.",
+        "Đúng: T3 N1 M0 là một trong ba công thức của giai đoạn IIIa theo barem.",
+        "Sai: IIIb chỉ gồm T3 N2 M0 hoặc T4 N1 M0.",
+        "Sai: giai đoạn IV cần T4 N2 M0 hoặc bất kỳ T, bất kỳ N kèm M1."
       ]
     },
     {
-      "id": "SURG21-A13",
+      "id": "K02-45",
       "type": "vignette",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Phân biệt di căn hạch xa N3 và di căn xa M1",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-21 §2.3",
-      "text": "Bệnh nhân nữ, 50 tuổi, được chụp cắt lớp vi tính bụng phát hiện khối u vùng hang vị xâm lấn đến thanh mạc (T3). Kết quả hội chẩn ngoại khoa ghi nhận có chùm hạch to nằm sau khối tá tụy và dọc theo động mạch chủ bụng, sinh thiết hạch xác nhận di căn biểu mô tuyến; chưa phát hiện tổn thương nhu mô gan hay phổi.\nTheo barem phân loại hạch và di căn TNM, chùm hạch này được xếp vào phân độ nào?",
-      "options": [
-        "Phân độ hạch N3 tương ứng với nhóm hạch xa trong ổ bụng",
-        "Phân độ hạch N2 vượt quá khối u nguyên phát trên 3 cm",
-        "Phân độ hạch N1 dọc theo bờ cong nhỏ dạ dày",
-        "Phân độ di căn xa M1 tương tự như tổn thương tại gan phổi"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem mục 2.3: N3 là di căn hạch xa bao gồm: hạch dọc động mạch chủ bụng, hạch mạc treo ruột, hạch sau tá tràng - đầu tụy, hạch cuống gan, dây chằng gan - tá tràng. M1 là di căn xa (gan, phúc mạc, phổi, buồng trứng Krukenberg, hạch trên đòn Troisier). Do đó, hạch sau tá tụy và dọc ĐM chủ bụng là N3.",
-      "option_explanations": [
-        "Đúng — N3 là di căn hạch xa gồm hạch dọc động mạch chủ bụng, hạch mạc treo ruột, hạch sau tá tràng - đầu tụy, hạch cuống gan.",
-        "Sai — N2 là hạch dọc các động mạch vành vị, thân tạng, lách, gan chung.",
-        "Sai — N1 là hạch cạnh dạ dày cách u không quá 3 cm dọc bờ cong nhỏ và bờ cong lớn.",
-        "Sai — barem xếp hạch dọc ĐM chủ bụng và sau tá tụy vào nhóm hạch N3 chứ không xếp vào M1."
-      ]
-    },
-    {
-      "id": "SURG21-A14",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Vị trí di căn xa đặc biệt (M1): U Krukenberg và hạch Troisier",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §2.3 & §3.2",
-      "text": "Khám thực thể bệnh nhân ung thư dạ dày giai đoạn muộn sờ thấy hạch di căn ở hố thượng đòn trái. Hạch này được định danh trong y văn bằng tên gọi nào?",
-      "options": [
-        "Khối u buồng trứng Brenner",
-        "Khối u di căn xa Krukenberg",
-        "Khối u đệm đường tiêu hóa GIST",
-        "Hạch thượng đòn trái Troisier"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem mục 2.3 và 3.2: Khối u buồng trứng 2 bên ở phụ nữ do ung thư dạ dày di căn tới được gọi là khối u Krukenberg. Di căn hạch trên đòn trái được gọi là hạch Troisier (hạch Virchow). U Brenner là u buồng trứng nguyên phát; GIST là u mô đệm tiêu hóa.",
-      "option_explanations": [
-        "Sai — khối u Brenner là u buồng trứng nguyên phát, không phải tổn thương thứ phát do di căn từ dạ dày.",
-        "Đúng — khối u buồng trứng 2 bên do di căn ung thư dạ dày được gọi là khối u Krukenberg.",
-        "Sai — GIST là u trung mô đường tiêu hóa nguyên phát, không phải danh pháp của tổn thương này.",
-        "Sai — hạch Troisier là tên gọi của hạch di căn ở vùng thượng đòn bên trái, không phải ở buồng trứng."
-      ]
-    },
-    {
-      "id": "SURG21-A15",
-      "type": "calc",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Phân chia giai đoạn TNM kết hợp (Giai đoạn IIIa và IIIb)",
-      "bloom": "đánh giá",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Giai đoạn — IIIb",
+      "bloom": "Analyze",
       "difficulty": 3,
-      "source": "SURG-21 §2.3",
-      "text": "Hai bệnh nhân ung thư dạ dày A và B sau phẫu thuật có kết quả mô bệnh học:\n- Bệnh nhân A: Khối u xâm lấn lan tới lớp thanh mạc (T3), có 1 hạch di căn cách bờ khối u 2 cm (N1), không có di căn xa (M0).\n- Bệnh nhân B: Khối u xâm lấn xuyên qua thanh mạc vào tổ chức lân cận (T4), có 1 hạch di căn cách bờ u 2 cm (N1), không có di căn xa (M0).\nTheo bảng ghép giai đoạn kết hợp TNM trong barem, giai đoạn bệnh của hai bệnh nhân A và B lần lượt là gì?",
+      "source": "Barem K02 §2.3 Phân chia giai đoạn TNM kết hợp",
+      "text": "Nam 55 tuổi mổ cắt dạ dày vì ung thư dạ dày. Kết quả giải phẫu bệnh: u xâm lấn xuyên qua thanh mạc vào tụy, có hạch di căn cạnh dạ dày cách u không quá 3 cm, không có di căn xa.\nTheo phân loại trong giáo trình / barem (UICC 1992), bệnh nhân này thuộc giai đoạn nào?",
       "options": [
-        "Bệnh nhân A giai đoạn II và Bệnh nhân B giai đoạn IIIa",
-        "Bệnh nhân A giai đoạn IIIb và Bệnh nhân B giai đoạn IV",
-        "Bệnh nhân A giai đoạn IIIa và Bệnh nhân B giai đoạn IIIb",
-        "Bệnh nhân A giai đoạn Ib và Bệnh nhân B giai đoạn II"
+        "Giai đoạn Ib",
+        "Giai đoạn II",
+        "Giai đoạn IIIb",
+        "Giai đoạn IV"
       ],
       "correct": 2,
-      "explanation": "Theo barem mục 2.3: Bệnh nhân A có T3 N1 M0 -> Giai đoạn IIIa (gồm T2 N2 M0, T3 N1 M0, hoặc T4 N0 M0). Bệnh nhân B có T4 N1 M0 -> Giai đoạn IIIb (gồm T3 N2 M0 hoặc T4 N1 M0).",
+      "explanation": "U xuyên thanh mạc vào tạng lân cận là T4; hạch cạnh dạ dày trong vòng 3 cm là N1; M0 — T4 N1 M0 là giai đoạn IIIb theo barem.",
       "option_explanations": [
-        "Sai — Giai đoạn II cho T3 chỉ khi N0 (T3 N0 M0), ở đây A có N1 nên là IIIa; Bệnh nhân B là T4 N1 nên thuộc IIIb chứ không phải IIIa.",
-        "Sai — Giai đoạn IV đòi hỏi T4 N2 M0 hoặc bất kỳ M1, ở đây B chỉ có N1 M0 nên là IIIb.",
-        "Đúng — Bệnh nhân A (T3 N1 M0) thuộc Giai đoạn IIIa; Bệnh nhân B (T4 N1 M0) thuộc Giai đoạn IIIb theo đúng barem.",
-        "Sai — Ib chỉ là T1 N1 hoặc T2 N0, hoàn toàn thấp hơn thực tế xâm lấn của cả 2 bệnh nhân."
+        "Sai: Ib chỉ gồm T1 N1 M0 hoặc T2 N0 M0.",
+        "Sai: giai đoạn II gồm T1 N2 M0, T2 N1 M0 hoặc T3 N0 M0; u ở đây đã là T4.",
+        "Đúng: T4 N1 M0 là một trong hai công thức của giai đoạn IIIb theo barem.",
+        "Sai: giai đoạn IV cần T4 N2 M0 hoặc bất kỳ T, bất kỳ N kèm M1; ở đây hạch mới ở mức N1."
       ]
     },
     {
-      "id": "SURG21-A16",
-      "type": "concept",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Mô bệnh học vi thể ung thư dạ dày",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §2.1, §2.4, §3.1, §6.4",
-      "text": "Tỷ lệ sống sau 5 năm ở bệnh nhân ung thư dạ dày phát hiện ở giai đoạn sớm tại Việt Nam và Nhật Bản lần lượt là bao nhiêu theo giáo trình?",
-      "options": [
-        "Khoảng 50% và khoảng 60%",
-        "Khoảng 62,6% và khoảng 91%",
-        "Tới 90% và khoảng 10%",
-        "Khoảng 91% và khoảng 97%"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem mục 2.4: Ung thư tuyến gặp tới 90%, ung thư tổ chức liên kết gặp khoảng 10%. Các cặp tỷ lệ khác trong bài: 50-60% và 25-30% là vị trí u hang môn vị và bờ cong nhỏ (mục 2.1); 80% không có triệu chứng giai đoạn sớm (mục 3.1); 97% và 91% là tỷ lệ sống sau 5 năm ở Nhật và Việt Nam (mục 6.4).",
-      "option_explanations": [
-        "Sai — 50-60% và 25-30% là tỷ lệ vị trí u ở hang môn vị và bờ cong nhỏ (mục 2.1).",
-        "Sai — 80% là tỷ lệ bệnh nhân giai đoạn sớm không có triệu chứng lâm sàng (mục 3.1).",
-        "Đúng — barem mục 2.4 ghi rõ: ung thư tuyến gặp tới 90%, ung thư tổ chức liên kết gặp khoảng 10%.",
-        "Sai — 97% và 91% là tỷ lệ sống thêm sau 5 năm phát hiện sớm tại Nhật Bản và Việt Nam (mục 6.4)."
-      ]
-    },
-    {
-      "id": "SURG21-A17",
-      "type": "concept",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Các đường thâm nhiễm và di căn của tế bào ung thư",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §2.5",
-      "text": "Trong cơ chế phát triển và lan tràn của ung thư dạ dày, barem giáo trình mô tả cụ thể 5 đường thâm nhiễm và di căn của tế bào ác tính.\nCon đường lan tràn nào sau đây được xác định là phương thức di căn tế bào ung thư theo hệ thống tuần hoàn đến các cơ quan ở xa (như gan, phổi, não)?",
-      "options": [
-        "Lan tràn theo hệ thống mạch máu di căn tạng xa",
-        "Thâm nhiễm theo bề sâu các lớp của thành dạ dày",
-        "Thâm nhiễm trực tiếp theo chiều rộng trên bề mặt niêm mạc",
-        "Lan tràn theo hệ thống bạch huyết tới các chặng hạch"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem mục 2.5, 5 đường thâm nhiễm và di căn là: (1) Theo chiều rộng trên bề mặt niêm mạc; (2) Theo bề sâu các lớp của thành dạ dày; (3) Theo hệ thống bạch huyết tới các chặng hạch; (4) Theo mạch máu di căn tạng xa (gan, phổi, não...); (5) Xâm lấn trực tiếp vào các tạng lân cận (tụy, gan, mạc nối, đại tràng ngang). Lan đến tạng xa gan, phổi, não là theo mạch máu.",
-      "option_explanations": [
-        "Đúng — barem ghi rõ: di căn theo mạch máu đến các tạng xa như gan, phổi, não.",
-        "Sai — thâm nhiễm theo bề sâu các lớp thành dạ dày là đường xâm lấn quyết định mức độ T (Tis đến T4).",
-        "Sai — thâm nhiễm theo chiều rộng bề mặt niêm mạc là đường lan rộng tại chỗ của khối u.",
-        "Sai — hệ thống bạch huyết là con đường dẫn tế bào ung thư đến các chặng hạch vùng và hạch xa (N1, N2, N3)."
-      ]
-    },
-    {
-      "id": "SURG21-A18",
+      "id": "K02-46",
       "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Yếu tố di truyền gia đình và đột biến gen",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §1.2",
-      "text": "Một nghiên cứu bệnh - chứng khảo sát các yếu tố nguy cơ nội sinh trong ung thư dạ dày tại một bệnh viện ung bướu. Giáo trình nêu rõ các yếu tố di truyền và gen bao gồm: tỷ lệ mắc cao hơn ở người mang nhóm máu A, tính chất di truyền gia đình (thống kê dòng họ Gauser có 41/174 người mắc, gia tộc Napoléon), và đột biến gen.\nĐặc điểm sinh học nào sau đây được nêu chính xác là yếu tố gen liên quan đến cơ chế sinh ung thư dạ dày trong barem?",
-      "options": [
-        "Mang nhóm máu hồng cầu hệ O",
-        "Mang đột biến gen ức chế u p53 chuẩn",
-        "Gia tộc có 150/174 người ung thư",
-        "Suy giảm miễn dịch IgA dịch thể"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 1.2: Về di truyền và gen gồm có: nhóm máu A có tỷ lệ UTDD cao hơn; gia đình có tính chất di truyền (Gauser thống kê dòng họ 174 người có 41 người ung thư dạ dày; gia tộc Napoléon); yếu tố gen: đột biến gen ức chế khối u p53.",
-      "option_explanations": [
-        "Sai — nhóm máu A mới có tỷ lệ ung thư dạ dày cao hơn theo barem (nhóm máu O liên quan loét tá tràng).",
-        "Đúng — barem ghi rõ: 'Yếu tố gen: Đột biến gen ức chế khối u p53'.",
-        "Sai — con số dòng họ Gauser trong barem là 41 người ung thư trên tổng số 174 người, không phải 150/174 người.",
-        "Sai — suy giảm miễn dịch kháng thể IgA không nằm trong danh mục các yếu tố gen/di truyền được nêu trong bài học."
-      ]
-    },
-    {
-      "id": "SURG21-A19",
-      "type": "calc",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Chẩn đoán phân biệt giai đoạn IV do xâm lấn và di căn",
-      "bloom": "phân tích",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Giai đoạn — IV",
+      "bloom": "Analyze",
       "difficulty": 3,
-      "source": "SURG-21 §2.3",
-      "text": "Một hội chẩn đa chuyên khoa ung bướu đánh giá kết quả chụp cắt lớp vi tính và phẫu thuật của hai bệnh nhân:\n- Bệnh nhân 1: Khối u xâm lấn xuyên qua thanh mạc vào mạc nối lớn (T4), phát hiện 4 hạch di căn nằm dọc động mạch thân tạng và động mạch lách (N2), không có tổn thương di căn xa (M0).\n- Bệnh nhân 2: Khối u khu trú ở lớp niêm mạc (T1), không thấy hạch vùng to (N0), nhưng siêu âm và CT ghi nhận nốt di căn nhu mô gan kích thước 2 cm (M1).\nTheo nguyên tắc phân chia giai đoạn TNM kết hợp trong barem, giai đoạn bệnh của hai bệnh nhân này được xếp loại như thế nào?",
+      "source": "Barem K02 §2.3 Phân chia giai đoạn TNM kết hợp",
+      "text": "Nữ 68 tuổi mổ cắt dạ dày vì ung thư dạ dày. Kết quả giải phẫu bệnh: u xâm lấn xuyên qua thanh mạc vào đại tràng ngang, có hạch di căn dọc động mạch lách đã vượt quá u nguyên phát trên 3 cm, không có di căn xa.\nTheo phân loại trong giáo trình / barem (UICC 1992), bệnh nhân này thuộc giai đoạn nào?",
       "options": [
-        "Bệnh nhân 1 ở giai đoạn IIIb và Bệnh nhân 2 ở giai đoạn Ia",
-        "Bệnh nhân 1 ở giai đoạn IV và Bệnh nhân 2 ở giai đoạn Ib",
-        "Bệnh nhân 1 ở giai đoạn IIIa và Bệnh nhân 2 ở giai đoạn IV",
-        "Bệnh nhân 1 ở giai đoạn IV và Bệnh nhân 2 ở giai đoạn IV"
+        "Giai đoạn II",
+        "Giai đoạn IIIa",
+        "Giai đoạn IIIb",
+        "Giai đoạn IV"
       ],
       "correct": 3,
-      "explanation": "Theo barem mục 2.3: Giai đoạn IV được định nghĩa là: T4 N2 M0 hoặc bất kỳ T, bất kỳ N kèm M1. Bệnh nhân 1 có T4 N2 M0 -> Giai đoạn IV. Bệnh nhân 2 có T1 N0 M1 -> bất kỳ T, bất kỳ N kèm M1 -> Giai đoạn IV. Do đó cả hai bệnh nhân đều thuộc giai đoạn IV.",
+      "explanation": "U xuyên thanh mạc vào tạng lân cận là T4; hạch dọc động mạch lách vượt quá 3 cm là N2; dù M0, T4 N2 M0 vẫn là giai đoạn IV theo barem.",
       "option_explanations": [
-        "Sai — T4 N2 M0 là giai đoạn IV (IIIb chỉ là T3 N2 hoặc T4 N1); Bệnh nhân 2 có M1 nên thuộc giai đoạn IV chứ không phải Ia.",
-        "Sai — Bệnh nhân 2 có di căn xa gan (M1) nên chuyển thẳng sang giai đoạn IV, không thể là Ib.",
-        "Sai — Bệnh nhân 1 có T4 N2 M0 nên là giai đoạn IV, không phải IIIa.",
-        "Đúng — theo barem, Giai đoạn IV gồm T4 N2 M0 HOẶC bất kỳ T, bất kỳ N kèm M1. Cả hai trường hợp đều đáp ứng tiêu chuẩn giai đoạn IV."
+        "Sai: giai đoạn II chỉ tới T3 N0 M0; u ở đây đã là T4 kèm hạch N2.",
+        "Sai: IIIa gồm T2 N2 M0, T3 N1 M0 hoặc T4 N0 M0; ở đây hạch đã ở mức N2.",
+        "Sai: IIIb chỉ gồm T3 N2 M0 hoặc T4 N1 M0; ở đây u là T4 kèm hạch N2.",
+        "Đúng: theo barem, T4 N2 M0 thuộc giai đoạn IV ngay cả khi chưa có di căn xa."
       ]
     },
     {
-      "id": "SURG21-A20",
+      "id": "K02-47",
       "type": "vignette",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Đặc điểm tổn thương loét ung thư so với loét lành tính",
-      "bloom": "đánh giá",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Vi thể — Ung thư tuyến",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-21 §2.2 & Câu hỏi lượng giá 3",
-      "text": "Bác sĩ nội soi tiêu hóa phát hiện một tổn thương loét lớn ở vùng hang vị của bệnh nhân nam 65 tuổi. Bác sĩ hướng tới ung thư dạ dày thể loét và tiến hành sinh thiết nhiều mảnh quanh bờ.\nĐặc điểm đại thể nào sau đây của tổn thương phù hợp nhất với mô tả thể loét ác tính trong barem giáo trình?",
+      "source": "Barem K02 §2.4 Vi thể",
+      "text": "Nam 57 tuổi nội soi dạ dày thấy khối sùi ở hang vị; kết quả sinh thiết: ung thư biểu mô tuyến, tế bào có nhân bị đẩy lệch về một phía do bào tương chứa đầy chất nhầy.\nKết quả này xếp vào dạng vi thể nào của ung thư tuyến trong giáo trình?",
       "options": [
-        "Khối lồi vào lòng dạ dày có hình chồi súp lơ",
-        "Bờ nham nhở, đáy cứng và có tổ chức hoại tử",
-        "Thành dạ dày dày cứng như một ống cao su",
-        "Thành dạ dày dày phù nề mất các nếp gấp niêm mạc"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 2.2: Thể loét có đặc điểm bờ nham nhở, đáy cứng, hoại tử. Khối lồi như súp lơ là thể u sùi; thành dày cứng như ống cao su, mất nếp niêm mạc là thể thâm nhiễm cứng (Linitis plastica).",
-      "option_explanations": [
-        "Sai — khối lồi vào lòng dạ dày như súp lơ là đặc điểm của thể u (thể sùi).",
-        "Đúng — thể loét ác tính được barem định nghĩa rõ bởi bờ nham nhở, đáy cứng và tổ chức hoại tử.",
-        "Sai — thành dày cứng như ống cao su là đặc điểm của thể thâm nhiễm cứng (Linitis plastica).",
-        "Sai — dày phù nề mất nếp niêm mạc là hình ảnh kết hợp của thể thâm nhiễm cứng, không phải thể loét đơn thuần."
-      ]
-    },
-    {
-      "id": "SURG21-A21",
-      "type": "vignette",
-      "topic": "Giải phẫu bệnh & Phân giai đoạn TNM",
-      "subtopic": "Phân biệt ranh giới mô học T1 (dưới niêm mạc) và Tis (tại chỗ)",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-21 §2.3",
-      "text": "Bệnh nhân nam, 50 tuổi, được can thiệp cắt hớt niêm mạc qua nội soi (EMR) do ung thư dạ dày giai đoạn sớm. Kết quả giải phẫu bệnh bệnh phẩm khẳng định tế bào ung thư khu trú ở lớp niêm mạc và dưới niêm mạc, chưa xâm lấn tới lớp cơ.\nTheo hệ thống phân loại T trong barem, khối u nguyên phát của bệnh nhân được xếp loại giai đoạn nào?",
-      "options": [
-        "Khối u phân độ T1",
-        "Khối u phân độ Tis",
-        "Khối u phân độ T2",
-        "Khối u phân độ T3"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem mục 2.3: Tis là u khu trú ở lớp niêm mạc, chưa tới màng đáy/lớp dưới niêm mạc; T1 là u khu trú ở lớp niêm mạc và dưới niêm mạc; T2 là u xâm lấn xuống lớp cơ; T3 là u xâm lấn lan tới lớp thanh mạc.",
-      "option_explanations": [
-        "Đúng — T1 định nghĩa là khối u khu trú ở lớp niêm mạc và dưới niêm mạc.",
-        "Sai — Tis là ung thư biểu mô tại chỗ chưa tới màng đáy và lớp dưới niêm mạc.",
-        "Sai — T2 là u đã xâm lấn xuống lớp cơ thành dạ dày.",
-        "Sai — T3 là u đã xâm lấn lan tới lớp thanh mạc."
-      ]
-    },
-    {
-      "id": "SURG21-A22",
-      "type": "vignette",
-      "topic": "Đại cương & Yếu tố nguy cơ",
-      "subtopic": "Chất bảo vệ chống ung thư dạ dày trong chế độ ăn",
-      "bloom": "sáng tạo",
-      "difficulty": 3,
-      "source": "SURG-21 §1.2",
-      "text": "Bác sĩ dinh dưỡng lâm sàng xây dựng thực đơn hỗ trợ phòng ngừa ung thư dạ dày cho nhân viên trong một nhà máy chế biến thực phẩm có môi trường tiếp xúc nhiều hợp chất Nitrat và Nitrit.\nChất dinh dưỡng tự nhiên nào sau đây được giáo trình nêu rõ có khả năng trung hòa các chất gây ung thư đường tiêu hóa?",
-      "options": [
-        "Hợp chất Nitrosamin trong thực phẩm lên men",
-        "Vitamin C có nhiều trong các loại cam chanh",
-        "Muối khoáng bão hòa dùng bảo quản thịt cá",
-        "Chất béo no làm tăng chỉ số khối cơ thể"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục 1.2: Thức ăn chứa nhiều vitamin C (cam, chanh) có thể trung hòa các chất gây ung thư. Ngược lại, nitrosamin, muối bảo quản và béo phì (tăng nguy cơ gấp 2 lần) là các yếu tố làm tăng nguy cơ ung thư dạ dày.",
-      "option_explanations": [
-        "Sai — nitrosamin là hợp chất sinh ung thư nguy hiểm hình thành từ nitrat và nitrit.",
-        "Đúng — barem ghi rõ: thức ăn chứa nhiều vitamin C (cam, chanh) có thể trung hòa các chất gây ung thư.",
-        "Sai — thực phẩm bảo quản nhiều muối liên quan chặt chẽ đến sự phát triển của ung thư dạ dày.",
-        "Sai — chất béo gây thừa cân béo phì, làm tăng nguy cơ mắc ung thư dạ dày cao gấp 2 lần."
-      ]
-    },
-    {
-      "id": "SURG21-B01",
-      "type": "vignette",
-      "topic": "Lâm sàng & Biến chứng",
-      "subtopic": "Lâm sàng giai đoạn sớm",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-21 §3.1",
-      "text": "Một bác sĩ điều tra dịch tễ học và tầm soát bệnh lý tiêu hóa thực hiện thống kê tỷ lệ biểu hiện lâm sàng ở các bệnh nhân ung thư dạ dày khi được phát hiện tại cộng đồng.\nTheo số liệu barem bài học, tỷ lệ bệnh nhân ung thư dạ dày ở giai đoạn sớm không có bất kỳ triệu chứng lâm sàng nào là bao nhiêu?",
-      "options": [
-        "50%",
-        "60%",
-        "70%",
-        "80%"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 3.1: Giai đoạn sớm không đặc hiệu, 80% thường không có triệu chứng. Tỷ lệ 50-60% là vị trí u hang môn vị (Mục 2.1), 70% là tỷ lệ dân số nhiễm vi khuẩn HP (Mục 1.2).",
-      "option_explanations": [
-        "Sai — 50% là giới hạn dưới của tỷ lệ ung thư dạ dày tại vùng hang môn vị (Mục 2.1).",
-        "Sai — 60% là giới hạn trên của tỷ lệ ung thư dạ dày tại vùng hang môn vị (Mục 2.1).",
-        "Sai — 70% là tỷ lệ dân số nhiễm vi khuẩn Helicobacter pylori tại Việt Nam (Mục 1.2).",
-        "Đúng — Barem Mục 3.1 ghi rõ: Giai đoạn sớm 80% thường không có triệu chứng."
-      ]
-    },
-    {
-      "id": "SURG21-B02",
-      "type": "vignette",
-      "topic": "Lâm sàng & Biến chứng",
-      "subtopic": "Triệu chứng toàn thân giai đoạn muộn",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §3.2",
-      "text": "Ở bệnh nhân ung thư dạ dày giai đoạn muộn thể trạng kiệt quệ, đặc điểm màu sắc da kinh điển thường được ghi nhận theo barem là gì?",
-      "options": [
-        "Sắc da xanh xao nhẹ do thiếu máu",
-        "Sắc da sạm đen do suy thượng thận",
-        "Sắc da màu vàng rơm do suy mòn chuẩn",
-        "Sắc da vàng sậm ngứa do tắc mật"
+        "Dạng tuyến ống",
+        "Dạng nhầy",
+        "Tế bào nhẫn",
+        "Dạng tuyến nhú"
       ],
       "correct": 2,
-      "explanation": "Theo barem Mục 3.1: Giai đoạn sớm toàn thân mệt mỏi, da xanh xao nhẹ, gầy sút cân không rõ nguyên nhân. Da màu vàng rơm gặp ở giai đoạn muộn (Mục 3.2).",
+      "explanation": "Barem liệt kê ung thư tuyến gồm các dạng biểu mô tuyến ống, tuyến nhú, nhầy và tế bào nhẫn; tế bào có nhân lệch về một phía do bào tương chứa đầy chất nhầy là hình thái đặc trưng của tế bào nhẫn.",
       "option_explanations": [
-        "Đúng — Barem Mục 3.1: Giai đoạn sớm toàn thân mệt mỏi, da xanh xao nhẹ, gầy sút cân không rõ nguyên nhân.",
-        "Sai — Da sạm màu đồng không phải mô tả sắc tố da trong bài ung thư dạ dày.",
-        "Sai — Da màu vàng rơm là biểu hiện toàn thân đặc trưng của giai đoạn muộn (Mục 3.2).",
-        "Sai — Da vàng sậm ngứa nhiều là biểu hiện của hội chứng tắc mật cơ học."
+        "Sai: tuyến ống là một dạng khác của ung thư tuyến, không phải dạng có hình thái tế bào mô tả trong kết quả này.",
+        "Sai: dạng nhầy là một dạng khác của ung thư tuyến, không phải dạng có hình thái tế bào mô tả trong kết quả này.",
+        "Đúng: tế bào nhẫn là một trong bốn dạng của ung thư tuyến theo barem.",
+        "Sai: tuyến nhú là một dạng khác của ung thư tuyến, không phải dạng có hình thái tế bào mô tả trong kết quả này."
       ]
     },
     {
-      "id": "SURG21-B03",
+      "id": "K02-48",
       "type": "vignette",
-      "topic": "Lâm sàng & Biến chứng",
-      "subtopic": "Khám thực thể giai đoạn muộn",
-      "bloom": "phân tích",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Vi thể — Tổ chức liên kết",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-21 §3.2",
-      "text": "Bệnh nhân nữ 54 tuổi ung thư dạ dày tiến triển, siêu âm phát hiện khối thâm nhiễm ác tính thứ phát tại vùng hạ vị hai bên.\nThuật ngữ chuyên môn nào sau đây gọi đúng tên tổn thương này?",
+      "source": "Barem K02 §2.4 Vi thể",
+      "text": "Nữ 50 tuổi nội soi thấy khối u dạ dày; kết quả sinh thiết: lymphoma dạ dày.\nTheo phân loại vi thể trong giáo trình, tổn thương này thuộc nhóm nào?",
       "options": [
-        "Hạch Troisier vùng thượng đòn",
-        "Nốt Sister Mary Joseph quanh rốn",
-        "U Krukenberg di căn buồng trứng",
-        "Hạch di căn vùng hố chậu hông"
-      ],
-      "correct": 2,
-      "explanation": "Barem Mục 3.2 và Mục 2.3 ghi rõ: Di căn buồng trứng 2 bên ở phụ nữ là khối u Krukenberg. Di căn hạch thượng đòn trái là hạch Troisier (hoặc hạch Virchow).",
-      "option_explanations": [
-        "Sai — Hạch Troisier (Virchow) là tổn thương di căn hạch hố thượng đòn trái (Mục 3.2).",
-        "Sai — Hạch Cloquet nằm ở ống bẹn, không phải u buồng trứng.",
-        "Đúng — Barem Mục 3.2 ghi rõ: Di căn buồng trứng 2 bên ở phụ nữ (khối u Krukenberg).",
-        "Sai — Nốt Sister Mary Joseph là tổn thương di căn vùng rốn."
-      ]
-    },
-    {
-      "id": "SURG21-B04",
-      "type": "vignette",
-      "topic": "Lâm sàng & Biến chứng",
-      "subtopic": "Biến chứng hẹp môn vị",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §3.2",
-      "text": "Bệnh nhân ung thư thể loét đột ngột đau bụng dữ dội như dao đâm, thành bụng co cứng như gỗ.\nBiến chứng cấp tính nào sau đây đang xảy ra?",
-      "options": [
-        "Chảy máu tiêu hóa lượng lớn",
-        "Viêm tụy cấp thể phù nề cấp",
-        "Tắc ruột cơ học cấp tính bụng",
-        "Thủng ổ loét hoại tử dạ dày chuẩn"
-      ],
-      "correct": 3,
-      "explanation": "Barem Mục 3.2 ghi rõ: Các biến chứng cấp cứu của UTDD: Thủng dạ dày: Đau bụng đột ngột dữ dội như dao đâm, bụng cứng như gỗ (thường gặp ở ung thư thể loét). Hẹp môn vị biểu hiện nôn thức ăn cũ, óc ách lúc đói; Chảy máu tiêu hóa trên biểu hiện nôn máu, phân đen.",
-      "option_explanations": [
-        "Sai — Chảy máu tiêu hóa trên biểu hiện bằng nôn ra máu, đi ngoài phân đen (Mục 3.2).",
-        "Sai — Viêm tụy cấp hoại tử không phải biến chứng cấp cứu của UTDD trong barem.",
-        "Sai — Hẹp môn vị biểu hiện nôn ra thức ăn cũ của bữa trước, dấu hiệu óc ách lúc đói, gầy rộc (Mục 3.2).",
-        "Đúng — Barem Mục 3.2: Thủng dạ dày: Đau bụng đột ngột dữ dội như dao đâm, bụng cứng như gỗ (thường gặp ở ung thư thể loét)."
-      ]
-    },
-    {
-      "id": "SURG21-B05",
-      "type": "vignette",
-      "topic": "Lâm sàng & Biến chứng",
-      "subtopic": "Biến chứng thủng dạ dày",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-21 §3.2",
-      "text": "Bệnh nhân nam 59 tuổi đang điều trị nội khoa nghi ngờ loét dạ dày 3 tháng nay, đột ngột xuất hiện cơn đau bụng dữ dội như dao đâm tại vùng thượng vị rồi lan nhanh ra toàn ổ bụng. Khám cấp cứu thấy bệnh nhân thở nông, vẻ mặt hốc hác, thành bụng co cứng như gỗ, ấn đau chói khắp bụng.\nTheo barem giải phẫu bệnh và lâm sàng của bài học, biến chứng thủng này thường xảy ra nhất trên thể đại thể nào của ung thư dạ dày?",
-      "options": [
-        "Thể polyp tuyến lành tính có ổ thoái hóa ác tính khu trú tại đỉnh khối u",
-        "Thể u sùi phát triển lồi vào lòng dạ dày dạng bông súp lơ gây tắc lòng",
-        "Thể thâm nhiễm cứng Linitis plastica làm thành dạ dày dày như ống cao su",
-        "Thể loét với bờ nham nhở, đáy cứng và mô u bị hoại tử sâu xuyên thành"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 3.2: Biến chứng thủng dạ dày gây đau bụng đột ngột dữ dội như dao đâm, bụng cứng như gỗ 'thường gặp ở ung thư thể loét'. Barem Mục 2.2 mô tả thể loét có 'bờ nham nhở, đáy cứng, hoại tử'.",
-      "option_explanations": [
-        "Sai — Polyp tuyến lành tính thoái hóa không phải thể đại thể chính gây biến chứng thủng dạ dày được nêu trong barem.",
-        "Sai — Thể u sùi phát triển lồi lòng dạ dày như súp lơ thường gây chảy máu hoặc hẹp lòng chứ hiếm khi gây thủng cấp (Mục 2.2 & 3.2).",
-        "Sai — Thể thâm nhiễm cứng (Linitis plastica) làm dày cứng ống cao su gây co rút lòng dạ dày chứ không phải thể thường gặp nhất gây thủng.",
-        "Đúng — Barem Mục 3.2 khẳng định biến chứng thủng dạ dày 'thường gặp ở ung thư thể loét' (với tổn thương đáy cứng hoại tử theo Mục 2.2)."
-      ]
-    },
-    {
-      "id": "SURG21-B06",
-      "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán",
-      "subtopic": "X-quang giai đoạn sớm",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §4",
-      "text": "Một bệnh nhân nam 48 tuổi được chụp X-quang dạ dày có cản quang bằng kỹ thuật đối quang kép để tầm soát tổn thương niêm mạc. Bác sĩ chẩn đoán hình ảnh phát hiện một tổn thương nghi ngờ ung thư dạ dày ở giai đoạn rất sớm.\nDấu hiệu hình ảnh X-quang cản quang nào sau đây gợi ý tổn thương ung thư dạ dày ở giai đoạn sớm theo barem?",
-      "options": [
-        "Hình ổ đọng thuốc thấu kính đọng trên thành dạ dày khi ép thuốc",
-        "Hình thâm nhiễm cứng làm mất nhu động thành dạ dày dạng cao nguyên",
-        "Hình khuyết thuốc bờ nham nhở chiếm trọn lòng vùng môn vị",
-        "Ổ đọng thuốc nhỏ trên bề mặt niêm mạc kèm hình niêm mạc hội tụ"
-      ],
-      "correct": 3,
-      "explanation": "Barem Mục 4 ghi rõ: X-quang giai đoạn sớm thấy 'Ổ đọng thuốc nhỏ trên bề mặt, hình niêm mạc hội tụ, một đoạn bờ cong bị cứng'. Các hình ảnh ổ đọng thuốc thấu kính (thể loét), khuyết bờ nham nhở (thể sùi) và thâm nhiễm cứng mất nhu động/hình cao nguyên là của giai đoạn muộn.",
-      "option_explanations": [
-        "Sai — Hình ổ đọng thuốc thấu kính là dấu hiệu của ung thư thể loét ở giai đoạn muộn (Mục 4).",
-        "Sai — Hình thâm nhiễm cứng mất nhu động thành dạ dày (hình cao nguyên) là biểu hiện giai đoạn muộn của thể thâm nhiễm xơ teo (Mục 4).",
-        "Sai — Hình khuyết bờ nham nhở là dấu hiệu của ung thư thể sùi ở giai đoạn muộn (Mục 4).",
-        "Đúng — Khớp chính xác mô tả X-quang dạ dày giai đoạn sớm trong barem Mục 4: ổ đọng thuốc nhỏ trên bề mặt, hình niêm mạc hội tụ, một đoạn bờ cong bị cứng."
-      ]
-    },
-    {
-      "id": "SURG21-B07",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán",
-      "subtopic": "X-quang giai đoạn muộn & Lượng giá 4",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §4 & Câu hỏi lượng giá 4",
-      "text": "Theo hệ thống câu hỏi lượng giá và nội dung cận lâm sàng của bài học, dấu hiệu nào sau đây KHÔNG PHẢI là hình ảnh X-quang cản quang của ung thư dạ dày?",
-      "options": [
-        "Hình thoát thuốc cản quang tự do ra ngoài khoang phúc mạc",
-        "Hình ổ đọng thuốc thấu kính tương ứng với tổn thương ung thư thể loét",
-        "Hình khuyết bờ nham nhở tương ứng thể u sùi phát triển lồi vào lòng",
-        "Hình thâm nhiễm cứng làm mất nhu động thành dạ dày thể cao nguyên"
-      ],
-      "correct": 0,
-      "explanation": "Câu hỏi lượng giá 4 trong barem xác định: Hình ổ đọng thuốc thấu kính (Đúng), Hình khuyết bờ nham nhở (Đúng), Hình thâm nhiễm cứng (Đúng), Hình thuốc không xuống được tá tràng (Đúng trong hẹp môn vị), còn 'Hình thoát thuốc' là Sai (không phải hình ảnh X-quang kinh điển chẩn đoán khối u dạ dày).",
-      "option_explanations": [
-        "Đúng — Câu hỏi lượng giá 4 mục B nêu rõ: 'Hình thoát thuốc (Sai)'.",
-        "Sai — Ổ đọng thuốc thấu kính là hình ảnh X-quang đúng của ung thư thể loét (Mục 4 và Lượng giá 4A).",
-        "Sai — Hình khuyết bờ nham nhở là hình ảnh X-quang đúng của ung thư thể sùi (Mục 4 và Lượng giá 4C).",
-        "Sai — Hình thâm nhiễm cứng mất nhu động là hình ảnh X-quang đúng của thể Linitis plastica (Mục 4 và Lượng giá 4D)."
-      ]
-    },
-    {
-      "id": "SURG21-B08",
-      "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán",
-      "subtopic": "Nội soi dạ dày ống mềm",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-21 §4",
-      "text": "Trong phác đồ đa hóa trị ELF điều trị ung thư dạ dày, một liệu trình chuẩn gồm bao nhiêu đợt hóa trị?",
-      "options": [
-        "Gồm 3 đợt điều trị",
-        "Gồm 6 đợt điều trị",
-        "Gồm 4 đợt điều trị",
-        "Gồm 8 đợt điều trị"
+        "Ung thư thần kinh nội tiết",
+        "Ung thư tổ chức liên kết",
+        "Ung thư biểu mô tế bào vảy",
+        "Ung thư tuyến (Adenocarcinoma)"
       ],
       "correct": 1,
-      "explanation": "Theo barem Mục 4: Nội soi dạ dày ống mềm cho phép sinh thiết nhiều mảnh (ít nhất 6-8 mảnh quanh bờ tổn thương) để làm giải phẫu bệnh xác định bản chất u.",
+      "explanation": "Barem chia vi thể thành ung thư tuyến (tới 90%) và ung thư tổ chức liên kết gồm sarcoma, lymphoma (khoảng 10%); lymphoma thuộc nhóm tổ chức liên kết.",
       "option_explanations": [
-        "Sai — 2 đến 4 mảnh chưa đạt tiêu chuẩn quy định, dễ âm tính giả.",
-        "Đúng — Barem Mục 4 ghi rõ: ít nhất 6-8 mảnh quanh bờ tổn thương.",
-        "Sai — 4 đến 6 mảnh chưa đạt con số tối thiểu theo khuyến cáo trong barem bài học.",
-        "Sai — 8 đến 10 mảnh vượt quá con số tối thiểu được quy định trong barem."
+        "Sai: đây là một loại u dạ dày khác nói chung, nhưng kết quả sinh thiết ở đây là lymphoma.",
+        "Đúng: lymphoma được barem xếp vào nhóm ung thư tổ chức liên kết cùng với sarcoma.",
+        "Sai: đây là một loại u dạ dày khác nói chung, nhưng kết quả sinh thiết ở đây là lymphoma.",
+        "Sai: ung thư tuyến là nhóm thường gặp nhất nhưng kết quả sinh thiết ở đây là lymphoma, không phải ung thư tuyến."
       ]
     },
     {
-      "id": "SURG21-B09",
+      "id": "K02-49",
       "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Đường thâm nhiễm — Chiều rộng",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem K02 §2.5 Đường thâm nhiễm và di căn",
+      "text": "Nam 60 tuổi nội soi thấy tổn thương ung thư lan rộng trên bề mặt niêm mạc dạ dày nhưng chưa xâm lấn sâu xuống các lớp dưới.\nĐường thâm nhiễm nào giải thích hình ảnh này?",
+      "options": [
+        "Theo bề sâu các lớp của thành dạ dày",
+        "Theo hệ thống bạch huyết tới các chặng hạch",
+        "Theo chiều rộng trên bề mặt niêm mạc",
+        "Theo mạch máu tới các tạng xa"
+      ],
+      "correct": 2,
+      "explanation": "Barem ghi ung thư dạ dày thâm nhiễm theo chiều rộng trên bề mặt niêm mạc; tổn thương lan rộng nông trên bề mặt đúng đường này.",
+      "option_explanations": [
+        "Sai: đường theo bề sâu là xâm lấn qua các lớp thành dạ dày, không phải lan nông trên bề mặt.",
+        "Sai: đường bạch huyết là di căn tới các chặng hạch, không giải thích tổn thương lan trên bề mặt.",
+        "Đúng: lan rộng trên bề mặt niêm mạc là thâm nhiễm theo chiều rộng.",
+        "Sai: đường mạch máu là di căn tới tạng xa như gan, phổi, não."
+      ]
+    },
+    {
+      "id": "K02-50",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Đường thâm nhiễm — Bề sâu",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem K02 §2.5 Đường thâm nhiễm và di căn",
+      "text": "Nữ 63 tuổi siêu âm nội soi thấy khối u đã xâm lấn qua lớp cơ tới lớp thanh mạc nhưng chưa thấy hạch di căn hay di căn xa.\nĐường thâm nhiễm nào được mô tả ở đây?",
+      "options": [
+        "Theo hệ thống bạch huyết tới các chặng hạch",
+        "Theo mạch máu tới các tạng xa",
+        "Theo bề sâu các lớp của thành dạ dày",
+        "Theo chiều rộng trên bề mặt niêm mạc"
+      ],
+      "correct": 2,
+      "explanation": "Barem ghi ung thư dạ dày xâm lấn theo bề sâu các lớp của thành dạ dày; u đi từ niêm mạc qua lớp cơ tới thanh mạc đúng đường này.",
+      "option_explanations": [
+        "Sai: đường bạch huyết là di căn tới các chặng hạch, chưa thấy ở bệnh nhân này.",
+        "Sai: đường mạch máu là di căn tới tạng xa như gan, phổi, não.",
+        "Đúng: xâm lấn qua các lớp thành dạ dày là thâm nhiễm theo bề sâu.",
+        "Sai: đường theo chiều rộng là lan trên bề mặt niêm mạc, không phải xâm lấn xuyên các lớp thành."
+      ]
+    },
+    {
+      "id": "K02-51",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Đường di căn — Bạch huyết",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §2.5 Đường thâm nhiễm và di căn",
+      "text": "Nam 59 tuổi mổ cắt dạ dày thấy nhiều hạch di căn dọc bờ cong nhỏ và dọc động mạch thân tạng, chưa có di căn tạng xa.\nĐường di căn nào giải thích hạch di căn này?",
+      "options": [
+        "Theo mạch máu tới các tạng xa",
+        "Theo hệ thống bạch huyết tới các chặng hạch",
+        "Theo chiều rộng trên bề mặt niêm mạc",
+        "Theo bề sâu các lớp của thành dạ dày"
+      ],
+      "correct": 1,
+      "explanation": "Barem ghi ung thư dạ dày di căn theo hệ thống bạch huyết tới các chặng hạch; hạch dọc bờ cong và dọc động mạch thân tạng đúng đường này.",
+      "option_explanations": [
+        "Sai: đường mạch máu là di căn tới tạng xa như gan, phổi, não.",
+        "Đúng: di căn theo hệ bạch huyết tới các chặng hạch giải thích hạch dọc bờ cong và động mạch thân tạng.",
+        "Sai: đường theo chiều rộng là lan trên bề mặt niêm mạc, không tạo hạch di căn.",
+        "Sai: đường theo bề sâu là xâm lấn qua các lớp thành dạ dày, không tạo hạch di căn."
+      ]
+    },
+    {
+      "id": "K02-52",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Đường di căn — Mạch máu",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §2.5 Đường thâm nhiễm và di căn",
+      "text": "Nữ 66 tuổi đã biết ung thư dạ dày, nay chụp CT thấy nhiều nốt di căn ở gan và phổi nhưng không thấy hạch lớn thêm.\nĐường di căn nào giải thích di căn gan và phổi này?",
+      "options": [
+        "Theo hệ thống bạch huyết tới các chặng hạch",
+        "Theo mạch máu tới các tạng xa",
+        "Theo bề sâu các lớp của thành dạ dày",
+        "Theo chiều rộng trên bề mặt niêm mạc"
+      ],
+      "correct": 1,
+      "explanation": "Barem ghi ung thư dạ dày di căn theo mạch máu tới tạng xa như gan, phổi, não; di căn gan và phổi không kèm hạch lớn thêm đúng đường này.",
+      "option_explanations": [
+        "Sai: đường bạch huyết tạo di căn hạch theo chặng, không phải nốt di căn gan và phổi.",
+        "Đúng: di căn theo mạch máu tới tạng xa giải thích các nốt ở gan và phổi.",
+        "Sai: đường theo bề sâu là xâm lấn qua các lớp thành dạ dày, không tạo di căn tạng xa.",
+        "Sai: đường theo chiều rộng là lan trên bề mặt niêm mạc, không tạo di căn tạng xa."
+      ]
+    },
+    {
+      "id": "K02-53",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & TNM",
+      "subtopic": "Đường xâm lấn — Trực tiếp",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K02 §2.5 Đường thâm nhiễm và di căn",
+      "text": "Nam 61 tuổi mổ thấy khối u dạ dày đã dính và xâm lấn trực tiếp vào đuôi tụy và mạc nối, chưa có di căn xa.\nĐường xâm lấn nào được mô tả ở đây?",
+      "options": [
+        "Theo chiều rộng trên bề mặt niêm mạc",
+        "Theo hệ thống bạch huyết tới các chặng hạch",
+        "Theo bề sâu các lớp của thành dạ dày",
+        "Xâm lấn trực tiếp vào tạng lân cận"
+      ],
+      "correct": 3,
+      "explanation": "Barem ghi ung thư dạ dày xâm lấn trực tiếp vào các tạng lân cận như tụy, gan, mạc nối, đại tràng ngang; u dính và xâm lấn vào đuôi tụy và mạc nối đúng đường này.",
+      "option_explanations": [
+        "Sai: đường theo chiều rộng là lan trên bề mặt niêm mạc, không phải xâm lấn vào tụy hay mạc nối.",
+        "Sai: đường bạch huyết tạo di căn hạch theo chặng, không phải xâm lấn trực tiếp vào tụy hay mạc nối.",
+        "Sai: đường theo bề sâu là xâm lấn qua các lớp thành dạ dày, chưa mô tả việc xâm lấn sang tạng khác.",
+        "Đúng: xâm lấn trực tiếp vào tụy và mạc nối là đường xâm lấn vào tạng lân cận theo barem."
+      ]
+    },
+    {
+      "id": "K02-54",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn sớm — Không triệu chứng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §3.1 Giai đoạn sớm",
+      "text": "Nam 52 tuổi đến khám sức khỏe, hoàn toàn không có triệu chứng gì. Anh có nhiễm Helicobacter pylori và cha mất vì ung thư dạ dày. Anh hỏi liệu không có triệu chứng có loại trừ được ung thư dạ dày giai đoạn sớm không.\nBước tư vấn và xử trí phù hợp nhất là gì?",
+      "options": [
+        "Chỉ làm xét nghiệm máu thường quy",
+        "Trấn an và không cần theo dõi thêm",
+        "Chờ xuất hiện đau bụng mới khám lại",
+        "Nội soi dạ dày sinh thiết"
+      ],
+      "correct": 3,
+      "explanation": "Barem ghi giai đoạn sớm không đặc hiệu và 80% thường không có triệu chứng, nên không có triệu chứng không loại trừ được ung thư giai đoạn sớm; cần nội soi sinh thiết để xác định.",
+      "option_explanations": [
+        "Sai: xét nghiệm máu thường quy không chẩn đoán xác định được ung thư dạ dày giai đoạn sớm.",
+        "Sai: trấn an bỏ qua thực tế là 80% ung thư dạ dày giai đoạn sớm không có triệu chứng.",
+        "Sai: chờ đau xuất hiện là bỏ lỡ giai đoạn sớm, khi bệnh thường đã muộn.",
+        "Đúng: vì giai đoạn sớm thường không có triệu chứng nên cần nội soi sinh thiết để xác định thay vì dựa vào triệu chứng."
+      ]
+    },
+    {
+      "id": "K02-55",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn sớm — Triệu chứng gợi ý",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §3.1 Giai đoạn sớm",
+      "text": "Nữ 54 tuổi đau bụng mơ hồ vùng thượng vị, đầy bụng khó tiêu, ậm ạch sau ăn kéo dài nhiều tuần, chưa có dấu hiệu cảnh báo rõ rệt.\nBước tiếp theo phù hợp nhất là gì?",
+      "options": [
+        "Siêu âm ổ bụng để đánh giá",
+        "Nội soi dạ dày sinh thiết",
+        "Chụp X-quang bụng không chuẩn bị",
+        "Dùng thuốc kháng acid và hẹn tái khám"
+      ],
+      "correct": 1,
+      "explanation": "Đau mơ hồ thượng vị, đầy bụng khó tiêu và ậm ạch sau ăn là các triệu chứng gợi ý giai đoạn sớm theo barem; cần nội soi sinh thiết sớm để xác định thay vì điều trị triệu chứng rồi chờ đợi.",
+      "option_explanations": [
+        "Sai: siêu âm ổ bụng không phát hiện được tổn thương khu trú ở lớp niêm mạc như nội soi.",
+        "Đúng: các triệu chứng gợi ý giai đoạn sớm cần được xác định bằng nội soi sinh thiết.",
+        "Sai: X-quang bụng không chuẩn bị không phải phương pháp chẩn đoán ung thư dạ dày giai đoạn sớm.",
+        "Sai: dùng thuốc kháng acid rồi hẹn tái khám bỏ qua các triệu chứng gợi ý giai đoạn sớm cần được xác định."
+      ]
+    },
+    {
+      "id": "K02-56",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn sớm — Toàn thân",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem K02 §3.1 Giai đoạn sớm",
+      "text": "Nam 56 tuổi mệt mỏi kéo dài, da xanh xao nhẹ, gầy sút cân không rõ nguyên nhân, giảm khả năng lao động, không đau bụng dữ dội.\nNhóm biểu hiện toàn thân này phù hợp nhất với giai đoạn nào của ung thư dạ dày?",
+      "options": [
+        "Giai đoạn sớm",
+        "Giai đoạn muộn",
+        "Hẹp môn vị",
+        "Thủng dạ dày"
+      ],
+      "correct": 0,
+      "explanation": "Barem ghi toàn thân giai đoạn sớm gồm mệt mỏi, da xanh xao nhẹ, gầy sút cân không rõ nguyên nhân và giảm khả năng lao động.",
+      "option_explanations": [
+        "Đúng: mệt mỏi, xanh xao nhẹ, gầy sút cân không rõ nguyên nhân và giảm khả năng lao động là biểu hiện toàn thân giai đoạn sớm.",
+        "Sai: giai đoạn muộn có gầy sút cân rõ rệt, suy mòn, thiếu máu nặng và muộn hơn có da vàng rơm.",
+        "Sai: hẹp môn vị là biến chứng với nôn thức ăn cũ, óc ách lúc đói và gầy rộc, không phải nhóm biểu hiện này.",
+        "Sai: thủng dạ dày là biến chứng cấp cứu với đau đột ngột dữ dội như dao đâm và bụng cứng như gỗ."
+      ]
+    },
+    {
+      "id": "K02-57",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn muộn — Đau bụng",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K02 §3.2 Giai đoạn muộn",
+      "text": "Nam 64 tuổi trước đây đau thượng vị theo chu kỳ bữa ăn, nay đau vùng trên rốn kéo dài, đau liên tục tăng dần và mất hẳn chu kỳ.\nKiểu đau này gợi ý điều gì nhất?",
+      "options": [
+        "Đau quặn hạ sườn phải do sỏi mật",
+        "Viêm dạ dày cấp tính",
+        "Loét tá tràng còn chu kỳ",
+        "Ung thư dạ dày giai đoạn muộn"
+      ],
+      "correct": 3,
+      "explanation": "Barem ghi đau bụng giai đoạn muộn là đau vùng trên rốn kéo dài, đau liên tục tăng dần, mất chu kỳ; sự thay đổi từ đau có chu kỳ sang đau liên tục mất chu kỳ đúng kiểu đau này.",
+      "option_explanations": [
+        "Sai: sỏi túi mật gây cơn đau quặn vùng hạ sườn phải từng cơn, không phải đau trên rốn liên tục tăng dần.",
+        "Sai: viêm dạ dày cấp diễn biến ngắn ngày, không giải thích kiểu đau kéo dài tăng dần mất chu kỳ.",
+        "Sai: loét tá tràng điển hình đau có chu kỳ theo bữa ăn, ngược với kiểu đau đã mất chu kỳ ở đây.",
+        "Đúng: đau trên rốn kéo dài, liên tục tăng dần và mất chu kỳ là kiểu đau của giai đoạn muộn theo barem."
+      ]
+    },
+    {
+      "id": "K02-58",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn muộn — Toàn thân",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §3.2 Giai đoạn muộn",
+      "text": "Nữ 67 tuổi gầy sút cân rõ rệt, suy mòn, thiếu máu nặng, da vàng rơm, đau thượng vị kéo dài.\nNhận định phù hợp nhất về giai đoạn bệnh là gì?",
+      "options": [
+        "Giai đoạn muộn",
+        "Biến chứng hẹp môn vị",
+        "Giai đoạn sớm của bệnh",
+        "Chảy máu tiêu hóa"
+      ],
+      "correct": 0,
+      "explanation": "Barem ghi toàn thân giai đoạn muộn gồm gầy sút cân rõ rệt, suy mòn, thiếu máu nặng, muộn hơn có da vàng rơm.",
+      "option_explanations": [
+        "Đúng: gầy sút cân rõ rệt, suy mòn, thiếu máu nặng và da vàng rơm là biểu hiện toàn thân giai đoạn muộn.",
+        "Sai: hẹp môn vị là biến chứng với nôn thức ăn cũ, óc ách lúc đói và gầy rộc.",
+        "Sai: giai đoạn sớm chỉ có mệt mỏi, xanh xao nhẹ và gầy sút cân không rõ nguyên nhân ở mức nhẹ.",
+        "Sai: chảy máu tiêu hóa trên biểu hiện bằng nôn ra máu và đi ngoài phân đen, không phải nhóm biểu hiện này."
+      ]
+    },
+    {
+      "id": "K02-59",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn muộn — Khối u sờ thấy",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §3.2 Giai đoạn muộn",
+      "text": "Nam 62 tuổi đau thượng vị kéo dài, gầy sút cân; khám sờ thấy một mảng cứng chắc ở vùng thượng vị.\nDấu hiệu khám này gợi ý điều gì nhất?",
+      "options": [
+        "Viêm dạ dày mạn",
+        "Biến chứng hẹp môn vị",
+        "Khối u giai đoạn muộn",
+        "Khối u giai đoạn sớm"
+      ],
+      "correct": 2,
+      "explanation": "Barem ghi khám thực thể giai đoạn muộn có thể sờ thấy khối u bụng hoặc một mảng cứng chắc ở vùng thượng vị.",
+      "option_explanations": [
+        "Sai: viêm dạ dày mạn không tạo mảng cứng chắc sờ thấy ở thượng vị.",
+        "Sai: hẹp môn vị là biến chứng với nôn thức ăn cũ và óc ách lúc đói, không phải mảng cứng sờ thấy.",
+        "Đúng: mảng cứng chắc sờ thấy ở thượng vị là dấu hiệu khám của giai đoạn muộn theo barem.",
+        "Sai: giai đoạn sớm thường không có triệu chứng và không sờ thấy khối u."
+      ]
+    },
+    {
+      "id": "K02-60",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn muộn — Cổ trướng",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K02 §3.2 Giai đoạn muộn",
+      "text": "Nữ 65 tuổi đã biết ung thư dạ dày, nay bụng trướng dần, gõ đục vùng thấp, có dịch cổ trướng.\nDịch cổ trướng ở bệnh nhân này gợi ý điều gì nhất?",
+      "options": [
+        "Xuất huyết tiêu hóa",
+        "Di căn phúc mạc",
+        "Biến chứng hẹp môn vị",
+        "Biến chứng thủng dạ dày"
+      ],
+      "correct": 1,
+      "explanation": "Barem ghi bụng trướng có dịch cổ trướng gợi ý di căn phúc mạc của ung thư dạ dày.",
+      "option_explanations": [
+        "Sai: xuất huyết tiêu hóa trên biểu hiện bằng nôn ra máu và đi ngoài phân đen.",
+        "Đúng: bụng trướng có dịch cổ trướng ở bệnh nhân ung thư dạ dày gợi ý di căn phúc mạc.",
+        "Sai: hẹp môn vị là biến chứng với nôn thức ăn cũ, óc ách lúc đói và gầy rộc.",
+        "Sai: thủng dạ dày là biến chứng cấp cứu với đau đột ngột dữ dội như dao đâm và bụng cứng như gỗ."
+      ]
+    },
+    {
+      "id": "K02-61",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Di căn xa — hạch Troisier",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem K02 §3.2 Giai đoạn muộn",
+      "text": "Một bệnh nhân nam 58 tuổi đã được chẩn đoán ung thư dạ dày. Khám thấy một hạch chắc, không đau ở hố thượng đòn trái.\nHạch này gợi ý điều gì?",
+      "options": [
+        "Di căn tới tạng xa",
+        "Di căn hạch vùng",
+        "Xâm lấn tạng lân cận",
+        "Ung thư hạch nguyên phát"
+      ],
+      "correct": 0,
+      "explanation": "Hạch thượng đòn trái (hạch Troisier / Virchow) là hạch di căn xa của ung thư dạ dày, không phải hạch vùng.",
+      "option_explanations": [
+        "Đúng: hạch Troisier là dấu hiệu di căn xa (M1) của ung thư dạ dày.",
+        "Sai: Hạch vùng là hạch cạnh dạ dày và hạch dọc các động mạch vùng, không phải hạch thượng đòn trái.",
+        "Xâm lấn trực tiếp là u lan sang tạng lân cận như tụy, gan; hạch thượng đòn trái không phải xâm lấn trực tiếp.",
+        "Ung thư hạch nguyên phát là bệnh của hệ bạch huyết, không phải hạch di căn từ ung thư dạ dày."
+      ]
+    },
+    {
+      "id": "K02-62",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Di căn xa — u Krukenberg",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem K02 §3.2 Giai đoạn muộn",
+      "text": "Một bệnh nhân nữ 52 tuổi bị ung thư dạ dày. Siêu âm ổ bụng phát hiện khối đặc ở cả hai bên buồng trứng.\nKhối ở buồng trứng này gợi ý điều gì?",
+      "options": [
+        "Di căn hạch vùng",
+        "Di căn tới tạng xa",
+        "Ung thư buồng trứng gốc",
+        "Xâm lấn buồng trứng"
+      ],
+      "correct": 1,
+      "explanation": "Di căn buồng trứng hai bên ở phụ nữ bị ung thư dạ dày là khối u Krukenberg, một dạng di căn xa.",
+      "option_explanations": [
+        "Hạch vùng là hạch quanh dạ dày, không phải tổn thương ở buồng trứng.",
+        "Đúng: u Krukenberg là di căn xa tới buồng trứng của ung thư dạ dày.",
+        "U buồng trứng nguyên phát là u xuất phát tại buồng trứng; ở bệnh nhân đã có ung thư dạ dày với khối hai bên, nghĩ tới di căn Krukenberg trước.",
+        "Xâm lấn trực tiếp chỉ tới các tạng kề dạ dày như tụy, gan, mạc nối; buồng trứng ở xa, không bị xâm lấn trực tiếp."
+      ]
+    },
+    {
+      "id": "K02-63",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Biến chứng — hẹp môn vị",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §3.2 Các biến chứng cấp cứu",
+      "text": "Một bệnh nhân nam 60 tuổi bị ung thư dạ dày. Gần đây bệnh nhân nôn ra thức ăn của bữa hôm trước, bụng óc ách khi đói và gầy rộc.\nBiến chứng nào sau đây phù hợp nhất?",
+      "options": [
+        "Hẹp môn vị dạ dày",
+        "Tắc ruột non cơ học",
+        "Thủng dạ dày cấp tính",
+        "Chảy máu tiêu hóa trên"
+      ],
+      "correct": 0,
+      "explanation": "Nôn thức ăn cũ của bữa trước, óc ách lúc đói và gầy rộc là bộ ba của hẹp môn vị do ung thư dạ dày.",
+      "option_explanations": [
+        "Đúng: hẹp môn vị gây ứ đọng thức ăn nên nôn ra thức ăn cũ, óc ách lúc đói, gầy rộc.",
+        "Tắc ruột non gây nôn và chướng bụng nhưng không có bộ ba nôn thức ăn cũ, óc ách lúc đói, gầy rộc của hẹp môn vị do ung thư.",
+        "Thủng dạ dày biểu hiện bằng đau bụng đột ngột dữ dội như dao đâm và bụng cứng như gỗ.",
+        "Chảy máu tiêu hóa trên biểu hiện bằng nôn ra máu và đi ngoài phân đen, không phải nôn thức ăn cũ."
+      ]
+    },
+    {
+      "id": "K02-64",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Biến chứng — chảy máu tiêu hóa trên",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem K02 §3.2 Các biến chứng cấp cứu",
+      "text": "Một bệnh nhân nam 55 tuổi bị ung thư dạ dày. Bệnh nhân nôn ra máu và đi ngoài phân đen.\nBiến chứng nào sau đây phù hợp nhất?",
+      "options": [
+        "Tắc ruột non cơ học",
+        "Thủng dạ dày cấp tính",
+        "Chảy máu tiêu hóa trên",
+        "Hẹp môn vị dạ dày"
+      ],
+      "correct": 2,
+      "explanation": "Nôn ra máu kèm đi ngoài phân đen là biểu hiện của chảy máu tiêu hóa trên do ung thư dạ dày.",
+      "option_explanations": [
+        "Tắc ruột non gây nôn và chướng bụng, không gây nôn ra máu và phân đen.",
+        "Thủng dạ dày biểu hiện bằng đau bụng đột ngột dữ dội như dao đâm và bụng cứng như gỗ.",
+        "Đúng: nôn ra máu và phân đen là hai dấu hiệu của chảy máu tiêu hóa trên.",
+        "Hẹp môn vị biểu hiện bằng nôn thức ăn cũ, óc ách lúc đói và gầy rộc, không phải nôn ra máu."
+      ]
+    },
+    {
+      "id": "K02-65",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Biến chứng — thủng dạ dày",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem K02 §3.2 Các biến chứng cấp cứu",
+      "text": "Một bệnh nhân nam 62 tuổi bị ung thư dạ dày thể loét. Bệnh nhân đột ngột đau bụng dữ dội như dao đâm, bụng cứng như gỗ.\nBiến chứng nào sau đây phù hợp nhất?",
+      "options": [
+        "Hẹp môn vị dạ dày",
+        "Chảy máu tiêu hóa trên",
+        "Thủng dạ dày cấp tính",
+        "Tắc ruột non cơ học"
+      ],
+      "correct": 2,
+      "explanation": "Đau bụng đột ngột dữ dội như dao đâm kèm bụng cứng như gỗ là thủng dạ dày; barem ghi biến chứng này thường gặp ở ung thư thể loét.",
+      "option_explanations": [
+        "Hẹp môn vị diễn tiến từ từ với nôn thức ăn cũ và óc ách lúc đói, không đau đột ngột dữ dội.",
+        "Chảy máu tiêu hóa trên biểu hiện bằng nôn ra máu và phân đen, không gây bụng cứng như gỗ.",
+        "Đúng: đau như dao đâm và bụng cứng như gỗ là thủng dạ dày gây viêm phúc mạc, thường gặp ở thể loét.",
+        "Tắc ruột non gây đau bụng từng cơn và chướng bụng, không gây bụng cứng như gỗ kiểu viêm phúc mạc."
+      ]
+    },
+    {
+      "id": "K02-66",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "X-quang — giai đoạn sớm",
+      "bloom": "Understand",
+      "difficulty": 3,
+      "source": "Barem K02 §4 Cận lâm sàng — X-quang",
+      "text": "Một bệnh nhân nam 55 tuổi được nghi ngờ ung thư dạ dày giai đoạn sớm và được chụp X-quang dạ dày có cản quang.\nDấu hiệu X-quang nào sau đây phù hợp với giai đoạn sớm?",
+      "options": [
+        "Hình khuyết bờ nham nhở",
+        "Ổ đọng thuốc nhỏ trên bề mặt",
+        "Ổ đọng thuốc hình thấu kính",
+        "Hình thâm nhiễm cứng mất nhu động"
+      ],
+      "correct": 1,
+      "explanation": "Giai đoạn sớm trên X-quang cản quang có ổ đọng thuốc nhỏ trên bề mặt, hình niêm mạc hội tụ và một đoạn bờ cong bị cứng; ba dấu hiệu còn lại là hình ảnh giai đoạn muộn của ba thể đại thể.",
+      "option_explanations": [
+        "Hình khuyết bờ nham nhở là hình ảnh giai đoạn muộn của thể sùi.",
+        "Đúng: ổ đọng thuốc nhỏ trên bề mặt là dấu hiệu X-quang giai đoạn sớm.",
+        "Ổ đọng thuốc hình thấu kính là hình ảnh giai đoạn muộn của thể loét.",
+        "Hình thâm nhiễm cứng mất nhu động là hình ảnh giai đoạn muộn của thể thâm nhiễm cứng."
+      ]
+    },
+    {
+      "id": "K02-67",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "X-quang — thể loét",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §4 Cận lâm sàng — X-quang",
+      "text": "Một bệnh nhân bị ung thư dạ dày được chụp X-quang dạ dày có cản quang, thấy ổ đọng thuốc hình thấu kính.\nThể đại thể nào sau đây phù hợp nhất với hình ảnh này?",
+      "options": [
+        "Thể sùi dạ dày",
+        "Thể thâm nhiễm cứng",
+        "Thể loét thâm nhiễm",
+        "Thể loét dạ dày"
+      ],
+      "correct": 3,
+      "explanation": "Ổ đọng thuốc hình thấu kính trên X-quang là hình ảnh giai đoạn muộn của thể loét.",
+      "option_explanations": [
+        "Thể sùi cho hình khuyết bờ nham nhở trên X-quang, không phải ổ đọng thuốc hình thấu kính.",
+        "Thể thâm nhiễm cứng cho hình thâm nhiễm cứng mất nhu động thành dạ dày.",
+        "Thể loét thâm nhiễm là một thể đại thể khác, không tương ứng với hình ổ đọng thuốc hình thấu kính trong barem.",
+        "Đúng: ổ đọng thuốc hình thấu kính tương ứng với thể loét."
+      ]
+    },
+    {
+      "id": "K02-68",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "X-quang — thể sùi",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §4 Cận lâm sàng — X-quang",
+      "text": "Một bệnh nhân bị ung thư dạ dày được chụp X-quang dạ dày có cản quang, thấy hình khuyết bờ nham nhở.\nThể đại thể nào sau đây phù hợp nhất với hình ảnh này?",
+      "options": [
+        "Thể sùi dạ dày",
+        "Thể loét thâm nhiễm",
+        "Thể loét dạ dày",
+        "Thể thâm nhiễm cứng"
+      ],
+      "correct": 0,
+      "explanation": "Hình khuyết bờ nham nhở trên X-quang là hình ảnh giai đoạn muộn của thể sùi.",
+      "option_explanations": [
+        "Đúng: hình khuyết bờ nham nhở tương ứng với thể sùi.",
+        "Thể sùi loét là một thể đại thể khác, không tương ứng với hình khuyết bờ nham nhở trong barem.",
+        "Thể loét cho ổ đọng thuốc hình thấu kính trên X-quang, không phải hình khuyết bờ nham nhở.",
+        "Thể thâm nhiễm cứng cho hình thâm nhiễm cứng mất nhu động thành dạ dày."
+      ]
+    },
+    {
+      "id": "K02-69",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "X-quang — thể thâm nhiễm cứng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §4 Cận lâm sàng — X-quang",
+      "text": "Một bệnh nhân bị ung thư dạ dày được chụp X-quang dạ dày có cản quang, thấy hình thâm nhiễm cứng với mất nhu động thành dạ dày.\nThể đại thể nào sau đây phù hợp nhất với hình ảnh này?",
+      "options": [
+        "Thể sùi dạ dày",
+        "Thể loét dạ dày",
+        "Thể thâm nhiễm cứng",
+        "Thể loét thâm nhiễm"
+      ],
+      "correct": 2,
+      "explanation": "Hình thâm nhiễm cứng mất nhu động thành dạ dày (hình cao nguyên) trên X-quang là hình ảnh giai đoạn muộn của thể thâm nhiễm cứng (Linitis plastica).",
+      "option_explanations": [
+        "Thể sùi cho hình khuyết bờ nham nhở trên X-quang.",
+        "Thể loét cho ổ đọng thuốc hình thấu kính trên X-quang.",
+        "Đúng: hình thâm nhiễm cứng mất nhu động tương ứng với thể thâm nhiễm cứng.",
+        "Thể loét thâm nhiễm là một thể đại thể khác, không tương ứng với hình thâm nhiễm cứng mất nhu động trong barem."
+      ]
+    },
+    {
+      "id": "K02-70",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "Nội soi — phương pháp chính xác nhất",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem K02 §4 Cận lâm sàng — Nội soi",
+      "text": "Một bệnh nhân nam 50 tuổi đau bụng mơ hồ vùng thượng vị, đầy bụng khó tiêu kéo dài. X-quang dạ dày chưa thấy tổn thương rõ ràng.\nPhương pháp nào sau đây là phương pháp chẩn đoán chính xác nhất?",
+      "options": [
+        "X-quang dạ dày cản quang",
+        "Nội soi dạ dày ống mềm",
+        "Xét nghiệm CEA huyết thanh",
+        "Siêu âm ổ bụng toàn bộ"
+      ],
+      "correct": 1,
+      "explanation": "Nội soi dạ dày ống mềm là phương pháp chẩn đoán chính xác nhất, vượt trội hơn X-quang vì phát hiện tổn thương khi còn khu trú ở lớp niêm mạc.",
+      "option_explanations": [
+        "X-quang kém nhạy hơn nội soi ở tổn thương còn khu trú ở lớp niêm mạc.",
+        "Đúng: nội soi phát hiện tổn thương khi còn khu trú ở lớp niêm mạc nên chính xác nhất.",
+        "CEA là chất chỉ điểm khối u hỗ trợ, không phải phương pháp chẩn đoán chính xác nhất.",
+        "Siêu âm ổ bụng dùng để đánh giá xâm lấn và di căn, không phải phương pháp chẩn đoán chính xác nhất."
+      ]
+    },
+    {
+      "id": "K02-71",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "Nội soi — số mảnh sinh thiết",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §4 Cận lâm sàng — Nội soi",
+      "text": "Một bệnh nhân được nội soi dạ dày, thấy một tổn thương nghi ngờ ung thư ở vùng hang vị. Bác sĩ quyết định sinh thiết quanh bờ tổn thương để làm giải phẫu bệnh xác định bản chất u.\nCần sinh thiết ÍT NHẤT bao nhiêu mảnh?",
+      "options": [
+        "2 mảnh",
+        "4 mảnh",
+        "6–8 mảnh",
+        "12 mảnh"
+      ],
+      "correct": 2,
+      "explanation": "Barem yêu cầu sinh thiết nhiều mảnh, ít nhất 6–8 mảnh quanh bờ tổn thương để làm giải phẫu bệnh xác định bản chất u; đó là mức tối thiểu barem nêu, không phải khoảng cố định có trần.",
+      "option_explanations": [
+        "2 mảnh quá ít, không đủ theo yêu cầu ít nhất 6–8 mảnh của barem.",
+        "4 mảnh vẫn dưới mức ít nhất 6–8 mảnh của barem.",
+        "Đúng: ít nhất 6–8 mảnh quanh bờ tổn thương.",
+        "Sai: mức tối thiểu barem nêu là ít nhất 6–8 mảnh; 12 mảnh không phải là mức tối thiểu được hỏi, và barem không đặt trần cho số mảnh sinh thiết."
+      ]
+    },
+    {
+      "id": "K02-72",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
       "subtopic": "Siêu âm nội soi (EUS)",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §4",
-      "text": "Để đánh giá chính xác độ xâm lấn sâu qua các lớp thành dạ dày (giai đoạn T) và tình trạng di căn hạch cạnh bờ cong (giai đoạn N), kỹ thuật cận lâm sàng nào được đánh giá là tối ưu nhất trong bài học?",
-      "options": [
-        "Siêu âm nội soi (EUS)",
-        "Nội soi ống mềm sinh thiết",
-        "Chụp X-quang cản quang",
-        "Chụp cắt lớp vi tính bụng"
-      ],
-      "correct": 0,
-      "explanation": "Barem Mục 4 ghi rõ: Siêu âm nội soi (EUS): Đánh giá chính xác độ xâm lấn thành dạ dày và hạch cạnh u. X-quang và nội soi ống mềm không đánh giá được độ sâu xuyên thành; CT đánh giá xâm lấn xa và hạch rộng.",
-      "option_explanations": [
-        "Đúng — Barem Mục 4: Siêu âm nội soi (EUS) đánh giá chính xác độ xâm lấn thành dạ dày và hạch cạnh u.",
-        "Sai — Nội soi ống mềm nhìn bề mặt và sinh thiết mô bệnh học (Mục 4).",
-        "Sai — X-quang chỉ quan sát bề mặt niêm mạc và hình thể dạ dày (Mục 4).",
-        "Sai — CT đánh giá xâm lấn cơ quan lân cận và hạch xa/di căn tạng (Mục 4)."
-      ]
-    },
-    {
-      "id": "SURG21-B10",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán",
-      "subtopic": "Chất chỉ điểm khối u (Tumor Markers)",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §4",
-      "text": "Chất chỉ điểm khối u nào sau đây được xác định là marker đặc hiệu nhất cho ung thư dạ dày theo barem giáo trình?",
-      "options": [
-        "Kháng nguyên CEA trong máu",
-        "Kháng nguyên CA 19-9 huyết thanh",
-        "Kháng nguyên CA 72-4 huyết thanh chuẩn",
-        "Kháng nguyên alpha-fetoprotein AFP"
-      ],
-      "correct": 2,
-      "explanation": "Barem Mục 4 ghi rõ: Chất chỉ điểm khối u (Tumor Markers): CEA tăng cao, đặc biệt CA 72-4 là marker đặc hiệu nhất cho ung thư dạ dày (phối hợp cùng CEA, CA 19-9).",
-      "option_explanations": [
-        "Đúng — Barem Mục 4 ghi nhận CEA tăng cao và thường được định lượng phối hợp cùng CA 72-4 và CA 19-9.",
-        "Sai — CA 19-9 cũng phối hợp nhưng CEA là marker cơ bản được nhắc đến đầu tiên trong câu (CEA tăng cao, phối hợp cùng...).",
-        "Sai — CA 72-4 là chất chỉ điểm đặc hiệu nhất, đã được nêu trong đề bài.",
-        "Sai — AFP là chất chỉ điểm của ung thư biểu mô tế bào gan."
-      ]
-    },
-    {
-      "id": "SURG21-B11",
-      "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán",
-      "subtopic": "Chỉ định chẩn đoán sớm & Tiến triển",
-      "bloom": "đánh giá",
-      "difficulty": 2,
-      "source": "SURG-21 §5",
-      "text": "Theo số liệu tiên lượng tiến triển tự nhiên trong barem bài học, nếu một bệnh nhân ung thư dạ dày không được can thiệp phẫu thuật thì thời gian sống thêm trung bình kể từ khi phát hiện thường kéo dài bao lâu?",
-      "options": [
-        "1 đến 2 tháng",
-        "5 đến 6 tháng",
-        "12 đến 15 tháng",
-        "24 đến 36 tháng"
-      ],
-      "correct": 1,
-      "explanation": "Barem Mục 5 ghi rõ: Tiến triển: Tiến triển nhanh, nếu không phẫu thuật bệnh nhân thường tử vong sau 5 – 6 tháng. Con số 14,9 tháng là sống trung bình sau cắt đoạn giai đoạn muộn (Mục 6.4).",
-      "option_explanations": [
-        "Sai — 1 đến 2 tháng là quá ngắn so với tiến triển tự nhiên trung bình trong giáo trình.",
-        "Đúng — Barem Mục 5 ghi rõ: nếu không phẫu thuật bệnh nhân thường tử vong sau 5 – 6 tháng.",
-        "Sai — 12 đến 15 tháng (cụ thể 14,9 tháng) là thời gian sống trung bình của bệnh nhân giai đoạn muộn được phẫu thuật cắt đoạn dạ dày (Mục 6.4).",
-        "Sai — 24 đến 36 tháng là tiên lượng của các trường hợp được điều trị triệt căn kiểm soát tốt."
-      ]
-    },
-    {
-      "id": "SURG21-B12",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Nguyên tắc phẫu thuật theo UICC 1992",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §6.1",
-      "text": "Sau khi thực hiện phẫu thuật cắt bán phần dưới dạ dày nạo hạch D2, phẫu thuật viên ghi nhận đã lấy bỏ toàn bộ tổn thương u nhìn thấy được, nhưng kết quả giải phẫu bệnh vi thể diện cắt vẫn còn tế bào ung thư sót lại.\nTheo phân loại của UICC 1992, phẫu thuật này được xếp loại gì?",
-      "options": [
-        "Phẫu thuật R0",
-        "Phẫu thuật R2",
-        "Phẫu thuật R1",
-        "Phẫu thuật Rx"
-      ],
-      "correct": 2,
-      "explanation": "Barem Mục 6.1 (UICC 1992): Phẫu thuật R0 (No residual tumor): Lấy bỏ triệt để u cả về đại thể lẫn vi thể, diện cắt sạch tế bào ung thư; Phẫu thuật R1 (Microscopic residual tumor): Đã lấy sạch đại thể nhưng vi thể diện cắt còn tế bào ung thư; Phẫu thuật R2 (Macroscopic residual tumor): Vẫn còn sót mô ung thư nhìn thấy được trên đại thể.",
-      "option_explanations": [
-        "Sai — R0 là lấy sạch triệt để cả đại thể lẫn vi thể, diện cắt sạch tế bào u (Mục 6.1).",
-        "Sai — R2 là vẫn còn sót mô ung thư nhìn thấy được trên đại thể (Mục 6.1).",
-        "Đúng — Barem Mục 6.1: Phẫu thuật R1 đã lấy sạch đại thể nhưng vi thể diện cắt còn tế bào ung thư.",
-        "Sai — Rx là không thể đánh giá được tình trạng khối u còn sót lại."
-      ]
-    },
-    {
-      "id": "SURG21-B13",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Kỹ thuật mổ triệt căn & diện cắt an toàn",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §6.2",
-      "text": "Trong phẫu thuật cắt đoạn dạ dày kèm nạo hạch D2, diện cắt dạ dày phía trên cách bờ khối u tối thiểu là bao nhiêu theo nguyên tắc ung thư học?",
-      "options": [
-        "Khoảng cách tối thiểu 1 đến 2 cm",
-        "Khoảng cách tối thiểu 5 đến 6 cm",
-        "Khoảng cách tối thiểu 3 đến 4 cm",
-        "Khoảng cách tối thiểu 8 đến 10 cm"
-      ],
-      "correct": 1,
-      "explanation": "Barem Mục 6.2 ghi rõ: Cắt đoạn dạ dày... kèm nạo vét hạch D2 tỉ mỉ (diện cắt cách u ít nhất 5-6 cm). Vị trí hạch N1 cách bờ khối u <= 3 cm (Mục 2.3).",
-      "option_explanations": [
-        "Sai — 2 đến 3 cm là khoảng cách không an toàn, nguy cơ còn sót tế bào u tại diện cắt.",
-        "Đúng — Barem Mục 6.2 ghi rõ: diện cắt cách u ít nhất 5-6 cm.",
-        "Sai — 3 đến 4 cm (cụ thể <= 3 cm) là khoảng cách định nghĩa nhóm hạch N1 cạnh dạ dày (Mục 2.3).",
-        "Sai — 7 đến 8 cm không phải con số quy chuẩn tối thiểu trong cắt đoạn dạ dày."
-      ]
-    },
-    {
-      "id": "SURG21-B14",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Chỉ định cắt toàn bộ dạ dày",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-21 §6.2",
-      "text": "Theo nguyên tắc điều trị ngoại khoa ung thư dạ dày trong barem bài học, trường hợp tổn thương nào sau đây có chỉ định phẫu thuật cắt bán phần dưới dạ dày kèm nạo vét hạch D2?",
-      "options": [
-        "Khối u ung thư khu trú ở vùng hang môn vị",
-        "Khối u khu trú ở 1/3 trên dạ dày hoặc thể thâm nhiễm lan tỏa",
-        "Tổn thương ung thư sớm dạng phẳng khu trú ở lớp niêm mạc thân vị",
-        "Khối u dạ dày xâm lấn dính chặt cuống gan không còn khả năng bóc tách"
-      ],
-      "correct": 0,
-      "explanation": "Barem Mục 6.2 ghi rõ: Cắt đoạn dạ dày (cắt bán phần dưới hoặc cắt cực trên) kèm nạo hạch D2 cho u vùng hang môn vị (50-60%). Cắt toàn bộ dạ dày chỉ định cho u 1/3 trên hoặc thâm nhiễm lan tỏa; tổn thương sớm niêm mạc làm EMR/ESD; u dính cuống gan không cắt được làm mổ tạm thời nối vị tràng.",
-      "option_explanations": [
-        "Đúng — U vùng hang môn vị chiếm 50-60% có chỉ định phẫu thuật cắt bán phần dưới kèm nạo hạch D2 (Mục 6.2).",
-        "Sai — U ở 1/3 trên hoặc thể thâm nhiễm lan tỏa có chỉ định cắt toàn bộ dạ dày theo nguyên tắc (Mục 6.2).",
-        "Sai — Tổn thương ung thư sớm khu trú lớp niêm mạc có chỉ định cắt hớt niêm mạc nội soi EMR/ESD (Mục 6.2).",
-        "Sai — U xâm lấn dính chặt không cắt được có chỉ định mổ tạm thời nối vị tràng (Mục 6.2)."
-      ]
-    },
-    {
-      "id": "SURG21-B15",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Can thiệp nội soi EMR/ESD",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §6.2",
-      "text": "Bệnh nhân nam 52 tuổi được chẩn đoán ung thư biểu mô tuyến dạ dày giai đoạn rất sớm, tổn thương kích thước 1,2 cm phẳng nhẵn, hoàn toàn khu trú ở lớp niêm mạc và chưa có di căn hạch vùng.\nPhương pháp can thiệp tối ưu và bảo tồn nhất được khuyến cáo trong barem bài học cho bệnh nhân này là gì?",
-      "options": [
-        "Cắt đoạn dạ dày kèm nạo vét hạch D2",
-        "Cắt toàn bộ dạ dày theo nguyên tắc",
-        "Cắt hớt niêm mạc qua nội soi (EMR/ESD)",
-        "Mổ tạm thời lập miệng nối vị tràng"
-      ],
-      "correct": 2,
-      "explanation": "Barem Mục 6.2 ghi rõ: Can thiệp sớm: Cắt hớt niêm mạc qua nội soi (EMR/ESD) cho tổn thương rất sớm khu trú lớp niêm mạc. Cắt đoạn kèm D2 dùng cho u xâm lấn sâu hơn; cắt toàn bộ cho u 1/3 trên; nối vị tràng là mổ tạm thời khi hẹp môn vị không cắt được u.",
-      "option_explanations": [
-        "Sai — Cắt đoạn dạ dày kèm nạo vét hạch D2 là phẫu thuật triệt căn cho giai đoạn tiến triển (Mục 6.2).",
-        "Sai — Cắt toàn bộ dạ dày chỉ định cho u 1/3 trên hoặc thâm nhiễm lan tỏa (Mục 6.2).",
-        "Đúng — Barem Mục 6.2 ghi rõ: Can thiệp sớm: Cắt hớt niêm mạc qua nội soi (EMR/ESD) cho tổn thương rất sớm khu trú lớp niêm mạc.",
-        "Sai — Nối vị tràng là mổ tạm thời khi hẹp môn vị không cắt được u (Mục 6.2)."
-      ]
-    },
-    {
-      "id": "SURG21-B16",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Phẫu thuật mở rộng & phẫu thuật tạm thời",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §6.2",
-      "text": "Một bệnh nhân nam 60 tuổi vào viện vì nôn thức ăn cũ liên tục và gầy rộc. Thăm dò hình ảnh và nội soi phát hiện khối ung thư hang môn vị xâm lấn dính chặt cuống gan và mặt trước tụy, hạch cuống gan và sau đầu tụy dính thành khối không thể bóc tách để cắt bỏ u an toàn.\nPhương pháp mổ tạm thời nào phù hợp nhất để giải quyết tình trạng tắc nghẽn đường tiêu hóa cho bệnh nhân theo barem?",
-      "options": [
-        "Phẫu thuật cắt đoạn dạ dày kèm nạo vét toàn bộ chặng hạch D2 tỉ mỉ",
-        "Phẫu thuật cắt dạ dày mở rộng kèm cắt bỏ toàn bộ khối tá tụy triệt căn",
-        "Phẫu thuật cắt hớt niêm mạc qua nội soi ống mềm dạ dày (EMR/ESD)",
-        "Phẫu thuật nối vị tràng để lập lại lưu thông tiêu hóa tránh ứ đọng"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 6.2: 'Mổ tạm thời: Nối vị tràng (khi hẹp môn vị không cắt được u), mở thông dạ dày/hỗng tràng nuôi dưỡng, cầm máu cấp cứu'. Trong trường hợp u xâm lấn dính không thể cắt được u, nối vị tràng là lựa chọn tối ưu giải quyết hẹp môn vị.",
-      "option_explanations": [
-        "Sai — Cắt đoạn dạ dày vét hạch D2 là phẫu thuật triệt căn, không khả thi khi u đã xâm lấn dính không cắt được (Mục 6.2).",
-        "Sai — U đã dính khối cuống gan không bóc tách an toàn được thì không có chỉ định cắt tá tụy mở rộng triệt căn.",
-        "Sai — EMR/ESD chỉ định cho tổn thương rất sớm khu trú lớp niêm mạc (Mục 6.2), không áp dụng cho u tiến triển hẹp môn vị.",
-        "Đúng — Barem Mục 6.2 nêu rõ chỉ định: 'Mổ tạm thời: Nối vị tràng (khi hẹp môn vị không cắt được u)'."
-      ]
-    },
-    {
-      "id": "SURG21-B17",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Hóa chất nền tảng & các phác đồ phối hợp",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §6.3",
-      "text": "Trong phác đồ đa hóa trị ELF điều trị ung thư dạ dày, thuốc hóa chất nào sau đây được sử dụng với liều lượng 300 mg/m²?",
-      "options": [
-        "Thuốc nền 5-Fluorouracil (5-FU)",
-        "Thuốc Etoposide trong phác đồ",
-        "Thuốc Paclitaxel đa hóa trị",
-        "Thuốc Leucovorin phối hợp chuẩn"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 6.3: Phác đồ ELF gồm: Etoposide: 120 mg/m²; Leucovorin: 300 mg/m²; 5-FU: 500 mg/m². 5-FU là thuốc nền tảng có liều 500 mg/m².",
-      "option_explanations": [
-        "Sai — 5-FU là thuốc nền tảng nhưng có liều là 500 mg/m² (Mục 6.3).",
-        "Đúng — Barem Mục 6.3 ghi rõ: Etoposide: 120 mg/m².",
-        "Sai — Paclitaxel là thuốc trong phác đồ PC (Paclitaxel + Cisplatin), không thuộc phác đồ ELF (Mục 6.3).",
-        "Sai — Leucovorin có liều là 300 mg/m² (Mục 6.3)."
-      ]
-    },
-    {
-      "id": "SURG21-B18",
-      "type": "calc",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Phác đồ ELF & Tính liều hóa chất",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §6.3",
-      "text": "Một bệnh nhân nam sau phẫu thuật cắt bán phần dạ dày được chỉ định hóa trị bổ trợ theo phác đồ ELF (Etoposide 120 mg/m², Leucovorin 300 mg/m², 5-FU liều 500 mg/m²/ngày, truyền tĩnh mạch mỗi ngày trong 3 ngày). Bệnh nhân có diện tích bề mặt cơ thể (BSA) là 1,50 m² và thực hiện một đợt điều trị liên tục trong 3 ngày.\nTổng liều thuốc 5-Fluorouracil (5-FU) mà bệnh nhân này được truyền trong toàn bộ đợt điều trị 3 ngày là bao nhiêu?",
-      "options": [
-        "750 mg",
-        "1500 mg",
-        "2250 mg",
-        "4500 mg"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 6.3, phác đồ ELF gồm 5-FU liều 500 mg/m²/ngày, mỗi đợt điều trị kéo dài 3 ngày. Với diện tích da BSA = 1,50 m²: Liều 5-FU mỗi ngày = 500 mg/m² × 1,50 m² = 750 mg/ngày. Tổng liều trong 1 đợt 3 ngày = 750 mg/ngày × 3 ngày = 2.250 mg.",
-      "option_explanations": [
-        "Sai — 750 mg mới chỉ là liều 5-FU truyền trong 1 ngày (500 × 1,5), chưa nhân với 3 ngày của một đợt điều trị.",
-        "Sai — 1.500 mg là liều tính cho 2 ngày truyền hoặc nhầm lẫn với tổng liều của một chu kỳ ngắn khác.",
-        "Đúng — Tính toán chính xác theo barem Mục 6.3: 500 mg/m²/ngày × 1,50 m² × 3 ngày/đợt = 2.250 mg.",
-        "Sai — 4.500 mg là tính nhầm nhân 6 ngày hoặc gấp đôi tổng liều thực tế của đợt 3 ngày."
-      ]
-    },
-    {
-      "id": "SURG21-B19",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Chu kỳ và các phác đồ hóa trị khác",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-21 §6.3",
-      "text": "Một bệnh nhân ung thư dạ dày sau phẫu thuật được điều trị hóa chất bằng phác đồ kết hợp 3 thuốc Etoposide (120 mg/m²), Leucovorin (300 mg/m²) và 5-FU (500 mg/m²) truyền tĩnh mạch chu kỳ 21 ngày với 6 đợt, mỗi đợt 3 ngày.\nTên gọi của phác đồ hóa trị đa mô thức kinh điển được mô tả chi tiết này trong barem bài học là gì?",
-      "options": [
-        "Phác đồ PC",
-        "Phác đồ ELF",
-        "Phác đồ EAP",
-        "Phác đồ FAM"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 6.3: Phác đồ ELF gồm Etoposide (120 mg/m²), Leucovorin (300 mg/m²), 5-FU (500 mg/m²), truyền tĩnh mạch chu kỳ 21 ngày, 6 đợt, mỗi đợt 3 ngày. Các phác đồ khác được liệt kê là PC (Paclitaxel + Cisplatin), EAP, FAM.",
-      "option_explanations": [
-        "Sai — Phác đồ PC gồm Paclitaxel kết hợp Cisplatin (Mục 6.3).",
-        "Đúng — Khớp chính xác tên và thành phần phác đồ ELF theo barem Mục 6.3: Etoposide, Leucovorin, 5-FU.",
-        "Sai — Phác đồ EAP gồm Etoposide, Adriamycin (Doxorubicin) và Platin (Cisplatin) (Mục 6.3).",
-        "Sai — Phác đồ FAM gồm 5-FU, Adriamycin và Mitomycin-C (Mục 6.3)."
-      ]
-    },
-    {
-      "id": "SURG21-B20",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Điều trị đích phân tử & Xạ trị",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-21 §6.3",
-      "text": "Bệnh nhân ung thư dạ dày sau phẫu thuật có diện cắt còn tế bào u vi thể hoặc di căn hạch vùng.\nPhương thức điều trị bổ trợ phối hợp nào được barem khuyến cáo?",
-      "options": [
-        "Hóa trị liệu toàn thân phác đồ PC",
-        "Kháng thể đơn dòng nhắm đích phân tử",
-        "Xạ trị bổ trợ kết hợp với hóa chất",
-        "Phẫu thuật cắt mở rộng bổ sung lần hai"
-      ],
-      "correct": 2,
-      "explanation": "Barem Mục 6.3 ghi rõ: Xạ trị: Bổ trợ phối hợp hóa chất đối với u xâm lấn diện cắt hoặc hạch di căn. Trastuzumab chỉ định khi có HER2-neu dương tính.",
-      "option_explanations": [
-        "Sai — Trastuzumab chỉ định khi khối u có xét nghiệm HER2-neu dương tính (Mục 6.3).",
-        "Sai — Phác đồ PC là một lựa chọn đa hóa trị, không phải phương thức điều trị bổ trợ đặc thù cho xâm lấn diện cắt.",
-        "Đúng — Barem Mục 6.3 ghi rõ: Xạ trị: Bổ trợ phối hợp hóa chất đối với u xâm lấn diện cắt hoặc hạch di căn.",
-        "Sai — EMR là can thiệp nội soi cho tổn thương rất sớm khu trú niêm mạc (Mục 6.2)."
-      ]
-    },
-    {
-      "id": "SURG21-B21",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Tiên lượng sống thêm giai đoạn sớm",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-21 §6.4",
-      "text": "Theo số liệu tổng kết lâm sàng trong barem bài học, tỷ lệ sống thêm sau 5 năm ở bệnh nhân ung thư dạ dày được phát hiện ở giai đoạn sớm và phẫu thuật triệt căn tại Nhật Bản và Việt Nam lần lượt đạt mức nào?",
-      "options": [
-        "Tại Nhật Bản đạt 99%, tại Việt Nam đạt 75%",
-        "Tại Nhật Bản đạt 85%, tại Việt Nam đạt 65%",
-        "Tại Nhật Bản đạt 69%, tại Việt Nam đạt 50%",
-        "Tại Nhật Bản đạt 97%, tại Việt Nam đạt 91%"
-      ],
-      "correct": 3,
-      "explanation": "Barem Mục 6.4 ghi rõ: 'Tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm tại Nhật Bản là 97%, tại Việt Nam là 91%'. Tiên lượng sống thêm phụ thuộc chủ yếu vào giai đoạn phát hiện bệnh và phẫu thuật triệt căn.",
-      "option_explanations": [
-        "Sai — 99% và 75% không phản ánh đúng số liệu bài học.",
-        "Sai — Con số 85% và 65% không khớp với thống kê giáo trình trong barem.",
-        "Sai — Con số 69% là tỷ lệ mắc ung thư dạ dày 69/100.000 dân ở Nhật Bản (Mục 1.1), không phải tỷ lệ sống 5 năm giai đoạn sớm.",
-        "Đúng — Khớp chính xác số liệu barem Mục 6.4: Nhật Bản 97% và Việt Nam 91%."
-      ]
-    },
-    {
-      "id": "SURG21-B22",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật, Hóa trị & Tiên lượng",
-      "subtopic": "Tiên lượng sống thêm giai đoạn muộn & Phẫu thuật cắt đoạn",
-      "bloom": "sáng tạo",
+      "bloom": "Analyze",
       "difficulty": 3,
-      "source": "SURG-21 §6.4",
-      "text": "Theo số liệu thống kê lâm sàng trong barem, ở những bệnh nhân ung thư dạ dày phát hiện muộn nhưng thực hiện được phẫu thuật cắt đoạn dạ dày, thời gian sống thêm trung bình là bao lâu?",
+      "source": "Barem K02 §4 Cận lâm sàng — Nội soi",
+      "text": "Một bệnh nhân đã được chẩn đoán ung thư dạ dày và cần đánh giá độ xâm lấn của u vào thành dạ dày cùng với hạch cạnh u trước khi quyết định phương pháp mổ.\nPhương pháp nào sau đây phù hợp nhất?",
       "options": [
-        "Khoảng 6,0 tháng",
-        "Khoảng 24,5 tháng",
-        "Khoảng 14,9 tháng",
-        "Khoảng 36,0 tháng"
+        "Siêu âm ổ bụng toàn bộ",
+        "X-quang dạ dày cản quang",
+        "Siêu âm nội soi dạ dày",
+        "Nội soi dạ dày thường"
       ],
       "correct": 2,
-      "explanation": "Theo barem Mục 6.4: Bệnh nhân phát hiện muộn... Nếu không cắt được u, thời gian sống thêm trung bình chỉ khoảng 6 tháng. Thời gian sống trung bình cắt đoạn dạ dày là 14,9 tháng.",
+      "explanation": "Siêu âm nội soi (EUS) đánh giá chính xác độ xâm lấn thành dạ dày và hạch cạnh u; nội soi thường chỉ thấy bề mặt niêm mạc, X-quang và siêu âm ổ bụng không đánh giá chính xác hai yếu tố này.",
       "option_explanations": [
-        "Đúng — Barem Mục 6.4 ghi rõ: Nếu không cắt được u, thời gian sống thêm trung bình chỉ khoảng 6 tháng.",
-        "Sai — 24,5 tháng là số ước tính không có trong số liệu thống kê bài học.",
-        "Sai — 14,9 tháng là thời gian sống trung bình của bệnh nhân phát hiện muộn nhưng được phẫu thuật cắt đoạn dạ dày (Mục 6.4).",
-        "Sai — 36,0 tháng là mốc 3 năm (tỷ lệ sống sau 3 năm là 62,6% theo Mục 6.4)."
+        "Siêu âm ổ bụng đánh giá xâm lấn lân cận và di căn xa, không phải phương pháp đánh giá chính xác độ xâm lấn thành và hạch cạnh u.",
+        "X-quang cản quang cho hình ảnh lòng dạ dày, không đánh giá chính xác độ xâm lấn thành và hạch cạnh u.",
+        "Đúng: siêu âm nội soi đánh giá chính xác độ xâm lấn thành dạ dày và hạch cạnh u.",
+        "Nội soi thường quan sát được bề mặt tổn thương nhưng không đánh giá chính xác độ xâm lấn thành và hạch cạnh u."
       ]
+    },
+    {
+      "id": "K02-73",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "Đánh giá giai đoạn — CT / siêu âm / PET",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem K02 §4 Cận lâm sàng — Các xét nghiệm khác",
+      "text": "Một bệnh nhân bị ung thư dạ dày cần đánh giá xâm lấn lân cận và di căn hạch, di căn gan, tụy, buồng trứng, màng bụng trước mổ.\nPhương pháp nào sau đây phù hợp để đánh giá giai đoạn?",
+      "options": [
+        "Chụp CT Scanner ngực – bụng",
+        "Xét nghiệm CEA huyết thanh",
+        "X-quang dạ dày cản quang",
+        "Nội soi dạ dày sinh thiết"
+      ],
+      "correct": 0,
+      "explanation": "Siêu âm ổ bụng, chụp CT Scanner ngực – bụng và PET scans là nhóm xét nghiệm đánh giá xâm lấn lân cận và di căn hạch, di căn gan, tụy, buồng trứng, màng bụng; trong các lựa chọn, chỉ CT Scanner ngực – bụng thuộc nhóm này.",
+      "option_explanations": [
+        "Đúng: chụp CT Scanner ngực – bụng đánh giá xâm lấn lân cận và di căn hạch, gan, tụy, buồng trứng, màng bụng.",
+        "CEA là chất chỉ điểm khối u hỗ trợ, không đánh giá xâm lấn lân cận và di căn.",
+        "X-quang cản quang chẩn đoán tổn thương lòng dạ dày, không đánh giá xâm lấn lân cận và di căn xa.",
+        "Nội soi sinh thiết xác định bản chất u, không đánh giá xâm lấn lân cận và di căn xa."
+      ]
+    },
+    {
+      "id": "K02-74",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "Tế bào học dịch màng bụng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §4 Cận lâm sàng — Các xét nghiệm khác",
+      "text": "Một bệnh nhân bị ung thư dạ dày, bụng trướng có dịch cổ trướng, nghi ngờ di căn phúc mạc.\nXét nghiệm nào sau đây có giá trị chẩn đoán trong tình huống này?",
+      "options": [
+        "Sinh thiết hạch thượng đòn",
+        "Tế bào học dịch dạ dày",
+        "Xét nghiệm CEA huyết thanh",
+        "Tế bào học dịch màng bụng"
+      ],
+      "correct": 3,
+      "explanation": "Xét nghiệm tế bào học dịch dạ dày và dịch màng bụng có giá trị chẩn đoán; khi bệnh nhân có dịch cổ trướng nghi di căn phúc mạc thì tế bào học dịch màng bụng là xét nghiệm phù hợp.",
+      "option_explanations": [
+        "Sinh thiết hạch thượng đòn đánh giá hạch di căn xa, không phải xét nghiệm cho dịch cổ trướng nghi di căn phúc mạc.",
+        "Tế bào học dịch dạ dày có giá trị chẩn đoán nhưng không phải xét nghiệm đánh giá dịch cổ trướng nghi di căn phúc mạc.",
+        "CEA là chất chỉ điểm khối u hỗ trợ, không khẳng định di căn phúc mạc từ dịch cổ trướng.",
+        "Đúng: tế bào học dịch màng bụng có giá trị chẩn đoán di căn phúc mạc khi có dịch cổ trướng."
+      ]
+    },
+    {
+      "id": "K02-75",
+      "type": "vignette",
+      "topic": "Cận lâm sàng",
+      "subtopic": "Chất chỉ điểm khối u — CA 72-4",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §4 Cận lâm sàng — Các xét nghiệm khác",
+      "text": "Một bệnh nhân được nghi ngờ ung thư dạ dày và được chỉ định xét nghiệm chất chỉ điểm khối u.\nChất chỉ điểm nào sau đây đặc hiệu nhất cho ung thư dạ dày?",
+      "options": [
+        "Kháng nguyên CA 72-4",
+        "Kháng nguyên CEA",
+        "Kháng nguyên CA 125",
+        "Kháng nguyên CA 19-9"
+      ],
+      "correct": 0,
+      "explanation": "CEA tăng cao trong ung thư dạ dày, đặc biệt CA 72-4 là marker đặc hiệu nhất, thường phối hợp cùng CEA và CA 19-9.",
+      "option_explanations": [
+        "Đúng: CA 72-4 là marker đặc hiệu nhất cho ung thư dạ dày.",
+        "CEA tăng cao nhưng không phải marker đặc hiệu nhất cho ung thư dạ dày.",
+        "CA 125 không phải marker đặc hiệu cho ung thư dạ dày trong barem.",
+        "CA 19-9 được dùng phối hợp cùng CEA và CA 72-4, không phải marker đặc hiệu nhất."
+      ]
+    },
+    {
+      "id": "K02-76",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Chỉ định nội soi sớm — tuổi 40–50",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K02 §5 Chẩn đoán và biến chứng",
+      "text": "Một bệnh nhân nam 45 tuổi mới xuất hiện hội chứng dạ dày kéo dài: đau bụng mơ hồ vùng thượng vị, đầy bụng khó tiêu.\nXử trí nào sau đây phù hợp nhất?",
+      "options": [
+        "Điều trị nội khoa rồi theo dõi",
+        "Xét nghiệm CEA huyết thanh",
+        "X-quang dạ dày cản quang",
+        "Nội soi dạ dày sinh thiết sớm"
+      ],
+      "correct": 3,
+      "explanation": "Chẩn đoán ung thư dạ dày rất khó ở giai đoạn sớm; nhóm bệnh nhân trên 40–50 tuổi có hội chứng dạ dày mới xuất hiện kéo dài cần được chỉ định nội soi dạ dày sinh thiết sớm.",
+      "option_explanations": [
+        "Điều trị nội khoa rồi theo dõi sẽ làm chậm chẩn đoán ở nhóm tuổi cần nội soi sớm.",
+        "CEA là chất chỉ điểm hỗ trợ, không thay thế nội soi sinh thiết sớm.",
+        "X-quang kém nhạy hơn nội soi ở tổn thương giai đoạn sớm còn khu trú ở lớp niêm mạc.",
+        "Đúng: bệnh nhân 45 tuổi với hội chứng dạ dày mới xuất hiện kéo dài thuộc nhóm cần nội soi dạ dày sinh thiết sớm."
+      ]
+    },
+    {
+      "id": "K02-77",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Tiến triển — tử vong sau 5–6 tháng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §5 Chẩn đoán và biến chứng",
+      "text": "Một bệnh nhân bị ung thư dạ dày tiến triển từ chối phẫu thuật. Gia đình hỏi về diễn tiến tự nhiên của bệnh.\nNếu không phẫu thuật, bệnh nhân thường tử vong sau bao lâu?",
+      "options": [
+        "Khoảng 3 tháng",
+        "Khoảng 5–6 tháng",
+        "Khoảng 12 tháng",
+        "Khoảng 24 tháng"
+      ],
+      "correct": 1,
+      "explanation": "Ung thư dạ dày tiến triển nhanh; nếu không phẫu thuật, bệnh nhân thường tử vong sau 5–6 tháng.",
+      "option_explanations": [
+        "3 tháng ngắn hơn diễn tiến thường gặp khi không phẫu thuật theo barem.",
+        "Đúng: thường tử vong sau 5–6 tháng nếu không phẫu thuật.",
+        "12 tháng dài hơn diễn tiến thường gặp khi không phẫu thuật theo barem.",
+        "24 tháng dài hơn nhiều so với diễn tiến thường gặp khi không phẫu thuật theo barem."
+      ]
+    },
+    {
+      "id": "K02-78",
+      "type": "vignette",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "subtopic": "Phẫu thuật — R0",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §6.1 Nguyên tắc phẫu thuật (UICC 1992)",
+      "text": "Một bệnh nhân được mổ cắt đoạn dạ dày vì ung thư dạ dày. Phẫu thuật viên đã lấy hết u nhìn thấy được và giải phẫu bệnh cho thấy diện cắt sạch tế bào ung thư cả về đại thể lẫn vi thể.\nTheo phân loại trong giáo trình / barem (UICC 1992), trường hợp này được xếp loại nào?",
+      "options": [
+        "Sạch u cả đại thể và vi thể",
+        "Sạch đại thể, còn u vi thể",
+        "Chưa đánh giá được diện cắt",
+        "Còn sót u nhìn thấy được"
+      ],
+      "correct": 0,
+      "explanation": "R0 (No residual tumor) là lấy bỏ triệt để u cả về đại thể lẫn vi thể, diện cắt sạch tế bào ung thư.",
+      "option_explanations": [
+        "Đúng: sạch cả đại thể và vi thể là R0.",
+        "Còn tế bào ung thư ở diện cắt về vi thể là R1, không phải trường hợp này.",
+        "Diện cắt đã được đánh giá đầy đủ cả đại thể và vi thể nên xếp loại được.",
+        "Còn sót mô ung thư nhìn thấy được là R2, không phải trường hợp này."
+      ]
+    },
+    {
+      "id": "K02-79",
+      "type": "vignette",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "subtopic": "Phẫu thuật — R1",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem K02 §6.1 Nguyên tắc phẫu thuật (UICC 1992)",
+      "text": "Một bệnh nhân được mổ cắt đoạn dạ dày vì ung thư dạ dày. Phẫu thuật viên đã lấy hết u nhìn thấy được, nhưng giải phẫu bệnh cho thấy vi thể diện cắt còn tế bào ung thư.\nTheo phân loại trong giáo trình / barem (UICC 1992), trường hợp này được xếp loại nào?",
+      "options": [
+        "Sạch u cả đại thể và vi thể",
+        "Chưa đánh giá được diện cắt",
+        "Còn sót u nhìn thấy được",
+        "Sạch đại thể, còn u vi thể"
+      ],
+      "correct": 3,
+      "explanation": "R1 (Microscopic residual tumor) là đã lấy sạch về đại thể nhưng vi thể diện cắt còn tế bào ung thư.",
+      "option_explanations": [
+        "Sạch cả đại thể và vi thể là R0, không phải trường hợp này.",
+        "Diện cắt đã được đánh giá đầy đủ cả đại thể và vi thể nên xếp loại được.",
+        "Còn sót u nhìn thấy được là R2, không phải trường hợp này vì u nhìn thấy được đã lấy hết.",
+        "Đúng: sạch đại thể nhưng còn tế bào ung thư ở diện cắt về vi thể là R1."
+      ]
+    },
+    {
+      "id": "K02-80",
+      "type": "vignette",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "subtopic": "Phẫu thuật — R2",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem K02 §6.1 Nguyên tắc phẫu thuật (UICC 1992)",
+      "text": "Một bệnh nhân được mổ vì ung thư dạ dày. Sau mổ vẫn còn sót mô ung thư nhìn thấy được trên đại thể.\nTheo phân loại trong giáo trình / barem (UICC 1992), trường hợp này được xếp loại nào?",
+      "options": [
+        "Sạch đại thể, còn u vi thể",
+        "Sạch u cả đại thể và vi thể",
+        "Chưa đánh giá được diện cắt",
+        "Còn sót u nhìn thấy được"
+      ],
+      "correct": 3,
+      "explanation": "R2 (Macroscopic residual tumor) là vẫn còn sót mô ung thư nhìn thấy được trên đại thể.",
+      "option_explanations": [
+        "Sạch đại thể nhưng còn u vi thể là R1; ở đây u nhìn thấy được vẫn còn sót nên không phải R1.",
+        "Sạch cả đại thể và vi thể là R0, trái với việc còn sót u nhìn thấy được.",
+        "Tình trạng sót u đã được xác định rõ trên đại thể nên xếp loại được.",
+        "Đúng: còn sót mô ung thư nhìn thấy được trên đại thể là R2."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Mổ triệt căn ung thư dạ dày là cắt đoạn dạ dày (cắt bán phần dưới hoặc cắt cực trên) kèm nạo vét hạch D2 tỉ mỉ, với diện cắt cách u ít nhất 5–6 cm. U ở hang vị còn cắt được thì cắt bán phần dưới là đủ, không cần cắt toàn bộ dạ dày.",
+      "id": "K02-81",
+      "option_explanations": [
+        "Sai: nối vị tràng là mổ tạm thời khi hẹp môn vị không cắt được u, không phải mổ triệt căn.",
+        "Sai: cắt toàn bộ dạ dày chỉ định khi u ở 1/3 trên hoặc thể thâm nhiễm lan tỏa, không phải u hang vị còn cắt đoạn được.",
+        "Đúng: cắt đoạn dạ dày kèm nạo vét hạch D2, diện cắt cách u ít nhất 5–6 cm, là định nghĩa mổ triệt căn trong barem.",
+        "Sai: cắt hớt niêm mạc qua nội soi chỉ dành cho tổn thương rất sớm khu trú ở lớp niêm mạc, không phải u hang vị đã rõ."
+      ],
+      "options": [
+        "Mổ tạm thời bằng nối vị tràng",
+        "Cắt toàn bộ dạ dày kèm nạo vét hạch D2",
+        "Cắt bán phần dưới dạ dày kèm nạo vét hạch D2",
+        "Cắt hớt niêm mạc qua nội soi (EMR/ESD)"
+      ],
+      "source": "Barem K02 §6.2 Các kỹ thuật mổ",
+      "subtopic": "Mổ triệt căn — diện cắt 5–6 cm, nạo vét hạch D2",
+      "text": "Một bệnh nhân nam 58 tuổi được chẩn đoán ung thư dạ dày vùng hang vị, chưa có di căn xa, toàn trạng còn mổ được. Ê-kíp quyết định mổ triệt căn.\nPhẫu thuật nào sau đây là phù hợp nhất?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Cắt toàn bộ dạ dày được chỉ định khi u ở 1/3 trên hoặc thể thâm nhiễm lan tỏa. U ở 1/3 trên không thể cắt bán phần dưới mà vẫn đảm bảo diện cắt cách u ít nhất 5–6 cm.",
+      "id": "K02-82",
+      "option_explanations": [
+        "Đúng: u ở 1/3 trên là chỉ định cắt toàn bộ dạ dày theo barem.",
+        "Sai: nối vị tràng là mổ tạm thời khi không cắt được u, không phải phẫu thuật triệt căn ở bệnh nhân còn mổ được.",
+        "Sai: cắt bán phần dưới chỉ phù hợp với u ở phần dưới dạ dày (hang vị, môn vị), không lấy đủ diện cắt cho u 1/3 trên.",
+        "Sai: cắt hớt niêm mạc qua nội soi chỉ dành cho tổn thương rất sớm khu trú ở lớp niêm mạc."
+      ],
+      "options": [
+        "Cắt toàn bộ dạ dày kèm nạo vét hạch D2",
+        "Mổ tạm thời bằng nối vị tràng",
+        "Cắt bán phần dưới dạ dày kèm nạo vét hạch D2",
+        "Cắt hớt niêm mạc qua nội soi (EMR/ESD)"
+      ],
+      "source": "Barem K02 §6.2 Các kỹ thuật mổ",
+      "subtopic": "Cắt toàn bộ dạ dày",
+      "text": "Một bệnh nhân nữ 62 tuổi được chẩn đoán ung thư dạ dày ở 1/3 trên, chưa có di căn xa, toàn trạng còn mổ được.\nPhẫu thuật nào sau đây được chỉ định?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Cắt dạ dày mở rộng là cắt bỏ dạ dày kèm theo các cơ quan lân cận bị u xâm lấn, ví dụ lách, đuôi tụy, thùy gan. Khi u đã xâm lấn lách và đuôi tụy mà vẫn cắt được, phải cắt kèm các tạng bị xâm lấn mới đạt triệt căn.",
+      "id": "K02-83",
+      "option_explanations": [
+        "Sai: nối vị tràng là mổ tạm thời khi không cắt được u, không phù hợp khi u còn cắt được.",
+        "Sai: cắt hớt niêm mạc qua nội soi chỉ dành cho tổn thương rất sớm khu trú ở lớp niêm mạc.",
+        "Đúng: cắt dạ dày mở rộng kèm cắt lách và đuôi tụy bị u xâm lấn.",
+        "Sai: cắt dạ dày đơn thuần sẽ để sót mô ung thư ở lách và đuôi tụy đã bị xâm lấn."
+      ],
+      "options": [
+        "Mổ tạm thời bằng nối vị tràng",
+        "Cắt hớt niêm mạc qua nội soi (EMR/ESD)",
+        "Cắt dạ dày kèm cắt lách và đuôi tụy",
+        "Cắt dạ dày đơn thuần không cắt thêm tạng khác"
+      ],
+      "source": "Barem K02 §6.2 Các kỹ thuật mổ",
+      "subtopic": "Cắt dạ dày mở rộng",
+      "text": "Một bệnh nhân nam 55 tuổi được chẩn đoán ung thư dạ dày đã xâm lấn trực tiếp vào lách và đuôi tụy, chưa có di căn xa, toàn trạng còn mổ được.\nPhẫu thuật nào sau đây là phù hợp nhất?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Can thiệp sớm bằng cắt hớt niêm mạc qua nội soi (EMR/ESD) dành cho tổn thương rất sớm khu trú ở lớp niêm mạc. Tổn thương chưa xâm lấn sâu nên không cần cắt đoạn hay cắt toàn bộ dạ dày.",
+      "id": "K02-84",
+      "option_explanations": [
+        "Đúng: tổn thương rất sớm khu trú lớp niêm mạc là chỉ định cắt hớt niêm mạc qua nội soi (EMR/ESD).",
+        "Sai: nối vị tràng là mổ tạm thời khi hẹp môn vị không cắt được u, không liên quan tới tổn thương sớm này.",
+        "Sai: cắt bán phần dưới kèm nạo vét hạch D2 là mổ triệt căn cho u đã xâm lấn, quá mức với tổn thương rất sớm khu trú niêm mạc.",
+        "Sai: cắt toàn bộ dạ dày là phẫu thuật lớn, chỉ định khi u ở 1/3 trên hoặc thể thâm nhiễm lan tỏa, quá mức với tổn thương khu trú niêm mạc."
+      ],
+      "options": [
+        "Cắt hớt niêm mạc qua nội soi (EMR/ESD)",
+        "Mổ tạm thời bằng nối vị tràng",
+        "Cắt bán phần dưới dạ dày kèm nạo vét hạch D2",
+        "Cắt toàn bộ dạ dày kèm nạo vét hạch D2"
+      ],
+      "source": "Barem K02 §6.2 Các kỹ thuật mổ",
+      "subtopic": "Can thiệp sớm — EMR/ESD",
+      "text": "Một bệnh nhân 55 tuổi đi nội soi dạ dày phát hiện một tổn thương rất sớm, khu trú ở lớp niêm mạc, sinh thiết là ung thư biểu mô tại chỗ, chưa xâm lấn xuống lớp dưới niêm mạc.\nCan thiệp nào sau đây là phù hợp nhất?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Khi hẹp môn vị do ung thư dạ dày mà không cắt được u, mổ tạm thời bằng nối vị tràng (gastrojejunostomy) là xử trí phù hợp để giải quyết tắc nghẽn. Các hình thức mổ tạm thời khác trong barem là mở thông dạ dày hoặc hỗng tràng để nuôi dưỡng và cầm máu cấp cứu.",
+      "id": "K02-85",
+      "option_explanations": [
+        "Sai: cắt toàn bộ dạ dày cũng là mổ triệt căn, không thực hiện được khi u không cắt được.",
+        "Đúng: nối vị tràng là mổ tạm thời khi hẹp môn vị không cắt được u.",
+        "Sai: cắt hớt niêm mạc qua nội soi chỉ dành cho tổn thương rất sớm khu trú ở lớp niêm mạc, không giải quyết được hẹp môn vị do u không cắt được.",
+        "Sai: cắt bán phần dưới kèm nạo vét hạch D2 là mổ triệt căn, không thực hiện được khi u đã đánh giá là không cắt được."
+      ],
+      "options": [
+        "Cắt toàn bộ dạ dày kèm nạo vét hạch D2",
+        "Mổ tạm thời bằng nối vị tràng",
+        "Cắt hớt niêm mạc qua nội soi (EMR/ESD)",
+        "Cắt bán phần dưới dạ dày kèm nạo vét hạch D2"
+      ],
+      "source": "Barem K02 §6.2 Các kỹ thuật mổ",
+      "subtopic": "Mổ tạm thời — nối vị tràng",
+      "text": "Một bệnh nhân nam 70 tuổi bị ung thư dạ dày gây hẹp môn vị: nôn ra thức ăn cũ của bữa trước, óc ách lúc đói, gầy rộc. Đánh giá trong mổ thấy u không cắt được, chưa có di căn xa.\nXử trí phẫu thuật nào sau đây là phù hợp nhất?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Điều trị hóa chất ung thư dạ dày là phối hợp đa hóa trị, trong đó 5-FU (5-Fluorouracil) là thuốc nền tảng. Các thuốc còn lại là thành phần của các phác đồ phối hợp cụ thể (Paclitaxel và Cisplatin trong phác đồ PC, Etoposide trong phác đồ ELF) chứ không phải thuốc nền tảng.",
+      "id": "K02-86",
+      "option_explanations": [
+        "Sai: Etoposide là một thành phần của phác đồ ELF, không phải thuốc nền tảng.",
+        "Đúng: 5-FU (5-Fluorouracil) là thuốc nền tảng của đa hóa trị ung thư dạ dày theo barem.",
+        "Sai: Cisplatin là một thành phần của phác đồ PC (phối hợp với Paclitaxel), không phải thuốc nền tảng.",
+        "Sai: Paclitaxel là một thành phần của phác đồ PC (phối hợp với Cisplatin), không phải thuốc nền tảng."
+      ],
+      "options": [
+        "Etoposide",
+        "Fluorouracil",
+        "Cisplatin",
+        "Paclitaxel"
+      ],
+      "source": "Barem K02 §6.3 Điều trị hóa chất",
+      "subtopic": "5-FU là thuốc nền tảng của đa hóa trị",
+      "text": "Một bệnh nhân sau mổ triệt căn ung thư dạ dày được chỉ định hóa trị bổ trợ bằng phác đồ phối hợp đa hóa trị.\nThuốc nào sau đây là thuốc nền tảng của phác đồ đa hóa trị ung thư dạ dày?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Phác đồ ELF gồm Etoposide 120 mg/m², Leucovorin 300 mg/m², 5-FU 500 mg/m², truyền tĩnh mạch, chu kỳ 21 ngày, 6 đợt, mỗi đợt 3 ngày. Bộ ba thuốc và lịch trình này chính là phác đồ ELF trong barem.",
+      "id": "K02-87",
+      "option_explanations": [
+        "Sai: phác đồ EAP là một phác đồ khác trong barem, không phải bộ ba thuốc và lịch trình nêu trong đề.",
+        "Sai: phác đồ FAM là một phác đồ khác trong barem, không phải bộ ba thuốc và lịch trình nêu trong đề.",
+        "Sai: phác đồ PC là Paclitaxel phối hợp Cisplatin, không chứa Etoposide, Leucovorin và 5-FU.",
+        "Đúng: bộ ba Etoposide, Leucovorin, 5-FU với chu kỳ 21 ngày, 6 đợt, mỗi đợt 3 ngày là phác đồ ELF."
+      ],
+      "options": [
+        "Phác đồ EAP",
+        "Phác đồ FAM",
+        "Phác đồ PC",
+        "Phác đồ ELF"
+      ],
+      "source": "Barem K02 §6.3 Điều trị hóa chất",
+      "subtopic": "Phác đồ ELF",
+      "text": "Một bệnh nhân ung thư dạ dày được lên kế hoạch hóa trị với Etoposide 120 mg/m², Leucovorin 300 mg/m² và 5-FU 500 mg/m², truyền tĩnh mạch, mỗi đợt 3 ngày, chu kỳ 21 ngày, tổng cộng 6 đợt.\nPhác đồ nào sau đây đang được mô tả?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Phác đồ PC là Paclitaxel phối hợp Cisplatin. Barem liệt kê PC cùng với EAP và FAM là các phác đồ hóa chất khác cho ung thư dạ dày, ngoài phác đồ ELF.",
+      "id": "K02-88",
+      "option_explanations": [
+        "Sai: phác đồ ELF gồm Etoposide, Leucovorin và 5-FU, không phải Paclitaxel và Cisplatin.",
+        "Đúng: Paclitaxel phối hợp Cisplatin là phác đồ PC.",
+        "Sai: phác đồ FAM là một phác đồ khác trong barem, không phải phối hợp Paclitaxel và Cisplatin.",
+        "Sai: phác đồ EAP là một phác đồ khác trong barem, không phải phối hợp Paclitaxel và Cisplatin."
+      ],
+      "options": [
+        "Phác đồ ELF",
+        "Phác đồ PC",
+        "Phác đồ FAM",
+        "Phác đồ EAP"
+      ],
+      "source": "Barem K02 §6.3 Điều trị hóa chất",
+      "subtopic": "Phác đồ PC",
+      "text": "Một bệnh nhân ung thư dạ dày được đội điều trị quyết định dùng hóa trị phối hợp gồm Paclitaxel và Cisplatin.\nPhác đồ nào sau đây đang được chọn?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Điều trị đích trong ung thư dạ dày là kháng thể đơn dòng nhắm trúng đích phân tử HER2-neu, cụ thể là Trastuzumab. Các thuốc còn lại đều là thuốc hóa trị kinh điển, không phải kháng thể đơn dòng nhắm HER2-neu.",
+      "id": "K02-89",
+      "option_explanations": [
+        "Đúng: Trastuzumab là kháng thể đơn dòng nhắm trúng đích phân tử HER2-neu.",
+        "Sai: Etoposide là thuốc hóa trị, thành phần của phác đồ ELF, không phải điều trị đích nhắm HER2-neu.",
+        "Sai: Cisplatin là thuốc hóa trị, thành phần của phác đồ PC, không phải điều trị đích nhắm HER2-neu.",
+        "Sai: Paclitaxel là thuốc hóa trị, thành phần của phác đồ PC, không phải điều trị đích nhắm HER2-neu."
+      ],
+      "options": [
+        "Thuốc Trastuzumab",
+        "Thuốc Etoposide",
+        "Thuốc Cisplatin",
+        "Thuốc Paclitaxel"
+      ],
+      "source": "Barem K02 §6.3 Điều trị hóa chất",
+      "subtopic": "HER2-neu / Trastuzumab",
+      "text": "Một bệnh nhân ung thư dạ dày được xét nghiệm mô bệnh học cho thấy khối u dương tính với phân tử HER2-neu. Đội điều trị quyết định thêm điều trị đích nhắm trúng đích phân tử này.\nThuốc nào sau đây là lựa chọn điều trị đích?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Xạ trị bổ trợ phối hợp hóa chất được chỉ định đối với u xâm lấn diện cắt hoặc hạch di căn. Bệnh nhân này có cả hai yếu tố đó nên xạ trị phối hợp hóa chất là lựa chọn phù hợp, không phải hóa trị đơn thuần hay can thiệp phẫu thuật thêm.",
+      "id": "K02-90",
+      "option_explanations": [
+        "Đúng: u xâm lấn diện cắt và hạch di căn là chỉ định xạ trị bổ trợ phối hợp hóa chất.",
+        "Sai: nối vị tràng là mổ tạm thời khi không cắt được u, không phải điều trị bổ trợ sau mổ triệt căn.",
+        "Sai: hóa trị đơn thuần không phải lựa chọn trong barem cho trường hợp u xâm lấn diện cắt hoặc hạch di căn; chỉ định ở đây là xạ trị phối hợp hóa chất.",
+        "Sai: cắt hớt niêm mạc qua nội soi chỉ dành cho tổn thương rất sớm khu trú ở lớp niêm mạc, không phải điều trị bổ trợ sau mổ."
+      ],
+      "options": [
+        "Xạ trị phối hợp hóa chất",
+        "Mổ tạm thời bằng nối vị tràng",
+        "Hóa trị đơn thuần sau mổ",
+        "Cắt hớt niêm mạc qua nội soi"
+      ],
+      "source": "Barem K02 §6.3 Điều trị hóa chất",
+      "subtopic": "Xạ trị bổ trợ phối hợp hóa chất",
+      "text": "Một bệnh nhân sau mổ ung thư dạ dày có kết quả giải phẫu bệnh: u xâm lấn diện cắt và có hạch di căn. Đội điều trị quyết định điều trị bổ trợ sau mổ.\nĐiều trị bổ trợ nào sau đây là phù hợp nhất?",
+      "topic": "Điều trị (phẫu thuật, hóa chất, xạ trị)",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Tiên lượng sống thêm sau mổ phụ thuộc chủ yếu vào giai đoạn phát hiện bệnh và phẫu thuật triệt căn. Tuổi, nhóm máu và vị trí khối u đều xuất hiện trong barem nhưng ở vai trò yếu tố nguy cơ hoặc đặc điểm giải phẫu bệnh, không phải yếu tố quyết định tiên lượng sau mổ.",
+      "id": "K02-91",
+      "option_explanations": [
+        "Sai: vị trí khối u (hang vị, bờ cong nhỏ, tâm vị) là đặc điểm giải phẫu bệnh, không phải yếu tố quyết định tiên lượng sống thêm sau mổ.",
+        "Đúng: giai đoạn phát hiện bệnh và phẫu thuật triệt căn là hai yếu tố quyết định chủ yếu tiên lượng sống thêm sau mổ.",
+        "Sai: nhóm máu A chỉ là yếu tố nguy cơ mắc bệnh cao hơn, không quyết định tiên lượng sống thêm sau mổ.",
+        "Sai: tuổi là đặc điểm dịch tễ (tuổi thường gặp 50–60), không phải yếu tố quyết định tiên lượng sống thêm sau mổ trong barem."
+      ],
+      "options": [
+        "Vị trí khối u trong dạ dày lúc mổ",
+        "Giai đoạn bệnh và phẫu thuật triệt căn",
+        "Nhóm máu của bệnh nhân lúc chẩn đoán",
+        "Tuổi của bệnh nhân lúc phát hiện bệnh"
+      ],
+      "source": "Barem K02 §6.4 Tiên lượng sống thêm sau mổ",
+      "subtopic": "Yếu tố quyết định tiên lượng sống thêm sau mổ",
+      "text": "Một bệnh nhân phát hiện ung thư dạ dày ở giai đoạn sớm và được mổ triệt căn; một bệnh nhân khác phát hiện muộn và chỉ mổ tạm thời. Tiên lượng sống thêm sau mổ của hai người khác nhau rõ rệt.\nYếu tố nào sau đây quyết định chủ yếu tiên lượng sống thêm sau mổ?",
+      "topic": "Tiên lượng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm là 97% tại Nhật Bản và 91% tại Việt Nam. Con số 62,6% là tỉ lệ sống sau 3 năm ở bệnh nhân phát hiện muộn đã cắt đoạn dạ dày, còn 90% là tỉ lệ ung thư tuyến trong các trường hợp ung thư dạ dày, không phải tỉ lệ sống.",
+      "id": "K02-92",
+      "option_explanations": [
+        "Sai: 62,6% là tỉ lệ sống sau 3 năm ở bệnh nhân phát hiện muộn đã cắt đoạn dạ dày, không phải tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm.",
+        "Sai: 90% là tỉ lệ ung thư tuyến trong các trường hợp ung thư dạ dày, không phải tỉ lệ sống sau 5 năm.",
+        "Đúng: tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm tại Việt Nam là 91%.",
+        "Sai: 97% là tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm tại Nhật Bản, không phải tại Việt Nam."
+      ],
+      "options": [
+        "Khoảng 62,6%",
+        "Khoảng 90%",
+        "Khoảng 91%",
+        "Khoảng 97%"
+      ],
+      "source": "Barem K02 §6.4 Tiên lượng sống thêm sau mổ",
+      "subtopic": "Sống sau 5 năm ở bệnh nhân phát hiện sớm tại Việt Nam",
+      "text": "Một bệnh nhân ung thư dạ dày được phát hiện sớm tại Việt Nam, đã mổ triệt căn và hỏi bác sĩ về tiên lượng sống thêm.\nTỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm tại Việt Nam là khoảng bao nhiêu?",
+      "topic": "Tiên lượng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Bệnh nhân phát hiện muộn được cắt đoạn dạ dày có thời gian sống trung bình 14,9 tháng và tỉ lệ sống sau 3 năm (giai đoạn 2006–2009) là 62,6%. Con số 6 tháng là thời gian sống thêm trung bình khi không cắt được u, còn 91% là tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm tại Việt Nam.",
+      "id": "K02-93",
+      "option_explanations": [
+        "Sai: 62,6% thì đúng nhưng 6 tháng là thời gian sống thêm khi không cắt được u, không phải khi đã cắt đoạn dạ dày.",
+        "Đúng: thời gian sống trung bình 14,9 tháng và tỉ lệ sống sau 3 năm 62,6% là tiên lượng của bệnh nhân phát hiện muộn đã cắt đoạn dạ dày.",
+        "Sai: cả hai con số đều sai với trường hợp này — 6 tháng là khi không cắt được u, 91% là tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm tại Việt Nam.",
+        "Sai: 14,9 tháng thì đúng nhưng 91% là tỉ lệ sống sau 5 năm ở bệnh nhân phát hiện sớm tại Việt Nam, không phải tỉ lệ sống sau 3 năm ở bệnh nhân phát hiện muộn."
+      ],
+      "options": [
+        "Trung bình 6 tháng và 62,6%",
+        "Trung bình 14,9 tháng và 62,6%",
+        "Trung bình 6 tháng và 91%",
+        "Trung bình 14,9 tháng và 91%"
+      ],
+      "source": "Barem K02 §6.4 Tiên lượng sống thêm sau mổ",
+      "subtopic": "Tiên lượng phát hiện muộn đã cắt đoạn dạ dày",
+      "text": "Một bệnh nhân ung thư dạ dày được phát hiện muộn, đã cắt đoạn dạ dày. Bệnh nhân hỏi về tiên lượng: thời gian sống trung bình và tỉ lệ sống sau 3 năm của mình là bao nhiêu?\nTiên lượng nào sau đây là đúng với bệnh nhân này?",
+      "topic": "Tiên lượng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Nếu không cắt được u, thời gian sống thêm trung bình chỉ khoảng 6 tháng. Con số 14,9 tháng là thời gian sống trung bình của bệnh nhân phát hiện muộn đã cắt đoạn dạ dày, còn 5–6 tháng là thời gian tử vong thường gặp nếu không phẫu thuật khi bệnh tiến triển nhanh.",
+      "id": "K02-94",
+      "option_explanations": [
+        "Sai: sống thêm trên 5 năm không phù hợp với tiên lượng của bệnh nhân giai đoạn muộn không cắt được u.",
+        "Sai: 5–6 tháng là thời gian bệnh nhân thường tử vong nếu không phẫu thuật khi bệnh tiến triển nhanh, không phải thời gian sống thêm trung bình khi không cắt được u.",
+        "Đúng: khi không cắt được u, thời gian sống thêm trung bình chỉ khoảng 6 tháng.",
+        "Sai: 14,9 tháng là thời gian sống trung bình của bệnh nhân phát hiện muộn đã cắt đoạn dạ dày, không phải khi không cắt được u."
+      ],
+      "options": [
+        "Kéo dài trên 5 năm",
+        "Khoảng 5–6 tháng",
+        "Khoảng 6 tháng",
+        "Khoảng 14,9 tháng"
+      ],
+      "source": "Barem K02 §6.4 Tiên lượng sống thêm sau mổ",
+      "subtopic": "Tiên lượng khi không cắt được u",
+      "text": "Một bệnh nhân ung thư dạ dày giai đoạn muộn được đánh giá là không cắt được u, gia đình hỏi bác sĩ về thời gian sống thêm.\nThời gian sống thêm trung bình của bệnh nhân này là khoảng bao lâu?",
+      "topic": "Tiên lượng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Các hình ảnh X-quang của ung thư dạ dày gồm ổ đọng thuốc hình thấu kính (thể loét), hình khuyết bờ nham nhở (thể sùi) và hình thâm nhiễm cứng (thể thâm nhiễm cứng). Hình thoát thuốc không phải là hình ảnh X-quang của ung thư dạ dày theo câu hỏi lượng giá trong barem.",
+      "id": "K02-95",
+      "option_explanations": [
+        "Sai: ổ đọng thuốc hình thấu kính là hình ảnh X-quang của ung thư dạ dày thể loét.",
+        "Sai: hình thâm nhiễm cứng là hình ảnh X-quang của ung thư dạ dày thể thâm nhiễm cứng.",
+        "Đúng: hình thoát thuốc không phải là hình ảnh X-quang của ung thư dạ dày.",
+        "Sai: hình khuyết bờ nham nhở là hình ảnh X-quang của ung thư dạ dày thể sùi."
+      ],
+      "options": [
+        "Hình ổ đọng thuốc thấu kính",
+        "Hình thâm nhiễm cứng",
+        "Hình ảnh thoát thuốc",
+        "Hình khuyết bờ nham nhở"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 4",
+      "subtopic": "Hình X-quang — hình thoát thuốc không phải hình UTDD",
+      "text": "Một bệnh nhân ung thư dạ dày được chụp X-quang dạ dày có cản quang. Bác sĩ X-quang liệt kê các hình ảnh có thể gặp trong ung thư dạ dày.\nHình ảnh nào sau đây KHÔNG phải là hình ảnh X-quang của ung thư dạ dày?",
+      "topic": "Tiên lượng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Hình ảnh thuốc không xuống được tá tràng trên X-quang gặp trong hẹp môn vị do ung thư dạ dày. Ba hình còn lại đều là hình ảnh X-quang giai đoạn sớm (ổ đọng thuốc nhỏ trên bề mặt, hình niêm mạc hội tụ, một đoạn bờ cong bị cứng), không phải dấu hiệu của hẹp môn vị.",
+      "id": "K02-96",
+      "option_explanations": [
+        "Sai: ổ đọng thuốc nhỏ trên bề mặt là hình ảnh X-quang giai đoạn sớm, không phải dấu hiệu của hẹp môn vị.",
+        "Đúng: thuốc không xuống được tá tràng là hình ảnh X-quang gặp trong hẹp môn vị do ung thư dạ dày.",
+        "Sai: một đoạn bờ cong bị cứng là hình ảnh X-quang giai đoạn sớm, không phải dấu hiệu của hẹp môn vị.",
+        "Sai: hình niêm mạc hội tụ là hình ảnh X-quang giai đoạn sớm, không phải dấu hiệu của hẹp môn vị."
+      ],
+      "options": [
+        "Ổ đọng thuốc nhỏ trên bề mặt",
+        "Thuốc không xuống tá tràng",
+        "Một đoạn bờ cong bị cứng",
+        "Hình niêm mạc hội tụ"
+      ],
+      "source": "Barem K02 §7 Câu hỏi lượng giá — Câu 4",
+      "subtopic": "Hình X-quang — thuốc không xuống được tá tràng trong hẹp môn vị",
+      "text": "Một bệnh nhân ung thư dạ dày có hẹp môn vị: nôn ra thức ăn cũ của bữa trước, óc ách lúc đói, gầy rộc. Bệnh nhân được chụp X-quang dạ dày có cản quang.\nHình ảnh X-quang nào sau đây gặp trong trường hợp này?",
+      "topic": "Tiên lượng",
+      "type": "vignette"
     }
   ]
 }

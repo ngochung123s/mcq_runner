@@ -4,1065 +4,2481 @@
   "id": "bank_surg58_ung_thu_tuyen_tien_liet",
   "lesson": "SURG-58",
   "group": "Ngoại khoa",
-  "title": "SURG-58: Ung thư tuyến tiền liệt (Barem — 44 câu phủ 6 bậc Bloom)",
-  "description": "Dịch tễ, nguy cơ, PIN độ 2, Gleason, TNM, đám rối Batson, động học PSA (f/tPSA, PSAD, PSAV), sinh thiết TRUS, mpMRI, điều trị khu trú, ADT, CRPC, cấp cứu và tầm soát.",
-  "updated": "2026-11-12T12:45:22Z",
+  "title": "SURG-58: Ung thư tuyến tiền liệt (Barem — rebuild 02/12/2026)",
+  "description": "Ung thư tuyến tiền liệt: giải phẫu TTL, PSA/fPSA/PSAD/PSAV, Gleason, TNM, di căn xương, chẩn đoán và điều trị (phẫu thuật, xạ trị, nội tiết, hóa trị). Rebuild từ barem K07, 103 câu phủ 103 ý.",
+  "updated": "2026-12-02T10:00:00+07:00",
   "questions": [
     {
-      "id": "SURG58-A01",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Dịch tễ học ung thư tuyến tiền liệt",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §1",
-      "text": "Trong các bệnh lý ác tính ở nam giới trên phạm vi toàn cầu, ung thư biểu mô phế quản phổi có tỷ lệ mắc cao nhất. Bệnh lý ác tính nào sau đây có tỷ lệ mắc phổ biến đứng hàng thứ hai ngay sau ung thư phổi ở nam giới?",
-      "options": [
-        "Ung thư biểu mô dạ dày",
-        "Ung thư tuyến tiền liệt ở nam giới",
-        "Ung thư biểu mô đại trực tràng",
-        "Ung thư tế bào gan nguyên phát"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 1, ung thư tuyến tiền liệt là bệnh phổ biến ở nam giới, đứng hàng thứ 2 sau ung thư phổi.",
-      "option_explanations": [
-        "Sai — ung thư dạ dày là bệnh ác tính đường tiêu hóa phổ biến nhưng không đứng thứ 2 sau phổi ở nam giới.",
-        "Đúng — barem Mục 1 nêu rõ ung thư tuyến tiền liệt đứng hàng thứ 2 sau ung thư phổi ở nam giới.",
-        "Sai — ung thư đại trực tràng là bệnh lý đường tiêu hóa dưới, không đứng thứ 2 sau phổi trong thống kê barem.",
-        "Sai — ung thư gan rất phổ biến ở các nước viêm gan B mạn nhưng không đứng thứ 2 sau ung thư phổi trong barem."
-      ]
-    },
-    {
-      "id": "SURG58-A02",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Tiên lượng điều trị theo giai đoạn phát hiện",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-58 §1",
-      "text": "Bệnh nhân nam 62 tuổi được chẩn đoán ung thư tuyến tiền liệt. Khi tư vấn tiên lượng sống còn cho gia đình người bệnh, bác sĩ giải thích về tỷ lệ điều trị khỏi ở giai đoạn khối u còn khu trú trong tuyến chưa phá vỡ bao, và tỷ lệ sống sau 5 năm nếu phát hiện bệnh ở giai đoạn muộn. Hai con số tương ứng theo barem là gì?",
-      "options": [
-        "Tỷ lệ khỏi 50% ở giai đoạn sớm, sống sau 5 năm < 20% ở giai đoạn muộn",
-        "Tỷ lệ khỏi 70% ở giai đoạn sớm, sống sau 5 năm < 50% ở giai đoạn muộn",
-        "Tỷ lệ khỏi 90% ở giai đoạn sớm, sống sau 5 năm < 30% ở giai đoạn muộn",
-        "Tỷ lệ khỏi 85% ở giai đoạn sớm, sống sau 5 năm < 10% ở giai đoạn muộn"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 1: Nếu được phát hiện sớm khi u còn khu trú trong tuyến, tỷ lệ khỏi đạt 90%. Nếu phát hiện muộn thì tỷ lệ sống sau 5 năm chỉ còn dưới 30%.",
-      "option_explanations": [
-        "Sai — số liệu barem chuẩn là 90% và < 30%.",
-        "Sai — 70-85% là tỷ lệ sống không bệnh 10 năm của phẫu thuật triệt căn, không phải số liệu barem Mục 1.",
-        "Đúng — theo barem Mục 1, phát hiện sớm khỏi 90%, phát hiện muộn sống sau 5 năm dưới 30%.",
-        "Sai — 85% thuộc khoảng 70-85% sống không bệnh 10 năm sau mổ triệt căn."
-      ]
-    },
-    {
-      "id": "SURG58-A03",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Tỷ lệ mắc theo lứa tuổi lâm sàng và tử thiết",
-      "bloom": "hiểu",
+      "id": "K07-01",
+      "type": "vignette",
+      "topic": "Đại cương & Tiên lượng",
+      "subtopic": "Tiên lượng khi phát hiện sớm ở giai đoạn khu trú",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-58 §2",
-      "text": "Nghiên cứu dịch tễ học và tử thiết (autopsies) ghi nhận tỷ lệ mắc ung thư tuyến tiền liệt tiềm tàng tăng vọt theo tuổi thọ. Số liệu nào sau đây phản ánh đúng tỷ lệ phát hiện qua tử thiết ở nhóm nam giới 70 – 80 tuổi?",
+      "source": "K07 §1 Đại cương — Tiên lượng",
+      "text": "Một nam giới 62 tuổi được chẩn đoán ung thư tuyến tiền liệt còn khu trú trong tuyến, chưa phá vỡ vỏ bao. Ông hỏi bác sĩ về khả năng chữa khỏi nếu được điều trị triệt căn ngay từ bây giờ.\nBác sĩ nên tư vấn như thế nào về tiên lượng khi phát hiện sớm ở giai đoạn khu trú?",
       "options": [
-        "Tỷ lệ mắc trên tử thiết là 50%",
-        "Tỷ lệ mắc trên tử thiết là 20%",
-        "Tỷ lệ mắc trên lâm sàng là 2,2%",
-        "Tỷ lệ mắc trên lâm sàng là 13,7%"
+        "Khả năng chữa khỏi đạt khoảng 90%.",
+        "Khả năng chữa khỏi đạt khoảng 50%.",
+        "Tỉ lệ sống sau 5 năm chỉ dưới 30%.",
+        "Bệnh ở giai đoạn này hầu như không chữa được."
       ],
       "correct": 0,
-      "explanation": "Barem Mục 2 nêu: nhóm 40-59 tuổi mắc 2,2%; nhóm 60-70 tuổi mắc 13,7%; tỷ lệ tử thiết nhóm 50-60 tuổi là 20%; nhóm 70-80 tuổi lên tới 50%.",
+      "explanation": "Barem §1: phát hiện sớm khi khối u còn khu trú trong tuyến, chưa phá vỡ vỏ bao thì tỉ lệ điều trị khỏi đạt 90%.",
       "option_explanations": [
-        "Đúng — theo barem Mục 2, tỷ lệ mắc dựa vào tử thiết ở nhóm 70-80 tuổi lên tới 50%.",
-        "Sai — 20% là tỷ lệ phát hiện ung thư tuyến tiền liệt qua tử thiết ở nhóm 50-60 tuổi.",
-        "Sai — 2,2% là tỷ lệ mắc trên lâm sàng ở nhóm nam giới 40-59 tuổi.",
-        "Sai — 13,7% là tỷ lệ mắc trên lâm sàng ở nhóm nam giới 60-70 tuổi."
+        "Đúng mốc của barem §1 cho u khu trú chưa phá vỡ vỏ bao.",
+        "50% là tỉ lệ ung thư khi PSA >10 ng/ml, không phải tỉ lệ chữa khỏi ở giai đoạn khu trú.",
+        "Dưới 30% là tỉ lệ sống sau 5 năm khi phát hiện muộn, không phải khi phát hiện sớm ở giai đoạn khu trú.",
+        "Sai: u khu trú phát hiện sớm có tiên lượng rất tốt, tỉ lệ chữa khỏi đạt 90%."
       ]
     },
     {
-      "id": "SURG58-A04",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Yếu tố nguy cơ gia đình và chủng tộc",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §2",
-      "text": "Một người đàn ông 48 tuổi đến khám tư vấn vì lo lắng về nguy cơ mắc ung thư tuyến tiền liệt. Người thân ruột thịt nào mắc bệnh sẽ làm tăng nguy cơ mắc ung thư tuyến tiền liệt của người này lên gấp 2 đến 3 lần theo barem?",
+      "id": "K07-02",
+      "type": "vignette",
+      "topic": "Đại cương & Tiên lượng",
+      "subtopic": "Tiên lượng khi phát hiện muộn",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §1 Đại cương — Tiên lượng",
+      "text": "Một nam giới 74 tuổi đến khám vì đau xương dai dẳng tăng về đêm nhiều tháng, gầy sút cân; thăm trực tràng thấy tuyến rắn chắc như đá, mất di động; PSA 120 ng/ml; xạ hình xương có nhiều ổ di căn thể tạo xương.\nKhi gia đình hỏi về tiên lượng sống, thông tin nào sau đây phù hợp nhất với bệnh được phát hiện ở giai đoạn muộn?",
       "options": [
-        "Bố đẻ hoặc anh em trai ruột",
-        "Mẹ ruột hoặc chị em gái ruột",
-        "Ông nội hoặc bác ruột họ nội",
-        "Bà ngoại hoặc dì ruột họ ngoại"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 2: Gia đình có bố hoặc anh em trai mắc ung thư tuyến tiền liệt thì nguy cơ mắc bệnh cao hơn gấp 2 - 3 lần.",
-      "option_explanations": [
-        "Đúng — theo barem Mục 2, gia đình có bố hoặc anh em trai mắc ung thư TTL thì nguy cơ cao hơn 2-3 lần.",
-        "Sai — ung thư TTL là bệnh của nam giới, bố hoặc anh em trai mắc mới làm tăng nguy cơ 2-3 lần.",
-        "Sai — quan hệ thế hệ 2 (ông nội, bác) không phải mốc nguy cơ bậc 1 được nêu trong barem.",
-        "Sai — người thân nữ giới họ ngoại không làm tăng nguy cơ trực tiếp ung thư TTL theo barem."
-      ]
-    },
-    {
-      "id": "SURG58-A05",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Chế độ ăn và nội tiết tố nguy cơ",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-58 §2",
-      "text": "Về cơ chế bệnh sinh của ung thư tuyến tiền liệt, chế độ ăn nhiều chất béo động vật (mỡ bão hòa) và sự gia tăng kéo dài của hormone nào sau đây là yếu tố nguy cơ thúc đẩy bệnh phát triển?",
-      "options": [
-        "Nồng độ Estradiol tự do trong máu",
-        "Nồng độ Testosterone tự do trong máu",
-        "Nồng độ Progesterone tự do trong máu",
-        "Nồng độ Prolactin toàn phần trong máu"
+        "Sống không bệnh sau 10 năm đạt 70–85%.",
+        "Tỉ lệ sống sau 5 năm chỉ dưới 30%.",
+        "Tiên lượng sống như người khỏe mạnh.",
+        "Tỉ lệ điều trị khỏi đạt khoảng 90%."
       ],
       "correct": 1,
-      "explanation": "Theo barem Mục 2: Nồng độ Testosterone tự do cao quá mức tự nhiên kéo dài kết hợp với chế độ ăn nhiều mỡ bão hòa làm tăng nguy cơ ung thư TTL.",
+      "explanation": "Barem §1: phát hiện muộn thì tỉ lệ sống sau 5 năm chỉ còn dưới 30%.",
       "option_explanations": [
-        "Sai — Estradiol là estrogen, không phải yếu tố sinh ung tuyến tiền liệt trong barem.",
-        "Đúng — barem Mục 2 ghi rõ: nồng độ Testosterone tự do cao quá mức tự nhiên kéo dài.",
-        "Sai — Progesterone không phải yếu tố nội tiết nguy cơ trong barem ung thư TTL.",
-        "Sai — Prolactin từ tuyến yên không phải hormone chịu trách nhiệm chính trong sinh ung TTL theo barem."
+        "70–85% là tỉ lệ sống không bệnh sau 10 năm sau phẫu thuật triệt căn ở giai đoạn khu trú, không áp dụng cho bệnh đã di căn.",
+        "Đúng mốc của barem §1 cho phát hiện muộn.",
+        "Sai: bệnh đã di căn xương ở giai đoạn muộn có tiên lượng xấu.",
+        "90% là tỉ lệ chữa khỏi khi phát hiện sớm ở giai đoạn khu trú, không phải giai đoạn muộn đã di căn."
       ]
     },
     {
-      "id": "SURG58-A06",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Mô bệnh học và tổn thương tiền ung thư PIN",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §3.1",
-      "text": "Kết quả sinh thiết tuyến tiền liệt của một bệnh nhân ghi nhận cấu trúc mô học biểu mô ống tuyến tăng sinh không điển hình, nhân to tăng sắc nhưng màng đáy còn nguyên vẹn, được kết luận là tổn thương tiền ung thư thường đi kèm ung thư tuyến tiền liệt. Tổn thương mô học này có tên gọi là gì?",
+      "id": "K07-03",
+      "type": "vignette",
+      "topic": "Đại cương & Tiên lượng",
+      "subtopic": "Dạng tiềm tàng và diễn biến đa dạng",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §1 Đại cương",
+      "text": "Một nam giới 68 tuổi không có triệu chứng gì, đi khám sức khỏe định kỳ được phát hiện PSA tăng cao; sinh thiết sau đó xác định ung thư tuyến tiền liệt. Một bệnh nhân khác cùng tuổi cũng mắc ung thư tuyến tiền liệt nhưng bệnh tiến triển nhanh, di căn sớm.\nĐặc điểm nào sau đây của ung thư tuyến tiền liệt giải thích vì sao hai bệnh nhân cùng một bệnh lại có diễn biến lâm sàng khác nhau đến vậy?",
       "options": [
-        "Tân sinh biểu mô độ 1 (PIN độ 1)",
-        "Tăng sản lành tính biểu mô tuyến",
-        "Tăng sản tuyến không điển hình",
-        "Tân sinh trong biểu mô độ 2 (PIN độ 2)"
+        "Bệnh chỉ gặp ở nam giới dưới 50 tuổi mà thôi.",
+        "Bệnh luôn gây triệu chứng rầm rộ ngay từ đầu.",
+        "Bệnh luôn tiến triển nhanh, di căn rất sớm.",
+        "Bệnh tồn tại dạng tiềm tàng, diễn biến đa dạng."
       ],
       "correct": 3,
-      "explanation": "Theo barem Mục 3.1: Tổn thương tiền ung thư (PIN) có độ 1 và độ 2; trong đó PIN độ 2 (High-grade PIN) được coi là tổn thương tiền ung thư, thường đi kèm với ung thư tuyến tiền liệt.",
+      "explanation": "Barem §1: phần lớn ung thư tuyến tiền liệt tồn tại dưới dạng tiềm tàng, diễn biến lâm sàng rất đa dạng, làm cho chẩn đoán và điều trị khó khăn.",
       "option_explanations": [
-        "Sai — PIN độ 1 không được coi là tổn thương tiền ung thư đi kèm ung thư trong barem.",
-        "Sai — BPH là tăng sản lành tính tuyến tiền liệt, một bệnh lý lành tính độc lập ở vùng chuyển tiếp.",
-        "Sai — AAH là tổn thương tăng sản tuyến không điển hình, không phải thuật ngữ tiền ung thư chính trong barem.",
-        "Đúng — theo barem Mục 3.1, PIN độ 2 (PIN độ cao - High-grade PIN) được coi là tổn thương tiền ung thư."
+        "Sai: tuổi trên 50 là yếu tố nguy cơ quan trọng nhất; bệnh chủ yếu gặp ở nam giới lớn tuổi.",
+        "Sai: giai đoạn sớm u khu trú ở vùng ngoại vi thường hoàn toàn không có triệu chứng.",
+        "Sai: chỉ một số thể tiến triển nhanh, di căn sớm; phần lớn tồn tại dạng tiềm tàng.",
+        "Đúng đặc điểm của barem §1: dạng tiềm tàng, diễn biến đa dạng."
       ]
     },
     {
-      "id": "SURG58-A07",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Nguyên lý tính điểm thang điểm Gleason (1974)",
-      "bloom": "hiểu",
+      "id": "K07-04",
+      "type": "vignette",
+      "topic": "Yếu tố nguy cơ",
+      "subtopic": "Tuổi tác — yếu tố nguy cơ quan trọng nhất",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-58 §3.2",
-      "text": "Khi đọc kết quả giải phẫu bệnh ung thư tuyến tiền liệt theo thang điểm mô học Gleason (1974), thang điểm tổng cộng được tính dựa trên nguyên tắc lấy tổng điểm của bao nhiêu mẫu mô học đại diện phổ biến nhất?",
+      "source": "K07 §2 Yếu tố nguy cơ — Tuổi tác",
+      "text": "Một nam giới 58 tuổi, khỏe mạnh, đến khám sức khỏe định kỳ và hỏi về nguy cơ ung thư tuyến tiền liệt của mình.\nYếu tố nguy cơ quan trọng nhất cần nhấn mạnh với ông là gì?",
       "options": [
-        "Lấy tổng điểm của một mẫu mô",
-        "Lấy tổng điểm của ba mẫu đại diện",
-        "Lấy tổng điểm của hai mẫu đại diện",
-        "Lấy tổng điểm của bốn mẫu đại diện"
+        "Có bố mắc ung thư tuyến tiền liệt.",
+        "Ăn nhiều chất béo động vật.",
+        "Testosterone tự do cao kéo dài.",
+        "Nam giới trên 50 tuổi."
       ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 3.2: Thang điểm Gleason lấy từ 2 mẫu đại diện phổ biến nhất (mỗi mẫu từ độ 1 đến độ 5) cộng lại với nhau, điểm tổng cộng từ 2 đến 10 điểm.",
+      "correct": 3,
+      "explanation": "Barem §2: tuổi tác là yếu tố nguy cơ quan trọng nhất; nam giới sau 50 tuổi có nguy cơ cao.",
       "option_explanations": [
-        "Sai — lấy một mẫu duy nhất là điểm của từng vùng (độ 1 đến 5), điểm tổng cộng phải cộng 2 mẫu.",
-        "Sai — thang điểm Gleason cổ điển 1974 không cộng 3 mẫu.",
-        "Đúng — barem Mục 3.2 nêu rõ: lấy từ 2 mẫu đại diện phổ biến nhất cộng lại với nhau (tổng từ 2 đến 10 điểm).",
-        "Sai — không cộng 4 mẫu trong thang điểm Gleason."
+        "Tiền sử gia đình làm tăng nguy cơ gấp 2–3 lần, nhưng barem xếp tuổi tác là quan trọng nhất.",
+        "Ăn nhiều chất béo động vật làm tăng nguy cơ, nhưng không phải yếu tố quan trọng nhất theo barem.",
+        "Testosterone tự do cao kéo dài làm tăng nguy cơ, nhưng không phải yếu tố quan trọng nhất theo barem.",
+        "Đúng: tuổi tác là yếu tố nguy cơ quan trọng nhất, nam giới sau 50 tuổi có nguy cơ cao."
       ]
     },
     {
-      "id": "SURG58-A08",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Phân tầng độ ác tính theo thang điểm Gleason",
-      "bloom": "hiểu",
+      "id": "K07-05",
+      "type": "vignette",
+      "topic": "Yếu tố nguy cơ",
+      "subtopic": "Chủng tộc",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-58 §3.2",
-      "text": "Bệnh nhân có kết quả giải phẫu bệnh mảnh sinh thiết tuyến tiền liệt ghi nhận: 'Gleason score 7 điểm (3+4)'. Theo phân loại độ ác tính của barem, khối u này thuộc nhóm nào?",
+      "source": "K07 §2 Yếu tố nguy cơ — Chủng tộc",
+      "text": "Hai nam giới cùng 60 tuổi đến khám tầm soát ung thư tuyến tiền liệt: một người gốc Phi, một người châu Á; cả hai đều không có tiền sử gia đình mắc bệnh.\nKhi tư vấn nguy cơ, bác sĩ nên nhấn mạnh điều gì về yếu tố chủng tộc?",
       "options": [
-        "Khối u thuộc nhóm biệt hóa tốt (độ ác tính thấp)",
-        "Khối u thuộc nhóm biệt hóa trung bình - kém",
-        "Khối u thuộc nhóm biệt hóa trung bình",
-        "Khối u thuộc nhóm biệt hóa kém (độ ác tính rất cao)"
+        "Hai người có nguy cơ mắc bệnh như nhau.",
+        "Người gốc Phi có tỉ lệ mắc cao nhất.",
+        "Chủng tộc không ảnh hưởng đến nguy cơ mắc bệnh.",
+        "Người châu Á có tỉ lệ mắc cao nhất thế giới."
       ],
       "correct": 1,
-      "explanation": "Theo barem Mục 3.2: 2-4 điểm là biệt hóa tốt (ác tính thấp); 5-6 điểm là biệt hóa trung bình; 7 điểm (3+4 hoặc 4+3) là biệt hóa trung bình - kém; 8-10 điểm là biệt hóa kém (độ ác tính rất cao, tiến triển nhanh và di căn sớm).",
+      "explanation": "Barem §2: đàn ông da đen châu Phi và người gốc Phi ở châu Mỹ có tỉ lệ mắc cao nhất thế giới; đàn ông châu Á có tỉ lệ thấp hơn.",
       "option_explanations": [
-        "Sai — 2 đến 4 điểm mới là nhóm ung thư biệt hóa tốt (độ ác tính thấp).",
-        "Đúng — theo barem Mục 3.2, điểm Gleason 7 điểm (3+4 hoặc 4+3) được phân loại là biệt hóa trung bình - kém.",
-        "Sai — 5 đến 6 điểm là nhóm ung thư biệt hóa trung bình.",
-        "Sai — 8 đến 10 điểm mới là nhóm biệt hóa kém với độ ác tính rất cao, tiến triển nhanh và di căn sớm."
+        "Sai: tỉ lệ mắc khác nhau rõ rệt theo chủng tộc.",
+        "Đúng theo barem §2: người gốc Phi có tỉ lệ mắc cao nhất thế giới.",
+        "Sai: chủng tộc là một yếu tố nguy cơ được barem ghi nhận.",
+        "Sai: đàn ông châu Á có tỉ lệ mắc thấp hơn, không phải cao nhất."
       ]
     },
     {
-      "id": "SURG58-A09",
+      "id": "K07-06",
       "type": "vignette",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh (Gleason)",
-      "subtopic": "Đánh giá tiên lượng Gleason điểm cao",
-      "bloom": "vận dụng",
+      "topic": "Yếu tố nguy cơ",
+      "subtopic": "Tiền sử gia đình và tuổi bắt đầu tầm soát",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-58 §3.2",
-      "text": "Bệnh nhân nam 71 tuổi có kết quả sinh thiết tuyến tiền liệt kết luận Adenocarcinoma, điểm Gleason tổng cộng là 9 điểm (5+4). Theo barem giải phẫu bệnh học, độ biệt hóa mô học của khối u này được xếp vào nhóm nào?",
+      "source": "K07 §2 Yếu tố nguy cơ — Gia đình; §9 Tầm soát",
+      "text": "Một nam giới 42 tuổi đến khám vì bố ruột của ông vừa được chẩn đoán ung thư tuyến tiền liệt. Ông hỏi khi nào mình nên bắt đầu tầm soát.\nBác sĩ nên tư vấn như thế nào về nguy cơ và thời điểm tầm soát cho ông?",
       "options": [
-        "Ung thư biệt hóa rất tốt (độ 1)",
-        "Ung thư biệt hóa trung bình (độ 2)",
-        "Ung thư biệt hóa kém (độ 4 - ác tính rất cao)",
-        "Ung thư biệt hóa trung bình - kém (độ 3)"
+        "Nguy cơ cao gấp 2–3 lần, đợi đến 50 tuổi mới tầm soát.",
+        "Nguy cơ cao gấp 2–3 lần, bắt đầu tầm soát từ 40–45 tuổi.",
+        "Nguy cơ tương đương người bình thường, đợi đến 50 tuổi.",
+        "Nguy cơ cao gấp 2–3 lần, không cần tầm soát định kỳ."
+      ],
+      "correct": 1,
+      "explanation": "Barem §2: gia đình có bố hoặc anh em trai mắc ung thư tuyến tiền liệt thì nguy cơ cao hơn gấp 2–3 lần; §9: tầm soát từ 40–45 tuổi nếu có bố/anh em trai mắc bệnh.",
+      "option_explanations": [
+        "Đúng về nguy cơ nhưng sai thời điểm: có tiền sử gia đình thì tầm soát từ 40–45 tuổi, không đợi đến 50.",
+        "Đúng cả hai vế theo barem §2 và §9.",
+        "Sai cả hai vế: nguy cơ cao gấp 2–3 lần và cần tầm soát sớm từ 40–45 tuổi.",
+        "Đúng về nguy cơ nhưng sai về theo dõi: nguy cơ cao càng cần tầm soát định kỳ."
+      ]
+    },
+    {
+      "id": "K07-07",
+      "type": "vignette",
+      "topic": "Yếu tố nguy cơ",
+      "subtopic": "Chế độ ăn nhiều chất béo động vật",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "K07 §2 Yếu tố nguy cơ — Chế độ ăn; §9 Phòng bệnh",
+      "text": "Một nam giới 55 tuổi hỏi bác sĩ cách giảm nguy cơ ung thư tuyến tiền liệt qua chế độ ăn hằng ngày.\nLời khuyên nào sau đây phù hợp nhất?",
+      "options": [
+        "Giảm mỡ động vật, tăng rau củ quả.",
+        "Ăn nhiều thịt đỏ, giảm hẳn tinh bột.",
+        "Giữ nguyên chế độ ăn, chỉ giảm muối.",
+        "Tăng mỡ động vật nhưng bỏ hẳn đường."
+      ],
+      "correct": 0,
+      "explanation": "Barem §2: ăn quá nhiều chất béo động vật, mỡ bão hòa làm tăng nguy cơ; §9: phòng bệnh bằng cách giảm mỡ động vật, tăng cường rau củ quả.",
+      "option_explanations": [
+        "Đúng theo barem §2 và §9.",
+        "Sai: thịt đỏ giàu mỡ động vật, đi ngược khuyến cáo giảm mỡ động vật của §2/§9; giảm tinh bột không làm giảm nguy cơ.",
+        "Sai: giảm muối là lời khuyên sức khỏe chung, không liên quan tới nguy cơ ung thư tuyến tiền liệt theo barem; chế độ ăn nhiều mỡ động vật vẫn giữ nguyên nên nguy cơ không giảm.",
+        "Sai: tăng mỡ động vật làm tăng nguy cơ theo §2; bỏ đường không bù được nguy cơ từ mỡ động vật."
+      ]
+    },
+    {
+      "id": "K07-08",
+      "type": "vignette",
+      "topic": "Yếu tố nguy cơ",
+      "subtopic": "Testosterone tự do cao kéo dài",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §2 Yếu tố nguy cơ — Nội tiết tố",
+      "text": "Một nam giới 60 tuổi đã dùng testosterone ngoại sinh liều cao kéo dài nhiều năm và hỏi về ảnh hưởng đến tuyến tiền liệt.\nBác sĩ nên giải thích như thế nào về mối liên quan giữa testosterone và nguy cơ ung thư tuyến tiền liệt?",
+      "options": [
+        "Testosterone không liên quan tuyến tiền liệt.",
+        "Chỉ testosterone thấp mới làm tăng nguy cơ.",
+        "Testosterone cao kéo dài làm giảm nguy cơ.",
+        "Testosterone tự do cao kéo dài làm tăng nguy cơ."
+      ],
+      "correct": 3,
+      "explanation": "Barem §2: nồng độ testosterone tự do cao quá mức tự nhiên kéo dài làm tăng nguy cơ ung thư tuyến tiền liệt.",
+      "option_explanations": [
+        "Sai: barem ghi nhận testosterone là yếu tố nguy cơ nội tiết.",
+        "Sai: barem nói testosterone tự do cao kéo dài, không nói testosterone thấp làm tăng nguy cơ.",
+        "Sai hướng: testosterone tự do cao kéo dài làm tăng, không phải làm giảm nguy cơ.",
+        "Đúng theo barem §2."
+      ]
+    },
+    {
+      "id": "K07-09",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "Loại mô học thường gặp nhất",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §3.1 Mô học",
+      "text": "Một nam giới 65 tuổi được sinh thiết tuyến tiền liệt vì PSA tăng cao. Kết quả giải phẫu bệnh cho thấy các tuyến ác tính xâm lấn mô đệm, mất lớp tế bào đáy.\nLoại mô học nào sau đây thường gặp nhất trong ung thư tuyến tiền liệt?",
+      "options": [
+        "Ung thư biểu mô tế bào vảy (squamous cell).",
+        "Ung thư biểu mô tuyến (adenocarcinoma).",
+        "Ung thư biểu mô tế bào chuyển tiếp.",
+        "Ung thư biểu mô tế bào nhỏ (small cell)."
+      ],
+      "correct": 1,
+      "explanation": "Barem §3.1: tuyệt đại đa số ung thư tuyến tiền liệt là ung thư biểu mô tuyến (adenocarcinoma).",
+      "option_explanations": [
+        "Sai: ung thư biểu mô tế bào vảy không phải loại thường gặp của tuyến tiền liệt.",
+        "Đúng: tuyệt đại đa số ung thư tuyến tiền liệt là adenocarcinoma.",
+        "Sai: ung thư biểu mô tế bào chuyển tiếp không phải loại thường gặp của tuyến tiền liệt.",
+        "Sai: ung thư biểu mô tế bào nhỏ không phải loại mô học thường gặp được barem ghi nhận."
+      ]
+    },
+    {
+      "id": "K07-10",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "Đặc điểm tế bào ung thư trên mô học",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §3.1 Mô học",
+      "text": "Mẫu sinh thiết tuyến tiền liệt của một nam giới 66 tuổi cho thấy các tế bào tăng sắc, nhân to, hạt nhân lồi rõ, bào tương ưa kiềm; cấu trúc tuyến biến đổi hỗn loạn, mất lớp tế bào đáy.\nNhận định nào sau đây phù hợp nhất với hình ảnh mô học này?",
+      "options": [
+        "Hình ảnh ác tính của ung thư tuyến tiền liệt.",
+        "Hình ảnh lành tính của tăng sản tuyến tiền liệt.",
+        "Hình ảnh bình thường của tuyến tiền liệt.",
+        "Hình ảnh viêm tuyến tiền liệt cấp tính."
+      ],
+      "correct": 0,
+      "explanation": "Barem §3.1: tế bào ung thư tăng sắc, nhân to, hạt nhân lồi rõ, bào tương ưa kiềm; cấu trúc tuyến biến đổi hỗn loạn, mất lớp tế bào đáy.",
+      "option_explanations": [
+        "Đúng: toàn bộ đặc điểm mô tả khớp với tế bào ung thư tuyến tiền liệt theo barem §3.1.",
+        "Sai: tăng sản lành tính giữ lớp tế bào đáy, không có nhân to, hạt nhân lồi rõ và cấu trúc hỗn loạn.",
+        "Sai: mô tuyến bình thường không có các dấu hiệu ác tính này.",
+        "Sai: viêm cấp có thâm nhiễm bạch cầu, không có các đặc điểm tế bào ác tính này."
+      ]
+    },
+    {
+      "id": "K07-11",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "PIN độ 2 — tổn thương tiền ung thư",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §3.1 Mô học — PIN",
+      "text": "Một nam giới 60 tuổi được sinh thiết tuyến tiền liệt vì PSA 6 ng/ml; kết quả chỉ thấy tân sản trong biểu mô tuyến tiền liệt (PIN) độ 2, không thấy tế bào ung thư xâm lấn.\nBác sĩ nên giải thích cho bệnh nhân như thế nào về ý nghĩa của tổn thương này?",
+      "options": [
+        "Giải thích đây là tổn thương lành tính, không cần quan tâm.",
+        "Giải thích tổn thương này chỉ thấy ở nam giới trẻ tuổi.",
+        "Kết luận đây là ung thư tuyến tiền liệt đã được xác định.",
+        "Giải thích đây là tiền ung thư, thường đi kèm với ung thư."
+      ],
+      "correct": 3,
+      "explanation": "Barem §3.1: PIN độ 2 (PIN độ cao, high-grade PIN) được coi là tổn thương tiền ung thư, thường đi kèm với ung thư tuyến tiền liệt.",
+      "option_explanations": [
+        "Sai: PIN độ 2 là tổn thương tiền ung thư, không phải tổn thương lành tính có thể bỏ qua.",
+        "Sai: barem không giới hạn PIN độ 2 ở người trẻ; ung thư tuyến tiền liệt chủ yếu gặp sau 50 tuổi.",
+        "Sai: PIN độ 2 chưa phải ung thư xâm lấn; sinh thiết không thấy tế bào ung thư xâm lấn.",
+        "Đúng theo barem §3.1."
+      ]
+    },
+    {
+      "id": "K07-12",
+      "type": "calc",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "Cách tính điểm Gleason",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §3.2 Thang điểm Gleason",
+      "text": "Mẫu sinh thiết tuyến tiền liệt của một nam giới 63 tuổi có hai mẫu mô ác tính phổ biến nhất được chấm độ 3 và độ 4 trên thang Gleason.\nĐiểm Gleason của bệnh nhân này là bao nhiêu?",
+      "options": [
+        "5 điểm.",
+        "6 điểm.",
+        "7 điểm.",
+        "8 điểm."
       ],
       "correct": 2,
-      "explanation": "Theo barem Mục 3.2: 2-4 điểm là biệt hóa tốt; 5-6 điểm là biệt hóa trung bình; 7 điểm là biệt hóa trung bình - kém; 8-10 điểm là biệt hóa kém (độ ác tính rất cao, tiến triển nhanh và di căn sớm).",
+      "explanation": "Barem §3.2: điểm Gleason bằng tổng điểm của 2 mẫu mô đại diện phổ biến nhất (mỗi mẫu từ độ 1 đến độ 5); 3 + 4 = 7.",
       "option_explanations": [
-        "Sai — 2 đến 4 điểm mới là ung thư biệt hóa tốt (độ ác tính thấp).",
-        "Sai — 5 đến 6 điểm là ung thư biệt hóa trung bình.",
-        "Đúng — theo barem Mục 3.2, điểm Gleason từ 8-10 điểm là ung thư biệt hóa kém (độ ác tính rất cao).",
-        "Sai — 7 điểm (3+4 hoặc 4+3) là ung thư biệt hóa trung bình - kém."
+        "Sai: 5 điểm tương ứng với các cặp mẫu như 2+3 hoặc 1+4, không phải 3+4.",
+        "Sai: 6 điểm tương ứng với các cặp mẫu như 3+3, không phải 3+4.",
+        "Đúng: 3 + 4 = 7.",
+        "Sai: 8 điểm tương ứng với các cặp mẫu như 4+4 hoặc 3+5, không phải 3+4."
       ]
     },
     {
-      "id": "SURG58-A10",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Phân loại khối u tiềm tàng T1 theo TNM",
-      "bloom": "hiểu",
+      "id": "K07-13",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "Gleason 2–4: biệt hóa tốt",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-58 §4.1",
-      "text": "Bệnh nhân nam 66 tuổi được mổ cắt nội soi u phì đại tuyến tiền liệt (TURP). Kết quả xét nghiệm mô bệnh học các mảnh cắt phát hiện tình cờ tế bào ung thư biểu mô tuyến chiếm 4% thể tích mô gửi xét nghiệm. Giai đoạn T nguyên phát của khối u này là gì?",
+      "source": "K07 §3.2 Thang điểm Gleason",
+      "text": "Một nam giới 70 tuổi được sinh thiết tuyến tiền liệt, kết quả ung thư biểu mô tuyến với điểm Gleason 3.\nBác sĩ nên tư vấn như thế nào về độ ác tính của khối u này?",
+      "options": [
+        "Biệt hóa tốt, độ ác tính thấp.",
+        "Biệt hóa kém, độ ác tính rất cao.",
+        "Ung thư biệt hóa trung bình.",
+        "Biệt hóa trung bình – kém."
+      ],
+      "correct": 0,
+      "explanation": "Barem §3.2: Gleason 2–4 điểm là ung thư biệt hóa tốt, độ ác tính thấp.",
+      "option_explanations": [
+        "Đúng: Gleason 3 nằm trong khoảng 2–4 điểm, biệt hóa tốt, độ ác tính thấp.",
+        "Sai: biệt hóa kém, độ ác tính rất cao tương ứng với Gleason 8–10 điểm.",
+        "Sai: biệt hóa trung bình tương ứng với Gleason 5–6 điểm.",
+        "Sai: biệt hóa trung bình – kém tương ứng với Gleason 7 điểm."
+      ]
+    },
+    {
+      "id": "K07-14",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "Gleason 5–6: biệt hóa trung bình",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §3.2 Thang điểm Gleason",
+      "text": "Một nam giới 64 tuổi có kết quả sinh thiết ung thư tuyến tiền liệt, điểm Gleason 6 (3+3).\nBác sĩ nên tư vấn như thế nào về mức độ biệt hóa của khối u này?",
+      "options": [
+        "Biệt hóa kém, độ ác tính rất cao.",
+        "Biệt hóa trung bình – kém.",
+        "Ung thư biệt hóa trung bình.",
+        "Biệt hóa tốt, độ ác tính thấp."
+      ],
+      "correct": 2,
+      "explanation": "Barem §3.2: Gleason 5–6 điểm là ung thư biệt hóa trung bình.",
+      "option_explanations": [
+        "Sai: biệt hóa kém, độ ác tính rất cao tương ứng với Gleason 8–10 điểm.",
+        "Sai: biệt hóa trung bình – kém tương ứng với Gleason 7 điểm.",
+        "Đúng: Gleason 6 nằm trong khoảng 5–6 điểm, biệt hóa trung bình.",
+        "Sai: biệt hóa tốt, độ ác tính thấp tương ứng với Gleason 2–4 điểm."
+      ]
+    },
+    {
+      "id": "K07-15",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "Gleason 7 so với Gleason 6",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §3.2 Thang điểm Gleason",
+      "text": "Hai bệnh nhân cùng được chẩn đoán ung thư tuyến tiền liệt: một người có điểm Gleason 6, một người có điểm Gleason 7 (3+4).\nBệnh nhân nào có khối u kém biệt hóa hơn?",
+      "options": [
+        "Bệnh nhân Gleason 7 (3+4).",
+        "Hai bệnh nhân biệt hóa như nhau.",
+        "Không thể so sánh bằng điểm Gleason.",
+        "Bệnh nhân Gleason 6 (3+3)."
+      ],
+      "correct": 0,
+      "explanation": "Barem §3.2: Gleason 5–6 điểm là biệt hóa trung bình; Gleason 7 điểm là biệt hóa trung bình – kém, tức kém biệt hóa hơn Gleason 6.",
+      "option_explanations": [
+        "Đúng: Gleason 7 là biệt hóa trung bình – kém, kém biệt hóa hơn Gleason 6 (biệt hóa trung bình).",
+        "Sai: hai mức điểm tương ứng với hai mức biệt hóa khác nhau theo barem.",
+        "Sai: thang Gleason chính là thang đánh giá mức độ biệt hóa và độ ác tính.",
+        "Sai: Gleason 6 chỉ biệt hóa trung bình, tốt hơn Gleason 7."
+      ]
+    },
+    {
+      "id": "K07-16",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "subtopic": "Gleason 8–10: biệt hóa kém, ác tính cao",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §3.2 Thang điểm Gleason",
+      "text": "Một nam giới 66 tuổi được chẩn đoán ung thư tuyến tiền liệt, điểm Gleason 9, PSA 45 ng/ml.\nVới điểm Gleason này, bác sĩ nên nhấn mạnh điều gì khi tư vấn về diễn biến của bệnh?",
+      "options": [
+        "Biệt hóa tốt, độ ác tính thấp, tiến triển chậm, hiếm khi di căn.",
+        "Biệt hóa trung bình-kém, ác tính cao, tiến triển vừa, di căn muộn.",
+        "Biệt hóa kém, độ ác tính rất cao, tiến triển nhanh, di căn sớm.",
+        "Biệt hóa trung bình, độ ác tính vừa, tiến triển chậm, ít di căn."
+      ],
+      "correct": 2,
+      "explanation": "Barem §3.2: Gleason 8–10 điểm là ung thư biệt hóa kém, độ ác tính rất cao, tiến triển nhanh và di căn sớm.",
+      "option_explanations": [
+        "Sai: đó là đặc điểm của Gleason 2–4 điểm.",
+        "Sai: biệt hóa trung bình – kém là Gleason 7 điểm; barem §3.2 chỉ nêu mức biệt hóa của Gleason 7, còn tiến triển nhanh và di căn sớm là đặc điểm của Gleason 8–10.",
+        "Đúng theo barem §3.2 cho Gleason 8–10 điểm.",
+        "Sai: biệt hóa trung bình là Gleason 5–6 điểm, không tiến triển nhanh và di căn sớm như Gleason 9."
+      ]
+    },
+    {
+      "id": "K07-17",
+      "type": "vignette",
+      "topic": "Phân loại TNM & Di căn xương",
+      "subtopic": "Tx / T0 / Tis",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §4.1 Khối u nguyên phát (T)",
+      "text": "Một nam giới 61 tuổi được sinh thiết tuyến tiền liệt vì PSA tăng cao; kết quả mô học chỉ thấy ung thư tại chỗ (tân sản trong biểu mô tuyến độ cao, PIN độ cao), chưa có tế bào ung thư xâm lấn.\nTheo phân loại TNM, trường hợp này được xếp loại nào?",
+      "options": [
+        "T0.",
+        "T1a.",
+        "Tis.",
+        "Tx."
+      ],
+      "correct": 2,
+      "explanation": "Barem §4.1: Tis là ung thư tại chỗ (carcinoma in situ / PIN độ cao).",
+      "option_explanations": [
+        "Sai: T0 là không có bằng chứng u nguyên phát.",
+        "Sai: T1a là u tình cờ phát hiện qua mảnh cắt nội soi, chiếm ≤5% mô cắt.",
+        "Đúng: Tis là ung thư tại chỗ, tương ứng với PIN độ cao.",
+        "Sai: Tx là không xác định được u nguyên phát, trong khi ở đây đã xác định được tổn thương tại chỗ."
+      ]
+    },
+    {
+      "id": "K07-18",
+      "type": "vignette",
+      "topic": "Phân loại TNM & Di căn xương",
+      "subtopic": "T1 — u tiềm tàng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §4.1 Khối u nguyên phát (T)",
+      "text": "Một nam giới 59 tuổi có PSA 8 ng/ml; thăm trực tràng không sờ thấy nhân bất thường, siêu âm qua trực tràng cũng không thấy khối u; sinh thiết kim sau đó xác định có tế bào ung thư.\nTheo phân loại TNM, khối u này thuộc giai đoạn nào?",
+      "options": [
+        "T1.",
+        "T2.",
+        "T3.",
+        "T4."
+      ],
+      "correct": 0,
+      "explanation": "Barem §4.1: T1 là khối u tiềm tàng, không phát hiện được qua thăm trực tràng (DRE) và không thấy trên siêu âm.",
+      "option_explanations": [
+        "Đúng: u không sờ thấy qua DRE và không thấy trên siêu âm là T1.",
+        "Sai: T2 là u sờ thấy được qua DRE hoặc thấy trên siêu âm.",
+        "Sai: T3 là u đã xâm lấn phá vỡ vỏ bao tuyến.",
+        "Sai: T4 là u cố định hoặc xâm lấn vào các cơ quan lân cận."
+      ]
+    },
+    {
+      "id": "K07-19",
+      "type": "vignette",
+      "topic": "Phân loại TNM & Di căn xương",
+      "subtopic": "T1a — ≤5% mô cắt",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §4.1 Khối u nguyên phát (T)",
+      "text": "Một nam giới 72 tuổi được cắt nội soi tuyến tiền liệt vì phì đại lành tính; kết quả mô học tình cờ phát hiện ung thư biểu mô tuyến chiếm 3% mô cắt.\nTheo phân loại TNM, khối u này thuộc giai đoạn nào?",
+      "options": [
+        "T1c.",
+        "T1b.",
+        "T2a.",
+        "T1a."
+      ],
+      "correct": 3,
+      "explanation": "Barem §4.1: T1a là khối u tình cờ phát hiện qua mảnh cắt nội soi điều trị phì đại lành tính, chiếm ≤5% mô cắt; 3% ≤ 5% nên là T1a.",
+      "option_explanations": [
+        "Sai: T1c là u phát hiện nhờ sinh thiết kim do PSA máu tăng cao.",
+        "Sai: T1b là u tình cờ qua mảnh cắt nội soi nhưng chiếm >5% mô cắt.",
+        "Sai: T2a là u khu trú ở 1/2 của một thùy, sờ thấy được qua DRE hoặc thấy trên siêu âm.",
+        "Đúng: u tình cờ qua mảnh cắt nội soi, chiếm 3% (≤5%) mô cắt là T1a."
+      ]
+    },
+    {
+      "id": "K07-20",
+      "type": "vignette",
+      "topic": "Phân loại TNM & Di căn xương",
+      "subtopic": "T1b — >5% mô cắt",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §4.1 Khối u nguyên phát (T)",
+      "text": "Một nam giới 75 tuổi được cắt nội soi tuyến tiền liệt vì phì đại lành tính; kết quả mô học tình cờ phát hiện ung thư biểu mô tuyến chiếm 8% mô cắt.\nTheo phân loại TNM, khối u này thuộc giai đoạn nào?",
+      "options": [
+        "T1a.",
+        "T1b.",
+        "T1c.",
+        "T2a."
+      ],
+      "correct": 1,
+      "explanation": "Barem §4.1: T1b là khối u tình cờ phát hiện qua mảnh cắt nội soi, chiếm >5% mô cắt; 8% > 5% nên là T1b.",
+      "option_explanations": [
+        "Sai: T1a là u tình cờ qua mảnh cắt nội soi nhưng chỉ chiếm ≤5% mô cắt.",
+        "Đúng: u tình cờ qua mảnh cắt nội soi, chiếm 8% (>5%) mô cắt là T1b.",
+        "Sai: T1c là u phát hiện nhờ sinh thiết kim do PSA máu tăng cao.",
+        "Sai: T2a là u khu trú ở 1/2 của một thùy, sờ thấy được qua DRE hoặc thấy trên siêu âm."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "DRE và siêu âm đều không phát hiện được khối u, nhưng sinh thiết kim do PSA tăng cao đã phát hiện ung thư — đúng định nghĩa T1c: u tiềm tàng phát hiện nhờ sinh thiết do nồng độ PSA máu tăng.",
+      "id": "K07-21",
+      "option_explanations": [
+        "Sai — T1a là u tình cờ phát hiện qua mảnh cắt nội soi điều trị phì đại lành tính, chiếm ≤5% mô cắt, không phải qua sinh thiết do PSA tăng.",
+        "Sai — T1b cũng là u tình cờ phát hiện qua mảnh cắt nội soi, nhưng chiếm >5% mô cắt.",
+        "Đúng — u không sờ thấy qua DRE, không thấy trên siêu âm, phát hiện nhờ sinh thiết kim do PSA tăng cao.",
+        "Sai — T2a là u sờ thấy được qua DRE, trong khi DRE của bệnh nhân này bình thường."
+      ],
       "options": [
         "Giai đoạn T1a",
         "Giai đoạn T1b",
         "Giai đoạn T1c",
         "Giai đoạn T2a"
       ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 4.1: T1a là tình cờ phát hiện qua mảnh cắt nội soi điều trị phì đại lành tính, chiếm <= 5% mô cắt; T1b là chiếm > 5% mô cắt; T1c là phát hiện nhờ sinh thiết kim do PSA máu tăng cao.",
-      "option_explanations": [
-        "Đúng — theo barem Mục 4.1, tình cờ phát hiện qua mảnh cắt nội soi chiếm <= 5% mô cắt là T1a (ở đây là 4%).",
-        "Sai — T1b là tình cờ phát hiện qua mảnh cắt nội soi nhưng khối u chiếm > 5% mô cắt.",
-        "Sai — T1c là phát hiện nhờ sinh thiết kim do nồng độ PSA trong máu tăng cao mà DRE và siêu âm không sờ/thấy u.",
-        "Sai — T2a là khối u sờ thấy qua DRE hoặc thấy trên siêu âm và khu trú ở <= 1/2 một thùy."
-      ]
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T1c — phát hiện nhờ sinh thiết do PSA tăng",
+      "text": "Nam 66 tuổi đi khám sức khỏe định kỳ. Thăm trực tràng không sờ thấy nhân bất thường, siêu âm qua trực tràng không thấy tổn thương khu trú. PSA toàn phần 8,4 ng/ml. Sinh thiết kim qua trực tràng phát hiện ung thư biểu mô tuyến.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
     },
     {
-      "id": "SURG58-A11",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Phân loại T1b và T1c theo TNM",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-58 §4.1",
-      "text": "Theo bảng phân loại TNM trong barem, trường hợp khối u không sờ thấy qua thăm trực tràng (DRE) và không thấy trên siêu âm, được chẩn đoán xác định nhờ sinh thiết kim do xét nghiệm thấy nồng độ PSA máu tăng cao được xếp vào giai đoạn nào?",
-      "options": [
-        "Giai đoạn Tis",
-        "Giai đoạn T1c",
-        "Giai đoạn T1b",
-        "Giai đoạn T1a"
-      ],
+      "bloom": "Apply",
       "correct": 1,
-      "explanation": "Theo barem Mục 4.1: T1c là khối u tiềm tàng, không phát hiện được qua DRE và không thấy trên siêu âm, phát hiện nhờ sinh thiết kim do nồng độ PSA máu tăng cao.",
+      "difficulty": 1,
+      "explanation": "Khối u sờ thấy được qua thăm trực tràng nhưng chưa vượt qua vỏ bao tuyến tiền liệt — đúng định nghĩa T2.",
+      "id": "K07-22",
       "option_explanations": [
-        "Sai — Tis là ung thư tại chỗ (Carcinoma in situ / PIN độ cao).",
-        "Đúng — theo barem Mục 4.1, phát hiện nhờ sinh thiết kim do nồng độ PSA máu tăng cao chính là T1c.",
-        "Sai — T1b là tình cờ phát hiện qua mảnh cắt nội soi chiếm > 5% mô cắt.",
-        "Sai — T1a là tình cờ phát hiện qua mảnh cắt nội soi chiếm <= 5% mô cắt."
-      ]
+        "Sai — T1c là u không phát hiện được qua DRE, chỉ phát hiện nhờ sinh thiết do PSA tăng.",
+        "Đúng — u sờ thấy được qua DRE hoặc thấy trên siêu âm và chưa vượt qua vỏ bao tuyến tiền liệt.",
+        "Sai — T3a là u đã xâm lấn ra ngoài vỏ bao tuyến.",
+        "Sai — T4 là u cố định hoặc xâm lấn vào cơ quan lân cận như trực tràng, cổ bàng quang."
+      ],
+      "options": [
+        "Giai đoạn T1c",
+        "Giai đoạn T2",
+        "Giai đoạn T3a",
+        "Giai đoạn T4"
+      ],
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T2 — u sờ thấy được, chưa vượt vỏ bao",
+      "text": "Nam 64 tuổi, thăm trực tràng sờ thấy một nhân cứng chắc ở thùy phải, ranh giới rõ. Siêu âm qua trực tràng thấy tổn thương khu trú trong thùy phải, vỏ bao tuyến còn nguyên vẹn.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
     },
     {
-      "id": "SURG58-A12",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Phân biệt T2a, T2b, T2c theo TNM",
-      "bloom": "hiểu",
+      "bloom": "Apply",
+      "correct": 1,
       "difficulty": 2,
-      "source": "SURG-58 §4.1",
-      "text": "Bệnh nhân nam 63 tuổi thăm trực tràng (DRE) sờ thấy một nhân cứng chắc ở thùy phải tuyến tiền liệt, vùng tổn thương chiếm hơn một nửa thùy phải nhưng thùy trái hoàn toàn mềm mại, vỏ bao tuyến còn nguyên vẹn. Giai đoạn khối u theo hệ thống TNM là gì?",
+      "explanation": "U sờ thấy được, khu trú ở một nửa của một thùy, chưa vượt vỏ bao — đúng định nghĩa T2a.",
+      "id": "K07-23",
+      "option_explanations": [
+        "Sai — T2b là u lan rộng hơn 1/2 của một thùy nhưng chưa sang thùy bên kia.",
+        "Đúng — u khu trú ở 1/2 của một thùy tuyến tiền liệt, chưa vượt vỏ bao.",
+        "Sai — T2c là u xâm lấn cả hai thùy tuyến tiền liệt.",
+        "Sai — T3a là u đã xâm lấn ra ngoài vỏ bao tuyến."
+      ],
       "options": [
         "Giai đoạn T2b",
         "Giai đoạn T2a",
         "Giai đoạn T2c",
         "Giai đoạn T3a"
       ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 4.1: T2a là u khu trú ở <= 1/2 một thùy; T2b là u lan rộng hơn 1/2 của một thùy nhưng chưa sang thùy bên kia; T2c là u xâm lấn cả hai thùy chưa vượt qua vỏ bao; T3a là u phá vỡ vỏ bao.",
-      "option_explanations": [
-        "Đúng — theo barem Mục 4.1, u lan rộng hơn 1/2 của một thùy nhưng chưa sang thùy bên kia là T2b.",
-        "Sai — T2a là khối u khu trú ở <= 1/2 của một thùy tuyến tiền liệt.",
-        "Sai — T2c là khối u xâm lấn cả hai thùy tuyến tiền liệt nhưng chưa vượt qua vỏ bao.",
-        "Sai — T3a là khối u đã xâm lấn phá vỡ vỏ bao 1 hoặc 2 bên."
-      ]
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T2a — u khu trú ở 1/2 một thùy",
+      "text": "Nam 68 tuổi, thăm trực tràng sờ thấy nhân cứng ở thùy trái, chiếm chưa tới một nửa thùy trái. Siêu âm xác nhận u khu trú trong thùy trái, chưa vượt vỏ bao.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
     },
     {
-      "id": "SURG58-A13",
-      "type": "vignette",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Phân loại u giai đoạn T3 theo TNM",
-      "bloom": "phân tích",
+      "bloom": "Apply",
+      "correct": 2,
       "difficulty": 2,
-      "source": "SURG-58 §4.1",
-      "text": "Bệnh nhân nam 67 tuổi được chụp cộng hưởng từ đa thông số (mpMRI) và sinh thiết tuyến tiền liệt. Kết quả chẩn đoán hình ảnh ghi nhận khối u tuyến tiền liệt đã phá vỡ vỏ bao và xâm lấn trực tiếp vào túi tinh hai bên, chưa xâm lấn bàng quang hay trực tràng. Giai đoạn T của bệnh nhân này là gì?",
+      "explanation": "U lan rộng hơn một nửa của một thùy nhưng chưa sang thùy bên kia, chưa vượt vỏ bao — đúng định nghĩa T2b.",
+      "id": "K07-24",
+      "option_explanations": [
+        "Sai — T2c là u xâm lấn cả hai thùy tuyến tiền liệt.",
+        "Sai — T2a là u khu trú ở 1/2 của một thùy.",
+        "Đúng — u lan rộng hơn 1/2 của một thùy nhưng chưa sang thùy bên kia.",
+        "Sai — T3a là u đã xâm lấn ra ngoài vỏ bao tuyến."
+      ],
+      "options": [
+        "Giai đoạn T2c",
+        "Giai đoạn T2a",
+        "Giai đoạn T2b",
+        "Giai đoạn T3a"
+      ],
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T2b — u lan hơn 1/2 một thùy, chưa sang thùy bên kia",
+      "text": "Nam 70 tuổi, thăm trực tràng sờ thấy nhân cứng lan rộng hơn một nửa thùy phải nhưng thùy trái hoàn toàn bình thường. Siêu âm xác nhận u chưa vượt vỏ bao.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "U xâm lấn cả hai thùy tuyến tiền liệt nhưng vẫn còn trong vỏ bao — đúng định nghĩa T2c.",
+      "id": "K07-25",
+      "option_explanations": [
+        "Sai — T2b là u chỉ lan trong một thùy, chưa sang thùy bên kia.",
+        "Đúng — u xâm lấn cả hai thùy tuyến tiền liệt, chưa vượt vỏ bao.",
+        "Sai — T3a là u đã xâm lấn ra ngoài vỏ bao tuyến.",
+        "Sai — T3b là u xâm lấn vào túi tinh."
+      ],
+      "options": [
+        "Giai đoạn T2b",
+        "Giai đoạn T2c",
+        "Giai đoạn T3a",
+        "Giai đoạn T3b"
+      ],
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T2c — u xâm lấn cả hai thùy",
+      "text": "Nam 71 tuổi, thăm trực tràng sờ thấy nhân cứng ở cả hai thùy. Siêu âm xác nhận u xâm lấn cả hai thùy nhưng vỏ bao tuyến còn nguyên vẹn.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "U đã xâm lấn ra ngoài vỏ bao một bên, túi tinh chưa bị xâm lấn — đúng định nghĩa T3a.",
+      "id": "K07-26",
+      "option_explanations": [
+        "Sai — T2c là u xâm lấn cả hai thùy nhưng vẫn còn trong vỏ bao.",
+        "Đúng — u xâm lấn ra ngoài vỏ bao tuyến tiền liệt một hoặc hai bên, chưa vào túi tinh.",
+        "Sai — T3b là u xâm lấn vào túi tinh.",
+        "Sai — T4 là u cố định hoặc xâm lấn vào cơ quan lân cận như trực tràng, cổ bàng quang."
+      ],
       "options": [
         "Giai đoạn T2c",
         "Giai đoạn T3a",
         "Giai đoạn T3b",
         "Giai đoạn T4"
       ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 4.1: T3a là u xâm lấn ra ngoài vỏ bao 1 hoặc 2 bên; T3b là u xâm lấn vào túi tinh; T4 là u cố định hoặc xâm lấn vào các cơ quan lân cận (cổ bàng quang, trực tràng...).",
-      "option_explanations": [
-        "Sai — T2c là u xâm lấn cả hai thùy nhưng u chưa vượt qua vỏ bao tuyến tiền liệt.",
-        "Sai — T3a là u xâm lấn ra ngoài vỏ bao 1 hoặc 2 bên nhưng chưa xâm lấn túi tinh.",
-        "Đúng — theo barem Mục 4.1, khối u đã xâm lấn vào túi tinh được phân loại là T3b.",
-        "Sai — T4 là u xâm lấn cơ quan lân cận: cổ bàng quang, trực tràng, cơ thắt ngoài, cơ nâng hậu môn hoặc thành chậu."
-      ]
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T3a — u xâm lấn ra ngoài vỏ bao",
+      "text": "Nam 69 tuổi, cộng hưởng từ cho thấy khối u đã xâm lấn ra ngoài vỏ bao tuyến tiền liệt ở phía trái, túi tinh chưa bị xâm lấn.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
     },
     {
-      "id": "SURG58-A14",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Phân loại khối u tiến triển T4 theo TNM",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-58 §4.1",
-      "text": "Theo hệ thống phân loại TNM trong barem, trường hợp khối u tuyến tiền liệt xâm lấn trực tiếp vào cấu trúc giải phẫu nào sau đây thì được xếp vào giai đoạn T4?",
-      "options": [
-        "Khối u xâm lấn phá vỡ vỏ bao tuyến tiền liệt một hoặc hai bên",
-        "Khối u xâm lấn vào mô liên kết và nhu mô của túi tinh",
-        "Khối u xâm lấn lan rộng chiếm trọn hai thùy tuyến tiền liệt",
-        "Khối u xâm lấn vào cổ bàng quang, trực tràng hoặc thành chậu"
-      ],
+      "bloom": "Apply",
       "correct": 3,
-      "explanation": "Theo barem Mục 4.1: T4 là khối u cố định hoặc xâm lấn vào các cơ quan lân cận: cổ bàng quang, cơ thắt ngoài, trực tràng, cơ nâng hậu môn hoặc thành chậu. T3a xâm lấn ngoài vỏ bao, T3b xâm lấn túi tinh, T2c xâm lấn 2 thùy.",
+      "difficulty": 2,
+      "explanation": "U xâm lấn vào túi tinh — đúng định nghĩa T3b.",
+      "id": "K07-27",
       "option_explanations": [
-        "Sai — xâm lấn ra ngoài vỏ bao 1 hoặc 2 bên là giai đoạn T3a.",
-        "Sai — xâm lấn vào túi tinh là giai đoạn T3b.",
-        "Sai — u xâm lấn cả hai thùy nhưng chưa vượt qua vỏ bao là giai đoạn T2c.",
-        "Đúng — theo barem Mục 4.1, u cố định hoặc xâm lấn vào cổ bàng quang, trực tràng, cơ thắt ngoài, thành chậu là T4."
-      ]
+        "Sai — T3a là u chỉ xâm lấn ra ngoài vỏ bao, chưa vào túi tinh.",
+        "Sai — T2c là u xâm lấn cả hai thùy nhưng vẫn còn trong vỏ bao.",
+        "Sai — T4 là u cố định hoặc xâm lấn vào cơ quan lân cận như trực tràng, cổ bàng quang.",
+        "Đúng — u xâm lấn vào túi tinh."
+      ],
+      "options": [
+        "Giai đoạn T3a",
+        "Giai đoạn T2c",
+        "Giai đoạn T4",
+        "Giai đoạn T3b"
+      ],
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T3b — u xâm lấn túi tinh",
+      "text": "Nam 72 tuổi, cộng hưởng từ cho thấy khối u xâm lấn vào túi tinh phải, chưa xâm lấn cơ quan lân cận khác.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
     },
     {
-      "id": "SURG58-A15",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Định nghĩa hạch bạch huyết vùng N1",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-58 §4.2",
-      "text": "Trong phẫu thuật cắt tuyến tiền liệt triệt căn và nạo vét hạch chậu, bác sĩ tiến hành lấy bỏ các nhóm hạch thuộc vùng dẫn lưu bạch huyết của tuyến tiền liệt (hạch N1). Nhóm hạch nào sau đây thuộc hạch bạch huyết vùng theo phân loại TNM trong barem?",
-      "options": [
-        "Nhóm hạch trung thất và hạch rốn phổi",
-        "Nhóm hạch sau phúc mạc quanh động mạch chủ",
-        "Nhóm hạch hố bịt và các hạch chậu trong hai bên",
-        "Nhóm hạch thượng đòn bên trái (hạch Virchow)"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 4.2: Hạch bạch huyết vùng (N1) gồm: hạch hố bịt, hạch chậu trong, hạch chậu ngoài, hạch thành chậu. Di căn hạch ngoài vùng chậu (sau phúc mạc, trung thất, thượng đòn) là M1a.",
-      "option_explanations": [
-        "Sai — hạch trung thất là hạch ngoài vùng chậu, thuộc nhóm di căn xa M1a.",
-        "Sai — hạch sau phúc mạc là hạch ngoài vùng chậu, thuộc nhóm di căn xa M1a.",
-        "Đúng — theo barem Mục 4.2, hạch hố bịt và hạch chậu trong là hạch bạch huyết vùng (N1).",
-        "Sai — hạch thượng đòn trái là hạch ngoài vùng chậu, thuộc nhóm di căn xa M1a."
-      ]
-    },
-    {
-      "id": "SURG58-A16",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Phân loại di căn xa M1a, M1b, M1c",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-58 §4.3",
-      "text": "Bệnh nhân nam 69 tuổi được chẩn đoán ung thư tuyến tiền liệt. Kết quả xạ hình xương toàn thân ghi nhận nhiều ổ tổn thương thể tạo xương (osteoblastic) rải rác tại cột sống và xương chậu. Giai đoạn di căn xa của bệnh nhân này theo hệ thống TNM trong barem là gì?",
-      "options": [
-        "Giai đoạn di căn hạch vùng (N1)",
-        "Giai đoạn di căn vào xương (M1b)",
-        "Giai đoạn di căn hạch ngoài chậu (M1a)",
-        "Giai đoạn di căn vào các tạng khác (M1c)"
-      ],
+      "bloom": "Apply",
       "correct": 1,
-      "explanation": "Theo barem Mục 4.3: M1a là di căn hạch ngoài vùng chậu; M1b là di căn vào xương (đặc biệt là di căn thể tạo xương); M1c là di căn vào các tạng khác.",
-      "option_explanations": [
-        "Sai — N1 là di căn hạch bạch huyết vùng chậu (hố bịt, chậu trong, chậu ngoài, thành chậu).",
-        "Đúng — theo barem Mục 4.3, M1b là di căn vào xương (đặc biệt là thể tạo xương - osteoblastic).",
-        "Sai — M1a là di căn hạch ngoài vùng chậu (sau phúc mạc, trung thất, thượng đòn).",
-        "Sai — M1c là di căn vào các tạng khác như phổi, gan, não, tuyến thượng thận."
-      ]
-    },
-    {
-      "id": "SURG58-A17",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Đám rối tĩnh mạch Batson và cơ chế di căn xương",
-      "bloom": "hiểu",
       "difficulty": 2,
-      "source": "SURG-58 §4.3",
-      "text": "Trong cơ chế di căn xa của ung thư tuyến tiền liệt, các tế bào ung thư có khả năng di chuyển trực tiếp lên các thân đốt sống và khung chậu mà không qua vòng tuần hoàn phổi nhờ đi qua một cấu trúc tĩnh mạch đặc biệt không có van. Đám rối tĩnh mạch đó có tên gọi là gì?",
-      "options": [
-        "Đám rối tĩnh mạch Santorini",
-        "Đám rối tĩnh mạch trực tràng",
-        "Đám rối tĩnh mạch bàng quang",
-        "Đám rối tĩnh mạch Batson"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 4.3: Tế bào ung thư theo đám rối tĩnh mạch Batson không có van di căn trực tiếp vào xương.",
+      "explanation": "Khối u cố định, xâm lấn vào trực tràng — đúng định nghĩa T4: u cố định hoặc xâm lấn vào các cơ quan lân cận như cổ bàng quang, cơ thắt ngoài, trực tràng, cơ nâng hậu môn hoặc thành chậu.",
+      "id": "K07-28",
       "option_explanations": [
-        "Sai — đám rối Santorini nằm ở mặt trước tuyến tiền liệt, không phải mạng lưới tĩnh mạch không van dẫn máu vào xương đốt sống.",
-        "Sai — đám rối tĩnh mạch trực tràng dẫn máu về hệ cửa và hệ chủ, không phải cấu trúc dẫn truyền trực tiếp vào cột sống không van.",
-        "Sai — đám rối tĩnh mạch bàng quang dẫn lưu máu từ bàng quang, có hệ thống dẫn máu thông thường.",
-        "Đúng — barem Mục 4.3 nêu rõ: tế bào ung thư theo đám rối tĩnh mạch Batson không có van di căn trực tiếp vào xương."
-      ]
+        "Sai — T2c là u xâm lấn cả hai thùy nhưng vẫn còn trong vỏ bao.",
+        "Đúng — u cố định và xâm lấn vào trực tràng, một cơ quan lân cận.",
+        "Sai — T3b là u xâm lấn vào túi tinh.",
+        "Sai — T3a là u chỉ xâm lấn ra ngoài vỏ bao, chưa vào cơ quan lân cận."
+      ],
+      "options": [
+        "Giai đoạn T2c",
+        "Giai đoạn T4",
+        "Giai đoạn T3b",
+        "Giai đoạn T3a"
+      ],
+      "source": "K07 §4.1 TNM",
+      "subtopic": "T4 — u cố định, xâm lấn cơ quan lân cận",
+      "text": "Nam 75 tuổi, thăm trực tràng thấy toàn bộ tuyến tiền liệt rắn chắc như đá, mất di động, khối u cố định và xâm lấn vào trực tràng.\nGiai đoạn T nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
     },
     {
-      "id": "SURG58-A18",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Thứ tự các vị trí xương bị di căn",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-58 §4.3",
-      "text": "Bệnh nhân nam 70 tuổi mắc ung thư tuyến tiền liệt tiến triển phàn nàn về triệu chứng đau nhức xương dai dẳng tăng nhiều về đêm. Theo thứ tự các vị trí xương bị di căn điển hình trong barem, vị trí xương nào có tần suất bị tế bào ung thư di căn đến sớm nhất (vị trí số 1)?",
-      "options": [
-        "Thân hai xương đùi",
-        "Khung xương chậu",
-        "Cột sống thắt lưng",
-        "Cột sống đoạn ngực"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 4.3, thứ tự các xương bị di căn: 1. Cột sống thắt lưng -> 2. Xương chậu -> 3. Xương đùi -> 4. Cột sống ngực -> 5. Xương sườn, xương ức -> 6. Xương sọ, xương cánh tay.",
-      "option_explanations": [
-        "Sai — xương đùi đứng hàng thứ 3 sau cột sống thắt lưng và xương chậu.",
-        "Sai — xương chậu đứng hàng thứ 2 sau cột sống thắt lưng.",
-        "Đúng — theo barem Mục 4.3, cột sống thắt lưng đứng hàng thứ 1 trong danh sách xương bị di căn.",
-        "Sai — cột sống ngực đứng hàng thứ 4."
-      ]
-    },
-    {
-      "id": "SURG58-A19",
-      "type": "concept",
-      "topic": "Phân loại TNM & Hướng di căn xương",
-      "subtopic": "Thứ tự các vị trí xương bị di căn muộn",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-58 §4.3",
-      "text": "Theo barem Mục 4.3 về tiến triển tự nhiên của ung thư tuyến tiền liệt, tế bào ung thư di căn vào hệ xương theo một trình tự điển hình gồm 6 vị trí. Dãy thứ tự nào sau đây phản ánh chính xác từ vị trí sớm nhất đến vị trí muộn nhất?",
-      "options": [
-        "Cột sống thắt lưng -> Cột sống ngực -> Xương chậu -> Xương đùi -> Xương sọ/cánh tay -> Xương sườn/ức",
-        "Xương chậu -> Cột sống thắt lưng -> Xương đùi -> Cột sống ngực -> Xương sọ/cánh tay -> Xương sườn/ức",
-        "Cột sống thắt lưng -> Xương chậu -> Xương đùi -> Cột sống ngực -> Xương sườn/ức -> Xương sọ/cánh tay",
-        "Xương đùi -> Cột sống thắt lưng -> Xương chậu -> Cột sống ngực -> Xương sườn/ức -> Xương sọ/cánh tay"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 4.3: Thứ tự các xương bị di căn: 1. Cột sống thắt lưng -> 2. Xương chậu -> 3. Xương đùi -> 4. Cột sống ngực -> 5. Xương sườn, xương ức -> 6. Xương sọ, xương cánh tay.",
-      "option_explanations": [
-        "Sai — vị trí thứ 2 là xương chậu, sau đó mới đến xương đùi rồi cột sống ngực.",
-        "Sai — vị trí thứ 1 là cột sống thắt lưng chứ không phải xương chậu.",
-        "Đúng — theo barem Mục 4.3, thứ tự chuẩn là thắt lưng -> chậu -> đùi -> ngực -> sườn/ức -> sọ/cánh tay.",
-        "Sai — xương đùi đứng ở vị trí thứ 3, không phải vị trí ban đầu."
-      ]
-    },
-    {
-      "id": "SURG58-A20",
-      "type": "concept",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Triệu chứng cơ năng theo giai đoạn",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-58 §5.1",
-      "text": "Một người đàn ông 58 tuổi đi khám sức khỏe tổng quát định kỳ, không có bất kỳ triệu chứng tiểu tiện bất thường nào. Xét nghiệm PSA máu tăng nhẹ (5,2 ng/ml) và sinh thiết phát hiện khối u nhỏ ở vùng ngoại vi tuyến tiền liệt. Đặc điểm lâm sàng cơ năng điển hình ở giai đoạn sớm này theo barem là gì?",
-      "options": [
-        "Luôn khởi phát bằng bí đái cấp tính đột ngột",
-        "Luôn xuất hiện hội chứng tắc nghẽn rầm rộ",
-        "Luôn có triệu chứng xuất tinh ra máu sớm",
-        "Hoàn toàn không có triệu chứng cơ năng"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 5.1: Giai đoạn sớm u khu trú ở vùng ngoại vi thường hoàn toàn không có triệu chứng.",
-      "option_explanations": [
-        "Sai — bí đái cấp là biến chứng khi u to hoặc chèn ép nặng đường ra bàng quang.",
-        "Sai — hội chứng tắc nghẽn chỉ xuất hiện khi khối u phát triển to chèn ép niệu đạo.",
-        "Sai — xuất tinh ra máu (hemospermia) là dấu hiệu nặng khi u đã lan rộng hoặc xâm lấn túi tinh.",
-        "Đúng — theo barem Mục 5.1, u ở vùng ngoại vi giai đoạn sớm thường hoàn toàn không có triệu chứng."
-      ]
-    },
-    {
-      "id": "SURG58-A21",
-      "type": "concept",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Phân loại hội chứng tắc nghẽn và hội chứng kích thích",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-58 §5.1",
-      "text": "Bệnh nhân nam 66 tuổi đến khám vì các rối loạn tiểu tiện xuất hiện 4 tháng nay. Khám lâm sàng phân loại các dấu hiệu thành hội chứng kích thích và hội chứng tắc nghẽn đường tiểu dưới. Dấu hiệu nào sau đây thuộc nhóm hội chứng tắc nghẽn theo barem?",
-      "options": [
-        "Tiểu đêm nhiều lần (nocturia)",
-        "Tiểu buốt và tiểu gấp liên tục",
-        "Đái ra máu đại thể toàn bãi",
-        "Tia tiểu yếu, đứt quãng, phải rặn"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 5.1: Hội chứng tắc nghẽn gồm: tiểu khó, phải rặn, tia tiểu yếu đứt quãng, tiểu són, cảm giác đi tiểu không hết bãi, bí đái cấp tính. Tiểu đêm, tiểu buốt, tiểu gấp thuộc hội chứng kích thích. Đái máu là dấu hiệu nặng.",
-      "option_explanations": [
-        "Sai — tiểu đêm nhiều lần (nocturia) thuộc hội chứng kích thích đường tiểu dưới.",
-        "Sai — tiểu buốt và tiểu gấp thuộc hội chứng kích thích đường tiểu dưới.",
-        "Sai — đái ra máu đại thể là dấu hiệu nặng của bệnh tiến triển, không phải triệu chứng thuần túy của hội chứng tắc nghẽn.",
-        "Đúng — theo barem Mục 5.1, tia tiểu yếu đứt quãng (cùng với tiểu khó, phải rặn, tiểu són) thuộc hội chứng tắc nghẽn."
-      ]
-    },
-    {
-      "id": "SURG58-A22",
-      "type": "concept",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Thăm trực tràng bằng tay (DRE)",
-      "bloom": "đánh giá",
-      "difficulty": 2,
-      "source": "SURG-58 §5.2",
-      "text": "Bác sĩ thực hiện thăm trực tràng bằng tay (DRE) cho một nam bệnh nhân 74 tuổi nghi ngờ ung thư tuyến tiền liệt. Hình ảnh sờ thấy một nhân cứng chắc đơn độc nằm trên nền mô tuyến mềm mại (thường ở thùy sau hoặc vùng ngoại vi) có ý nghĩa lâm sàng gì theo barem?",
-      "options": [
-        "Biểu hiện bình thường ở người cao tuổi",
-        "Biểu hiện điển hình của viêm cấp tính",
-        "Biểu hiện của ung thư ở giai đoạn muộn",
-        "Biểu hiện của ung thư ở giai đoạn sớm"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 5.2: Ở giai đoạn sớm, DRE có thể phát hiện một nhân cứng chắc, ranh giới rõ nằm trên nền mô tuyến mềm mại (thường ở thùy sau hoặc vùng ngoại vi). Ở giai đoạn muộn, toàn bộ tuyến to, gồ ghề, mất rãnh giữa, rắn chắc như đá.",
-      "option_explanations": [
-        "Sai — người bình thường tuyến tiền liệt mềm mại, không có nhân cứng chắc.",
-        "Sai — viêm cấp tính tuyến tiền liệt thường to, căng, rất đau tức khi chạm vào.",
-        "Sai — giai đoạn muộn DRE sờ thấy toàn bộ tuyến to, gồ ghề, mất rãnh giữa, rắn chắc như đá, mất di động.",
-        "Đúng — theo barem Mục 5.2, nhân cứng chắc trên nền mô tuyến mềm mại ở thùy sau/vùng ngoại vi là hình ảnh ung thư giai đoạn sớm."
-      ]
-    },
-    {
-      "id": "SURG58-B01",
-      "type": "concept",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Các dạng PSA trong máu và tỷ lệ",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §6.1",
-      "text": "Bệnh nhân nam 66 tuổi được chẩn đoán ung thư tuyến tiền liệt. Khi phân tích các phân đoạn kháng nguyên đặc hiệu tuyến tiền liệt trong huyết thanh, dạng nào chiếm tỷ lệ ưu thế từ 60% đến 90% nồng độ toàn phần?\nPhân đoạn chiếm tỷ lệ ưu thế này là gì?",
-      "options": [
-        "PSA tự do (fPSA)",
-        "PSA phức hợp (cPSA)",
-        "Phosphatase acid (PAP)",
-        "Phosphatase kiềm (ALP)"
-      ],
+      "bloom": "Understand",
       "correct": 1,
-      "explanation": "Theo barem, cPSA (Complexed PSA gắn với protein ức chế protease) chiếm 60 - 90% PSA trong ung thư. fPSA chiếm 10 - 40% ở người bình thường. PAP và ALP là các xét nghiệm enzym huyết thanh khác.",
+      "difficulty": 2,
+      "explanation": "Hạch bạch huyết vùng của tuyến tiền liệt gồm hạch hố bịt, hạch chậu trong, hạch chậu ngoài và hạch thành chậu; hạch sau phúc mạc, hạch trung thất và hạch thượng đòn là hạch ngoài vùng chậu, thuộc di căn xa M1a.",
+      "id": "K07-29",
       "option_explanations": [
-        "Sai — fPSA không gắn protein chiếm 10 - 40% ở người bình thường và giảm thấp trong ung thư.",
-        "Đúng — cPSA gắn protein ức chế protease chiếm 60 - 90% tổng lượng PSA ở bệnh nhân ung thư.",
-        "Sai — PAP là men phosphatase acid tuyến tiền liệt cổ điển, không phải phân đoạn của PSA.",
-        "Sai — ALP là men phosphatase kiềm tăng khi có di căn xương tạo xương."
-      ]
+        "Sai — hạch sau phúc mạc là hạch ngoài vùng chậu, không thuộc hạch vùng.",
+        "Đúng — đủ 4 nhóm hạch vùng: hố bịt, chậu trong, chậu ngoài, thành chậu.",
+        "Sai — hạch sau phúc mạc và hạch trung thất đều là hạch ngoài vùng chậu.",
+        "Sai — hạch sau phúc mạc và hạch thượng đòn đều là hạch ngoài vùng chậu."
+      ],
+      "options": [
+        "Hạch hố bịt, hạch chậu trong, hạch chậu ngoài, hạch sau phúc mạc",
+        "Hạch hố bịt, hạch chậu trong, hạch chậu ngoài và hạch thành chậu",
+        "Hạch hố bịt, hạch chậu ngoài, hạch sau phúc mạc, hạch trung thất",
+        "Hạch hố bịt, hạch chậu trong, hạch sau phúc mạc, hạch thượng đòn"
+      ],
+      "source": "K07 §4.2 Hạch vùng",
+      "subtopic": "Hạch bạch huyết vùng của tuyến tiền liệt",
+      "text": "Một phẫu thuật viên lập kế hoạch nạo vét hạch vùng trong ca cắt tuyến tiền liệt triệt căn. Ông cần liệt kê đúng các nhóm hạch bạch huyết vùng của tuyến tiền liệt.\nNhóm hạch nào sau đây liệt kê đúng các hạch vùng?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "concept"
     },
     {
-      "id": "SURG58-B02",
-      "type": "concept",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Ngưỡng tPSA sinh lý theo lứa tuổi",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §6.1",
-      "text": "Một người đàn ông 55 tuổi đến khám kiểm tra sức khỏe tổng quát định kỳ. Theo barem quy định nồng độ PSA toàn phần (tPSA) sinh lý theo lứa tuổi, giới hạn trên bình thường đối với nhóm tuổi 50 đến 59 là bao nhiêu?\nGiới hạn nồng độ tPSA bình thường cho nhóm tuổi này là bao nhiêu?",
-      "options": [
-        "Nồng độ tPSA <= 3,0 ng/ml",
-        "Nồng độ tPSA <= 2,5 ng/ml",
-        "Nồng độ tPSA <= 4,0 ng/ml",
-        "Nồng độ tPSA <= 5,0 ng/ml"
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Hạch vùng đã được đánh giá qua nạo vét và không có di căn — đúng định nghĩa N0.",
+      "id": "K07-30",
+      "option_explanations": [
+        "Sai — Nx là không đánh giá được hạch vùng, trong khi ở đây hạch đã được nạo vét và đánh giá.",
+        "Sai — M0 thuộc nhóm di căn xa, không phải phân loại hạch vùng.",
+        "Đúng — chưa di căn hạch vùng sau khi đã đánh giá.",
+        "Sai — N1 là đã có di căn hạch bạch huyết vùng."
       ],
+      "options": [
+        "Phân loại Nx",
+        "Phân loại M0",
+        "Phân loại N0",
+        "Phân loại N1"
+      ],
+      "source": "K07 §4.2 Hạch vùng",
+      "subtopic": "Nx / N0 / N1",
+      "text": "Nam 67 tuổi sau cắt tuyến tiền liệt triệt căn kèm nạo vét hạch chậu hai bên. Kết quả giải phẫu bệnh: không thấy di căn ở bất kỳ hạch vùng nào được nạo vét.\nPhân loại N nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
       "correct": 0,
-      "explanation": "Theo barem: 40 - 49 tuổi <= 2,5 ng/ml; 50 - 59 tuổi <= 3,0 ng/ml; 60 - 69 tuổi <= 4,0 ng/ml; 70 - 79 tuổi <= 5,0 ng/ml.",
+      "difficulty": 1,
+      "explanation": "Không phát hiện ổ di căn xa nào trên xạ hình xương và CT — đúng định nghĩa M0: không có di căn xa.",
+      "id": "K07-31",
       "option_explanations": [
-        "Đúng — Giới hạn nồng độ tPSA bình thường ở nhóm tuổi 50 - 59 là <= 3,0 ng/ml.",
-        "Sai — Mức <= 2,5 ng/ml là giới hạn bình thường cho nhóm 40 - 49 tuổi.",
-        "Sai — Mức <= 4,0 ng/ml là giới hạn bình thường cho nhóm 60 - 69 tuổi.",
-        "Sai — Mức <= 5,0 ng/ml là giới hạn bình thường cho nhóm 70 - 79 tuổi."
-      ]
+        "Đúng — không có di căn xa.",
+        "Sai — M1a là di căn hạch ngoài vùng chậu.",
+        "Sai — M1b là di căn vào xương.",
+        "Sai — M1c là di căn vào các tạng khác như phổi, gan, não."
+      ],
+      "options": [
+        "Phân loại M0",
+        "Phân loại M1a",
+        "Phân loại M1b",
+        "Phân loại M1c"
+      ],
+      "source": "K07 §4.3 Di căn xa",
+      "subtopic": "M0 / M1",
+      "text": "Nam 66 tuổi mới chẩn đoán ung thư tuyến tiền liệt. Xạ hình xương toàn thân và CT ngực-bụng không phát hiện ổ di căn xa nào.\nPhân loại M nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
     },
     {
-      "id": "SURG58-B03",
-      "type": "vignette",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Vùng xám PSA và tỷ lệ fPSA/tPSA",
-      "bloom": "vận dụng",
+      "bloom": "Apply",
+      "correct": 3,
       "difficulty": 2,
-      "source": "SURG-58 §6.1",
-      "text": "Bệnh nhân nam 62 tuổi đi khám kiểm tra sức khỏe, thăm trực tràng (DRE) thấy tuyến tiền liệt to đều mềm mại. Xét nghiệm nồng độ PSA toàn phần là 6,8 ng/ml (vùng xám 4 - 10 ng/ml) và tỷ lệ fPSA/tPSA đạt 11%. Bước can thiệp lâm sàng tiếp theo phù hợp nhất là gì?\nChỉ định xử trí phù hợp nhất tiếp theo là gì?",
-      "options": [
-        "Thực hiện bấm kim lấy mẫu mô",
-        "Điều trị kháng sinh theo kinh nghiệm",
-        "Theo dõi tích cực (Active Surveillance)",
-        "Cắt hai tinh hoàn ngoại khoa cấp"
+      "explanation": "Hạch sau phúc mạc và hạch thượng đòn là hạch ngoài vùng chậu — đúng định nghĩa M1a: di căn hạch ngoài vùng chậu.",
+      "id": "K07-32",
+      "option_explanations": [
+        "Sai — M0 là không có di căn xa, trong khi bệnh nhân đã có hạch di căn xa.",
+        "Sai — M1c là di căn vào các tạng khác như phổi, gan, não.",
+        "Sai — M1b là di căn vào xương.",
+        "Đúng — di căn hạch ngoài vùng chậu (sau phúc mạc, thượng đòn)."
       ],
+      "options": [
+        "Phân loại M0",
+        "Phân loại M1c",
+        "Phân loại M1b",
+        "Phân loại M1a"
+      ],
+      "source": "K07 §4.3 Di căn xa",
+      "subtopic": "M1a — di căn hạch ngoài vùng chậu",
+      "text": "Nam 73 tuổi ung thư tuyến tiền liệt, CT phát hiện hạch to ở sau phúc mạc và hạch thượng đòn, không có di căn xương hay di căn tạng.\nPhân loại M nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Di căn vào xương, đặc biệt là di căn thể tạo xương (osteoblastic) — đúng định nghĩa M1b.",
+      "id": "K07-33",
+      "option_explanations": [
+        "Sai — M1a là di căn hạch ngoài vùng chậu.",
+        "Đúng — di căn vào xương, thể tạo xương.",
+        "Sai — M0 là không có di căn xa, trong khi bệnh nhân đã có di căn xương.",
+        "Sai — M1c là di căn vào các tạng khác như phổi, gan, não."
+      ],
+      "options": [
+        "Phân loại M1a",
+        "Phân loại M1b",
+        "Phân loại M0",
+        "Phân loại M1c"
+      ],
+      "source": "K07 §4.3 Di căn xa",
+      "subtopic": "M1b — di căn xương thể tạo xương",
+      "text": "Nam 74 tuổi ung thư tuyến tiền liệt, đau lưng dai dẳng tăng về đêm. Xạ hình xương thấy nhiều ổ tăng hoạt ở cột sống thắt lưng và xương chậu, dạng di căn thể tạo xương (osteoblastic).\nPhân loại M nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Di căn vào phổi và gan — các tạng khác ngoài xương — đúng định nghĩa M1c: di căn vào các tạng khác.",
+      "id": "K07-34",
+      "option_explanations": [
+        "Sai — M0 là không có di căn xa, trong khi bệnh nhân đã có di căn tạng.",
+        "Sai — M1a là di căn hạch ngoài vùng chậu.",
+        "Sai — M1b là di căn vào xương.",
+        "Đúng — di căn vào các tạng khác (phổi, gan)."
+      ],
+      "options": [
+        "Phân loại M0",
+        "Phân loại M1a",
+        "Phân loại M1b",
+        "Phân loại M1c"
+      ],
+      "source": "K07 §4.3 Di căn xa",
+      "subtopic": "M1c — di căn tạng khác",
+      "text": "Nam 72 tuổi ung thư tuyến tiền liệt, CT phát hiện nhiều nốt di căn ở phổi và gan, không có di căn xương.\nPhân loại M nào sau đây phù hợp nhất với bệnh nhân này?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
       "correct": 0,
-      "explanation": "Trong vùng xám 4 - 10 ng/ml, nếu fPSA/tPSA < 15% (ở đây là 11%) thì nguy cơ ung thư rất cao, cần chỉ định sinh thiết tuyến tiền liệt ngay.",
-      "option_explanations": [
-        "Đúng — Với PSA trong vùng xám 4 - 10 ng/ml và tỷ lệ f/tPSA < 15%, nguy cơ ung thư rất cao, cần chỉ định sinh thiết tuyến tiền liệt ngay.",
-        "Sai — Bệnh nhân không có hội chứng nhiễm khuẩn đường tiểu để dùng kháng sinh theo dõi.",
-        "Sai — Active Surveillance chỉ áp dụng khi đã có chẩn đoán xác định ung thư nguy cơ thấp (T1-T2, u < 0,5 cm3, Gleason 2-6).",
-        "Sai — Cắt hai tinh hoàn là phác đồ ADT khi u tiến triển/di căn, không dùng khi chưa có chẩn đoán mô học."
-      ]
-    },
-    {
-      "id": "SURG58-B04",
-      "type": "calc",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Tỷ trọng PSA (PSAD)",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-58 §6.1",
-      "text": "Bệnh nhân nam 65 tuổi có nồng độ tPSA huyết thanh là 7,2 ng/ml, thể tích tuyến tiền liệt đo trên siêu âm là 30 cm³. Bác sĩ tính chỉ số tỷ trọng PSA (PSAD = tPSA / thể tích tuyến). Giá trị PSAD của bệnh nhân là bao nhiêu và ngưỡng cảnh báo nguy cơ cao cần sinh thiết theo barem là gì?\nChỉ số PSAD của bệnh nhân và ngưỡng chỉ định sinh thiết là bao nhiêu?",
-      "options": [
-        "PSAD = 0,12 ng/ml/cm³ (ngưỡng sinh thiết > 0,10)",
-        "PSAD = 0,57 ng/ml/cm³ (ngưỡng sinh thiết > 0,75)",
-        "PSAD = 0,42 ng/ml/cm³ (ngưỡng sinh thiết > 0,25)",
-        "PSAD = 0,24 ng/ml/cm³ (ngưỡng sinh thiết > 0,15)"
-      ],
-      "correct": 3,
-      "explanation": "PSAD = 7,2 / 30 = 0,24 ng/ml/cm³. Theo barem, bình thường PSAD < 0,15 ng/ml/cm³, nếu PSAD > 0,15 ng/ml/cm³ cần sinh thiết tuyến tiền liệt.",
-      "option_explanations": [
-        "Sai — 0,12 là tính sai giá trị; ngưỡng 0,10 không phải mốc barem.",
-        "Sai — 0,572 ng/ml/cm³ là giá trị trung bình ở bệnh nhân ung thư; 0,75 là mốc của tốc độ tăng PSAV.",
-        "Sai — 0,42 ng/ml/cm³ là sai kết quả tính toán; ngưỡng 0,25 không đúng chuẩn barem.",
-        "Đúng — PSAD = 7,2 / 30 = 0,24 ng/ml/cm³; theo barem nếu PSAD > 0,15 ng/ml/cm³ thì cần chỉ định sinh thiết tuyến tiền liệt."
-      ]
-    },
-    {
-      "id": "SURG58-B05",
-      "type": "concept",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Tốc độ gia tăng PSA (PSAV)",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-58 §6.1",
-      "text": "Một người đàn ông 64 tuổi có nồng độ PSA máu tăng dần được theo dõi qua 3 lần xét nghiệm trong khoảng thời gian từ 18 đến 24 tháng. Theo barem, tốc độ gia tăng nồng độ PSA (PSAV - PSA Velocity) vượt quá ngưỡng nào sau đây thì cảnh báo nguy cơ ung thư cao?\nNgưỡng PSAV cảnh báo nguy cơ ung thư cao là bao nhiêu?",
-      "options": [
-        "Tốc độ PSAV > 1,50 ng/ml/năm",
-        "Tốc độ PSAV > 0,50 ng/ml/năm",
-        "Tốc độ PSAV > 0,25 ng/ml/năm",
-        "Tốc độ PSAV > 0,75 ng/ml/năm"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem: Đánh giá tốc độ gia tăng PSA qua 3 lần thử trong 18 - 24 tháng; nếu PSAV > 0,75 ng/ml/năm thì nguy cơ ung thư cao.",
-      "option_explanations": [
-        "Sai — Mức 1,50 ng/ml/năm là mức tăng rất cao, nhưng mốc tiêu chuẩn cảnh báo là > 0,75 ng/ml/năm.",
-        "Sai — Mức 0,50 ng/ml/năm chưa đạt ngưỡng cảnh báo chuẩn theo barem.",
-        "Sai — Mức 0,25 ng/ml/năm là mức tăng thường gặp trong diễn tiến lành tính.",
-        "Đúng — Theo barem, nếu tốc độ gia tăng PSA (PSAV) > 0,75 ng/ml/năm qua 3 lần thử trong 18 - 24 tháng thì nguy cơ ung thư cao."
-      ]
-    },
-    {
-      "id": "SURG58-B06",
-      "type": "concept",
-      "topic": "Lâm sàng & Động học PSA",
-      "subtopic": "Mốc nồng độ tPSA và nguy cơ xâm lấn di căn",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-58 §6.1",
-      "text": "Bệnh nhân nam 67 tuổi đi khám có nồng độ tPSA huyết thanh là 15 ng/ml, thăm trực tràng (DRE) chưa sờ thấy rõ nhân cứng. Theo barem, nồng độ tPSA > 10 ng/ml có tỷ lệ ung thư khoảng 50% và đòi hỏi thái độ xử trí nào?\nThái độ xử trí cho tình huống này là gì?",
-      "options": [
-        "Hẹn khám kiểm tra lại sau 1 năm",
-        "Theo dõi tích cực (Active Surveillance)",
-        "Bắt buộc chỉ định sinh thiết tuyến tiền liệt",
-        "Chỉ định xạ trị ngoài phòng ngừa"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem: PSA > 10 ng/ml có khoảng 50% là ung thư, bắt buộc chỉ định sinh thiết tuyến tiền liệt bất kể kết quả thăm trực tràng ra sao.",
-      "option_explanations": [
-        "Sai — Trì hoãn 1 năm sẽ làm mất thời điểm phát hiện bệnh ở giai đoạn khu trú.",
-        "Sai — Active Surveillance chỉ đặt ra khi đã có kết quả sinh thiết xác định khối u nhỏ nguy cơ thấp.",
-        "Đúng — Barem nêu rõ: PSA > 10 ng/ml có khoảng 50% là ung thư, bắt buộc chỉ định sinh thiết tuyến tiền liệt bất kể kết quả DRE.",
-        "Sai — Xạ trị chỉ thực hiện khi có chẩn đoán mô bệnh học khẳng định ung thư."
-      ]
-    },
-    {
-      "id": "SURG58-B07",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Men máu phosphatase kiềm và PAP",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §6.2",
-      "text": "Bệnh nhân nam 70 tuổi bị ung thư tuyến tiền liệt có đau nhức cột sống thắt lưng về đêm. Xét nghiệm men máu thấy phosphatase kiềm (Alkaline Phosphatase - ALP) tăng cao rõ rệt. Xét nghiệm men ALP tăng cao phản ánh tình trạng tổn thương nào sau đây?\nTình trạng tổn thương phản ánh qua xét nghiệm này là gì?",
-      "options": [
-        "Phản ứng viêm tuyến tiền liệt cấp",
-        "Hoại tử niêm mạc bàng quang",
-        "Tổn thương suy tế bào gan cấp",
-        "Di căn xương thể tạo xương"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem: Phosphatase kiềm (ALP) tăng cao trong máu khi khối u đã di căn vào xương gây phản ứng tạo xương (osteoblastic).",
-      "option_explanations": [
-        "Sai — Viêm tuyến tiền liệt cấp làm tăng bạch cầu và CRP huyết thanh, không tăng ALP đặc hiệu.",
-        "Sai — Hoại tử niêm mạc bàng quang biểu hiện bằng đái máu, không đặc hiệu cho tăng men ALP.",
-        "Sai — Suy tế bào gan cấp làm tăng men transaminase (AST/ALT) và giảm prothrombin, không liên quan di căn tạo xương của ung thư tuyến tiền liệt.",
-        "Đúng — Theo barem, Phosphatase kiềm (ALP) tăng cao trong máu khi khối u đã di căn vào xương gây phản ứng tạo xương."
-      ]
-    },
-    {
-      "id": "SURG58-B08",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Kỹ thuật sinh thiết tuyến tiền liệt dưới TRUS",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §6.3",
-      "text": "Trong quy trình chẩn đoán xác định ung thư tuyến tiền liệt, phương pháp sinh thiết hệ thống kim dưới hướng dẫn siêu âm qua trực tràng (TRUS) theo khuyến cáo cần lấy tối thiểu bao nhiêu vị trí mẫu mô từ đáy, giữa đến đỉnh tuyến?\nSố lượng mẫu mô sinh thiết tối thiểu được khuyến cáo là bao nhiêu?",
-      "options": [
-        "Bấm 2 đến 4 vị trí mẫu mô",
-        "Bấm 20 đến 24 vị trí mẫu mô",
-        "Bấm 14 đến 18 vị trí mẫu mô",
-        "Bấm 6 đến 12 vị trí mẫu mô"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem: Kỹ thuật bấm kim sinh thiết hệ thống ít nhất 6 - 12 vị trí (mỗi thùy 3 - 6 mẫu) từ đáy, giữa đến đỉnh tuyến tiền liệt, tập trung vào vùng ngoại vi nghi ngờ.",
-      "option_explanations": [
-        "Sai — 2 đến 4 mẫu mô là quá ít, tỷ lệ âm tính giả rất cao.",
-        "Sai — 20 đến 24 mẫu mô là kỹ thuật sinh thiết bão hòa (saturation biopsy), không phải mốc tối thiểu ban đầu.",
-        "Sai — 14 đến 18 mẫu mô là số lượng mở rộng ở một số trung tâm sinh thiết lại lần 2, không phải số lượng tối thiểu cơ bản theo barem.",
-        "Đúng — Barem nêu rõ: Kỹ thuật sinh thiết hệ thống lấy ít nhất 6 - 12 vị trí (mỗi thùy 3 - 6 mẫu)."
-      ]
-    },
-    {
-      "id": "SURG58-B09",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Hình ảnh ung thư trên TRUS và mpMRI",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-58 §6.4",
-      "text": "Bệnh nhân nam 63 tuổi nghi ngờ ung thư tuyến tiền liệt được chỉ định siêu âm qua trực tràng (TRUS) và chụp cộng hưởng từ đa thông số (mpMRI). Đặc điểm hình ảnh điển hình của khối u trên TRUS và thang điểm mpMRI nghi ngờ ác tính cao là gì?\nĐặc điểm hình ảnh tổn thương điển hình là gì?",
-      "options": [
-        "Vùng tăng âm và PI-RADS 1-2",
-        "Vùng giảm âm và PI-RADS 4-5",
-        "Bóng cản âm và PI-RADS 1-2",
-        "Vùng đồng âm và PI-RADS 2-3"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem: Trên TRUS khối u biểu hiện bằng vùng giảm âm ở vùng ngoại vi (chiếm 70%); trên mpMRI tổn thương nghi ngờ ác tính cao được xếp loại PI-RADS 4 - 5.",
-      "option_explanations": [
-        "Sai — Vùng chuyển tiếp tăng âm và PI-RADS 1-2 là biểu hiện của mô tuyến phì đại lành tính.",
-        "Đúng — Theo barem: TRUS thấy vùng giảm âm ở vùng ngoại vi (chiếm 70%) và mpMRI xếp PI-RADS 4-5 nghi ngờ ác tính cao.",
-        "Sai — Bóng cản âm kèm bóng lưng là hình ảnh của sỏi vôi hóa tuyến tiền liệt.",
-        "Sai — Vùng đồng âm và PI-RADS 2-3 biểu thị tổn thương nguy cơ ác tính thấp hoặc không rõ ràng."
-      ]
-    },
-    {
-      "id": "SURG58-B10",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Xạ hình xương và PET-CT",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §6.4",
-      "text": "Bệnh nhân nam 71 tuổi bị ung thư tuyến tiền liệt giai đoạn tiến triển, có nồng độ PSA > 20 ng/ml và đau nhức vùng chậu. Để phát hiện sớm các ổ di căn xương thể tạo xương (osteoblastic), phương pháp chẩn đoán hình ảnh chuyên biệt được chỉ định là gì?\nPhương pháp chẩn đoán hình ảnh chuyên biệt được chỉ định là gì?",
-      "options": [
-        "Xạ hình xương sử dụng Technetium-99m",
-        "Chụp X-quang khung chậu thẳng",
-        "Siêu âm Doppler màu hệ tiết niệu",
-        "Chụp niệu đồ tĩnh mạch đường tiểu (UIV)"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem: Xạ hình xương toàn thân (Bone Scintigraphy) dùng Technetium-99m để phát hiện sớm các ổ di căn xương thể tạo xương.",
-      "option_explanations": [
-        "Đúng — Theo barem, xạ hình xương toàn thân dùng Technetium-99m phát hiện sớm các ổ di căn xương thể tạo xương.",
-        "Sai — X-quang quy ước chỉ phát hiện khi tổn thương mất khoáng lớn, độ nhạy kém hơn xạ hình xương.",
-        "Sai — Siêu âm Doppler không đánh giá được các tổn thương cấu trúc xương sâu.",
-        "Sai — UIV dùng đánh giá hình thái và chức năng bài xuất đài bể thận niệu quản, không khảo sát di căn xương."
-      ]
-    },
-    {
-      "id": "SURG58-B11",
-      "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Chẩn đoán phân biệt với sỏi tuyến tiền liệt",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-58 §7",
-      "text": "Bệnh nhân nam 68 tuổi đi khám vì tiểu khó. Thăm trực tràng sờ thấy một vị trí cứng chắc ở tuyến tiền liệt nghi ngờ ác tính. Tuy nhiên, kết quả siêu âm qua trực tràng phát hiện tổn thương tăng âm kèm bóng lưng rõ rệt phía sau. Chẩn đoán phù hợp nhất với đặc điểm hình ảnh siêu âm này là gì?\nChẩn đoán phù hợp nhất với hình ảnh siêu âm này là gì?",
-      "options": [
-        "Ung thư tuyến tiền liệt giai đoạn sớm",
-        "Tăng sản lành tính tuyến tiền liệt (BPH)",
-        "Sỏi vôi hóa tuyến tiền liệt",
-        "Ổ áp xe tuyến tiền liệt hoại tử"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem mục Chẩn đoán phân biệt: Sỏi tuyến tiền liệt trên siêu âm thấy bóng cản âm kèm bóng lưng rõ rệt (có thể sờ thấy cứng trên DRE gây nhầm lẫn).",
-      "option_explanations": [
-        "Sai — Ung thư trên TRUS biểu hiện điển hình là vùng giảm âm ngoại vi, không có bóng lưng.",
-        "Sai — BPH biểu hiện nốt phì đại vùng chuyển tiếp, rãnh giữa còn, không có bóng lưng vôi hóa.",
-        "Đúng — Theo barem, sỏi tuyến tiền liệt có hình ảnh siêu âm điển hình là bóng cản âm kèm bóng lưng rõ rệt.",
-        "Sai — Áp xe biểu hiện ổ trống âm hoặc dịch hóa thành dày không đều, bệnh cảnh sốt nhiễm trùng rầm rộ."
-      ]
-    },
-    {
-      "id": "SURG58-B12",
-      "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Chẩn đoán phân biệt với viêm tuyến tiền liệt",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-58 §7",
-      "text": "Bệnh nhân nam 54 tuổi nhập viện vì sốt cao, tiểu buốt rát dữ dội, nước tiểu đục nhiều bạch cầu. Khám thấy tuyến tiền liệt sưng to và đau tức dữ dội khi chạm vào. Xét nghiệm PSA máu tăng 8,5 ng/ml. Thái độ xử trí và theo dõi nồng độ PSA thích hợp nhất cho bệnh nhân này là gì?\nThái độ xử trí thích hợp nhất tiếp theo là gì?",
-      "options": [
-        "Bấm kim sinh thiết TRUS ngay",
-        "Điều trị kháng sinh rồi thử lại PSA",
-        "Cắt tuyến tiền liệt triệt căn",
-        "Hóa trị phác đồ Docetaxel"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục Chẩn đoán phân biệt: Viêm tuyến tiền liệt cấp/mạn có tuyến đau tức nóng sốt, bạch cầu niệu cao, PSA có thể tăng thoáng qua và trở về bình thường sau khi điều trị kháng sinh ổn định.",
-      "option_explanations": [
-        "Sai — Sinh thiết khi đang viêm cấp tính có nguy cơ gây nhiễm khuẩn huyết nặng.",
-        "Đúng — Điều trị kháng sinh giải quyết đợt viêm cấp, sau đó định lượng lại PSA huyết thanh.",
-        "Sai — Cắt triệt căn chỉ áp dụng khi đã có chẩn đoán mô học ung thư khu trú T1-T2.",
-        "Sai — Docetaxel là thuốc hóa chất dành cho ung thư kháng cắt tinh hoàn (CRPC)."
-      ]
-    },
-    {
-      "id": "SURG58-B13",
-      "type": "concept",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Theo dõi tích cực (Active Surveillance)",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-58 §8.2",
-      "text": "Bệnh nhân nam 74 tuổi, tiền sử bệnh mạch vành, được phát hiện ung thư tuyến tiền liệt có thể tích khối u nhỏ (< 0,5 cm³), điểm Gleason là 5 (3+2), nồng độ tPSA là 5,2 ng/ml. Chiến lược quản lý bệnh tối ưu được barem khuyến cáo cho bệnh nhân này là gì?\nChiến lược điều trị tối ưu được khuyến cáo là gì?",
-      "options": [
-        "Phẫu thuật cắt tuyến tiền liệt triệt căn",
-        "Theo dõi tích cực và chờ đợi (Active Surveillance)",
-        "Hóa trị phác đồ Docetaxel + Prednisone",
-        "Cắt hai tinh hoàn ngoại khoa cấp"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem: Theo dõi tích cực (Active Surveillance) chỉ định cho bệnh nhân cao tuổi (> 70 tuổi) hoặc có bệnh nội khoa nặng, u thể tích nhỏ (< 0,5 cm³), Gleason thấp (2 - 6), PSA < 10 ng/ml. Theo dõi định kỳ PSA mỗi 3 - 6 tháng.",
-      "option_explanations": [
-        "Sai — Phẫu thuật triệt căn ưu tiên cho bệnh nhân còn trẻ, kỳ vọng sống trên 10 năm.",
-        "Đúng — Theo barem: Bệnh nhân > 70 tuổi có bệnh nội khoa nặng, u < 0,5 cm³, Gleason <= 6, PSA < 10 ng/ml chỉ định Theo dõi tích cực.",
-        "Sai — Docetaxel dành cho ung thư giai đoạn kháng cắt tinh hoàn (CRPC).",
-        "Sai — Cắt tinh hoàn áp dụng cho bệnh nhân giai đoạn tiến triển tại chỗ hoặc di căn xa (M1)."
-      ]
-    },
-    {
-      "id": "SURG58-B14",
-      "type": "concept",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Phẫu thuật cắt tuyến tiền liệt triệt căn",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-58 §8.2",
-      "text": "Phẫu thuật cắt toàn bộ tuyến tiền liệt triệt căn (Radical Prostatectomy) kèm nạo vét hạch chậu hai bên ở bệnh nhân giai đoạn khu trú T1-T2, Gleason <= 7 mang lại tỷ lệ sống không bệnh sau 10 năm theo barem đạt khoảng bao nhiêu?\nTỷ lệ sống không bệnh sau 10 năm đạt khoảng bao nhiêu?",
-      "options": [
-        "Tỷ lệ sống không bệnh đạt 70% - 85%",
-        "Tỷ lệ sống không bệnh đạt 30% - 45%",
-        "Tỷ lệ sống không bệnh đạt 50% - 60%",
-        "Tỷ lệ sống không bệnh đạt 90% - 95%"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem mục Phẫu thuật cắt toàn bộ tuyến tiền liệt triệt căn: Tỷ lệ sống không bệnh sau 10 năm đạt 70% - 85%. Biến chứng muộn thường gặp nhất là đái rỉ và rối loạn cương dương.",
-      "option_explanations": [
-        "Đúng — Theo barem, tỷ lệ sống không bệnh sau 10 năm sau mổ triệt căn đạt 70% - 85%.",
-        "Sai — 30% - 45% là tỷ lệ ở nhóm giai đoạn tiến triển hoặc u tái phát.",
-        "Sai — 50% - 60% thấp hơn kết quả điều trị triệt căn chuẩn.",
-        "Sai — 90% là tỷ lệ điều trị khỏi chung nếu phát hiện rất sớm u còn khu trú trong vỏ bao tuyến."
-      ]
-    },
-    {
-      "id": "SURG58-B15",
-      "type": "concept",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Xạ trị và phẫu thuật áp lạnh",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §8.2",
-      "text": "Trong điều trị ung thư tuyến tiền liệt khu trú bằng xạ trị, liều xạ trị chiếu ngoài (EBRT) và hai loại đồng vị phóng xạ sử dụng trong cấy hạt vào lòng tuyến (Brachytherapy) được ghi nhận trong barem là gì?\nLiều EBRT và hạt phóng xạ cấy chuẩn xác là gì?",
-      "options": [
-        "EBRT liều 70 - 78 Gy; hạt phóng xạ Iod-125 và Palladium-103",
-        "EBRT liều 80 - 85 Gy; hạt phóng xạ Samarium-153 và Lutetium",
-        "EBRT liều 50 - 55 Gy; hạt phóng xạ Coban-60 và Strontium-89",
-        "EBRT liều 60 - 65 Gy; hạt phóng xạ Technetium-99m và Iridi"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem: Xạ trị chiếu ngoài (EBRT) chiếu liều cao 70 - 78 Gy; Cấy hạt phóng xạ vào lòng tuyến (Brachytherapy) cấy các hạt Iod-125 hoặc Palladium-103.",
-      "option_explanations": [
-        "Đúng — Theo barem: EBRT chiếu liều 70 - 78 Gy; Brachytherapy cấy hạt Iod-125 hoặc Palladium-103.",
-        "Sai — Liều 80 - 85 Gy vượt quá ngưỡng an toàn; Samarium-153 chỉ dùng xạ giảm đau di căn xương.",
-        "Sai — Liều 50 - 55 Gy là quá thấp; Coban-60 và Strontium-89 không dùng cấy hạt tuyến tiền liệt.",
-        "Sai — Technetium-99m dùng ghi hình xạ hình xương, không dùng cấy xạ trị trong mô."
-      ]
-    },
-    {
-      "id": "SURG58-B16",
-      "type": "concept",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Liệu pháp cắt tinh hoàn ngoại khoa",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-58 §8.2",
-      "text": "Bệnh nhân nam 75 tuổi bị ung thư tuyến tiền liệt di căn xương chậu được chỉ định cắt bỏ hai tinh hoàn ngoại khoa (Bilateral Orchiectomy). Phương pháp này giúp hạ nồng độ Testosterone máu xuống mức thiến (< 50 ng/dL) sau khoảng thời gian bao lâu?\nThời gian hạ testosterone máu về mức thiến là bao lâu?",
-      "options": [
-        "Hạ Testosterone < 50 ng/dL sau 3 - 6 tháng",
-        "Hạ Testosterone < 50 ng/dL sau 2 - 3 tuần",
-        "Hạ Testosterone < 50 ng/dL sau 1 - 2 tháng",
-        "Hạ Testosterone < 50 ng/dL sau 24 giờ"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem: Cắt bỏ hai tinh hoàn ngoại khoa là phương pháp đơn giản, hiệu quả nhanh, làm hạ Testosterone máu xuống nồng độ thiến (< 50 ng/dL) sau 24 giờ.",
-      "option_explanations": [
-        "Sai — 3 - 6 tháng là thời gian đánh giá đáp ứng thoái lui khối u và xét nghiệm PSA theo dõi.",
-        "Sai — Khoảng 2 - 3 tuần là thời gian cần thiết khi dùng thuốc đồng vận LHRH (như Goserelin).",
-        "Sai — 1 - 2 tháng là khoảng thời gian thuốc tiêm phóng thích chậm đạt đỉnh ức chế tuyến yên ổn định.",
-        "Đúng — Phẫu thuật cắt 2 tinh hoàn ngoại khoa hạ Testosterone máu xuống mức thiến (< 50 ng/dL) nhanh chóng chỉ sau 24 giờ."
-      ]
-    },
-    {
-      "id": "SURG58-B17",
-      "type": "vignette",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Đồng vận LHRH và hiện tượng bùng phát flare-up",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-58 §8.2",
-      "text": "Bệnh nhân nam 71 tuổi bị ung thư tuyến tiền liệt di căn xương cột sống thắt lưng được chỉ định tiêm thuốc đồng vận LHRH (Goserelin). Để ngăn ngừa hiện tượng bùng phát triệu chứng nguy hiểm ban đầu (flare-up) do tăng tiết testosterone thoảng qua, biện pháp bắt buộc cần phối hợp là gì?\nBiện pháp bắt buộc cần phối hợp trong 2 đến 3 tuần đầu là gì?",
-      "options": [
-        "Phối hợp hóa trị Docetaxel + Prednisone",
-        "Uống thuốc kháng androgen che phủ (Bicalutamide)",
-        "Chỉ định xạ trị ngoài toàn thân liều cao",
-        "Cắt hai tinh hoàn ngoại khoa phối hợp"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem: Thuốc đồng vận LHRH ban đầu gây tăng tiết Testosterone thoáng qua, do đó cần dùng thuốc kháng androgen (như Bicalutamide, Flutamide) che phủ phòng ngừa hiệu ứng bùng phát 'flare-up' trong 2 - 3 tuần đầu.",
-      "option_explanations": [
-        "Sai — Docetaxel + Prednisone là phác đồ cho ung thư giai đoạn kháng cắt tinh hoàn (CRPC), không dùng che flare-up.",
-        "Đúng — Theo barem, cần dùng thuốc kháng androgen (Bicalutamide, Flutamide) che phủ trong 2 - 3 tuần đầu để ngăn chặn đợt tăng tiết bùng phát.",
-        "Sai — Xạ trị ngoài chiếu tại chỗ u hoặc ổ di căn đau, không dùng xạ toàn thân để che phủ tác dụng phụ của hormone.",
-        "Sai — Cắt hai tinh hoàn ngoại khoa đã làm giảm testosterone trực tiếp sau 24h, không cần phối hợp đồng vận LHRH."
-      ]
-    },
-    {
-      "id": "SURG58-B18",
-      "type": "concept",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Hóa trị và thuốc thế hệ mới trong CRPC",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-58 §8.2",
-      "text": "Bệnh nhân nam 70 tuổi bị ung thư tuyến tiền liệt tiến triển sang giai đoạn kháng cắt tinh hoàn (CRPC). Phác đồ hóa chất kết hợp chuẩn và các thuốc nội tiết thế hệ mới được barem ghi nhận cho giai đoạn này là gì?\nPhác đồ hóa chất kết hợp và thuốc nội tiết thế hệ mới là gì?",
-      "options": [
-        "Cisplatin + Etoposide kết hợp Flutamide",
-        "5-Fluorouracil + Folinic acid kết hợp Goserelin",
-        "Docetaxel + Prednisone kết hợp Abiraterone",
-        "Doxorubicin + Cyclophosphamide kết hợp Bicalutamide"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem mục Điều trị hóa chất và kháng cắt tinh hoàn (CRPC): Sử dụng hóa chất phác đồ phối hợp chứa Docetaxel kết hợp Prednisone (hoặc Cabazitaxel); các thuốc nội tiết thế hệ mới gồm Abiraterone acetate và Enzalutamide.",
-      "option_explanations": [
-        "Sai — Cisplatin + Etoposide dùng trong ung thư phổi tế bào nhỏ hoặc u thần kinh nội tiết.",
-        "Sai — 5-FU và Folinic acid là phác đồ điều trị ung thư biểu mô đại trực tràng.",
-        "Đúng — Theo barem: Giai đoạn CRPC dùng Docetaxel kết hợp Prednisone (hoặc Cabazitaxel) và các thuốc thế hệ mới Abiraterone hoặc Enzalutamide.",
-        "Sai — Doxorubicin + Cyclophosphamide là phác đồ điều trị ung thư tuyến vú."
-      ]
-    },
-    {
-      "id": "SURG58-B19",
-      "type": "vignette",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Xử trí biến chứng vô niệu chèn ép niệu quản",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-58 §8.2",
-      "text": "Bệnh nhân nam 73 tuổi bị ung thư tuyến tiền liệt tiến triển tại chỗ (T4N1M0) xâm lấn bàng quang đè bẹp hai niệu quản, dẫn đến vô niệu và suy thận cấp tắc nghẽn sau thận. Biện pháp can thiệp cấp cứu ưu tiên hàng đầu theo barem là gì?\nBiện pháp can thiệp cấp cứu ưu tiên hàng đầu là gì?",
-      "options": [
-        "Chạy thận nhân tạo chu kỳ và tiêm Furosemid",
-        "Đặt thông Double J hoặc mở thông thận qua da",
-        "Mổ mở cấp cứu cắt toàn bộ bàng quang",
-        "Truyền thuốc ức chế hủy xương Zoledronic acid"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem mục Xử trí biến chứng cấp tính: Vô niệu / Suy thận do u xâm lấn đè bẹp hai niệu quản: Đặt ống thông niệu quản ngược dòng (sonde Double J) hoặc mở thông thận qua da tối thiểu dẫn lưu nước tiểu.",
-      "option_explanations": [
-        "Sai — Lợi tiểu Furosemid chống chỉ định khi đang tắc nghẽn cơ học hoàn toàn sau thận.",
-        "Đúng — Theo barem: Đặt thông niệu quản ngược dòng (sonde Double J) hoặc mở thông thận qua da tối thiểu dẫn lưu nước tiểu giải áp.",
-        "Sai — Mổ mở cắt bàng quang triệt căn trong tình trạng suy thận cấp có nguy cơ tử vong chu phẫu rất cao.",
-        "Sai — Zoledronic acid là thuốc ức chế hủy xương trị đau xương, có độc tính trên thận nên chống chỉ định khi suy thận cấp."
-      ]
-    },
-    {
-      "id": "SURG58-B20",
-      "type": "vignette",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Cấp cứu chèn ép tủy sống do di căn cột sống",
-      "bloom": "đánh giá",
       "difficulty": 3,
-      "source": "SURG-58 §8.2",
-      "text": "Bệnh nhân nam 69 tuổi bị ung thư tuyến tiền liệt di căn xương, đột ngột xuất hiện tê bì hai chân tăng nhanh, liệt vận động hai chi dưới và bí tiểu. MRI phát hiện khối u di căn đốt sống ngực Th10 gây xẹp đốt chèn ép tủy cấp. Phác đồ xử trí cấp cứu khẩn cấp trong vòng 24 - 48 giờ để tránh liệt vĩnh viễn là gì?\nPhác đồ xử trí cấp cứu khẩn cấp là gì?",
+      "explanation": "Tế bào ung thư theo đám rối tĩnh mạch Batson không có van di căn trực tiếp vào xương cột sống mà không cần qua phổi — giải thích vì sao có di căn xương cột sống trong khi phổi bình thường.",
+      "id": "K07-35",
+      "option_explanations": [
+        "Đúng — đám rối tĩnh mạch Batson không van cho tế bào ung thư đi thẳng tới xương cột sống, bỏ qua phổi.",
+        "Sai — cột sống không nằm kề trực tiếp tuyến tiền liệt để xâm lấn liên tục qua mô kề.",
+        "Sai — đường bạch huyết vùng chậu dẫn tới hạch vùng, không giải thích di căn xương cột sống.",
+        "Sai — đường máu động mạch qua phổi phải đi qua phổi trước khi tới xương."
+      ],
       "options": [
-        "Truyền Zoledronic acid và tập phục hồi chức năng",
-        "Đặt sonde tiểu Foley và cho uống canxi bổ sung",
-        "Dexamethasone liều cao phối hợp giải ép hoặc xạ trị",
-        "Cắt hai tinh hoàn ngoại khoa và theo dõi tại nhà"
+        "Đám rối tĩnh mạch Batson không van",
+        "Xâm lấn trực tiếp qua mô kề liên tục",
+        "Đường bạch huyết tới hạch vùng chậu",
+        "Đường máu động mạch phải qua phổi"
+      ],
+      "source": "K07 §4.3 Hướng di căn xương",
+      "subtopic": "Di căn xương theo đám rối tĩnh mạch Batson",
+      "text": "Nam 71 tuổi ung thư tuyến tiền liệt, đau cột sống thắt lưng dai dẳng tăng về đêm, xạ hình xương thấy ổ di căn ở cột sống thắt lưng nhưng phổi hoàn toàn bình thường.\nĐường di căn nào sau đây giải thích đúng nhất vì sao xương cột sống bị di căn mà phổi không bị?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Thứ tự các xương bị di căn thường gặp: cột sống thắt lưng, xương chậu, xương đùi, cột sống ngực, xương sườn/xương ức, xương sọ/xương cánh tay — nên ba vị trí đầu theo đúng thứ tự là cột sống thắt lưng → xương chậu → xương đùi.",
+      "id": "K07-36",
+      "option_explanations": [
+        "Sai — xương chậu không đứng trước cột sống thắt lưng trong thứ tự di căn.",
+        "Đúng — cột sống thắt lưng, rồi xương chậu, rồi xương đùi là ba vị trí đầu theo thứ tự thường gặp.",
+        "Sai — xương đùi không đứng trước xương chậu và cột sống thắt lưng trong thứ tự di căn.",
+        "Sai — xương đùi không đứng trước xương chậu trong thứ tự di căn."
+      ],
+      "options": [
+        "Xương chậu → cột sống thắt lưng → xương đùi",
+        "Cột sống thắt lưng → xương chậu → xương đùi",
+        "Xương đùi → xương chậu → cột sống thắt lưng",
+        "Cột sống thắt lưng → xương đùi → xương chậu"
+      ],
+      "source": "K07 §4.3 Hướng di căn xương",
+      "subtopic": "Thứ tự các xương thường bị di căn",
+      "text": "Một bệnh nhân ung thư tuyến tiền liệt có di căn xương. Bác sĩ muốn biết thứ tự các xương thường bị di căn để ưu tiên khảo sát.\nThứ tự nào sau đây đúng với thứ tự di căn xương thường gặp?",
+      "topic": "Phân loại TNM & Di căn xương",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Giai đoạn sớm, u khu trú ở vùng ngoại vi thường hoàn toàn không có triệu chứng — vì vậy bệnh nhân vẫn đi tiểu bình thường dù đã có ung thư.",
+      "id": "K07-37",
+      "option_explanations": [
+        "Sai — u xâm lấn ra ngoài vỏ bao là giai đoạn tiến triển, thường đã có triệu chứng.",
+        "Sai — tắc nghẽn niệu đạo gây tiểu khó, tia tiểu yếu, thậm chí bí đái.",
+        "Sai — di căn vào xương cột sống gây đau xương dai dẳng tăng về đêm.",
+        "Đúng — giai đoạn sớm, u khu trú ở vùng ngoại vi thường hoàn toàn không có triệu chứng."
+      ],
+      "options": [
+        "U đã xâm lấn ra ngoài vỏ bao",
+        "U đã gây tắc nghẽn niệu đạo",
+        "U đã di căn vào xương cột sống",
+        "U còn khu trú ở vùng ngoại vi"
+      ],
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "subtopic": "Giai đoạn sớm u khu trú vùng ngoại vi không triệu chứng",
+      "text": "Nam 58 tuổi đi khám sức khỏe định kỳ, không than phiền gì về tiểu tiện. Thăm trực tràng bình thường, PSA 5,2 ng/ml. Sinh thiết phát hiện ung thư biểu mô tuyến khu trú ở vùng ngoại vi.\nBệnh nhân hỏi vì sao đã có ung thư mà ông vẫn đi tiểu hoàn toàn bình thường; điều nào sau đây giải thích đúng nhất?",
+      "topic": "Lâm sàng & DRE",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Tiểu khó phải rặn, tia tiểu yếu đứt quãng, cảm giác đi tiểu không hết bãi và bí đái cấp tính là hội chứng tắc nghẽn đường tiểu dưới.",
+      "id": "K07-38",
+      "option_explanations": [
+        "Sai — hội chứng kích thích gồm tiểu nhiều lần, tiểu đêm nhiều lần, tiểu buốt, tiểu gấp.",
+        "Đúng — tiểu khó phải rặn, tia tiểu yếu đứt quãng, đi tiểu không hết bãi, bí đái cấp là hội chứng tắc nghẽn đường tiểu dưới.",
+        "Sai — đau xương do di căn biểu hiện bằng đau xương dai dẳng tăng về đêm.",
+        "Sai — chèn ép tủy sống cấp biểu hiện bằng yếu liệt hai chi dưới hoặc bí tiểu do chèn ép tủy."
+      ],
+      "options": [
+        "Hội chứng kích thích đường tiểu",
+        "Hội chứng tắc nghẽn đường tiểu dưới",
+        "Hội chứng đau xương do di căn",
+        "Hội chứng chèn ép tủy sống cấp"
+      ],
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "subtopic": "Hội chứng tắc nghẽn đường tiểu dưới",
+      "text": "Nam 69 tuổi đến khám vì tiểu khó phải rặn, tia tiểu yếu đứt quãng, cảm giác đi tiểu không hết bãi và có lần bí đái cấp tính.\nCác triệu chứng trên thuộc hội chứng nào sau đây?",
+      "topic": "Lâm sàng & DRE",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Tiểu nhiều lần, tiểu đêm nhiều lần, tiểu buốt và tiểu gấp không nhịn được là hội chứng kích thích; tia tiểu yếu thuộc hội chứng tắc nghẽn nhưng không đổi bản chất của nhóm triệu chứng được hỏi.",
+      "id": "K07-39",
+      "option_explanations": [
+        "Sai — chèn ép tủy biểu hiện bằng yếu liệt hai chi dưới hoặc bí tiểu do chèn ép tủy.",
+        "Sai — di căn xương biểu hiện bằng đau xương dai dẳng tăng về đêm.",
+        "Sai — hội chứng tắc nghẽn gồm tiểu khó phải rặn, tia tiểu yếu đứt quãng, bí đái; tiểu đêm và tiểu gấp không thuộc nhóm này.",
+        "Đúng — tiểu đêm nhiều lần và tiểu gấp là thành phần của hội chứng kích thích."
+      ],
+      "options": [
+        "Hội chứng chèn ép tủy",
+        "Hội chứng di căn xương",
+        "Hội chứng tắc nghẽn",
+        "Hội chứng kích thích"
+      ],
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "subtopic": "Hội chứng kích thích",
+      "text": "Nam 67 tuổi đến khám vì tiểu nhiều lần trong ngày, thức dậy tiểu đêm nhiều lần, tiểu buốt và tiểu gấp không nhịn được; đồng thời tia tiểu cũng yếu hơn trước.\nTriệu chứng tiểu đêm nhiều lần và tiểu gấp thuộc hội chứng nào sau đây?",
+      "topic": "Lâm sàng & DRE",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Đái ra máu và máu trong tinh dịch (hemospermia) được barem xếp vào các dấu hiệu nặng của ung thư tuyến tiền liệt.",
+      "id": "K07-40",
+      "option_explanations": [
+        "Sai — tăng sản lành tính có tuyến to đều, mềm mại, rãnh giữa còn; không đặc trưng bởi đái máu hay máu trong tinh dịch.",
+        "Đúng — đái ra máu và máu trong tinh dịch là dấu hiệu nặng của ung thư tuyến tiền liệt.",
+        "Sai — giai đoạn sớm, u khu trú ở vùng ngoại vi thường hoàn toàn không có triệu chứng.",
+        "Sai — viêm tuyến tiền liệt cấp có tuyến đau tức nóng sốt, bạch cầu niệu cao."
+      ],
+      "options": [
+        "Dấu hiệu của tăng sản lành tính tuyến",
+        "Dấu hiệu nặng của ung thư tuyến tiền liệt",
+        "Triệu chứng sớm thường gặp của bệnh",
+        "Biểu hiện của viêm tuyến tiền liệt cấp"
+      ],
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "subtopic": "Đái máu và máu trong tinh dịch — dấu hiệu nặng",
+      "text": "Nam 70 tuổi đến khám vì đái ra máu và có máu trong tinh dịch, kèm tiểu khó nhiều tháng nay. Thăm trực tràng sờ thấy tuyến tiền liệt to, cứng chắc.\nĐái ra máu và máu trong tinh dịch ở bệnh nhân này có ý nghĩa nào sau đây?",
+      "topic": "Lâm sàng & DRE",
+      "type": "vignette"
+    },
+    {
+      "id": "K07-41",
+      "type": "vignette",
+      "topic": "Lâm sàng & DRE",
+      "subtopic": "Đau rát buốt khi xuất tinh — dấu hiệu nặng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "text": "Nam giới 67 tuổi đến khám vì tiểu khó, tia tiểu yếu kéo dài 3 tháng. Gần đây ông đau rát buốt mỗi lần xuất tinh và có lần không xuất tinh được.\nBước xử trí phù hợp nhất lúc này là gì?",
+      "options": [
+        "Khám DRE và định lượng PSA ngay",
+        "Cho kháng sinh rồi hẹn tái khám",
+        "Cho thuốc chẹn alpha rồi theo dõi",
+        "Trấn an và hẹn khám lại sau 1 năm"
+      ],
+      "correct": 0,
+      "explanation": "Đau rát buốt khi xuất tinh hoặc mất khả năng xuất tinh là dấu hiệu nặng của ung thư tuyến tiền liệt (K07 §5.1), nên cần đánh giá ung thư bằng thăm trực tràng (DRE) và định lượng PSA ngay thay vì chỉ điều trị triệu chứng đường tiểu.",
+      "option_explanations": [
+        "Đúng: dấu hiệu nặng cần đánh giá ung thư ngay bằng DRE và PSA.",
+        "Kháng sinh phù hợp với viêm tuyến tiền liệt (tuyến đau tức, sốt, bạch cầu niệu cao), không phải dấu hiệu nặng này.",
+        "Thuốc chẹn alpha chỉ giảm triệu chứng tắc nghẽn của phì đại lành tính, bỏ sót dấu hiệu nặng.",
+        "Trấn an và hẹn lại sau 1 năm bỏ qua dấu hiệu nặng cần đánh giá ung thư."
+      ]
+    },
+    {
+      "id": "K07-42",
+      "type": "vignette",
+      "topic": "Lâm sàng & DRE",
+      "subtopic": "Đau xương dai dẳng tăng về đêm — di căn xương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "text": "Nam giới 72 tuổi đã được chẩn đoán ung thư tuyến tiền liệt. Ba tháng nay ông đau xương vùng thắt lưng và xương chậu dai dẳng, đau tăng rõ về đêm, không có chấn thương. Thuốc giảm đau thông thường ít có tác dụng.\nBước tiếp theo phù hợp nhất để xác định nguyên nhân đau xương là gì?",
+      "options": [
+        "Chụp xạ hình xương toàn thân",
+        "Cho morphin giảm đau rồi theo dõi",
+        "Chụp X-quang thường quy cột sống",
+        "Định lượng lại PSA trong máu"
+      ],
+      "correct": 0,
+      "explanation": "Đau xương dai dẳng tăng về đêm là dấu hiệu gợi ý di căn xương (K07 §5.1); xạ hình xương toàn thân bằng Technetium-99m phát hiện sớm các ổ di căn xương thể tạo xương (K07 §6.4).",
+      "option_explanations": [
+        "Đúng: xạ hình xương là xét nghiệm phát hiện sớm di căn xương thể tạo xương.",
+        "Morphin là thuốc giảm đau cho di căn xương đã xác định, không phải bước chẩn đoán nguyên nhân đau.",
+        "X-quang thường quy kém nhạy với ổ di căn xương sớm hơn xạ hình xương.",
+        "Định lượng lại PSA không xác định được vị trí hay sự có mặt của ổ di căn xương."
+      ]
+    },
+    {
+      "id": "K07-43",
+      "type": "vignette",
+      "topic": "Lâm sàng & DRE",
+      "subtopic": "Yếu liệt chi dưới, bí tiểu — chèn ép tủy sống cấp",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "text": "Nam giới 74 tuổi có ung thư tuyến tiền liệt đã di căn xương. Hai ngày nay ông yếu dần hai chân, đi lại khó khăn, đồng thời bí tiểu hoàn toàn. Ông vẫn tỉnh táo, không sốt.\nXử trí ưu tiên nhất lúc này là gì?",
+      "options": [
+        "Đặt sonde tiểu rồi hẹn tái khám sau 1 tuần",
+        "Cho kháng sinh chống viêm tuyến tiền liệt",
+        "Cho thuốc giảm đau rồi theo dõi tại nhà",
+        "Đánh giá và xử trí chèn ép tủy sống cấp cứu"
+      ],
+      "correct": 3,
+      "explanation": "Yếu liệt hai chi dưới kèm bí tiểu ở bệnh nhân ung thư tuyến tiền liệt di căn xương là dấu hiệu nặng của chèn ép tủy sống cấp (K07 §5.1), cần đánh giá và xử trí cấp cứu để tránh liệt vĩnh viễn.",
+      "option_explanations": [
+        "Chỉ đặt sonde tiểu rồi hẹn lại sau 1 tuần bỏ qua chèn ép tủy sống đang tiến triển.",
+        "Viêm tuyến tiền liệt gây tuyến đau tức, sốt và bạch cầu niệu cao, không gây yếu liệt hai chân.",
+        "Giảm đau rồi theo dõi tại nhà bỏ qua dấu hiệu thần kinh cấp cần xử trí khẩn.",
+        "Đúng: yếu liệt chi dưới kèm bí tiểu là chèn ép tủy sống cấp, ưu tiên xử trí cấp cứu."
+      ]
+    },
+    {
+      "id": "K07-44",
+      "type": "vignette",
+      "topic": "Lâm sàng & DRE",
+      "subtopic": "Đau nhức vô cớ vùng chậu, thắt lưng, hông, đùi",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §5.1 Triệu chứng cơ năng",
+      "text": "Nam giới 70 tuổi đến khám vì đau nhức âm ỉ vùng thắt lưng, xương chậu, hông và đùi đã 2 tháng, không rõ nguyên nhân, không chấn thương, không sốt. Ông cũng tiểu khó và tiểu đêm 3–4 lần.\nChẩn đoán nào phù hợp nhất với bệnh nhân này?",
+      "options": [
+        "Viêm khớp háng hai bên mạn tính",
+        "Bệnh gout mạn tính có hạt tophi",
+        "Thoái hóa cột sống thắt lưng nặng",
+        "Ung thư tuyến tiền liệt di căn xương"
+      ],
+      "correct": 3,
+      "explanation": "Đau nhức vô cớ vùng xương chậu, thắt lưng, hông và đùi là dấu hiệu nặng của ung thư tuyến tiền liệt (K07 §5.1); kết hợp với triệu chứng đường tiểu dưới ở nam giới 70 tuổi, chẩn đoán phù hợp nhất là ung thư tuyến tiền liệt di căn xương.",
+      "option_explanations": [
+        "Viêm khớp háng gây đau tại khớp háng, không giải thích đau thắt lưng, xương chậu và triệu chứng đường tiểu.",
+        "Gout mạn gây đau khớp từng cơn với hạt tophi, không gây đau âm ỉ lan tỏa nhiều vùng xương kèm tiểu khó.",
+        "Thoái hóa cột sống gây đau thắt lưng nhưng không giải thích đau lan khắp vùng chậu, hông, đùi kèm tiểu khó.",
+        "Đúng: đau nhức vô cớ nhiều vùng xương kèm triệu chứng đường tiểu dưới gợi ý ung thư tuyến tiền liệt di căn xương."
+      ]
+    },
+    {
+      "id": "K07-45",
+      "type": "vignette",
+      "topic": "Lâm sàng & DRE",
+      "subtopic": "DRE — thăm khám cốt tử bắt buộc",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "K07 §5.2 Thăm trực tràng bằng tay (DRE)",
+      "text": "Nam giới 65 tuổi đến khám vì tiểu khó, tia tiểu yếu. PSA toàn phần của ông là 6 ng/ml. Bác sĩ chưa thăm trực tràng cho ông.\nThăm khám nào cần thực hiện ngay trước khi quyết định bước tiếp theo?",
+      "options": [
+        "Siêu âm qua trực tràng (TRUS)",
+        "Sinh thiết tuyến tiền liệt ngay",
+        "Định lượng lại PSA sau 6 tháng",
+        "Thăm trực tràng bằng tay (DRE)"
+      ],
+      "correct": 3,
+      "explanation": "Thăm trực tràng bằng tay (DRE) là thăm khám lâm sàng cốt tử, bắt buộc trong ung thư tuyến tiền liệt (K07 §5.2); phải thực hiện trước khi quyết định sinh thiết hay theo dõi.",
+      "option_explanations": [
+        "TRUS hướng dẫn sinh thiết và khảo sát vỏ bao, nhưng không thay thế DRE trong thăm khám lâm sàng ban đầu.",
+        "Sinh thiết là tiêu chuẩn vàng chẩn đoán xác định, nhưng chưa phải bước ngay khi còn thiếu thăm khám DRE bắt buộc.",
+        "Hẹn định lượng lại PSA sau 6 tháng bỏ qua thăm khám DRE bắt buộc ở bệnh nhân có PSA tăng.",
+        "Đúng: DRE là thăm khám cốt tử bắt buộc, phải làm trước khi quyết định bước tiếp theo."
+      ]
+    },
+    {
+      "id": "K07-46",
+      "type": "vignette",
+      "topic": "Lâm sàng & DRE",
+      "subtopic": "DRE giai đoạn sớm — nhân cứng chắc trên nền mô mềm",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §5.2 Thăm trực tràng bằng tay (DRE)",
+      "text": "Nam giới 62 tuổi đi khám sức khỏe định kỳ. Thăm trực tràng sờ thấy một nhân cứng chắc, ranh giới rõ, nằm trên nền mô tuyến mềm mại ở thùy sau tuyến tiền liệt. Tuyến không to toàn bộ, rãnh giữa còn rõ.\nNhận định phù hợp nhất về phát hiện này là gì?",
+      "options": [
+        "Tăng sản lành tính tuyến tiền liệt",
+        "Sỏi tuyến tiền liệt đơn thuần",
+        "Ung thư tuyến tiền liệt giai đoạn sớm",
+        "Viêm tuyến tiền liệt cấp tính"
       ],
       "correct": 2,
-      "explanation": "Theo barem: Chèn ép tủy sống cấp cần dùng Dexamethasone liều cao khẩn cấp kết hợp phẫu thuật giải ép cột sống hoặc xạ trị cấp cứu trong vòng 24 - 48 giờ để tránh liệt vĩnh viễn.",
+      "explanation": "Giai đoạn sớm, DRE có thể phát hiện một nhân cứng chắc, ranh giới rõ nằm trên nền mô tuyến mềm mại, thường ở thùy sau hoặc vùng ngoại vi (K07 §5.2).",
       "option_explanations": [
-        "Sai — Zoledronic acid không giải ép được chèn ép thần kinh cơ học cấp tính.",
-        "Sai — Đặt sonde tiểu chỉ giải quyết triệu chứng bí tiểu tạm thời, không ngăn được liệt tủy vĩnh viễn.",
-        "Đúng — Barem chỉ định: Dexamethasone liều cao khẩn cấp kết hợp phẫu thuật giải ép cột sống hoặc xạ trị cấp cứu trong vòng 24 - 48 giờ.",
-        "Sai — Cắt tinh hoàn đơn thuần không giải áp kịp thời khối chèn ép tủy trong thời gian vàng 24 - 48 giờ."
+        "Phì đại lành tính làm tuyến to đều, mềm mại, rãnh giữa còn, không có nhân cứng chắc khu trú.",
+        "Sỏi tuyến tiền liệt thấy bóng cản âm kèm bóng lưng rõ trên siêu âm, không phải nhân cứng chắc sờ được qua DRE.",
+        "Đúng: nhân cứng chắc, ranh giới rõ trên nền mô mềm là hình ảnh DRE của ung thư giai đoạn sớm.",
+        "Viêm tuyến tiền liệt cấp làm tuyến đau tức, nóng sốt kèm bạch cầu niệu cao, không phải nhân cứng chắc đơn độc."
       ]
     },
     {
-      "id": "SURG58-B21",
-      "type": "concept",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Độ tuổi và nội dung chương trình tầm soát",
-      "bloom": "hiểu",
+      "id": "K07-47",
+      "type": "vignette",
+      "topic": "Lâm sàng & DRE",
+      "subtopic": "DRE giai đoạn muộn — tuyến rắn như đá, mất rãnh giữa",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-58 §9",
-      "text": "Trong chương trình tầm soát phát hiện sớm ung thư tuyến tiền liệt định kỳ, nhóm đối tượng nào có chỉ định bắt đầu tầm soát sớm từ 40 đến 45 tuổi và quy trình khám định kỳ hàng năm bao gồm những nội dung gì?\nĐối tượng tầm soát sớm từ 40 - 45 tuổi và quy trình định kỳ hàng năm là gì?",
+      "source": "K07 §5.2 Thăm trực tràng bằng tay (DRE)",
+      "text": "Nam giới 76 tuổi đến khám vì bí đái và đau xương. Thăm trực tràng thấy toàn bộ tuyến tiền liệt to, gồ ghề, mất rãnh giữa, rắn chắc như đá, mất di động, u lan ra ngoài vỏ bao.\nNhận định phù hợp nhất về phát hiện này là gì?",
       "options": [
-        "Người có bố/anh em mắc bệnh; khám gồm DRE, PSA máu và TRUS",
-        "Người hút thuốc lá; khám gồm siêu âm ổ bụng và chụp X-quang",
-        "Mọi nam giới sau 50 tuổi; khám chỉ gồm xét nghiệm máu lắng",
-        "Người có tiền sử sỏi tiết niệu; khám gồm chụp xạ hình xương"
+        "Sỏi tuyến tiền liệt nhiều viên",
+        "Ung thư tuyến tiền liệt giai đoạn muộn",
+        "Tăng sản lành tính tuyến tiền liệt",
+        "Viêm tuyến tiền liệt mạn tính"
       ],
-      "correct": 0,
-      "explanation": "Theo barem mục Phòng bệnh và tầm soát: Tầm soát áp dụng cho mọi nam giới từ 50 tuổi trở lên (hoặc từ 40 - 45 tuổi nếu có bố/anh em trai mắc ung thư tuyến tiền liệt). Khám định kỳ gồm DRE, PSA và TRUS khi có bất thường.",
+      "correct": 1,
+      "explanation": "Giai đoạn muộn, DRE thấy toàn bộ tuyến to, gồ ghề, mất rãnh giữa, rắn chắc như đá, mất di động và u lan rộng ra ngoài vỏ bao vào vùng đáy bàng quang, túi tinh (K07 §5.2).",
       "option_explanations": [
-        "Đúng — Nam giới có bố hoặc anh em trai mắc ung thư tuyến tiền liệt cần tầm soát sớm từ 40 - 45 tuổi; quy trình định kỳ gồm DRE, xét nghiệm PSA máu và TRUS khi có bất thường.",
-        "Sai — Hút thuốc lá là yếu tố nguy cơ của ung thư phổi và bàng quang, không phải tiêu chuẩn hạ tuổi tầm soát ung thư tuyến tiền liệt.",
-        "Sai — Mọi nam giới từ 50 tuổi là mốc tầm soát thông thường và xét nghiệm máu lắng không có giá trị tầm soát.",
-        "Sai — Tiền sử sỏi tiết niệu không phải chỉ định hạ tuổi tầm soát và xạ hình xương không dùng để tầm soát."
+        "Sỏi tuyến tiền liệt thấy bóng cản âm trên siêu âm, không làm toàn bộ tuyến rắn như đá và mất di động.",
+        "Đúng: tuyến to, gồ ghề, mất rãnh giữa, rắn như đá, mất di động là hình ảnh DRE của ung thư giai đoạn muộn.",
+        "Phì đại lành tính làm tuyến to đều, mềm mại, rãnh giữa còn, không rắn như đá hay mất di động.",
+        "Viêm tuyến tiền liệt mạn không làm toàn bộ tuyến rắn như đá, mất rãnh giữa và mất di động."
       ]
     },
     {
-      "id": "SURG58-B22",
+      "id": "K07-48",
       "type": "concept",
-      "topic": "Điều trị (Khu trú, Nội tiết ADT, CRPC, Cấp cứu) & Tầm soát",
-      "subtopic": "Dinh dưỡng phòng bệnh và chất chống oxy hóa",
-      "bloom": "nhớ",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Sinh lý PSA — làm loãng tinh dịch",
+      "bloom": "Understand",
       "difficulty": 1,
-      "source": "SURG-58 §9",
-      "text": "Theo khuyến nghị về dinh dưỡng và lối sống lành mạnh trong barem nhằm hỗ trợ giảm thiểu nguy cơ mắc ung thư tuyến tiền liệt, hoạt chất chống oxy hóa Lycopene có nhiều trong nguồn thực phẩm nào sau đây?\nNguồn thực phẩm giàu hoạt chất này được khuyến nghị là gì?",
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Một sinh viên hỏi vì sao PSA lại có mặt trong máu dù PSA là sản phẩm của tuyến tiền liệt. Giảng viên yêu cầu nêu đúng sinh lý của PSA.\nCâu trả lời nào sau đây đúng về PSA?",
       "options": [
-        "Cà chua chín, đậu nành và nước trà xanh",
-        "Mỡ động vật và các loại thịt đỏ nấu chín",
-        "Các sản phẩm từ bơ và sữa béo nguyên kem",
-        "Đồ uống có cồn và các loại thực phẩm cay nóng"
+        "Vận chuyển testosterone vào trong tế bào ung thư",
+        "Kích thích sản xuất tinh trùng ở trong tinh hoàn",
+        "Làm loãng tinh dịch, bình thường ít lọt vào máu",
+        "Co bóp cơ trơn tuyến tiền liệt khi xuất tinh"
+      ],
+      "correct": 2,
+      "explanation": "PSA là glycoprotein do tế bào biểu mô ống tuyến của tuyến tiền liệt tiết ra, có chức năng làm loãng tinh dịch; bình thường chỉ một lượng rất nhỏ lọt vào tuần hoàn (K07 §6.1).",
+      "option_explanations": [
+        "PSA không vận chuyển testosterone; testosterone tác động lên tế bào u qua thụ thể androgen.",
+        "PSA không kích thích sản xuất tinh trùng; tinh trùng được sản xuất ở tinh hoàn.",
+        "Đúng: PSA làm loãng tinh dịch và bình thường chỉ một lượng rất nhỏ lọt vào tuần hoàn.",
+        "PSA không co bóp tuyến tiền liệt; co bóp là chức năng của cơ trơn tuyến."
+      ]
+    },
+    {
+      "id": "K07-49",
+      "type": "concept",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Cơ chế PSA tăng gấp 10 lần khi ung thư",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Một nam giới 66 tuổi có tuyến tiền liệt thể tích bình thường nhưng PSA máu cao gấp khoảng 10 lần so với người bình thường cùng tuổi. Ông không có viêm tuyến tiền liệt hay can thiệp niệu đạo gần đây.\nCơ chế nào giải thích mức PSA máu cao như vậy?",
+      "options": [
+        "Tuyến yên tăng tiết kích thích tuyến",
+        "Thận giảm đào thải PSA khỏi máu",
+        "Tuyến tiền liệt tăng sinh làm nhiều tế bào hơn",
+        "Ung thư phá vỡ hàng rào cấu trúc tuyến"
+      ],
+      "correct": 3,
+      "explanation": "Tế bào ung thư phá vỡ hàng rào cấu trúc làm giải phóng lượng lớn PSA vào máu, gấp 10 lần so với mô bình thường (K07 §6.1).",
+      "option_explanations": [
+        "Barem không nêu tuyến yên tăng tiết là cơ chế gây tăng PSA máu ở ung thư tuyến tiền liệt.",
+        "Barem không nêu thận giảm đào thải PSA là cơ chế gây tăng PSA máu.",
+        "Tăng sinh lành tính làm tuyến to lên nhưng không phải cơ chế barem nêu cho mức PSA tăng gấp 10 lần.",
+        "Đúng: ung thư phá vỡ hàng rào cấu trúc nên PSA ồ ạt vào máu, gấp 10 lần mô bình thường."
+      ]
+    },
+    {
+      "id": "K07-50",
+      "type": "calc",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "tPSA = cPSA + fPSA",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Kết quả xét nghiệm PSA của một bệnh nhân nam 64 tuổi ghi: PSA phức hợp (cPSA) 4,0 ng/ml và PSA tự do (fPSA) 2,0 ng/ml.\nPSA toàn phần (tPSA) của bệnh nhân này là bao nhiêu?",
+      "options": [
+        "2 ng/ml",
+        "4 ng/ml",
+        "6 ng/ml",
+        "8 ng/ml"
+      ],
+      "correct": 2,
+      "explanation": "PSA toàn phần bằng PSA phức hợp cộng PSA tự do: tPSA = 4,0 + 2,0 = 6,0 ng/ml (K07 §6.1).",
+      "option_explanations": [
+        "2 ng/ml chỉ bằng fPSA, chưa cộng cPSA.",
+        "4 ng/ml chỉ bằng cPSA, chưa cộng fPSA.",
+        "Đúng: tPSA = cPSA + fPSA = 4,0 + 2,0 = 6,0 ng/ml.",
+        "8 ng/ml là cộng cPSA hai lần thay vì cộng cPSA với fPSA."
+      ]
+    },
+    {
+      "id": "K07-51",
+      "type": "concept",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "cPSA chiếm 60–90% PSA trong ung thư",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Một bệnh nhân nam 70 tuổi được chẩn đoán ung thư tuyến tiền liệt. Xét nghiệm phân tích các dạng PSA trong máu cho thấy phần lớn PSA ở dạng gắn với protein ức chế protease.\nDạng PSA nào chiếm phần lớn trong trường hợp này?",
+      "options": [
+        "Phosphatase acid (PAP)",
+        "PSA toàn phần (tPSA)",
+        "PSA phức hợp (cPSA)",
+        "PSA tự do (fPSA)"
+      ],
+      "correct": 2,
+      "explanation": "cPSA là PSA phức hợp gắn với protein ức chế protease (α1-antichymotrypsin, α2-macroglobulin), chiếm 60–90% PSA trong ung thư (K07 §6.1).",
+      "option_explanations": [
+        "PAP là chất đánh dấu cổ điển khác, độ nhạy kém hơn PSA, không phải dạng của PSA.",
+        "tPSA là tổng của cPSA và fPSA, không phải một dạng riêng chiếm phần lớn.",
+        "Đúng: cPSA gắn protein ức chế protease và chiếm 60–90% PSA trong ung thư.",
+        "fPSA là dạng tự do không gắn protein, chỉ chiếm 10–40% ở người bình thường."
+      ]
+    },
+    {
+      "id": "K07-52",
+      "type": "concept",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "fPSA chiếm 10–40% ở người bình thường",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Một nam giới 45 tuổi khỏe mạnh, không có bệnh tuyến tiền liệt, được định lượng các dạng PSA trong máu để tham khảo.\nTỉ lệ PSA tự do (fPSA) trong máu của người bình thường thường nằm trong khoảng nào?",
+      "options": [
+        "Dưới 10%",
+        "10–40%",
+        "45–55%",
+        "60–90%"
+      ],
+      "correct": 1,
+      "explanation": "fPSA là PSA dạng tự do không gắn protein, chiếm 10–40% ở người bình thường (K07 §6.1).",
+      "option_explanations": [
+        "Dưới 10% thấp hơn khoảng fPSA của người bình thường trong barem.",
+        "Đúng: fPSA chiếm 10–40% ở người bình thường.",
+        "45–55% không phải khoảng fPSA của người bình thường trong barem.",
+        "60–90% là tỉ lệ cPSA trong ung thư, không phải tỉ lệ fPSA ở người bình thường."
+      ]
+    },
+    {
+      "id": "K07-53",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Ngưỡng PSA bình thường theo lứa tuổi",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Bốn nam giới đến khám tầm soát, đều không có triệu chứng đường tiểu và thăm trực tràng bình thường. Nồng độ PSA toàn phần của họ như sau.\nNgười nào sau đây có nồng độ PSA còn trong giới hạn bình thường theo lứa tuổi?",
+      "options": [
+        "Nam 55 tuổi, PSA 3,5 ng/ml",
+        "Nam 65 tuổi, PSA 4,5 ng/ml",
+        "Nam 45 tuổi, PSA 2,0 ng/ml",
+        "Nam 75 tuổi, PSA 5,5 ng/ml"
+      ],
+      "correct": 2,
+      "explanation": "Ngưỡng PSA toàn phần bình thường theo tuổi (K07 §6.1): 40–49 tuổi ≤2,5; 50–59 tuổi ≤3,0; 60–69 tuổi ≤4,0; 70–79 tuổi ≤5,0 ng/ml. Chỉ người 45 tuổi với PSA 2,0 ng/ml còn trong giới hạn; 3,5 vượt 3,0 ở tuổi 55; 4,5 vượt 4,0 ở tuổi 65; 5,5 vượt 5,0 ở tuổi 75.",
+      "option_explanations": [
+        "PSA 3,5 ng/ml vượt ngưỡng ≤3,0 ng/ml của nhóm 50–59 tuổi.",
+        "PSA 4,5 ng/ml vượt ngưỡng ≤4,0 ng/ml của nhóm 60–69 tuổi.",
+        "Đúng: PSA 2,0 ng/ml còn trong ngưỡng ≤2,5 ng/ml của nhóm 40–49 tuổi.",
+        "PSA 5,5 ng/ml vượt ngưỡng ≤5,0 ng/ml của nhóm 70–79 tuổi."
+      ]
+    },
+    {
+      "id": "K07-54",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PSA <4 ng/ml — bình thường, nguy cơ <10%",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Nam giới 58 tuổi đi khám tầm soát. PSA toàn phần của ông là 2,8 ng/ml, thăm trực tràng bình thường, không có triệu chứng đường tiểu.\nBước tiếp theo phù hợp nhất là gì?",
+      "options": [
+        "Định lượng lại PSA sau 1 tháng",
+        "Sinh thiết tuyến tiền liệt ngay",
+        "Chụp cộng hưởng từ đa thông số",
+        "Theo dõi định kỳ theo tầm soát"
+      ],
+      "correct": 3,
+      "explanation": "Nam 58 tuổi: ngưỡng PSA theo tuổi (50–59 tuổi) là ≤3,0 ng/ml; PSA 2,8 ng/ml nằm trong ngưỡng theo tuổi và dưới mốc chung <4 ng/ml, nguy cơ ung thư <10% (K07 §6.1), nên theo dõi định kỳ theo chương trình tầm soát thay vì sinh thiết hay chụp cộng hưởng từ.",
+      "option_explanations": [
+        "Định lượng lại PSA sau 1 tháng không thay đổi quyết định khi PSA đang trong ngưỡng bình thường.",
+        "Sinh thiết bắt buộc khi PSA >10 ng/ml, không phải khi PSA còn trong ngưỡng bình thường.",
+        "Cộng hưởng từ đa thông số đánh giá tổn thương nghi ngờ theo PI-RADS, chưa cần khi PSA bình thường và DRE bình thường.",
+        "Đúng: PSA 2,8 ng/ml nằm trong ngưỡng theo tuổi (≤3,0 ng/ml ở 50–59 tuổi) và dưới mốc chung <4 ng/ml, nguy cơ ung thư <10%, nên theo dõi định kỳ."
+      ]
+    },
+    {
+      "id": "K07-55",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Vùng xám PSA 4–10 ng/ml — chỉ số phụ trợ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Nam giới 62 tuổi đến khám vì tiểu đêm 2 lần. PSA toàn phần của ông là 7,0 ng/ml, thăm trực tràng bình thường.\nBước tiếp theo phù hợp nhất là gì?",
+      "options": [
+        "Trấn an và hẹn khám lại sau 1 năm",
+        "Sinh thiết tuyến tiền liệt ngay",
+        "Tính thêm các chỉ số phụ trợ",
+        "Định lượng lại PSA sau 3 tháng"
+      ],
+      "correct": 2,
+      "explanation": "PSA 4–10 ng/ml là vùng xám, khoảng 20–25% trường hợp là ung thư, cần áp dụng thêm các chỉ số phụ trợ (tỉ lệ fPSA/tPSA, PSAD, PSAV) trước khi quyết định sinh thiết (K07 §6.1).",
+      "option_explanations": [
+        "Trấn an và hẹn lại sau 1 năm bỏ qua nguy cơ ung thư 20–25% của vùng xám.",
+        "Sinh thiết bắt buộc khi PSA >10 ng/ml; ở vùng xám cần chỉ số phụ trợ trước.",
+        "Đúng: PSA trong vùng xám cần thêm các chỉ số phụ trợ để quyết định có sinh thiết hay không.",
+        "Định lượng lại PSA sau 3 tháng chỉ lặp lại con số trong vùng xám mà không thêm chỉ số phụ trợ."
+      ]
+    },
+    {
+      "id": "K07-56",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "fPSA/tPSA <15% sinh thiết ngay (§6.1)",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Nam giới 64 tuổi có PSA toàn phần 6,5 ng/ml, thăm trực tràng bình thường. Tỉ lệ fPSA/tPSA của ông là 12%.\nBước tiếp theo phù hợp nhất là gì?",
+      "options": [
+        "Điều trị như phì đại lành tính",
+        "Sinh thiết tuyến tiền liệt ngay",
+        "Định lượng lại PSA sau 1 năm",
+        "Hẹn tái khám và theo dõi PSA 6 tháng"
+      ],
+      "correct": 1,
+      "explanation": "Tỉ lệ fPSA/tPSA <15% thì nguy cơ ung thư rất cao, cần chỉ định sinh thiết ngay; tỉ lệ >25% mới thường là u phì đại lành tính (K07 §6.1).",
+      "option_explanations": [
+        "Tỉ lệ fPSA/tPSA >25% mới thường là phì đại lành tính; 12% thì ngược lại.",
+        "Đúng: fPSA/tPSA 12% <15% nên nguy cơ ung thư rất cao, cần sinh thiết ngay.",
+        "Định lượng lại PSA sau 1 năm trì hoãn sinh thiết khi nguy cơ ung thư rất cao.",
+        "Theo dõi PSA 6 tháng bỏ qua nguy cơ ung thư rất cao khi fPSA/tPSA chỉ 12%."
+      ]
+    },
+    {
+      "id": "K07-57",
+      "type": "calc",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PSAD >0,15 cần sinh thiết",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Nam giới 66 tuổi có PSA toàn phần 6,0 ng/ml, thăm trực tràng bình thường. Siêu âm đo thể tích tuyến tiền liệt của ông là 30 cm³.\nBước tiếp theo phù hợp nhất là gì?",
+      "options": [
+        "Theo dõi PSA sau 6 tháng",
+        "Điều trị phì đại lành tính",
+        "Chụp xạ hình xương toàn thân",
+        "Sinh thiết tuyến tiền liệt"
+      ],
+      "correct": 3,
+      "explanation": "Tỷ trọng PSA (PSAD) bằng tPSA chia thể tích tuyến: 6,0/30 = 0,20 ng/ml/cm³, vượt ngưỡng 0,15 nên cần sinh thiết (K07 §6.1).",
+      "option_explanations": [
+        "Theo dõi PSA sau 6 tháng bỏ qua PSAD 0,20 đã vượt ngưỡng sinh thiết 0,15.",
+        "Điều trị như phì đại lành tính bỏ qua PSAD đã vượt ngưỡng sinh thiết.",
+        "Xạ hình xương dùng để phát hiện di căn xương, không phải bước tiếp theo khi PSAD vượt ngưỡng.",
+        "Đúng: PSAD = 6,0/30 = 0,20 > 0,15 nên cần sinh thiết."
+      ]
+    },
+    {
+      "id": "K07-58",
+      "type": "calc",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PSAD ung thư cao hơn BPH — quyết định sinh thiết",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Bốn nam giới đều có PSA toàn phần trong vùng xám và thăm trực tràng bình thường. Thể tích tuyến tiền liệt của họ khác nhau.\nNgười nào sau đây có tỷ trọng PSA (PSAD) phù hợp nhất với ung thư tuyến tiền liệt hơn là phì đại lành tính?",
+      "options": [
+        "PSA 6 ng/ml, tuyến 40 cm³",
+        "PSA 9 ng/ml, tuyến 16 cm³",
+        "PSA 10 ng/ml, tuyến 45 cm³",
+        "PSA 5 ng/ml, tuyến 25 cm³"
+      ],
+      "correct": 1,
+      "explanation": "PSAD bằng tPSA chia thể tích tuyến: 5/25 = 0,20; 6/40 = 0,15; 9/16 ≈ 0,56; 10/45 ≈ 0,22 ng/ml/cm³. Giá trị ≈0,56 gần mức trung bình ở bệnh nhân ung thư trong barem (0,572) và cao rõ so với mức ở tăng sản lành tính (khoảng 0,218), nên ủng hộ ung thư hơn và cần sinh thiết (K07 §6.1).",
+      "option_explanations": [
+        "PSAD = 6/40 = 0,15, đúng ngưỡng bình thường, không ủng hộ ung thư.",
+        "Đúng: PSAD = 9/16 ≈ 0,56, gần mức trung bình ở ung thư (0,572) và cao rõ so với mức ở tăng sản lành tính (~0,218).",
+        "PSAD = 10/45 ≈ 0,22, gần mức ở tăng sản lành tính hơn là mức ở ung thư.",
+        "PSAD = 5/25 = 0,20, gần mức ở tăng sản lành tính hơn là mức ở ung thư."
+      ]
+    },
+    {
+      "id": "K07-59",
+      "type": "calc",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PSAV >0,75 ng/ml/năm",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Nam giới 63 tuổi được theo dõi PSA trong 24 tháng với 3 lần thử: 3,0 ng/ml, rồi 4,2 ng/ml, rồi 5,4 ng/ml. Thăm trực tràng của ông bình thường.\nNhận định phù hợp nhất về tốc độ tăng PSA của bệnh nhân này là gì?",
+      "options": [
+        "Tăng PSA do phì đại lành tính đơn thuần",
+        "Tăng PSA do viêm tuyến tiền liệt cấp",
+        "Nguy cơ ung thư cao, cần sinh thiết",
+        "Tốc độ tăng PSA trong giới hạn bình thường"
+      ],
+      "correct": 2,
+      "explanation": "Tốc độ gia tăng PSA (PSAV) tính qua 3 lần thử trong 18–24 tháng: (5,4 − 3,0)/2 năm = 1,2 ng/ml/năm, vượt ngưỡng 0,75 ng/ml/năm nên nguy cơ ung thư cao (K07 §6.1).",
+      "option_explanations": [
+        "PSAV vượt ngưỡng không giải thích được bằng phì đại lành tính đơn thuần.",
+        "Viêm tuyến tiền liệt cấp gây tuyến đau tức, sốt và PSA tăng thoáng qua rồi trở về bình thường sau kháng sinh, không phải tăng đều qua 24 tháng.",
+        "Đúng: PSAV = 1,2 ng/ml/năm > 0,75 nên nguy cơ ung thư cao, cần sinh thiết.",
+        "PSAV 1,2 ng/ml/năm đã vượt ngưỡng 0,75, không còn trong giới hạn bình thường."
+      ]
+    },
+    {
+      "id": "K07-60",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PSA >10 ng/ml bắt buộc sinh thiết bất kể DRE",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Kháng nguyên đặc hiệu tuyến tiền liệt (PSA)",
+      "text": "Nam giới 68 tuổi đi khám tầm soát. PSA toàn phần của ông là 14 ng/ml, nhưng thăm trực tràng hoàn toàn bình thường, tuyến mềm mại, không sờ thấy nhân.\nBước tiếp theo phù hợp nhất là gì?",
+      "options": [
+        "Định lượng lại PSA sau 3 tháng",
+        "Chỉ siêu âm qua trực tràng (TRUS)",
+        "Sinh thiết tuyến tiền liệt ngay",
+        "Trấn an và theo dõi định kỳ"
+      ],
+      "correct": 2,
+      "explanation": "PSA >10 ng/ml thì khoảng 50% là ung thư, bắt buộc chỉ định sinh thiết tuyến tiền liệt bất kể kết quả thăm trực tràng ra sao (K07 §6.1).",
+      "option_explanations": [
+        "Định lượng lại PSA trì hoãn sinh thiết bắt buộc khi PSA đã >10 ng/ml.",
+        "Chỉ siêu âm qua trực tràng không thay thế sinh thiết khi PSA >10 ng/ml.",
+        "Đúng: PSA >10 ng/ml bắt buộc sinh thiết bất kể DRE bình thường.",
+        "Trấn an và theo dõi bỏ qua chỉ định sinh thiết bắt buộc khi PSA >10 ng/ml."
+      ]
+    },
+    {
+      "id": "K07-61",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PSA >20 ng/ml: phá vỡ vỏ bao hoặc di căn hạch/xương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Ý nghĩa lâm sàng của các mốc nồng độ PSA",
+      "text": "Nam 68 tuổi đến khám vì tiểu khó kéo dài. Thăm trực tràng thấy tuyến tiền liệt to, cứng, mất rãnh giữa. Xét nghiệm PSA toàn phần 32 ng/ml, chưa có di căn xương trên lâm sàng.\nVới mức PSA này, nhận định nào sau đây phù hợp nhất về mức độ lan rộng của u?",
+      "options": [
+        "U đã phá vỡ vỏ bao hoặc di căn",
+        "U còn khu trú hoàn toàn trong tuyến",
+        "U chỉ khu trú ở một nửa thùy",
+        "U chưa vượt qua vỏ bao tuyến"
       ],
       "correct": 0,
-      "explanation": "Theo barem mục Phòng bệnh và tầm soát: Lối sống lành mạnh gồm giảm mỡ động vật, tăng cường rau củ quả chứa nhiều chất chống oxy hóa (Lycopene trong cà chua chín, đậu nành, trà xanh).",
+      "explanation": "Theo barem §6.1, PSA >20 ng/ml thì khả năng cao u đã phá vỡ bao tuyến hoặc di căn hạch/xương, nên cần đánh giá giai đoạn lan rộng thay vì cho rằng u còn khu trú.",
       "option_explanations": [
-        "Đúng — Theo barem: Tăng cường rau củ quả chứa chất chống oxy hóa Lycopene trong cà chua chín, đậu nành và trà xanh.",
-        "Sai — Mỡ bão hòa và thịt đỏ là yếu tố nguy cơ làm tăng tỷ lệ mắc ung thư tuyến tiền liệt.",
-        "Sai — Bơ và sữa béo nguyên kem giàu chất béo bão hòa động vật, không chứa Lycopene.",
-        "Sai — Rượu bia và đồ cay nóng không phải là nguồn cung cấp chất chống oxy hóa bảo vệ tuyến tiền liệt."
+        "Đúng: PSA >20 ng/ml gợi ý u đã phá vỡ vỏ bao hoặc di căn hạch/xương.",
+        "Sai: PSA 32 ng/ml vượt xa mốc >20 ng/ml, không còn phù hợp với u khu trú hoàn toàn.",
+        "Sai: mô tả này là T2a, không giải thích được PSA 32 ng/ml.",
+        "Sai: u chưa vượt vỏ bao là T2, mâu thuẫn với PSA >20 ng/ml."
       ]
+    },
+    {
+      "id": "K07-62",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PSA >100 ng/ml: hầu hết đã di căn xa vào xương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.1 Ý nghĩa lâm sàng của các mốc nồng độ PSA",
+      "text": "Nam 74 tuổi đau lưng và đau vùng chậu dai dẳng, tăng về đêm, gầy sút cân. Thăm trực tràng thấy tuyến tiền liệt rắn chắc như đá, mất di động. Xét nghiệm PSA toàn phần 150 ng/ml.\nChẩn đoán giai đoạn nào sau đây phù hợp nhất với bệnh nhân này?",
+      "options": [
+        "Đã di căn xa vào xương",
+        "U khu trú trong tuyến tiền liệt",
+        "Chỉ di căn hạch vùng chậu",
+        "U xâm lấn khu trú vào túi tinh"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §6.1, PSA >100 ng/ml thì hầu hết đã có di căn xa vào xương; đau xương dai dẳng tăng về đêm càng ủng hộ di căn xương.",
+      "option_explanations": [
+        "Đúng: PSA >100 ng/ml thì hầu hết đã di căn xa vào xương.",
+        "Sai: u khu trú không giải thích được PSA 150 ng/ml và đau xương về đêm.",
+        "Sai: di căn hạch vùng (N1) không phải là diễn giải của mốc PSA >100 ng/ml.",
+        "Sai: xâm lấn túi tinh là T3b, không giải thích được PSA 150 ng/ml."
+      ]
+    },
+    {
+      "id": "K07-63",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "ALP tăng cao khi di căn xương gây phản ứng tạo xương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.2 Xét nghiệm men máu khác",
+      "text": "Nam 70 tuổi đã chẩn đoán ung thư tuyến tiền liệt, nay đau cột sống thắt lưng dai dẳng tăng về đêm. Xạ hình xương thấy nhiều ổ tăng hoạt tính ở cột sống và xương chậu. Bác sĩ muốn chọn một xét nghiệm máu phản ánh phản ứng tạo xương tại các ổ di căn.\nXét nghiệm nào sau đây phù hợp nhất?",
+      "options": [
+        "Định lượng creatinin máu",
+        "Phosphatase kiềm (ALP) máu",
+        "Định lượng PSA toàn phần",
+        "Định lượng bilirubin toàn phần"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §6.2, phosphatase kiềm (ALP) tăng cao trong máu khi khối u đã di căn vào xương gây phản ứng tạo xương; đây là xét nghiệm phản ánh phản ứng tạo xương, khác với PSA là chất đánh dấu của tuyến.",
+      "option_explanations": [
+        "Sai: creatinin đánh giá chức năng thận, không phản ánh phản ứng tạo xương.",
+        "Đúng: ALP tăng cao khi di căn xương gây phản ứng tạo xương.",
+        "Sai: PSA phản ánh gánh nặng u tuyến, không phản ánh phản ứng tạo xương.",
+        "Sai: bilirubin đánh giá chức năng gan/mật, không liên quan phản ứng tạo xương."
+      ]
+    },
+    {
+      "id": "K07-64",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "PAP là chất đánh dấu cổ điển, độ nhạy kém hơn PSA",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "K07 §6.2 Xét nghiệm men máu khác",
+      "text": "Một bác sĩ đang ôn lại các chất đánh dấu máu trong ung thư tuyến tiền liệt. Ông nhớ phosphatase acid tuyến tiền liệt (PAP) từng được dùng từ trước khi có PSA, và muốn biết vị trí hiện nay của PAP so với PSA.\nNhận định nào sau đây đúng về PAP?",
+      "options": [
+        "Đặc hiệu hơn hẳn PSA",
+        "Độ nhạy cao hơn PSA",
+        "Thay thế được sinh thiết",
+        "Độ nhạy kém hơn PSA"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.2, PAP là chất đánh dấu cổ điển, độ nhạy kém hơn PSA, nên PSA là chất đánh dấu được dùng chính hiện nay.",
+      "option_explanations": [
+        "Sai: barem không ghi PAP đặc hiệu hơn PSA; PAP chỉ là chất đánh dấu cổ điển.",
+        "Sai: barem ghi rõ PAP có độ nhạy kém hơn PSA, không cao hơn.",
+        "Sai: không chất đánh dấu máu nào thay thế được sinh thiết, tiêu chuẩn vàng chẩn đoán xác định.",
+        "Đúng: PAP là chất đánh dấu cổ điển, độ nhạy kém hơn PSA."
+      ]
+    },
+    {
+      "id": "K07-65",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Sinh thiết là tiêu chuẩn vàng duy nhất chẩn đoán xác định",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.3 Sinh thiết tuyến tiền liệt",
+      "text": "Nam 66 tuổi có PSA toàn phần 12 ng/ml. Thăm trực tràng thấy một nhân cứng chắc ở thùy sau tuyến tiền liệt. Bệnh nhân lo lắng và hỏi xét nghiệm nào sẽ khẳng định chắc chắn ông có ung thư tuyến tiền liệt hay không.\nXét nghiệm nào sau đây là bước chẩn đoán xác định?",
+      "options": [
+        "Siêu âm qua đầu dò trực tràng",
+        "Xạ hình xương toàn thân",
+        "Định lượng lại PSA toàn phần",
+        "Sinh thiết tuyến tiền liệt"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.3, sinh thiết tuyến tiền liệt là tiêu chuẩn vàng duy nhất để chẩn đoán xác định ung thư tuyến tiền liệt; PSA cao và DRE bất thường chỉ là chỉ định sinh thiết, không khẳng định chẩn đoán.",
+      "option_explanations": [
+        "Sai: TRUS khảo sát hình ảnh tuyến, không cho chẩn đoán mô bệnh học xác định.",
+        "Sai: xạ hình xương đánh giá di căn xương, không chẩn đoán xác định u nguyên phát.",
+        "Sai: định lượng lại PSA không khẳng định chẩn đoán, chỉ theo dõi mức PSA.",
+        "Đúng: sinh thiết là tiêu chuẩn vàng duy nhất để chẩn đoán xác định."
+      ]
+    },
+    {
+      "id": "K07-66",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Sinh thiết dưới hướng dẫn siêu âm qua đầu dò trực tràng (TRUS)",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "K07 §6.3 Sinh thiết tuyến tiền liệt",
+      "text": "Nam 62 tuổi có PSA 11 ng/ml và nhân cứng ở thùy sau tuyến tiền liệt. Bác sĩ quyết định sinh thiết tuyến tiền liệt và cần chọn phương tiện hướng dẫn kim sinh thiết vào đúng vùng ngoại vi nghi ngờ.\nPhương tiện hướng dẫn nào sau đây được dùng?",
+      "options": [
+        "Siêu âm qua đầu dò trực tràng",
+        "Chụp X-quang bụng thường quy",
+        "Siêu âm qua thành bụng dưới",
+        "Chụp cắt lớp vi tính vùng chậu"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §6.3, sinh thiết tuyến tiền liệt thực hiện dưới hướng dẫn của siêu âm qua đầu dò trực tràng (TRUS), giúp đưa kim vào đúng vùng ngoại vi nghi ngờ.",
+      "option_explanations": [
+        "Đúng: sinh thiết thực hiện dưới hướng dẫn TRUS.",
+        "Sai: X-quang bụng thường không hướng dẫn được kim sinh thiết tuyến tiền liệt.",
+        "Sai: siêu âm qua thành bụng không phải phương tiện hướng dẫn sinh thiết tuyến trong barem.",
+        "Sai: CT không phải phương tiện hướng dẫn sinh thiết tuyến trong barem."
+      ]
+    },
+    {
+      "id": "K07-67",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Sinh thiết hệ thống 6-12 vị trí, mỗi thùy 3-6 mẫu",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.3 Sinh thiết tuyến tiền liệt",
+      "text": "Nam 64 tuổi được chỉ định sinh thiết tuyến tiền liệt hệ thống dưới hướng dẫn TRUS. Bác sĩ giải thích sẽ bấm kim từ đáy, giữa đến đỉnh tuyến, tập trung vào vùng ngoại vi nghi ngờ ở cả hai thùy.\nSố vị trí sinh thiết hệ thống nào sau đây đúng theo barem?",
+      "options": [
+        "2 vị trí, mỗi thùy 1 mẫu",
+        "4 vị trí, mỗi thùy 2 mẫu",
+        "6-12 vị trí, mỗi thùy 3-6 mẫu",
+        "20 vị trí, mỗi thùy 10 mẫu"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §6.3, sinh thiết hệ thống ít nhất 6-12 vị trí (mỗi thùy 3-6 mẫu) từ đáy, giữa đến đỉnh tuyến, tập trung vào vùng ngoại vi nghi ngờ.",
+      "option_explanations": [
+        "Sai: 2 vị trí quá ít, bỏ sót vùng ngoại vi hai thùy.",
+        "Sai: 4 vị trí chưa đạt số mẫu hệ thống tối thiểu trong barem.",
+        "Đúng: sinh thiết hệ thống 6-12 vị trí, mỗi thùy 3-6 mẫu.",
+        "Sai: 20 vị trí vượt quá kỹ thuật hệ thống trong barem và tăng biến chứng không cần thiết."
+      ]
+    },
+    {
+      "id": "K07-68",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "TRUS: vùng giảm âm ở vùng ngoại vi (70%)",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.4 Chẩn đoán hình ảnh — TRUS",
+      "text": "Nam 67 tuổi có PSA 9 ng/ml được siêu âm qua đầu dò trực tràng (TRUS) để khảo sát tuyến tiền liệt trước sinh thiết. Bác sĩ siêu âm mô tả một vùng bất thường ở tuyến và cần đối chiếu với hình ảnh điển hình của ung thư trên TRUS.\nHình ảnh nào sau đây điển hình nhất cho khối u trên TRUS?",
+      "options": [
+        "Vùng tăng âm ở vùng trung tâm",
+        "Vùng tăng âm ở vùng ngoại vi",
+        "Vùng giảm âm ở vùng trung tâm",
+        "Vùng giảm âm ở vùng ngoại vi"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.4, trên TRUS khối u biểu hiện bằng vùng giảm âm ở vùng ngoại vi (chiếm 70%), đồng thời TRUS khảo sát vỏ bao tuyến và túi tinh.",
+      "option_explanations": [
+        "Sai: khối u không điển hình là vùng tăng âm ở vùng trung tâm.",
+        "Sai: vùng ngoại vi đúng vị trí nhưng u điển hình là giảm âm, không phải tăng âm.",
+        "Sai: vùng giảm âm đúng về độ âm nhưng sai vị trí; u thường ở vùng ngoại vi.",
+        "Đúng: vùng giảm âm ở vùng ngoại vi là hình ảnh điển hình (70%)."
+      ]
+    },
+    {
+      "id": "K07-69",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "mpMRI PI-RADS 4-5 nghi ngờ ác tính cao",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "K07 §6.4 Chẩn đoán hình ảnh — mpMRI",
+      "text": "Nam 63 tuổi có PSA 8 ng/ml, sinh thiết lần đầu âm tính nhưng PSA vẫn tăng. Chụp cộng hưởng từ đa thông số (mpMRI) thấy một tổn thương ở vùng ngoại vi được đánh giá PI-RADS 4, có dấu hiệu xâm lấn vỏ bao.\nKết luận nào sau đây phù hợp nhất với kết quả mpMRI này?",
+      "options": [
+        "Chắc chắn không phải ung thư tuyến tiền liệt",
+        "Tổn thương lành tính, không cần theo dõi thêm",
+        "Chỉ là nang lành tính của tuyến tiền liệt",
+        "Nghi ngờ ác tính cao, cần sinh thiết lại đích"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §6.4, mpMRI đánh giá tổn thương theo thang PI-RADS; PI-RADS 4-5 nghi ngờ ác tính cao, đồng thời đánh giá xâm lấn vỏ bao và túi tinh — nên tổn thương này cần sinh thiết lại có đích thay vì kết luận lành tính.",
+      "option_explanations": [
+        "Sai: PI-RADS 4 không loại trừ được ung thư.",
+        "Sai: PI-RADS 4 là nghi ngờ ác tính cao, không phải lành tính.",
+        "Sai: tổn thương PI-RADS 4 ở vùng ngoại vi không phải là nang lành tính.",
+        "Đúng: PI-RADS 4-5 nghi ngờ ác tính cao, cần sinh thiết lại có đích."
+      ]
+    },
+    {
+      "id": "K07-70",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "Xạ hình xương Technetium-99m phát hiện di căn xương thể tạo xương",
+      "bloom": "Remember",
+      "difficulty": 2,
+      "source": "K07 §6.4 Chẩn đoán hình ảnh — Xạ hình xương",
+      "text": "Nam 72 tuổi đã chẩn đoán ung thư tuyến tiền liệt, đau xương dai dẳng tăng về đêm. Bác sĩ chỉ định xạ hình xương toàn thân để phát hiện sớm các ổ di căn xương thể tạo xương.\nChất phóng xạ nào sau đây được dùng trong xạ hình xương này?",
+      "options": [
+        "Palladium-103",
+        "Technetium-99m",
+        "Thuốc Gadolinium",
+        "Hạt Iod-125"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §6.4, xạ hình xương toàn thân dùng Technetium-99m để phát hiện sớm các ổ di căn xương thể tạo xương.",
+      "option_explanations": [
+        "Sai: Palladium-103 là hạt cấy trong brachytherapy, không dùng cho xạ hình xương.",
+        "Đúng: xạ hình xương dùng Technetium-99m.",
+        "Sai: gadolinium là thuốc đối quang từ trong MRI, không dùng cho xạ hình xương.",
+        "Sai: Iod-125 là hạt cấy trong brachytherapy, không dùng cho xạ hình xương."
+      ]
+    },
+    {
+      "id": "K07-71",
+      "type": "vignette",
+      "topic": "Cận lâm sàng (PSA, sinh thiết, hình ảnh)",
+      "subtopic": "CT ngực-bụng / PET-CT PSMA đánh giá hạch chậu và di căn tạng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §6.4 Chẩn đoán hình ảnh — CT / PET-CT PSMA",
+      "text": "Nam 69 tuổi ung thư tuyến tiền liệt đã có di căn hạch vùng trên mpMRI. Bác sĩ cần đánh giá thêm hạch chậu ngoài vùng đã biết và xem có di căn vào các tạng như phổi, gan hay không trước khi quyết định điều trị toàn thân.\nPhương tiện hình ảnh nào sau đây phù hợp nhất?",
+      "options": [
+        "Xạ hình xương toàn thân",
+        "Siêu âm qua đầu dò trực tràng",
+        "CT ngực-bụng / PET-CT PSMA",
+        "Chụp X-quang ngực thường"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §6.4, CT Scanner ngực-bụng / PET-CT PSMA dùng để đánh giá hạch chậu và di căn tạng; TRUS khảo sát tuyến tại chỗ, xạ hình xương chỉ đánh giá di căn xương.",
+      "option_explanations": [
+        "Sai: xạ hình xương phát hiện di căn xương, không đánh giá hạch hay di căn tạng.",
+        "Sai: TRUS khảo sát tuyến tiền liệt tại chỗ, không đánh giá di căn tạng.",
+        "Đúng: CT ngực-bụng / PET-CT PSMA đánh giá hạch chậu và di căn tạng.",
+        "Sai: X-quang ngực thường không đánh giá được hạch chậu và di căn tạng."
+      ]
+    },
+    {
+      "id": "K07-72",
+      "type": "vignette",
+      "topic": "Chẩn đoán phân biệt",
+      "subtopic": "BPH: tuyến to đều, mềm, rãnh giữa còn, fPSA/tPSA >20-25%",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §7 Chẩn đoán phân biệt — BPH",
+      "text": "Nam 66 tuổi tiểu khó, tia tiểu yếu đã 2 năm. Thăm trực tràng thấy tuyến tiền liệt to đều, mềm mại, rãnh giữa còn rõ. Xét nghiệm PSA toàn phần 6 ng/ml, tỷ lệ fPSA/tPSA 28%.\nChẩn đoán nào sau đây phù hợp nhất?",
+      "options": [
+        "Tăng sản lành tính tuyến tiền liệt",
+        "Viêm tuyến tiền liệt cấp tính",
+        "Sỏi trong tuyến tiền liệt",
+        "Ung thư biểu mô tuyến tiền liệt"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §7, tăng sản lành tính tuyến tiền liệt (BPH) có tuyến to đều, mềm mại, rãnh giữa còn, tỷ lệ fPSA/tPSA >20-25%; tỷ lệ 28% của bệnh nhân nằm trong khoảng này, ngược với ung thư thường có nhân cứng và tỷ lệ fPSA/tPSA thấp.",
+      "option_explanations": [
+        "Đúng: tuyến to đều, mềm, rãnh giữa còn, fPSA/tPSA 28% (>20-25%) phù hợp BPH.",
+        "Sai: viêm tuyến tiền liệt cấp có tuyến đau tức nóng sốt, không có trong ca này.",
+        "Sai: sỏi tuyến tiền liệt có bóng cản âm kèm bóng lưng trên siêu âm, không mô tả ở đây.",
+        "Sai: ung thư thường có nhân cứng chắc trên nền mô mềm, không phải tuyến to đều mềm mại."
+      ]
+    },
+    {
+      "id": "K07-73",
+      "type": "vignette",
+      "topic": "Chẩn đoán phân biệt",
+      "subtopic": "Viêm tuyến tiền liệt: tuyến đau nóng sốt, bạch cầu niệu cao, PSA tăng thoáng qua",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "K07 §7 Chẩn đoán phân biệt — Viêm tuyến tiền liệt",
+      "text": "Nam 55 tuổi sốt 39 độ C, tiểu buốt, tiểu gấp, đau tức vùng tầng sinh môn 3 ngày nay. Thăm trực tràng thấy tuyến tiền liệt đau tức, nóng. Xét nghiệm nước tiểu có bạch cầu niệu cao, PSA toàn phần 8 ng/ml.\nChẩn đoán nào sau đây phù hợp nhất?",
+      "options": [
+        "Tăng sản lành tính tuyến tiền liệt",
+        "Viêm tuyến tiền liệt cấp tính",
+        "Hẹp niệu đạo sau chấn thương",
+        "Ung thư biểu mô tuyến tiền liệt"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §7, viêm tuyến tiền liệt cấp/mạn có tuyến đau tức nóng sốt, bạch cầu niệu cao, PSA có thể tăng thoáng qua và trở về bình thường sau khi điều trị kháng sinh — phù hợp với sốt, tiểu buốt và tuyến đau nóng của ca này.",
+      "option_explanations": [
+        "Sai: BPH có tuyến to đều mềm mại, không đau tức nóng sốt.",
+        "Đúng: tuyến đau tức nóng sốt kèm bạch cầu niệu cao phù hợp viêm tuyến tiền liệt.",
+        "Sai: hẹp niệu đạo gây tiểu khó tắc nghẽn, không gây sốt và tuyến đau nóng.",
+        "Sai: ung thư thường có nhân cứng chắc không đau, không kèm sốt và bạch cầu niệu cao."
+      ]
+    },
+    {
+      "id": "K07-74",
+      "type": "vignette",
+      "topic": "Chẩn đoán phân biệt",
+      "subtopic": "Sỏi tuyến tiền liệt: bóng cản âm kèm bóng lưng rõ rệt",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §7 Chẩn đoán phân biệt — Sỏi tuyến tiền liệt",
+      "text": "Nam 60 tuổi tiểu khó từng đợt, thỉnh thoảng đái ra máu nhẹ. Siêu âm tuyến tiền liệt qua trực tràng thấy một bóng cản âm trong tuyến kèm bóng lưng rõ rệt phía sau.\nChẩn đoán phân biệt nào sau đây phù hợp nhất với hình ảnh siêu âm này?",
+      "options": [
+        "Sỏi trong tuyến tiền liệt",
+        "Ung thư biểu mô tuyến tiền liệt",
+        "Viêm tuyến tiền liệt mạn tính",
+        "Tăng sản lành tính tuyến tiền liệt"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §7, sỏi tuyến tiền liệt trên siêu âm thấy bóng cản âm kèm bóng lưng rõ rệt; ung thư thường là vùng giảm âm ở vùng ngoại vi, không phải bóng cản âm có bóng lưng.",
+      "option_explanations": [
+        "Đúng: bóng cản âm kèm bóng lưng rõ rệt là hình ảnh của sỏi tuyến tiền liệt.",
+        "Sai: ung thư trên TRUS là vùng giảm âm vùng ngoại vi, không phải bóng cản âm kèm bóng lưng.",
+        "Sai: viêm tuyến tiền liệt không có hình ảnh bóng cản âm kèm bóng lưng.",
+        "Sai: BPH là tuyến to đều, không có bóng cản âm kèm bóng lưng."
+      ]
+    },
+    {
+      "id": "K07-75",
+      "type": "vignette",
+      "topic": "Chẩn đoán phân biệt",
+      "subtopic": "Bàng quang tăng hoạt là chẩn đoán phân biệt khác của ung thư tuyến tiền liệt",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §7 Chẩn đoán phân biệt",
+      "text": "Nam 64 tuổi tiểu gấp, tiểu nhiều lần cả ngày lẫn đêm, thỉnh thoảng són tiểu khi buồn tiểu gấp. Thăm trực tràng thấy tuyến tiền liệt kích thước bình thường, mềm mại, không có nhân cứng. PSA toàn phần 2,8 ng/ml.\nChẩn đoán phân biệt nào sau đây cần nghĩ tới nhất?",
+      "options": [
+        "Bàng quang tăng hoạt (OAB)",
+        "Xơ teo cổ bàng quang",
+        "Hẹp niệu đạo do sẹo xơ",
+        "Ung thư tuyến tiền liệt"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §7, hẹp niệu đạo, xơ teo cổ bàng quang và bàng quang tăng hoạt (OAB) đều là chẩn đoán phân biệt khác của ung thư tuyến tiền liệt; ca này có hội chứng kích thích nổi bật (tiểu gấp, són tiểu gấp) mà tuyến bình thường và PSA bình thường, phù hợp nhất với bàng quang tăng hoạt.",
+      "option_explanations": [
+        "Đúng: tiểu gấp, tiểu nhiều lần, són tiểu gấp với tuyến và PSA bình thường phù hợp OAB.",
+        "Sai: xơ teo cổ bàng quang gây tắc nghẽn đường ra, không gây tiểu gấp són tiểu nổi bật.",
+        "Sai: hẹp niệu đạo gây tắc nghẽn (tiểu khó, tia yếu), không phải tiểu gấp són tiểu.",
+        "Sai: ung thư thường có nhân cứng trên DRE hoặc PSA tăng, không có ở ca này."
+      ]
+    },
+    {
+      "id": "K07-76",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "U khu trú T1-T2 N0 M0: mục tiêu điều trị triệt căn",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §8.1 Nguyên tắc điều trị",
+      "text": "Nam 60 tuổi được chẩn đoán ung thư tuyến tiền liệt giai đoạn T2, N0, M0 sau sinh thiết và chụp đánh giá giai đoạn. Bệnh nhân hỏi mục tiêu điều trị ở giai đoạn này của ông là gì.\nMục tiêu điều trị nào sau đây đúng với giai đoạn của bệnh nhân?",
+      "options": [
+        "Chỉ điều trị giảm đau xương bằng morphin",
+        "Chỉ theo dõi, không điều trị gì thêm",
+        "Điều trị triệt căn, kéo dài thời gian sống",
+        "Điều trị tạm thời, chỉ giảm nhẹ triệu chứng"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §8.1, giai đoạn u còn khu trú (T1-T2, N0, M0) thì mục tiêu là điều trị triệt căn nhằm kéo dài tối đa thời gian sống hoặc chữa khỏi hoàn toàn; điều trị tạm thời giảm nhẹ dành cho giai đoạn tiến triển/di căn.",
+      "option_explanations": [
+        "Sai: giảm đau xương bằng morphin là xử trí biến chứng di căn xương, không phải mục tiêu giai đoạn khu trú.",
+        "Sai: chỉ theo dõi không điều trị không phải mục tiêu chung của u khu trú ở bệnh nhân 60 tuổi.",
+        "Đúng: u khu trú T1-T2, N0, M0 thì mục tiêu là điều trị triệt căn.",
+        "Sai: điều trị tạm thời giảm nhẹ là mục tiêu của giai đoạn T3-T4, N+, M1."
+      ]
+    },
+    {
+      "id": "K07-77",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "U tiến triển/di căn T3-T4 N+ M1: điều trị tạm thời, kiểm soát toàn thân, giảm nhẹ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.1 Nguyên tắc điều trị",
+      "text": "Nam 73 tuổi ung thư tuyến tiền liệt giai đoạn T4, N1, M1b với nhiều ổ di căn xương, đau xương nhiều, gầy sút cân. Gia đình hỏi mục tiêu điều trị lúc này nên đặt ra như thế nào.\nMục tiêu điều trị nào sau đây phù hợp nhất?",
+      "options": [
+        "Kiểm soát toàn thân, giảm nhẹ, nâng cao chất lượng sống",
+        "Theo dõi tích cực và chờ đợi, không can thiệp điều trị",
+        "Điều trị triệt căn nhằm chữa khỏi hoàn toàn bệnh ung thư",
+        "Phẫu thuật cắt tuyến tiền liệt triệt căn để chữa khỏi bệnh"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §8.1, giai đoạn u tiến triển tại chỗ hoặc di căn xa (T3-T4, N+, M1) thì mục tiêu là điều trị tạm thời, kiểm soát bệnh toàn thân, giảm nhẹ triệu chứng và nâng cao chất lượng cuộc sống.",
+      "option_explanations": [
+        "Đúng: giai đoạn T3-T4, N+, M1 thì mục tiêu là kiểm soát toàn thân, giảm nhẹ, nâng cao chất lượng sống.",
+        "Sai: theo dõi tích cực dành cho u nhỏ, Gleason thấp ở người cao tuổi, không phải giai đoạn di căn có triệu chứng.",
+        "Sai: chữa khỏi hoàn toàn không còn là mục tiêu ở giai đoạn di căn xa.",
+        "Sai: cắt tuyến tiền liệt triệt căn là điều trị giai đoạn khu trú, không phù hợp khi đã di căn."
+      ]
+    },
+    {
+      "id": "K07-78",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Chỉ định theo dõi tích cực: >70 tuổi, u <0,5 cm3, Gleason 2-6, PSA <10",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "K07 §8.2.1 Theo dõi tích cực và chờ đợi",
+      "text": "Nam 76 tuổi có nhiều bệnh nội khoa nặng, được phát hiện ung thư tuyến tiền liệt thể tích u 0,4 cm3, Gleason 5, PSA toàn phần 8 ng/ml, chưa di căn. Bệnh nhân lo ngại phẫu thuật lớn và hỏi phương án nào ít xâm lấn nhất mà vẫn an toàn.\nPhương án điều trị nào sau đây phù hợp nhất?",
+      "options": [
+        "Xạ trị chiếu ngoài liều cao 70-78 Gy",
+        "Hóa chất docetaxel kết hợp prednisone",
+        "Theo dõi tích cực và chờ đợi",
+        "Cắt toàn bộ tuyến tiền liệt triệt căn"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §8.2.1, theo dõi tích cực chỉ định cho bệnh nhân cao tuổi (>70 tuổi) hoặc có bệnh nội khoa nặng, u thể tích nhỏ (<0,5 cm3), Gleason thấp (2-6), PSA <10 ng/ml — ca này thỏa cả bốn tiêu chí.",
+      "option_explanations": [
+        "Sai: xạ trị liều cao là điều trị triệt căn giai đoạn khu trú, không phải lựa chọn ưu tiên ở ca này.",
+        "Sai: docetaxel dành cho giai đoạn kháng thiến (CRPC), không phải u khu trú nguy cơ thấp.",
+        "Đúng: bệnh nhân >70 tuổi, nhiều bệnh nền, u 0,4 cm3, Gleason 5, PSA 8 ng/ml đủ tiêu chí theo dõi tích cực.",
+        "Sai: cắt triệt căn dành cho bệnh nhân trẻ, kỳ vọng sống >10 năm, không phù hợp người 76 tuổi nhiều bệnh nền."
+      ]
+    },
+    {
+      "id": "K07-79",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Theo dõi tích cực: PSA mỗi 3-6 tháng, DRE, sinh thiết lại khi tiến triển",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.1 Theo dõi tích cực và chờ đợi",
+      "text": "Nam 74 tuổi ung thư tuyến tiền liệt nguy cơ thấp đang được theo dõi tích cực thay vì phẫu thuật. Bác sĩ cần lập lịch theo dõi định kỳ để phát hiện sớm dấu hiệu tiến triển của bệnh.\nLịch theo dõi nào sau đây đúng theo barem?",
+      "options": [
+        "PSA mỗi 3-6 tháng, DRE, sinh thiết lại khi tiến triển",
+        "Không xét nghiệm, chỉ khám khi có triệu chứng",
+        "PSA hàng tháng, sinh thiết lại mỗi tháng",
+        "PSA mỗi 12 tháng, không DRE, không sinh thiết lại"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §8.2.1, theo dõi tích cực gồm định kỳ thử PSA mỗi 3-6 tháng, thăm trực tràng và sinh thiết lại khi có dấu hiệu tiến triển.",
+      "option_explanations": [
+        "Đúng: PSA mỗi 3-6 tháng, DRE và sinh thiết lại khi tiến triển.",
+        "Sai: không xét nghiệm mà chờ triệu chứng sẽ bỏ lỡ dấu hiệu tiến triển sớm.",
+        "Sai: PSA hàng tháng và sinh thiết lại mỗi tháng quá dày, không phải lịch theo dõi trong barem.",
+        "Sai: khoảng 12 tháng quá thưa và bỏ DRE, sinh thiết lại khi tiến triển."
+      ]
+    },
+    {
+      "id": "K07-80",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Cắt tuyến tiền liệt triệt căn: trẻ, kỳ vọng sống >10 năm, T1-T2, Gleason ≤7",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "K07 §8.2.2 Phẫu thuật cắt tuyến tiền liệt triệt căn",
+      "text": "Nam 58 tuổi khỏe mạnh, kỳ vọng sống trên 10 năm, được chẩn đoán ung thư tuyến tiền liệt giai đoạn T2, N0, M0, Gleason 6. Bệnh nhân muốn điều trị triệt căn và hỏi phương án phẫu thuật nào phù hợp nhất.\nPhương án nào sau đây phù hợp nhất?",
+      "options": [
+        "Theo dõi tích cực và chờ đợi",
+        "Liệu pháp nội tiết ADT đơn thuần",
+        "Hóa chất docetaxel phối hợp prednisone",
+        "Cắt toàn bộ tuyến tiền liệt triệt căn"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §8.2.2, phẫu thuật cắt toàn bộ tuyến tiền liệt triệt căn chỉ định cho bệnh nhân còn trẻ, kỳ vọng sống trên 10 năm, u giai đoạn khu trú T1-T2, Gleason ≤7 — ca này thỏa cả bốn tiêu chí.",
+      "option_explanations": [
+        "Sai: theo dõi tích cực dành cho người >70 tuổi hoặc bệnh nội khoa nặng, u nhỏ, Gleason thấp.",
+        "Sai: ADT đơn thuần là điều trị bệnh tiến triển/di căn, không phải triệt căn giai đoạn khu trú.",
+        "Sai: docetaxel dành cho giai đoạn kháng thiến (CRPC), không phải u khu trú.",
+        "Đúng: bệnh nhân trẻ, sống >10 năm, T2, Gleason 6 đủ tiêu chí cắt triệt căn."
+      ]
+    },
+    {
+      "id": "K07-81",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Phạm vi cắt triệt căn",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "K07 §8.2.2 Phẫu thuật cắt tuyến tiền liệt triệt căn",
+      "text": "Nam giới 62 tuổi được chẩn đoán ung thư tuyến tiền liệt khu trú, giai đoạn T2, Gleason 6, kỳ vọng sống trên 10 năm. Bác sĩ chỉ định phẫu thuật cắt toàn bộ tuyến tiền liệt triệt căn.\nPhẫu thuật này cần cắt bỏ những cấu trúc nào?",
+      "options": [
+        "Tuyến tiền liệt, hai túi tinh, trực tràng",
+        "Tuyến tiền liệt, trực tràng, hai niệu quản",
+        "Tuyến tiền liệt, hai túi tinh, hai tinh hoàn",
+        "Tuyến tiền liệt, túi tinh, hạch chậu hai bên"
+      ],
+      "correct": 3,
+      "explanation": "Phạm vi cắt triệt căn gồm toàn bộ tuyến tiền liệt cùng bao tuyến, hai túi tinh, bóng ống dẫn tinh và nạo vét hạch chậu hai bên, sau đó khâu nối cổ bàng quang với niệu đạo màng.",
+      "option_explanations": [
+        "Trực tràng không nằm trong phạm vi cắt; thủng trực tràng là tai biến trong mổ cần tránh, không phải cấu trúc cắt bỏ.",
+        "Niệu quản không nằm trong phạm vi cắt; tổn thương niệu quản là tai biến trong mổ, không phải cấu trúc cắt bỏ.",
+        "Tinh hoàn không nằm trong phạm vi cắt triệt căn; cắt bỏ hai tinh hoàn là một phương pháp ADT riêng.",
+        "Đúng phạm vi cắt triệt căn theo barem: toàn bộ tuyến tiền liệt, hai túi tinh và nạo vét hạch chậu hai bên."
+      ]
+    },
+    {
+      "id": "K07-82",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Tiên lượng sau mổ triệt căn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.2 Phẫu thuật cắt tuyến tiền liệt triệt căn",
+      "text": "Nam giới 58 tuổi vừa được cắt toàn bộ tuyến tiền liệt triệt căn vì ung thư khu trú T2, Gleason 6. Anh hỏi về khả năng sống không bệnh sau 10 năm.\nTỷ lệ sống không bệnh sau 10 năm sau phẫu thuật này là bao nhiêu?",
+      "options": [
+        "Dưới 30%",
+        "50-65%",
+        "70-85%",
+        "Trên 90%"
+      ],
+      "correct": 2,
+      "explanation": "Sau cắt tuyến tiền liệt triệt căn, tỷ lệ sống không bệnh sau 10 năm đạt 70-85%.",
+      "option_explanations": [
+        "Dưới 30% là tỷ lệ sống sau 5 năm khi bệnh phát hiện muộn, không phải tiên lượng sau mổ triệt căn ở giai đoạn khu trú.",
+        "Barem không ghi mức 50-65% cho tiên lượng sau mổ triệt căn; 50% là tỷ lệ ung thư khi PSA trên 10 ng/ml.",
+        "Đúng: tỷ lệ sống không bệnh sau 10 năm sau cắt tuyến tiền liệt triệt căn là 70-85%.",
+        "Trên 90% không phải con số barem ghi cho tiên lượng sau mổ; 90% là tỷ lệ điều trị khỏi khi phát hiện sớm khi u còn khu trú."
+      ]
+    },
+    {
+      "id": "K07-83",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Tai biến trong mổ cắt triệt căn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.2 Phẫu thuật cắt tuyến tiền liệt triệt căn",
+      "text": "Nam giới 68 tuổi đang được phẫu thuật cắt toàn bộ tuyến tiền liệt triệt căn. Khi bóc tách mặt sau tuyến tiền liệt, phẫu thuật viên thấy phân lẫn trong trường mổ.\nTai biến trong mổ nào đã xảy ra?",
+      "options": [
+        "Đái rỉ/mất tự chủ",
+        "Thủng trực tràng",
+        "Chảy máu sau mổ",
+        "Tổn thương niệu quản"
+      ],
+      "correct": 1,
+      "explanation": "Trực tràng nằm sát mặt sau tuyến tiền liệt; phân lẫn trong trường mổ khi bóc tách mặt sau nghĩa là đã thủng trực tràng, một tai biến trong mổ của phẫu thuật cắt triệt căn.",
+      "option_explanations": [
+        "Đái rỉ là biến chứng muộn sau mổ, không phải tai biến xảy ra trong lúc phẫu thuật.",
+        "Đúng: thủng trực tràng là tai biến trong mổ khi bóc tách mặt sau tuyến tiền liệt, biểu hiện bằng phân lẫn trong trường mổ.",
+        "Chảy máu sau mổ là tai biến sau mổ, không giải thích được phân lẫn trong trường mổ trong lúc bóc tách.",
+        "Tổn thương niệu quản là tai biến trong mổ, nhưng niệu quản không nằm ở mặt sau tuyến tiền liệt và không gây phân lẫn trong trường mổ."
+      ]
+    },
+    {
+      "id": "K07-84",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Biến chứng muộn sau mổ triệt căn",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §8.2.2 Phẫu thuật cắt tuyến tiền liệt triệt căn",
+      "text": "Nam giới 65 tuổi đến khám lại 6 tháng sau phẫu thuật cắt toàn bộ tuyến tiền liệt triệt căn vì ung thư khu trú. Anh than phiền vẫn phải mang tã vì són tiểu và không còn khả năng cương dương.\nCặp biến chứng muộn thường gặp nhất nào sau đây giải thích tình trạng của bệnh nhân?",
+      "options": [
+        "Thủng trực tràng, chảy máu sau mổ",
+        "Đái rỉ, rối loạn cương dương",
+        "Đái rỉ, tổn thương niệu quản",
+        "Đái rỉ, thủng trực tràng"
+      ],
+      "correct": 1,
+      "explanation": "Hai biến chứng muộn thường gặp nhất sau cắt tuyến tiền liệt triệt căn là đái rỉ/mất tự chủ nước tiểu và rối loạn cương dương.",
+      "option_explanations": [
+        "Thủng trực tràng và chảy máu sau mổ đều là tai biến trong/sau mổ sớm, không phải biến chứng muộn 6 tháng sau mổ.",
+        "Đúng: đái rỉ/mất tự chủ nước tiểu và rối loạn cương dương là hai biến chứng muộn thường gặp nhất sau mổ triệt căn.",
+        "Tổn thương niệu quản là tai biến trong mổ; chỉ có đái rỉ trong cặp này là biến chứng muộn.",
+        "Thủng trực tràng là tai biến trong mổ, không phải biến chứng muộn; chỉ có đái rỉ trong cặp này là biến chứng muộn."
+      ]
+    },
+    {
+      "id": "K07-85",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Xạ trị chiếu ngoài",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "K07 §8.2.3 Điều trị bằng xạ trị — EBRT",
+      "text": "Nam giới 72 tuổi, ung thư tuyến tiền liệt khu trú T2 N0 M0, được chỉ định xạ trị chiếu ngoài liều 70-78 Gy vào vùng tuyến tiền liệt và hạch chậu. Ông hỏi hiệu quả kiểm soát u của xạ trị so với phẫu thuật.\nKết quả kiểm soát u của xạ trị chiếu ngoài ở giai đoạn khu trú so với phẫu thuật là gì?",
+      "options": [
+        "Chỉ giảm nhẹ triệu chứng",
+        "Vượt trội hơn phẫu thuật",
+        "Tương đương phẫu thuật",
+        "Kém hơn phẫu thuật nhiều"
+      ],
+      "correct": 2,
+      "explanation": "Xạ trị chiếu ngoài liều cao 70-78 Gy cho kết quả kiểm soát u tương đương phẫu thuật ở giai đoạn khu trú.",
+      "option_explanations": [
+        "Giảm nhẹ triệu chứng là mục tiêu điều trị ở giai đoạn tiến triển/di căn, không phải kết quả của EBRT ở giai đoạn khu trú.",
+        "Barem không ghi EBRT vượt trội hơn phẫu thuật; hai phương pháp cho kết quả kiểm soát u tương đương.",
+        "Đúng: EBRT cho kết quả kiểm soát u tương đương phẫu thuật ở giai đoạn khu trú.",
+        "Barem ghi EBRT tương đương phẫu thuật ở giai đoạn khu trú, không kém hơn nhiều."
+      ]
+    },
+    {
+      "id": "K07-86",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Cấy hạt phóng xạ (brachytherapy)",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.3 Điều trị bằng xạ trị — Brachytherapy",
+      "text": "Nam giới 66 tuổi, ung thư tuyến tiền liệt khu trú, được chỉ định cấy hạt phóng xạ Iod-125 trực tiếp vào nhu mô tuyến dưới hướng dẫn siêu âm.\nHạt phóng xạ được cấy vào tuyến qua đường nào?",
+      "options": [
+        "Qua thành bụng",
+        "Qua trực tràng",
+        "Qua niệu đạo",
+        "Qua tầng sinh môn"
+      ],
+      "correct": 3,
+      "explanation": "Brachytherapy cấy các hạt Iod-125 hoặc Palladium-103 trực tiếp vào nhu mô tuyến dưới hướng dẫn của siêu âm qua tầng sinh môn.",
+      "option_explanations": [
+        "Qua thành bụng là đường của mở thông bàng quang trên xương mu, không phải đường cấy hạt phóng xạ.",
+        "Qua trực tràng là đường của siêu âm TRUS dùng để sinh thiết và chẩn đoán, không phải đường cấy hạt phóng xạ.",
+        "Qua niệu đạo là đường của cắt nội soi giải chèn ép (TURP), không phải đường cấy hạt phóng xạ.",
+        "Đúng: hạt phóng xạ được cấy vào nhu mô tuyến dưới hướng dẫn siêu âm qua tầng sinh môn."
+      ]
+    },
+    {
+      "id": "K07-87",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Phẫu thuật áp lạnh (cryosurgery)",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "K07 §8.2.3 Điều trị bằng xạ trị — Cryosurgery",
+      "text": "Nam giới 70 tuổi, ung thư tuyến tiền liệt khu trú, được điều trị bằng kim lạnh hạ nhiệt độ mô u xuống -25°C đến -50°C để tiêu diệt tế bào u.\nPhương pháp điều trị nào đang được dùng?",
+      "options": [
+        "Xạ trị chiếu ngoài",
+        "Phẫu thuật áp lạnh",
+        "Cắt bỏ hai tinh hoàn",
+        "Cấy hạt phóng xạ"
+      ],
+      "correct": 1,
+      "explanation": "Phẫu thuật áp lạnh (cryosurgery) dùng kim lạnh hạ nhiệt độ từ -25°C đến -50°C để tiêu diệt tế bào u.",
+      "option_explanations": [
+        "Xạ trị chiếu ngoài dùng tia xạ liều 70-78 Gy, không dùng kim lạnh hạ nhiệt độ.",
+        "Đúng: hạ nhiệt độ mô u xuống -25°C đến -50°C bằng kim lạnh chính là phẫu thuật áp lạnh.",
+        "Cắt bỏ hai tinh hoàn là phương pháp ADT làm hạ testosterone, không dùng kim lạnh.",
+        "Cấy hạt phóng xạ dùng hạt Iod-125 hoặc Palladium-103, không dùng kim lạnh hạ nhiệt độ."
+      ]
+    },
+    {
+      "id": "K07-88",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Cơ sở của liệu pháp ADT",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §8.2.4 ADT — Liệu pháp nội tiết cắt bỏ nguồn Androgen",
+      "text": "Nam giới 74 tuổi, ung thư tuyến tiền liệt di căn xương, được giải thích sẽ điều trị bằng liệu pháp nội tiết cắt bỏ androgen (ADT).\nLiệu pháp này tác động lên nguồn testosterone cung cấp cho tế bào ung thư như thế nào?",
+      "options": [
+        "Tăng nguồn testosterone",
+        "Chuyển thành estrogen",
+        "Cắt nguồn testosterone",
+        "Giữ nguyên testosterone"
+      ],
+      "correct": 2,
+      "explanation": "Tế bào ung thư tuyến tiền liệt phụ thuộc vào testosterone; cắt nguồn cung cấp testosterone làm tế bào ung thư teo nhỏ và ngừng phát triển, đó là cơ sở của ADT.",
+      "option_explanations": [
+        "Tăng nguồn testosterone sẽ nuôi tế bào ung thư, ngược với mục tiêu của ADT.",
+        "Chuyển testosterone thành estrogen không phải cơ chế của ADT; ADT cắt nguồn cung cấp testosterone cho tế bào u.",
+        "Đúng: ADT cắt nguồn cung cấp testosterone, làm tế bào ung thư phụ thuộc testosterone teo nhỏ và ngừng phát triển.",
+        "Giữ nguyên testosterone không làm tế bào ung thư teo nhỏ; ADT phải cắt nguồn cung cấp testosterone."
+      ]
+    },
+    {
+      "id": "K07-89",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Cắt tinh hoàn ngoại khoa",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.4 ADT — Cắt bỏ hai tinh hoàn ngoại khoa",
+      "text": "Nam giới 76 tuổi, ung thư tuyến tiền liệt tiến triển, được cắt bỏ hai tinh hoàn ngoại khoa. Xét nghiệm testosterone máu được làm 24 giờ sau mổ.\nNồng độ testosterone máu lúc này là bao nhiêu?",
+      "options": [
+        "Dưới 50 ng/dL",
+        "50-150 ng/dL",
+        "150-300 ng/dL",
+        "Trên 300 ng/dL"
+      ],
+      "correct": 0,
+      "explanation": "Cắt bỏ hai tinh hoàn ngoại khoa là phương pháp đơn giản, hiệu quả nhanh, làm hạ testosterone máu xuống nồng độ thiến (dưới 50 ng/dL) sau 24 giờ.",
+      "option_explanations": [
+        "Đúng: testosterone máu hạ xuống nồng độ thiến, dưới 50 ng/dL, sau 24 giờ cắt bỏ hai tinh hoàn.",
+        "Mức 50-150 ng/dL vẫn cao hơn nồng độ thiến mà cắt tinh hoàn đạt được sau 24 giờ.",
+        "Mức 150-300 ng/dL vẫn cao hơn nồng độ thiến mà cắt tinh hoàn đạt được sau 24 giờ.",
+        "Trên 300 ng/dL là mức testosterone cao, ngược với hiệu quả hạ testosterone nhanh của cắt tinh hoàn."
+      ]
+    },
+    {
+      "id": "K07-90",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Đồng vận LHRH và hiệu ứng flare-up",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §8.2.4 ADT — Thuốc đồng vận LHRH/GnRH",
+      "text": "Nam giới 71 tuổi, ung thư tuyến tiền liệt di căn, bắt đầu dùng goserelin kèm kháng androgen che phủ. Bác sĩ dặn sau 2-3 tuần thuốc sẽ ức chế thụ thể tuyến yên và đưa testosterone về mức thiến.\nTrong giai đoạn đầu dùng thuốc, testosterone máu thay đổi như thế nào?",
+      "options": [
+        "Tăng thoáng qua",
+        "Tăng kéo dài vĩnh viễn",
+        "Không thay đổi",
+        "Giảm ngay về mức thiến"
+      ],
+      "correct": 0,
+      "explanation": "Thuốc đồng vận LHRH/GnRH (goserelin, leuprolide, triptorelin) ban đầu gây tăng tiết testosterone thoáng qua nên cần dùng kháng androgen che phủ phòng ngừa hiệu ứng bùng phát (flare-up); sau 2-3 tuần mới ức chế thụ thể tuyến yên và làm giảm testosterone về mức thiến.",
+      "option_explanations": [
+        "Đúng: đồng vận LHRH ban đầu gây tăng tiết testosterone thoáng qua (flare-up), vì vậy cần kháng androgen che phủ.",
+        "Tăng testosterone chỉ thoáng qua lúc đầu, không kéo dài vĩnh viễn; sau 2-3 tuần testosterone giảm về mức thiến.",
+        "Testosterone có thay đổi rõ trong giai đoạn đầu: tăng thoáng qua trước khi giảm.",
+        "Testosterone không giảm ngay về mức thiến; phải sau 2-3 tuần thuốc mới ức chế tuyến yên."
+      ]
+    },
+    {
+      "id": "K07-91",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Thuốc kháng androgen",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K07 §8.2.4 ADT — Thuốc kháng Androgen",
+      "text": "Nam giới 69 tuổi, ung thư tuyến tiền liệt tiến triển, đang dùng bicalutamide.\nThuốc kháng androgen này tác động tại tế bào u như thế nào?",
+      "options": [
+        "Ức chế thụ thể tuyến yên",
+        "Hạ testosterone máu về mức thiến",
+        "Ngăn testosterone gắn thụ thể",
+        "Ức chế tổng hợp androgen"
+      ],
+      "correct": 2,
+      "explanation": "Thuốc kháng androgen (bicalutamide, flutamide) ngăn cản testosterone gắn vào thụ thể tại tế bào u.",
+      "option_explanations": [
+        "Ức chế thụ thể tuyến yên là tác dụng của thuốc đồng vận LHRH sau 2-3 tuần, không phải của thuốc kháng androgen.",
+        "Hạ testosterone máu xuống mức thiến là tác dụng của cắt bỏ hai tinh hoàn, không phải của thuốc kháng androgen.",
+        "Đúng: bicalutamide ngăn cản testosterone gắn vào thụ thể tại tế bào u.",
+        "Ức chế tổng hợp androgen là tác dụng của abiraterone acetate trong CRPC, không phải của bicalutamide."
+      ]
+    },
+    {
+      "id": "K07-92",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Phong bế androgen toàn diện (CAB)",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.4 ADT — Liệu pháp phong bế Androgen toàn diện (CAB)",
+      "text": "Nam giới 73 tuổi, ung thư tuyến tiền liệt di căn, bác sĩ quyết định điều trị phong bế androgen toàn diện (CAB).\nPhác đồ nào sau đây là liệu pháp phong bế androgen toàn diện?",
+      "options": [
+        "Cắt tinh hoàn + xạ trị chiếu ngoài",
+        "Đồng vận LHRH + docetaxel",
+        "Cắt tinh hoàn + kháng androgen",
+        "Cắt tinh hoàn + đồng vận LHRH"
+      ],
+      "correct": 2,
+      "explanation": "Liệu pháp phong bế androgen toàn diện (CAB) là kết hợp cắt tinh hoàn (hoặc đồng vận LHRH) với thuốc kháng androgen.",
+      "option_explanations": [
+        "Xạ trị chiếu ngoài là phương pháp điều trị tại chỗ, không phải thành phần của CAB.",
+        "Docetaxel là hóa chất dùng trong CRPC, không phải thành phần của CAB.",
+        "Đúng: CAB kết hợp cắt tinh hoàn (hoặc đồng vận LHRH) với thuốc kháng androgen.",
+        "Cắt tinh hoàn và đồng vận LHRH đều là biện pháp cắt nguồn testosterone, kết hợp hai biện pháp cùng mục tiêu này không phải CAB."
+      ]
+    },
+    {
+      "id": "K07-93",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Hóa chất trong CRPC",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.5 Điều trị hóa chất và kháng cắt tinh hoàn (CRPC)",
+      "text": "Nam giới 72 tuổi, ung thư tuyến tiền liệt đã kháng thiến (CRPC), testosterone máu đã ở mức thiến nhưng PSA tiếp tục tăng và di căn tiến triển.\nHóa chất nào sau đây được dùng trong phác đồ phối hợp cho giai đoạn này?",
+      "options": [
+        "Goserelin",
+        "Abiraterone",
+        "Bicalutamide",
+        "Docetaxel"
+      ],
+      "correct": 3,
+      "explanation": "Khi bệnh tiến triển sang giai đoạn kháng thiến (CRPC), dùng hóa chất phác đồ phối hợp chứa docetaxel kết hợp prednisone, hoặc cabazitaxel.",
+      "option_explanations": [
+        "Goserelin là thuốc đồng vận LHRH của ADT, không phải hóa chất dùng trong CRPC.",
+        "Abiraterone là thuốc nội tiết thế hệ mới trong CRPC, không phải hóa chất.",
+        "Bicalutamide là thuốc kháng androgen của ADT, không phải hóa chất dùng trong CRPC.",
+        "Đúng: docetaxel kết hợp prednisone là hóa chất trong phác đồ phối hợp cho CRPC."
+      ]
+    },
+    {
+      "id": "K07-94",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Nội tiết thế hệ mới trong CRPC",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K07 §8.2.5 Điều trị hóa chất và kháng cắt tinh hoàn (CRPC)",
+      "text": "Nam giới 75 tuổi, ung thư tuyến tiền liệt kháng thiến (CRPC), bác sĩ muốn thêm một thuốc nội tiết thế hệ mới có tác dụng ức chế tổng hợp androgen.\nThuốc nào sau đây có tác dụng đó?",
+      "options": [
+        "Enzalutamide",
+        "Docetaxel",
+        "Goserelin",
+        "Abiraterone"
+      ],
+      "correct": 3,
+      "explanation": "Các thuốc nội tiết thế hệ mới trong CRPC gồm abiraterone acetate (ức chế tổng hợp androgen) và enzalutamide (kháng thụ thể androgen thế hệ mới); câu này hỏi đúng thuốc ức chế tổng hợp androgen nên đáp án là abiraterone.",
+      "option_explanations": [
+        "Enzalutamide là thuốc kháng thụ thể androgen thế hệ mới, không phải thuốc ức chế tổng hợp androgen.",
+        "Docetaxel là hóa chất trong phác đồ CRPC, không phải thuốc nội tiết ức chế tổng hợp androgen.",
+        "Goserelin là thuốc đồng vận LHRH của ADT, không phải thuốc nội tiết thế hệ mới trong CRPC.",
+        "Đúng: abiraterone acetate ức chế tổng hợp androgen."
+      ]
+    },
+    {
+      "id": "K07-95",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Bí đái cấp do u chèn ép",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.6 Xử trí biến chứng cấp tính — Bí đái cấp",
+      "text": "Nam giới 78 tuổi, ung thư tuyến tiền liệt tiến triển, bí đái cấp do u chèn ép. Bác sĩ quyết định giải chèn ép bằng đường nội soi qua niệu đạo.\nThủ thuật nào sau đây được thực hiện?",
+      "options": [
+        "Cắt nội soi giải chèn ép TURP",
+        "Mở thông bàng quang trên mu",
+        "Đặt sonde Double J",
+        "Mở thông thận qua da"
+      ],
+      "correct": 0,
+      "explanation": "Bí đái cấp do u chèn ép được xử trí bằng cắt nội soi giải chèn ép (TURP giảm nhẹ) hoặc mở thông bàng quang trên xương mu; khi đã chọn đường nội soi qua niệu đạo thì thủ thuật là TURP giảm nhẹ.",
+      "option_explanations": [
+        "Đúng: cắt nội soi giải chèn ép (TURP giảm nhẹ) là thủ thuật nội soi qua niệu đạo cho bí đái cấp do u chèn ép.",
+        "Mở thông bàng quang trên xương mu là đường dẫn lưu khác, không phải thủ thuật nội soi qua niệu đạo.",
+        "Đặt sonde Double J là dẫn lưu niệu quản khi vô niệu/suy thận do chèn ép niệu quản, không giải quyết bí đái do u chèn ép.",
+        "Mở thông thận qua da là dẫn lưu thận khi vô niệu/suy thận do chèn ép niệu quản, không phải thủ thuật cho bí đái cấp."
+      ]
+    },
+    {
+      "id": "K07-96",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Vô niệu do chèn ép niệu quản",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §8.2.6 Xử trí biến chứng cấp tính — Vô niệu/Suy thận",
+      "text": "Nam giới 77 tuổi, ung thư tuyến tiền liệt xâm lấn đè bẹp hai niệu quản, vô niệu và suy thận. Bác sĩ quyết định dẫn lưu ngược dòng qua niệu quản.\nDụng cụ nào sau đây được đặt?",
+      "options": [
+        "Đặt sonde Double J",
+        "Mở thông thận qua da",
+        "Cắt nội soi TURP giảm nhẹ",
+        "Mở thông bàng quang trên mu"
+      ],
+      "correct": 0,
+      "explanation": "Vô niệu/suy thận do u xâm lấn đè bẹp hai niệu quản được xử trí bằng đặt ống thông niệu quản ngược dòng (sonde Double J) hoặc mở thông thận qua da tối thiểu dẫn lưu nước tiểu; khi chọn dẫn lưu ngược dòng thì dụng cụ là sonde Double J.",
+      "option_explanations": [
+        "Đúng: sonde Double J là ống thông niệu quản đặt ngược dòng để dẫn lưu khi hai niệu quản bị u đè bẹp.",
+        "Mở thông thận qua da là phương án dẫn lưu khác khi không đặt được ngược dòng, không phải dụng cụ dẫn lưu ngược dòng qua niệu quản.",
+        "Cắt nội soi TURP giảm nhẹ giải quyết bí đái cấp do u chèn ép, không dẫn lưu niệu quản.",
+        "Mở thông bàng quang trên mu dẫn lưu bàng quang khi bí đái, không dẫn lưu niệu quản bị đè bẹp."
+      ]
+    },
+    {
+      "id": "K07-97",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Đau xương do di căn",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "K07 §8.2.6 Xử trí biến chứng cấp tính — Đau xương do di căn",
+      "text": "Nam giới 76 tuổi, ung thư tuyến tiền liệt di căn xương, đau nhức xương dữ dội.\nBộ xử trí nào sau đây được dùng cho đau xương do di căn?",
+      "options": [
+        "Zoledronic acid, dexamethasone, enzalutamide",
+        "Morphin, dexamethasone, cabazitaxel",
+        "Morphin, zoledronic acid, xạ trị giảm đau",
+        "Morphin, zoledronic acid, dexamethasone"
+      ],
+      "correct": 2,
+      "explanation": "Đau nhức xương dữ dội do di căn được xử trí bằng thuốc giảm đau bậc thang (morphin), truyền thuốc ức chế hủy xương (zoledronic acid) và chiếu xạ giảm đau tại chỗ các ổ xương di căn.",
+      "option_explanations": [
+        "Dexamethasone và enzalutamide không thuộc bộ xử trí đau xương; enzalutamide là thuốc nội tiết thế hệ mới trong CRPC.",
+        "Dexamethasone và cabazitaxel không thuộc bộ xử trí đau xương; dexamethasone dùng cho chèn ép tủy sống, cabazitaxel là hóa chất CRPC.",
+        "Đúng: morphin giảm đau bậc thang, zoledronic acid ức chế hủy xương và xạ trị giảm đau tại chỗ là bộ xử trí đau xương do di căn.",
+        "Dexamethasone không thuộc bộ xử trí đau xương; bộ đúng cần xạ trị giảm đau tại chỗ thay cho dexamethasone."
+      ]
+    },
+    {
+      "id": "K07-98",
+      "type": "vignette",
+      "topic": "Điều trị (theo dõi tích cực, mổ, xạ, ADT, CRPC)",
+      "subtopic": "Chèn ép tủy sống cấp",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "K07 §8.2.6 Xử trí biến chứng cấp tính — Chèn ép tủy sống cấp",
+      "text": "Nam giới 74 tuổi, ung thư tuyến tiền liệt di căn xương, đột ngột yếu liệt hai chi dưới và bí tiểu. Chẩn đoán chèn ép tủy sống cấp.\nXử trí cấp cứu nào cần thực hiện trong 24-48 giờ để tránh liệt vĩnh viễn?",
+      "options": [
+        "Dexamethasone liều cao + giải ép cấp cứu",
+        "Hóa trị toàn thân + morphin giảm đau xương",
+        "Dexamethasone liều cao + morphin giảm đau",
+        "Giải ép cột sống cấp cứu + morphin giảm đau"
+      ],
+      "correct": 0,
+      "explanation": "Chèn ép tủy sống cấp được xử trí bằng dexamethasone liều cao khẩn cấp kết hợp phẫu thuật giải ép cột sống hoặc xạ trị cấp cứu trong vòng 24-48 giờ để tránh liệt vĩnh viễn.",
+      "option_explanations": [
+        "Đúng: dexamethasone liều cao khẩn cấp kết hợp giải ép cấp cứu (phẫu thuật hoặc xạ trị) trong 24-48 giờ.",
+        "Sai: hóa trị toàn thân và morphin không giải quyết chèn ép tủy sống cấp; morphin chỉ giảm đau xương do di căn.",
+        "Sai: dexamethasone liều cao mà không giải ép thì không giải quyết được chèn ép tủy sống; morphin chỉ giảm đau, không thay được giải ép.",
+        "Sai: giải ép mà không dùng dexamethasone liều cao khẩn cấp thì thiếu một nửa của xử trí cấp cứu; morphin chỉ giảm đau, không thay được steroid."
+      ]
+    },
+    {
+      "id": "K07-99",
+      "type": "vignette",
+      "topic": "Phòng bệnh & Tầm soát",
+      "subtopic": "Tuổi bắt đầu tầm soát",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §9 Phòng bệnh và tầm soát",
+      "text": "Nam giới 48 tuổi, khỏe mạnh, bố ruột mắc ung thư tuyến tiền liệt, đến hỏi khi nào nên bắt đầu tầm soát ung thư tuyến tiền liệt.\nAnh nên bắt đầu tầm soát từ độ tuổi nào?",
+      "options": [
+        "Từ 40-45 tuổi",
+        "Từ 50 tuổi",
+        "Từ 60 tuổi",
+        "Từ 70 tuổi"
+      ],
+      "correct": 0,
+      "explanation": "Chương trình tầm soát áp dụng cho mọi nam giới từ 50 tuổi trở lên, hoặc từ 40-45 tuổi nếu có bố/anh em trai mắc ung thư tuyến tiền liệt; bệnh nhân này có bố mắc bệnh nên bắt đầu từ 40-45 tuổi.",
+      "option_explanations": [
+        "Đúng: có bố mắc ung thư tuyến tiền liệt thì bắt đầu tầm soát từ 40-45 tuổi.",
+        "50 tuổi là tuổi bắt đầu tầm soát cho nam giới chung không có tiền sử gia đình, không áp dụng cho người này.",
+        "60 tuổi muộn hơn cả tuổi tầm soát chung, không đúng cho người có tiền sử gia đình.",
+        "70 tuổi muộn hơn cả tuổi tầm soát chung, không đúng cho người có tiền sử gia đình."
+      ]
+    },
+    {
+      "id": "K07-100",
+      "type": "vignette",
+      "topic": "Phòng bệnh & Tầm soát",
+      "subtopic": "Nội dung tầm soát định kỳ hàng năm",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K07 §9 Phòng bệnh và tầm soát",
+      "text": "Nam giới 55 tuổi đến khám tầm soát ung thư tuyến tiền liệt định kỳ hàng năm, chưa có bất thường nào được phát hiện trước đây.\nBộ tầm soát định kỳ hàng năm nào sau đây là đúng?",
+      "options": [
+        "DRE, PSA, TRUS khi bất thường",
+        "DRE, PSA, CT ngực-bụng",
+        "DRE, CT ngực-bụng, xạ hình xương",
+        "PSA, CT ngực-bụng, mpMRI"
+      ],
+      "correct": 0,
+      "explanation": "Khám tầm soát định kỳ hàng năm gồm thăm khám trực tràng bằng tay (DRE), định lượng nồng độ PSA trong máu, và siêu âm tuyến tiền liệt qua đầu dò trực tràng (TRUS) khi có bất thường.",
+      "option_explanations": [
+        "Đúng: tầm soát hàng năm gồm DRE, định lượng PSA, và TRUS khi có bất thường.",
+        "CT ngực-bụng/PET-CT PSMA dùng để đánh giá hạch chậu và di căn tạng, không phải xét nghiệm tầm soát định kỳ.",
+        "Xạ hình xương dùng Technetium-99m để phát hiện di căn xương, không phải xét nghiệm tầm soát định kỳ.",
+        "CT ngực-bụng và mpMRI là phương tiện đánh giá giai đoạn/tổn thương, không phải xét nghiệm tầm soát định kỳ hàng năm."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Bài giảng §9 dạy phòng bệnh bằng lối sống lành mạnh: giảm mỡ động vật và tăng cường rau củ quả chứa nhiều chất chống oxy hóa (lycopene trong cà chua chín, đậu nành, trà xanh). Ăn quá nhiều chất béo động vật, mỡ bão hòa làm tăng nguy cơ (§2).",
+      "id": "K07-101",
+      "option_explanations": [
+        "Sai cả hai nửa: tăng mỡ động vật và giảm rau củ quả đều đi ngược lời khuyên phòng bệnh của §9.",
+        "Sai ở nửa đầu: tăng mỡ động vật làm tăng nguy cơ theo §2, dù tăng rau củ quả là đúng.",
+        "Đúng: giảm mỡ động vật và tăng rau củ quả chứa chất chống oxy hóa là lời khuyên phòng bệnh của §9.",
+        "Sai ở nửa sau: giảm rau củ quả đi ngược lời khuyên tăng cường rau củ quả chứa chất chống oxy hóa."
+      ],
+      "options": [
+        "Tăng mỡ động vật, giảm rau củ quả",
+        "Tăng mỡ động vật, tăng rau củ quả",
+        "Giảm mỡ động vật, tăng rau củ quả",
+        "Giảm mỡ động vật, giảm rau củ quả"
+      ],
+      "source": "K07 §9 Phòng bệnh và tầm soát",
+      "subtopic": "Lối sống phòng bệnh: mỡ động vật và rau củ quả",
+      "text": "Một nam giới 55 tuổi, khỏe mạnh, không có triệu chứng tiết niệu, đến khám sức khỏe định kỳ và hỏi bác sĩ về cách thay đổi lối sống để giảm nguy cơ ung thư tuyến tiền liệt.\nLời khuyên nào sau đây phù hợp nhất với bài giảng?",
+      "topic": "Phòng bệnh & Tầm soát",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §3.1: PIN có 2 loại (độ 1 và độ 2); chỉ PIN độ 2 (PIN độ cao, high-grade PIN) được coi là tổn thương tiền ung thư, thường đi kèm với ung thư tuyến tiền liệt. Kết quả này là PIN độ 1, nên không phải tổn thương tiền ung thư.",
+      "id": "K07-102",
+      "option_explanations": [
+        "Sai: nhận định này đúng với PIN độ 2 (độ cao), còn đây là PIN độ 1, không phải tổn thương tiền ung thư.",
+        "Đúng: chỉ PIN độ 2 mới là tổn thương tiền ung thư theo §3.1; PIN độ 1 không phải.",
+        "Sai: kết quả chỉ là PIN độ 1, không thấy tế bào ung thư xâm lấn; ung thư xâm lấn là khi sinh thiết thấy ung thư biểu mô tuyến.",
+        "Sai: tăng sản lành tính là chẩn đoán của BPH, không phải của PIN độ 1."
+      ],
+      "options": [
+        "Đây là tổn thương tiền ung thư độ cao",
+        "Đây không phải tổn thương tiền ung thư",
+        "Đây là ung thư biểu mô tuyến đã xâm lấn",
+        "Đây là tăng sản lành tính của tuyến"
+      ],
+      "source": "K07 §3.1 Giải phẫu bệnh",
+      "subtopic": "PIN độ 1 và PIN độ 2, chỉ PIN độ 2 là tiền ung thư",
+      "text": "Một nam giới 64 tuổi được sinh thiết tuyến tiền liệt vì nồng độ PSA máu tăng. Kết quả giải phẫu bệnh: tân sản trong biểu mô tuyến tiền liệt (PIN - Prostatic Intraepithelial Neoplasia) độ 1, không thấy tế bào ung thư xâm lấn.\nNhận định nào sau đây đúng nhất về kết quả sinh thiết này?",
+      "topic": "Giải phẫu bệnh & Gleason",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Barem §1: ung thư tuyến tiền liệt ngày càng được phát hiện ở tuổi sớm hơn do bệnh nhân có ý thức đi khám sớm và do các chương trình tầm soát phát hiện bệnh sớm bằng xét nghiệm PSA và thăm trực tràng (DRE). Tầm soát giúp phát hiện sớm, không phải ngăn ngừa, chẩn đoán xác định hay điều trị.",
+      "id": "K07-103",
+      "option_explanations": [
+        "Đúng: ý thức khám sớm và tầm soát bằng PSA và DRE giúp phát hiện bệnh ở tuổi sớm hơn (§1).",
+        "Sai: tầm soát phát hiện bệnh sớm chứ không ngăn ngừa hoàn toàn ung thư; phòng bệnh thuộc về lối sống (§9).",
+        "Sai: chẩn đoán xác định chỉ có sinh thiết tuyến tiền liệt mới làm được, đó là tiêu chuẩn vàng (§6.3).",
+        "Sai: điều trị khỏi là mục tiêu của điều trị triệt căn ở giai đoạn khu trú (§8.1), không phải lợi ích của tầm soát."
+      ],
+      "options": [
+        "Phát hiện bệnh ở tuổi sớm hơn",
+        "Ngăn ngừa hoàn toàn ung thư",
+        "Chẩn đoán xác định ung thư",
+        "Điều trị khỏi ung thư"
+      ],
+      "source": "K07 §1 Đại cương",
+      "subtopic": "Tầm soát PSA và DRE giúp phát hiện bệnh ở tuổi sớm hơn",
+      "text": "Một nam giới 50 tuổi, khỏe mạnh, đến khám sức khỏe định kỳ và hỏi vì sao bác sĩ khuyên ông tầm soát ung thư tuyến tiền liệt bằng xét nghiệm PSA và thăm trực tràng (DRE) mỗi năm.\nLợi ích chính của việc tầm soát mà bác sĩ nên giải thích là gì?",
+      "topic": "Phòng bệnh & Tầm soát",
+      "type": "vignette"
     }
   ]
 }

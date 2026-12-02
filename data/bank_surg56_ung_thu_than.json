@@ -4,969 +4,1377 @@
   "id": "bank_surg56_ung_thu_than",
   "lesson": "SURG-56",
   "group": "Ngoại khoa",
-  "title": "SURG-56: Ung thư thận (Barem — 40 câu phủ 6 bậc Bloom)",
-  "description": "RCC, yếu tố nguy cơ (thuốc lá, VHL), giải phẫu bệnh, phân loại TNM, tam chứng Guyon, hội chứng cận ung thư (Stauffer), CT/MRI/AML, phẫu thuật Robson/NSS và TKI/mTOR/miễn dịch.",
-  "updated": "2026-11-12T12:55:34Z",
+  "title": "SURG-56: Ung thư thận (Barem — rebuild 02/12/2026)",
+  "description": "RCC, yếu tố nguy cơ, giải phẫu bệnh, phân loại TNM, tam chứng Guyon, hội chứng cận ung thư (Stauffer), CT/MRI/AML, phẫu thuật Robson/NSS và TKI/mTOR/miễn dịch. Rebuild từ barem K06, 57 câu phủ 57 ý.",
+  "updated": "2026-12-02T10:00:00+07:00",
   "questions": [
     {
-      "id": "SURG56-A01",
+      "id": "K06-01",
       "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Dịch tễ học u ác tính nguyên phát ở thận",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §1",
-      "text": "Bên cạnh ung thư biểu mô tế bào thận (RCC) chiếm tới 90% các u ác tính nguyên phát ở thận, nhóm u ác tính nguyên phát xuất phát từ tổ chức liên kết trung mô của thận chiếm một phần trong tỷ lệ còn lại là tổn thương nào?",
-      "options": [
-        "Sarcoma thận nguyên phát ở người trưởng thành.",
-        "Ung thư biểu mô tế bào thận (Renal Cell Carcinoma - RCC).",
-        "U lympho ác tính thứ phát di căn từ hạch lympho ổ bụng.",
-        "Ung thư biểu mô đường niệu chuyển tiếp xuất phát tại bàng quang."
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Bài 6 Mục 1: Ung thư thận bao gồm: ung thư tế bào thận (chiếm 90%), sarcoma thận và u lympho thận nguyên phát... Do đó sarcoma thận nguyên phát là u nguyên phát xuất phát từ tổ chức liên kết chiếm tỷ lệ nhỏ còn lại.",
-      "option_explanations": [
-        "Đúng — Theo barem Mục 1, ung thư thận nguyên phát bao gồm ung thư tế bào thận, sarcoma thận và u lympho thận nguyên phát.",
-        "Sai — RCC xuất phát từ biểu mô ống thận và chiếm tới 90% các u ác tính nguyên phát tại thận.",
-        "Sai — Barem chỉ rõ u lympho nguyên phát tại thận, không phải thứ phát di căn.",
-        "Sai — Ung thư biểu mô bàng quang là ung thư đường niệu ở cơ quan khác, không phải u nguyên phát tại nhu mô thận."
-      ]
-    },
-    {
-      "id": "SURG56-A02",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Dịch tễ học và dịch tễ giới tính",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-56 §1",
-      "text": "Xét về tần suất xuất hiện trong nhóm bệnh lý ác tính hệ tiết niệu ở người lớn, ung thư biểu mô tế bào thận (RCC) giữ vị trí xếp hạng nào?",
-      "options": [
-        "Đứng hàng thứ nhất trong toàn bộ các bệnh ác tính hệ tiết niệu.",
-        "Đứng hàng thứ hai sau ung thư bàng quang trong hệ tiết niệu",
-        "Đứng hàng thứ ba trong hệ tiết niệu (sau bàng quang và tiền liệt tuyến).",
-        "Đứng hàng thứ tư trong hệ tiết niệu (sau ung thư biểu mô đường niệu)."
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 1: Ung thư tế bào thận đứng hàng thứ 2 trong các bệnh ác tính hệ tiết niệu (sau ung thư bàng quang) và chiếm 1-2% toàn bộ các loại ung thư ở người lớn.",
-      "option_explanations": [
-        "Sai — Đứng hàng thứ nhất trong hệ tiết niệu là ung thư bàng quang.",
-        "Đúng — Theo barem Bài 6 Mục 1: Ung thư tế bào thận đứng hàng thứ 2 trong các bệnh ác tính hệ tiết niệu (sau ung thư bàng quang).",
-        "Sai — Ung thư tế bào thận đứng thứ hai, không phải thứ ba.",
-        "Sai — Ung thư tế bào thận đứng thứ hai, không phải thứ tư."
-      ]
-    },
-    {
-      "id": "SURG56-A03",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Yếu tố nguy cơ hóa học và khói thuốc",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §2",
-      "text": "Khói thuốc lá là yếu tố nguy cơ hàng đầu gây ung thư thận. Hợp chất sinh ung chính trong khói thuốc lá được nhấn mạnh gây tổn thương gen phát sinh RCC là nhóm chất nào?",
-      "options": [
-        "Tiền sử hút thuốc lá nhiều năm trong tiền sử",
-        "Nhóm amin thơm ngoại sinh gắn gốc sulfat (2-naphthylamine).",
-        "Nhóm hợp chất nitrosamine bay hơi trong đường tiêu hóa.",
-        "Nhóm kim loại nặng bay hơi dạng oxit (cadmium và niken)."
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 2: Khói thuốc lá chứa nồng độ cao chất sinh ung nhóm hydrocarbon thơm đa vòng (pyrene), gây tổn thương gen và làm tăng nguy cơ mắc ung thư thận.",
-      "option_explanations": [
-        "Đúng — Theo barem Mục 2: Khói thuốc lá chứa nồng độ cao chất sinh ung nhóm hydrocarbon thơm đa vòng (pyrene).",
-        "Sai — Amin thơm ngoại sinh thường liên quan ung thư bàng quang, khói thuốc lá gây RCC chứa hydrocarbon thơm đa vòng (pyrene).",
-        "Sai — Nitrosamine thường gặp trong ung thư đường tiêu hóa, không phải nhóm pyrene được nhấn mạnh cho RCC.",
-        "Sai — Kim loại nặng bay hơi không phải chất sinh ung được chỉ đích danh trong barem Bài 6 Mục 2."
-      ]
-    },
-    {
-      "id": "SURG56-A04",
-      "type": "vignette",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Khói thuốc lá và hydrocarbon thơm",
-      "bloom": "hiểu",
+      "topic": "Đại cương & Nguyên nhân",
+      "subtopic": "Ung thư tế bào thận chiếm đa số u ác tính nguyên phát ở thận",
+      "bloom": "Understand",
       "difficulty": 2,
-      "source": "SURG-56 §2",
-      "text": "Một công nhân nam làm nghề thợ in thợ nhuộm, có tiền sử hút thuốc lá nhiều năm, được chẩn đoán mắc ung thư tế bào thận. Trong các chất độc hại của khói thuốc lá, hợp chất độc hại gây tổn thương gen phát sinh RCC được barem chỉ đích danh là gì?",
+      "source": "K06 §1 Đại cương",
+      "text": "Một bệnh nhân được chẩn đoán u ác tính nguyên phát ở thận, không phải u di căn từ nơi khác tới thận. Thể mô học nào sau đây có khả năng gặp nhất ở bệnh nhân này?",
       "options": [
-        "Nhóm dung môi hữu cơ công nghiệp và các dẫn xuất benzen bay hơi.",
-        "Nhóm hydrocarbon thơm đa vòng (tiêu biểu là chất sinh ung pyrene).",
-        "Nhóm bụi kim loại nặng lắng đọng mạn tính trong đường hô hấp.",
-        "Nhóm hóa chất tạo màu công nghiệp dùng trong ngành in ấn dệt nhuộm."
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 2: Hút thuốc lá là yếu tố nguy cơ hàng đầu. Khói thuốc lá chứa nồng độ cao chất sinh ung nhóm hydrocarbon thơm đa vòng (pyrene), gây tổn thương gen và làm tăng nguy cơ mắc ung thư thận.",
-      "option_explanations": [
-        "Sai — Dung môi hữu cơ là yếu tố nguy cơ tiếp xúc nghề nghiệp riêng biệt, không phải chất sinh ung của khói thuốc được nêu trong barem.",
-        "Đúng — Barem Mục 2 chỉ rõ khói thuốc lá chứa nồng độ cao chất sinh ung nhóm hydrocarbon thơm đa vòng (pyrene).",
-        "Sai — Bụi kim loại nặng không phải chất sinh ung được nhấn mạnh trong khói thuốc lá ở bài này.",
-        "Sai — Hóa chất tạo màu là yếu tố tiếp xúc nghề nghiệp của thợ in, thợ nhuộm, không phải thành phần khói thuốc lá."
-      ]
-    },
-    {
-      "id": "SURG56-A05",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Yếu tố nguy cơ hàng đầu của ung thư thận",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-56 §2",
-      "text": "Hội chứng di truyền nào sau đây được xác định liên quan chặt chẽ nhất đến cơ chế bệnh sinh ung thư tế bào sáng của thận?",
-      "options": [
-        "Hội chứng bệnh Von Hippel-Lindau (VHL)",
-        "Thói quen hút thuốc lá kéo dài",
-        "Tiếp xúc dung môi hữu cơ công nghiệp",
-        "Hội chứng đa polyp gia đình (FAP)"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 2: 'Hút thuốc lá: Là yếu tố nguy cơ hàng đầu. Khói thuốc lá chứa nồng độ cao chất sinh ung nhóm hydrocarbon thơm đa vòng (pyrene)...'",
-      "option_explanations": [
-        "Sai — Bệnh Von Hippel-Lindau (VHL) là yếu tố di truyền, nhưng hút thuốc lá mới là 'yếu tố nguy cơ hàng đầu' được khẳng định trong Mục 2.",
-        "Đúng — Barem Mục 2 ghi rõ: 'Hút thuốc lá: Là yếu tố nguy cơ hàng đầu'.",
-        "Sai — Tiếp xúc dung môi hữu cơ là yếu tố nguy cơ hóa chất độc hại, không phải yếu tố nguy cơ hàng đầu.",
-        "Sai — Xơ cứng củ liên quan AML lành tính, không phải yếu tố nguy cơ hàng đầu của RCC."
-      ]
-    },
-    {
-      "id": "SURG56-A06",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Đặc điểm đại thể khối u thận",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-56 §3.1",
-      "text": "Quan sát bệnh phẩm thận sau mổ thấy khối u kích thước 6 cm ở cực trên, tròn, có vỏ bọc giả, diện cắt có màu vàng hoặc xám loang lổ xen kẽ nhiều ổ hoại tử và chảy máu bên trong. Đây là hình ảnh đại thể kinh điển của tổn thương nào?",
-      "options": [
-        "U cơ mỡ mạch lành tính ở thận (Angiomyolipoma - AML).",
-        "Ung thư biểu mô tế bào thận nguyên phát (Renal Cell Carcinoma).",
-        "Nang thận đơn độc có biến chứng xuất huyết và bội nhiễm dịch.",
-        "Ung thư biểu mô đường niệu thâm nhiễm sâu vào nhu mô thận."
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 3.1: Đại thể RCC: Khối u thận có kích thước thay đổi từ 1 - 10 cm, thường nằm ở các cực, u tròn, có vỏ bọc giả, diện cắt có màu vàng hoặc xám loang lổ, nhiều mạch máu tân tạo, kèm theo ổ hoại tử và chảy máu bên trong.",
-      "option_explanations": [
-        "Sai — AML là u lành tính gồm mô mỡ, cơ và mạch máu, không có vỏ bọc giả với diện cắt vàng xám loang lổ hoại tử kinh điển như RCC.",
-        "Đúng — Trích nguyên văn đặc điểm đại thể của ung thư tế bào thận trong barem Mục 3.1.",
-        "Sai — Nang thận đơn độc có thành mỏng, chứa dịch trong đồng nhất (Bosniak I-II).",
-        "Sai — Ung thư biểu mô đường niệu xuất phát từ đài bể thận, không có hình ảnh đại thể vỏ bọc giả ở cực thận như RCC."
-      ]
-    },
-    {
-      "id": "SURG56-A07",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Các thể mô học của RCC",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-56 §3.2",
-      "text": "Trong phân loại mô học ung thư biểu mô tế bào thận (RCC), ngoài thể tế bào sáng chiếm đa số (75-85%), thể nào sau đây là thể mô học được liệt kê ngay sau thể tế bào sáng trong barem?",
-      "options": [
-        "Ung thư biểu mô tế bào thận thể tế bào sáng (Clear cell RCC).",
-        "Thể ung thư biểu mô nhú (Papillary RCC)",
-        "Ung thư biểu mô tế bào thận thể ống góp (Bellini RCC).",
-        "Ung thư biểu mô tế bào thận thể kỵ màu (Chromophobe RCC)."
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 3.2: Thường hay gặp nhất là ung thư biểu mô tế bào sáng (75-85%). Các thể khác: Thể nhú (Papillary RCC), thể kỵ màu (Chromophobe RCC), ung thư ống góp Bellini.",
-      "option_explanations": [
-        "Sai — Thể tế bào sáng là thể chiếm đa số 75-85%, câu hỏi đề cập đến thể khác được liệt kê tiếp theo.",
-        "Đúng — Thể nhú (Papillary RCC) là thể đứng ngay sau thể tế bào sáng trong danh mục các thể khác ở Mục 3.2.",
-        "Sai — Ung thư ống góp Bellini là thể rất hiếm và ác tính cao, xếp cuối cùng trong danh sách.",
-        "Sai — Thể kỵ màu đứng sau thể nhú trong danh sách các thể khác của barem."
-      ]
-    },
-    {
-      "id": "SURG56-A08",
-      "type": "concept",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
-      "subtopic": "Các thể mô học đặc biệt và tiên lượng",
-      "bloom": "nhớ",
-      "difficulty": 2,
-      "source": "SURG-56 §3.2",
-      "text": "Trong các thể mô bệnh học hiếm gặp của ung thư biểu mô tế bào thận, thể nào sau đây được barem ghi nhận có đặc điểm là 'rất hiếm và độ ác tính cao'?",
-      "options": [
-        "Ung thư biểu mô tế bào thận thể kỵ màu (Chromophobe RCC).",
-        "Ung thư biểu mô tế bào thận thể nhú (Papillary RCC).",
-        "Ung thư biểu mô tế bào thận thể ống góp Bellini.",
-        "Ung thư biểu mô tế bào thận thể tế bào sáng (Clear cell RCC)."
+        "U lympho thận nguyên phát",
+        "Ung thư ống góp Bellini",
+        "Ung thư biểu mô tế bào thận",
+        "Sarcoma thận nguyên phát"
       ],
       "correct": 2,
-      "explanation": "Theo barem Mục 3.2: Ung thư ống góp Bellini rất hiếm và ác tính cao.",
+      "explanation": "Ung thư biểu mô tế bào thận (Renal Cell Carcinoma - RCC) chiếm tới 90% các u ác tính nguyên phát ở thận, nên là thể mô học có khả năng gặp nhất.",
       "option_explanations": [
-        "Sai — Thể kỵ màu là thể ít gặp nhưng không có độ ác tính cực cao như thể Bellini.",
-        "Sai — Thể nhú là thể đứng thứ hai sau thể tế bào sáng, không mang đặc tính này.",
-        "Đúng — Barem Mục 3.2 ghi rõ: 'ung thư ống góp Bellini (rất hiếm và ác tính cao)'.",
-        "Sai — Thể tế bào sáng chiếm 75-85%, không phải rất hiếm."
+        "U lympho thận nguyên phát là một loại u ác tính nguyên phát ở thận nhưng hiếm gặp, không phải thể thường gặp nhất.",
+        "Ung thư ống góp Bellini là một thể mô học của ung thư tế bào thận nhưng rất hiếm gặp.",
+        "Ung thư biểu mô tế bào thận chiếm tới 90% các u ác tính nguyên phát ở thận.",
+        "Sarcoma thận chỉ chiếm một phần nhỏ các u ác tính nguyên phát ở thận, hiếm gặp hơn nhiều so với ung thư tế bào thận."
       ]
     },
     {
-      "id": "SURG56-A09",
+      "id": "K06-02",
       "type": "vignette",
-      "topic": "Đại cương, Nguy cơ & Giải phẫu bệnh",
+      "topic": "Đại cương & Nguyên nhân",
+      "subtopic": "Hút thuốc lá — yếu tố nguy cơ hàng đầu",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §2 Nguyên nhân và cơ chế bệnh sinh",
+      "text": "Một người đàn ông hút thuốc lá 30 năm đến khám vì đái máu toàn bãi. Chụp CT phát hiện khối u đặc ở thận phải, giải phẫu bệnh là ung thư biểu mô tế bào thận. Ông không tiếp xúc hóa chất nghề nghiệp và không có tiền sử gia đình mắc ung thư thận. Yếu tố nguy cơ nào sau đây phù hợp nhất với trường hợp này?",
+      "options": [
+        "Hút thuốc lá kéo dài",
+        "Tiếp xúc dung môi hữu cơ",
+        "Bệnh Von Hippel-Lindau",
+        "Ung thư thận gia đình"
+      ],
+      "correct": 0,
+      "explanation": "Hút thuốc lá là yếu tố nguy cơ hàng đầu của ung thư thận; khói thuốc chứa hydrocarbon thơm đa vòng (pyrene) gây tổn thương gen. Bệnh nhân hút thuốc 30 năm, không có yếu tố nghề nghiệp hay di truyền nào khác.",
+      "option_explanations": [
+        "Hút thuốc lá là yếu tố nguy cơ hàng đầu của ung thư thận; khói thuốc chứa hydrocarbon thơm đa vòng (pyrene) gây tổn thương gen.",
+        "Tiếp xúc dung môi hữu cơ là yếu tố nguy cơ nghề nghiệp, nhưng bệnh nhân này không tiếp xúc hóa chất nghề nghiệp.",
+        "Bệnh Von Hippel-Lindau là yếu tố di truyền, nhưng bệnh nhân không có tiền sử gia đình hay biểu hiện di truyền.",
+        "Ung thư thận tế bào sáng có tính chất gia đình là yếu tố di truyền, nhưng bệnh nhân không có tiền sử gia đình mắc bệnh."
+      ]
+    },
+    {
+      "id": "K06-03",
+      "type": "vignette",
+      "topic": "Đại cương & Nguyên nhân",
+      "subtopic": "Tiếp xúc hóa chất nghề nghiệp",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §2 Nguyên nhân và cơ chế bệnh sinh",
+      "text": "Một thợ in làm việc 20 năm trong xưởng in, không hút thuốc lá, đến khám vì đái máu toàn bãi. Chụp CT phát hiện khối u đặc ở thận, giải phẫu bệnh là ung thư biểu mô tế bào thận. Yếu tố nguy cơ nào sau đây phù hợp nhất với trường hợp này?",
+      "options": [
+        "Ung thư thận gia đình",
+        "Bệnh Von Hippel-Lindau",
+        "Tiếp xúc dung môi hữu cơ",
+        "Hút thuốc lá kéo dài"
+      ],
+      "correct": 2,
+      "explanation": "Tiếp xúc thường xuyên với dung môi hữu cơ và các nghề thợ in, thợ nhuộm, làm tóc, công nhân hóa chất làm tăng nguy cơ ung thư thận. Bệnh nhân là thợ in 20 năm và không hút thuốc.",
+      "option_explanations": [
+        "Ung thư thận tế bào sáng gia đình là yếu tố di truyền, không giải thích được trường hợp này.",
+        "Bệnh Von Hippel-Lindau là yếu tố di truyền, không liên quan tới nghề nghiệp của bệnh nhân.",
+        "Thợ in thường xuyên tiếp xúc với dung môi hữu cơ, một yếu tố nguy cơ nghề nghiệp của ung thư thận.",
+        "Hút thuốc lá là yếu tố nguy cơ hàng đầu, nhưng bệnh nhân này không hút thuốc."
+      ]
+    },
+    {
+      "id": "K06-04",
+      "type": "vignette",
+      "topic": "Đại cương & Nguyên nhân",
+      "subtopic": "Yếu tố di truyền — ung thư thận tế bào sáng gia đình",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §2 Nguyên nhân và cơ chế bệnh sinh",
+      "text": "Một bệnh nhân trẻ được chẩn đoán ung thư thận tế bào sáng. Trong gia đình, cha và anh trai của bệnh nhân cũng từng mắc ung thư thận tế bào sáng. Bệnh nhân không hút thuốc lá và không tiếp xúc hóa chất nghề nghiệp. Yếu tố di truyền nào sau đây phù hợp nhất với bệnh sử này?",
+      "options": [
+        "Hút thuốc lá kéo dài nhiều năm",
+        "Bệnh thận đa nang di truyền",
+        "Tiếp xúc dung môi hữu cơ",
+        "Ung thư thận tế bào sáng gia đình"
+      ],
+      "correct": 3,
+      "explanation": "Ung thư thận tế bào sáng có tính chất gia đình là yếu tố di truyền của ung thư thận; bệnh nhân và hai người thân trực hệ cùng mắc thể tế bào sáng, trong khi không có yếu tố thuốc lá hay nghề nghiệp.",
+      "option_explanations": [
+        "Hút thuốc lá là yếu tố nguy cơ hàng đầu nhưng bệnh nhân không hút thuốc.",
+        "Bệnh thận đa nang là bệnh di truyền gây nhiều nang ở cả hai thận, kèm đa nang gan và suy thận tiến triển, không phải ung thư thận tế bào sáng; bệnh sử này là nhiều người trong gia đình cùng mắc thể tế bào sáng.",
+        "Tiếp xúc dung môi hữu cơ là yếu tố nghề nghiệp, bệnh nhân không tiếp xúc hóa chất nghề nghiệp.",
+        "Ung thư thận tế bào sáng có tính chất gia đình là yếu tố di truyền phù hợp với việc nhiều thành viên trong gia đình cùng mắc thể tế bào sáng."
+      ]
+    },
+    {
+      "id": "K06-05",
+      "type": "concept",
+      "topic": "Giải phẫu bệnh",
+      "subtopic": "Vị trí khối u — cực thận",
+      "bloom": "Remember",
+      "difficulty": 2,
+      "source": "K06 §3.1 Giải phẫu bệnh — Đại thể",
+      "text": "Một bệnh nhân được chẩn đoán ung thư thận. Khi phẫu thuật, khối u được mô tả là khối tròn 7 cm, lồi ra ngoài bề mặt thận. Vị trí thường gặp nhất của khối u thận là ở đâu?",
+      "options": [
+        "Ở rốn thận",
+        "Ở bể thận",
+        "Ở cực thận",
+        "Ở niệu quản"
+      ],
+      "correct": 2,
+      "explanation": "Khối u thận thường nằm ở các cực (cực trên hoặc cực dưới), đôi khi phát triển lồi ra ngoài thận; kích thước thường thay đổi từ 1 đến 10 cm.",
+      "option_explanations": [
+        "Rốn thận không phải vị trí thường gặp của khối u thận.",
+        "Bể thận không phải vị trí thường gặp của khối u thận.",
+        "Khối u thận thường nằm ở các cực (cực trên hoặc cực dưới), đôi khi lồi ra ngoài thận.",
+        "Niệu quản không phải vị trí thường gặp của khối u thận nguyên phát."
+      ]
+    },
+    {
+      "id": "K06-06",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh",
+      "subtopic": "Đại thể khối u thận",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "K06 §3.1 Giải phẫu bệnh — Đại thể",
+      "text": "Sau phẫu thuật cắt thận, giải phẫu bệnh mô tả khối u tròn, có vỏ bọc giả, diện cắt màu vàng loang lổ, nhiều mạch máu tân tạo, kèm ổ hoại tử và chảy máu bên trong. Hình ảnh đại thể này phù hợp nhất với chẩn đoán nào?",
+      "options": [
+        "Nang thận đơn độc",
+        "U cơ mỡ mạch thận",
+        "Ung thư tế bào thận",
+        "Bệnh thận đa nang"
+      ],
+      "correct": 2,
+      "explanation": "Đại thể ung thư thận điển hình là khối tròn, có vỏ bọc giả, diện cắt màu vàng hoặc xám loang lổ, nhiều mạch máu tân tạo, thường kèm ổ hoại tử và chảy máu bên trong.",
+      "option_explanations": [
+        "Nang thận đơn độc lành tính có thành mỏng, dịch đồng nhất, không có khối đặc với diện cắt vàng loang lổ và ổ hoại tử.",
+        "U cơ mỡ mạch thận là u lành tính gồm mỡ, mạch máu và cơ; trên CT thấy thành phần mỡ âm tính, không có hình ảnh đại thể như trên.",
+        "Khối tròn có vỏ bọc giả, diện cắt vàng loang lổ, nhiều mạch máu tân tạo kèm hoại tử và chảy máu là hình ảnh đại thể điển hình của ung thư thận.",
+        "Bệnh thận đa nang có nhiều nang ở cả hai thận kèm đa nang gan, không phải một khối đặc đơn độc như mô tả."
+      ]
+    },
+    {
+      "id": "K06-07",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh",
+      "subtopic": "Thể tế bào sáng thường gặp nhất",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "K06 §3.2 Giải phẫu bệnh — Mô học",
+      "text": "Một bệnh nhân được chẩn đoán ung thư biểu mô tế bào thận sau phẫu thuật cắt thận. Giải phẫu bệnh chưa phân thể mô học. Thể mô học nào sau đây có khả năng gặp nhất?",
+      "options": [
+        "Tế bào sáng (Clear cell)",
+        "Thể kỵ màu (Chromophobe)",
+        "Thể nhú (Papillary)",
+        "Ung thư ống góp Bellini"
+      ],
+      "correct": 0,
+      "explanation": "Ung thư biểu mô tế bào sáng (Clear cell RCC) là thể mô học thường gặp nhất của ung thư thận, chiếm 75-85%.",
+      "option_explanations": [
+        "Ung thư biểu mô tế bào sáng là thể thường gặp nhất, chiếm 75-85% các trường hợp ung thư thận.",
+        "Thể kỵ màu (Chromophobe RCC) là một thể mô học khác của ung thư thận nhưng ít gặp hơn thể tế bào sáng.",
+        "Thể nhú (Papillary RCC) là một thể mô học khác của ung thư thận nhưng ít gặp hơn thể tế bào sáng.",
+        "Ung thư ống góp Bellini rất hiếm gặp và ác tính cao, không phải thể thường gặp nhất."
+      ]
+    },
+    {
+      "id": "K06-08",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh",
       "subtopic": "Ung thư ống góp Bellini",
-      "bloom": "phân tích",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-56 §3.2",
-      "text": "Bệnh nhân nam 59 tuổi được phẫu thuật cắt thận triệt căn vì khối u thận xâm lấn nhanh. Kết quả giải phẫu bệnh xác định một thể ung thư biểu mô tế bào thận rất đặc biệt với ghi chú 'rất hiếm gặp và độ ác tính cao'. Thể mô bệnh học này là gì?",
+      "source": "K06 §3.2 Giải phẫu bệnh — Mô học",
+      "text": "Giải phẫu bệnh của một bệnh nhân ung thư thận mô tả khối u xuất phát từ ống góp, tiến triển nhanh và ác tính cao. Thể mô học nào sau đây phù hợp nhất?",
       "options": [
-        "Ung thư biểu mô tế bào thận thể tế bào sáng (Clear cell RCC).",
-        "Ung thư biểu mô tế bào thận thể kỵ màu (Chromophobe RCC).",
-        "Ung thư biểu mô tế bào thận thể ống góp (Bellini RCC).",
-        "Ung thư biểu mô tế bào thận thể nhú (Papillary RCC)."
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 3.2: 'ung thư ống góp Bellini (rất hiếm và ác tính cao)'.",
-      "option_explanations": [
-        "Sai — Thể tế bào sáng chiếm 75-85%, phổ biến nhất chứ không phải rất hiếm.",
-        "Sai — Thể kỵ màu là thể ít gặp nhưng không mang đặc điểm mô tả này.",
-        "Đúng — Barem Mục 3.2 ghi rõ: 'ung thư ống góp Bellini (rất hiếm và ác tính cao)'.",
-        "Sai — Thể nhú là thể phổ biến thứ hai sau thể tế bào sáng."
-      ]
-    },
-    {
-      "id": "SURG56-A10",
-      "type": "vignette",
-      "topic": "Phân loại giai đoạn TNM",
-      "subtopic": "Phân loại giai đoạn T1b",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-56 §4.1",
-      "text": "Bệnh nhân nam 50 tuổi được chụp cắt lớp vi tính phát hiện khối u đặc ở cực dưới thận phải có kích thước lớn nhất đo được là 5,5 cm, khối u vẫn còn hoàn toàn giới hạn bên trong nhu mô thận, chưa phá vỡ bao thận hay xâm lấn mạch máu. Theo phân loại TNM, khối u này thuộc phân nhóm T nào?",
-      "options": [
-        "Phân nhóm giai đoạn T1a của khối u thận.",
-        "Phân nhóm giai đoạn T1b của khối u thận.",
-        "Phân nhóm giai đoạn T2a của khối u thận.",
-        "Phân nhóm giai đoạn T3a của khối u thận."
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 4.1: T1 là u $\\le$ 7 cm giới hạn ở thận; trong đó T1a là u $\\le$ 4 cm; T1b là u > 4 cm nhưng $\\le$ 7 cm giới hạn ở thận. U 5,5 cm giới hạn ở thận nên thuộc T1b.",
-      "option_explanations": [
-        "Sai — T1a là u kích thước nhỏ hơn hoặc bằng 4 cm giới hạn ở thận.",
-        "Đúng — U kích thước 5,5 cm (> 4 cm đến $\\le$ 7 cm) giới hạn ở thận thuộc T1b theo barem Mục 4.1.",
-        "Sai — T2a là u > 7 cm nhưng $\\le$ 10 cm giới hạn ở thận.",
-        "Sai — T3a là u đã xâm lấn tĩnh mạch thận hoặc mỡ quanh thận."
-      ]
-    },
-    {
-      "id": "SURG56-A11",
-      "type": "vignette",
-      "topic": "Phân loại giai đoạn TNM",
-      "subtopic": "Phân loại giai đoạn T2",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-56 §4.1",
-      "text": "Một phụ nữ 58 tuổi được chụp cắt lớp vi tính phát hiện khối u đặc ở cực trên thận trái, kích thước lớn nhất của u đo được là 8,5 cm, toàn bộ khối u vẫn còn hoàn toàn giới hạn bên trong bao thận, chưa xâm lấn mô mỡ quanh thận hay tĩnh mạch thận. Khối u này được xếp vào phân nhóm T nào?",
-      "options": [
-        "Giai đoạn T1b (u kích thước lớn hơn 4 cm nhưng nhỏ hơn hoặc bằng 7 cm).",
-        "Giai đoạn T3a (u lan vào tĩnh mạch thận hoặc lớp mỡ quanh thận cùng bên).",
-        "Giai đoạn T2b (u kích thước lớn hơn 10 cm nhưng còn giới hạn ở trong thận).",
-        "Giai đoạn T2a (u kích thước lớn hơn 7 cm nhưng nhỏ hơn hoặc bằng 10 cm)."
+        "Thể kỵ màu (Chromophobe)",
+        "Thể nhú (Papillary)",
+        "Tế bào sáng (Clear cell)",
+        "Ung thư ống góp Bellini"
       ],
       "correct": 3,
-      "explanation": "Theo barem Mục 4.1: T2 là u > 7 cm giới hạn ở thận, trong đó T2a: u > 7 cm nhưng $\\le$ 10 cm; T2b: u > 10 cm giới hạn ở thận. U 8,5 cm nằm trong khoảng > 7 cm đến $\\le$ 10 cm nên là T2a.",
+      "explanation": "Ung thư ống góp Bellini xuất phát từ ống góp, rất hiếm gặp và ác tính cao.",
       "option_explanations": [
-        "Sai — T1b dành cho u kích thước > 4 cm đến $\\le$ 7 cm.",
-        "Sai — T3a yêu cầu có xâm lấn tĩnh mạch thận hoặc lớp mỡ quanh thận/mỡ rốn thận.",
-        "Sai — T2b dành cho u kích thước > 10 cm giới hạn ở thận.",
-        "Đúng — U 8,5 cm giới hạn ở thận thuộc nhóm T2a (> 7 cm đến $\\le$ 10 cm)."
+        "Thể kỵ màu là một thể mô học khác, không xuất phát từ ống góp.",
+        "Thể nhú là một thể mô học khác, không xuất phát từ ống góp.",
+        "Thể tế bào sáng là thể thường gặp nhất nhưng không xuất phát từ ống góp và không có đặc điểm ác tính cao như mô tả.",
+        "Ung thư ống góp Bellini xuất phát từ ống góp, rất hiếm gặp và ác tính cao, phù hợp với mô tả."
       ]
     },
     {
-      "id": "SURG56-A12",
+      "id": "K06-09",
       "type": "vignette",
-      "topic": "Phân loại giai đoạn TNM",
-      "subtopic": "Phân loại giai đoạn T3b",
-      "bloom": "phân tích",
+      "topic": "Giải phẫu bệnh",
+      "subtopic": "Vi thể tế bào sáng",
+      "bloom": "Analyze",
       "difficulty": 2,
-      "source": "SURG-56 §4.1",
-      "text": "Bệnh nhân nam 62 tuổi có khối u thận phải xâm lấn tạo chồi huyết khối lan vào trong lòng tĩnh mạch chủ dưới. Phim chụp mạch máu xác định đỉnh trên của chồi huyết khối vẫn còn nằm ở đoạn tĩnh mạch chủ phía dưới cơ hoành. Theo phân loại TNM, tổn thương này thuộc phân nhóm nào?",
+      "source": "K06 §3.3 Giải phẫu bệnh — Vi thể",
+      "text": "Sinh thiết khối u thận cho thấy tế bào u sáng, bào tương chứa nhiều glycogen và lipid, nhân to tăng sắc, kèm một số tế bào dạng sarcomatoid. Hình ảnh vi thể này phù hợp nhất với thể mô học nào?",
       "options": [
-        "Phân nhóm giai đoạn T3a của khối u thận.",
-        "Phân nhóm giai đoạn T3b của khối u thận.",
-        "Phân nhóm giai đoạn T3c của khối u thận.",
-        "Phân nhóm giai đoạn T4 của khối u thận."
+        "Ung thư thể nhú",
+        "Ung thư ống góp Bellini",
+        "Ung thư tế bào sáng",
+        "Ung thư thể kỵ màu"
       ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 4.1: T3b là u lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành.",
+      "correct": 2,
+      "explanation": "Vi thể ung thư biểu mô tế bào sáng: tế bào u sáng có bào tương chứa nhiều glycogen và lipid, nhân to tăng sắc; có khi kèm tế bào hạt ưa acid hoặc tế bào dạng sarcomatoid.",
       "option_explanations": [
-        "Sai — T3a là u xâm lấn tĩnh mạch thận hoặc mỡ quanh thận chưa vượt quá cân Gerota.",
-        "Đúng — Barem Mục 4.1 ghi rõ: T3b là lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành.",
-        "Sai — T3c là lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành hoặc xâm lấn thành tĩnh mạch chủ.",
-        "Sai — T4 là xâm lấn vượt qua cân Gerota hoặc trực tiếp vào thượng thận cùng bên."
+        "Thể nhú có hình ảnh vi thể khác, không đặc trưng bởi tế bào sáng chứa nhiều glycogen và lipid.",
+        "Ung thư ống góp Bellini xuất phát từ ống góp, rất hiếm và ác tính cao, không có hình ảnh vi thể như mô tả.",
+        "Tế bào u sáng với bào tương chứa nhiều glycogen và lipid, nhân to tăng sắc, kèm tế bào dạng sarcomatoid là hình ảnh vi thể của thể tế bào sáng.",
+        "Thể kỵ màu có hình ảnh vi thể khác, không đặc trưng bởi tế bào sáng chứa glycogen và lipid."
       ]
     },
     {
-      "id": "SURG56-A13",
+      "id": "K06-10",
       "type": "vignette",
-      "topic": "Phân loại giai đoạn TNM",
-      "subtopic": "Phân loại giai đoạn T3b và T3c",
-      "bloom": "phân tích",
-      "difficulty": 3,
-      "source": "SURG-56 §4.1",
-      "text": "Một bệnh nhân nam 63 tuổi bị ung thư thận phải có chồi huyết khối u lan vào trong lòng tĩnh mạch chủ dưới. Phim chụp MRI mạch máu xác định chồi u đã vượt qua mức cơ hoành đi lên tĩnh mạch chủ đoạn trong lồng ngực. Theo hệ thống phân loại TNM, trường hợp này thuộc giai đoạn T nào?",
-      "options": [
-        "Giai đoạn T3a (u xâm lấn vào tĩnh mạch thận hoặc lớp mỡ quanh thận chưa qua cân).",
-        "Giai đoạn T3b (u lan vào lòng tĩnh mạch chủ dưới nhưng ở đoạn nằm dưới cơ hoành).",
-        "Giai đoạn T3c (u lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành hoặc xâm lấn thành).",
-        "Giai đoạn T4 (u xâm lấn vượt qua cân Gerota hoặc trực tiếp vào tuyến thượng thận)."
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 4.1: T3b là u lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành; T3c là u lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành hoặc xâm lấn thành tĩnh mạch chủ. Do chồi u đã lên đoạn trên cơ hoành nên xếp T3c.",
-      "option_explanations": [
-        "Sai — T3a chỉ u xâm lấn tĩnh mạch thận hoặc mỡ quanh thận/rốn thận.",
-        "Sai — T3b là lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành.",
-        "Đúng — Theo barem Mục 4.1: T3c là u lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành hoặc xâm lấn thành tĩnh mạch chủ.",
-        "Sai — T4 là u xâm lấn vượt qua cân Gerota hoặc xâm lấn trực tiếp vào tuyến thượng thận cùng bên."
-      ]
-    },
-    {
-      "id": "SURG56-A14",
-      "type": "vignette",
-      "topic": "Phân loại giai đoạn TNM",
-      "subtopic": "Phân loại giai đoạn T4",
-      "bloom": "đánh giá",
-      "difficulty": 3,
-      "source": "SURG-56 §4.1",
-      "text": "Bệnh nhân nữ 67 tuổi được phẫu thuật vì khối u thận trái kích thước 8 cm. Trong mổ phẫu thuật viên nhận thấy khối u đã phá vỡ hoàn toàn cân Gerota lan sang xâm lấn vào mạc nối tụy lách và xâm lấn trực tiếp vào tuyến thượng thận trái. Đánh giá phân loại giai đoạn T theo TNM cho ca bệnh này là gì?",
-      "options": [
-        "Giai đoạn T2a (u kích thước trong khoảng 7 đến 10 cm giới hạn ở thận).",
-        "Giai đoạn T3a (u xâm lấn mỡ quanh thận nhưng còn được bọc trong cân Gerota).",
-        "Giai đoạn T4 (u xâm lấn vượt qua cân Gerota hoặc tuyến thượng thận cùng bên).",
-        "Giai đoạn T3c (u thâm nhiễm tĩnh mạch chủ trên cơ hoành hoặc xâm lấn thành)."
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 4.1: T4 là khối u xâm lấn vượt qua cân Gerota hoặc xâm lấn trực tiếp vào tuyến thượng thận cùng bên.",
-      "option_explanations": [
-        "Sai — T2a là u > 7 đến 10 cm nhưng còn giới hạn ở thận.",
-        "Sai — T3a là xâm lấn mỡ quanh thận nhưng chưa vượt quá cân Gerota.",
-        "Đúng — Theo barem Mục 4.1, u xâm lấn vượt qua cân Gerota hoặc xâm lấn trực tiếp vào tuyến thượng thận cùng bên được xếp T4.",
-        "Sai — T3c là lan vào tĩnh mạch chủ dưới trên cơ hoành hoặc thành tĩnh mạch chủ."
-      ]
-    },
-    {
-      "id": "SURG56-A15",
-      "type": "concept",
-      "topic": "Phân loại giai đoạn TNM",
-      "subtopic": "Di căn xa vào xương trong RCC",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §4.3",
-      "text": "Trong phân loại di căn xa (M1) của ung thư biểu mô tế bào thận, sau nhu mô phổi là cơ quan di căn thường gặp nhất, vị trí di căn xa đứng hàng thứ hai với tỷ lệ chiếm khoảng 30-40% theo ghi nhận trong barem là cơ quan nào?",
-      "options": [
-        "Nhu mô phổi trong lồng ngực (khoảng 50%).",
-        "Nhu mô gan và các chuỗi hạch sau phúc mạc.",
-        "Hệ thống khung xương toàn thân (khoảng 30-40%).",
-        "Hệ thần kinh trung ương và các bán cầu não."
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 4.3: M1: Có di căn xa (phổi 50%, xương 30-40%, gan, não...). Do đó xương là vị trí di căn đứng thứ hai với tỷ lệ 30-40%.",
-      "option_explanations": [
-        "Sai — Phổi là vị trí thường gặp nhất (50%), câu hỏi đề cập đến vị trí đứng hàng thứ hai chiếm 30-40%.",
-        "Sai — Gan là vị trí di căn ít gặp hơn so với phổi và xương.",
-        "Đúng — Barem Mục 4.3 ghi rõ: xương chiếm 30-40% các trường hợp di căn xa.",
-        "Sai — Não là vị trí di căn ít gặp hơn trong phân nhóm M1."
-      ]
-    },
-    {
-      "id": "SURG56-A16",
-      "type": "concept",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Tỷ lệ phát hiện tình cờ qua siêu âm",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §5",
-      "text": "Ung thư tế bào thận (RCC) ở giai đoạn sớm thường tiến triển âm thầm không có triệu chứng lâm sàng. Tỷ lệ bệnh nhân RCC ngày nay được phát hiện hoàn toàn tình cờ qua siêu âm ổ bụng chiếm khoảng bao nhiêu phần trăm?",
-      "options": [
-        "Khoảng 10-15% tổng số bệnh nhân mắc ung thư thận.",
-        "Khoảng 20-30% tổng số bệnh nhân mắc ung thư thận.",
-        "Khoảng 50% phát hiện tình cờ qua siêu âm ổ bụng",
-        "Khoảng 75-85% tổng số bệnh nhân mắc ung thư thận."
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 5: Ung thư thận giai đoạn sớm thường diễn biến âm thầm không triệu chứng (khoảng 50% RCC ngày nay được phát hiện tình cờ qua siêu âm ổ bụng).",
-      "option_explanations": [
-        "Sai — 10-15% là tỷ lệ bệnh nhân có biểu hiện đầy đủ tam chứng cổ điển Guyon ở giai đoạn muộn.",
-        "Sai — 20-30% là tỷ lệ bệnh nhân ung thư thận có hội chứng cận ung thư trong barem Mục 6.",
-        "Đúng — Barem Mục 5 chỉ rõ: khoảng 50% RCC ngày nay được phát hiện tình cờ qua siêu âm ổ bụng.",
-        "Sai — 75-85% là tỷ lệ của thể ung thư biểu mô tế bào sáng (Clear cell RCC) trong giải phẫu bệnh."
-      ]
-    },
-    {
-      "id": "SURG56-A17",
-      "type": "concept",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Hội chứng Wunderlich",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-56 §5",
-      "text": "Trong diễn biến lâm sàng của ung thư thận, biến chứng khối u bị hoại tử vỡ đột ngột gây ra bệnh cảnh cấp cứu ngoại khoa chảy máu sau phúc mạc dữ dội được gọi tên là hội chứng gì trong barem?",
-      "options": [
-        "Tam chứng cổ điển Guyon của ung thư thận.",
-        "Hội chứng cận ung thư Stauffer của gan thận.",
-        "Hội chứng chảy máu sau phúc mạc Wunderlich",
-        "Hội chứng suy tuần hoàn cấp tính do u thận."
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 5: 'Chảy máu sau phúc mạc dữ dội: Khi khối u hoại tử vỡ đột ngột (hội chứng Wunderlich)'.",
-      "option_explanations": [
-        "Sai — Tam chứng Guyon gồm đái máu, đau thắt lưng và sờ thấy u thắt lưng ở giai đoạn muộn.",
-        "Sai — Hội chứng Stauffer là rối loạn chức năng gan không do di căn (Mục 6).",
-        "Đúng — Barem Mục 5 chỉ rõ chảy máu sau phúc mạc dữ dội khi u hoại tử vỡ đột ngột là hội chứng Wunderlich.",
-        "Sai — Không có hội chứng suy tuần hoàn cấp do u trong bài."
-      ]
-    },
-    {
-      "id": "SURG56-A18",
-      "type": "vignette",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Đau thắt lưng trong tam chứng Guyon",
-      "bloom": "phân tích",
+      "topic": "Phân loại TNM",
+      "subtopic": "T1a — u ≤ 4 cm, giới hạn trong thận",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-56 §5",
-      "text": "Trong tam chứng cổ điển Guyon của ung thư thận giai đoạn muộn, triệu chứng đau vùng hố thận được barem mô tả có cơ chế và đặc điểm lâm sàng điển hình nào sau đây?",
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Một bệnh nhân có khối u thận 3 cm, giới hạn trong thận, chưa xâm lấn mỡ quanh thận hay tĩnh mạch thận. Giai đoạn T của khối u này là gì?",
       "options": [
-        "Đau âm ỉ thắt lưng do căng bao thận hoặc đau quặn thận khi có máu cục tắc niệu quản.",
-        "Đau quặn thận dữ dội từng cơn liên tục kèm theo tiểu buốt và tiểu mủ cuối bãi.",
-        "Đái máu tự nhiên, toàn bãi, đột ngột, không đau buốt, có máu cục khuôn niệu quản.",
-        "Đau nhức buốt liên tục lan xuống tầng sinh môn tăng lên dữ dội khi thay đổi tư thế."
+        "Giai đoạn T1a",
+        "Giai đoạn T1b",
+        "Giai đoạn T2a",
+        "Giai đoạn T2b"
       ],
       "correct": 0,
-      "explanation": "Theo barem Mục 5: '2. Đau thắt lưng: Đau âm ỉ thắt lưng do u to làm căng bao thận hoặc đau quặn thận dữ dội khi có máu cục di chuyển làm tắc nghẽn niệu quản'.",
+      "explanation": "T1a là u ≤ 4 cm, giới hạn trong thận. Khối u 3 cm giới hạn trong thận nên xếp T1a.",
       "option_explanations": [
-        "Đúng — Barem Mục 5 nêu rõ: đau âm ỉ thắt lưng do u to làm căng bao thận hoặc đau quặn thận dữ dội khi có máu cục di chuyển làm tắc nghẽn niệu quản.",
-        "Sai — Đau kèm tiểu buốt và mủ gợi ý viêm nhiễm đường tiết niệu cấp.",
-        "Sai — Đái máu tự nhiên toàn bãi là triệu chứng số 1 trong tam chứng Guyon, câu hỏi hỏi về đặc điểm đau thắt lưng (triệu chứng số 2).",
-        "Sai — Đau lan tầng sinh môn thường gặp trong bệnh lý tuyến tiền liệt, không phải đau thắt lưng trong RCC."
+        "U ≤ 4 cm, giới hạn trong thận là T1a.",
+        "T1b là u > 4 cm nhưng ≤ 7 cm, giới hạn trong thận; khối u này chỉ 3 cm.",
+        "T2a là u > 7 cm nhưng ≤ 10 cm, giới hạn trong thận; khối u này chỉ 3 cm.",
+        "T2b là u > 10 cm, giới hạn trong thận; khối u này chỉ 3 cm."
       ]
     },
     {
-      "id": "SURG56-A19",
+      "id": "K06-11",
       "type": "vignette",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Giãn tĩnh mạch thừng tinh bên phải trong RCC",
-      "bloom": "vận dụng",
+      "topic": "Phân loại TNM",
+      "subtopic": "T1b — u > 4 cm nhưng ≤ 7 cm, giới hạn trong thận",
+      "bloom": "Apply",
       "difficulty": 2,
-      "source": "SURG-56 §5",
-      "text": "Một bệnh nhân nam 58 tuổi được phát hiện có khối u lớn tại thận bên phải, đồng thời khám lâm sàng ghi nhận có búi giãn tĩnh mạch thừng tinh bên phải mới xuất hiện, nằm ngửa không xẹp. Tổn thương mạch máu nào do u gây ra là cơ chế trực tiếp dẫn tới dấu hiệu này?",
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Chụp CT phát hiện khối u thận 5,5 cm, giới hạn trong thận, chưa xâm lấn ra ngoài. Giai đoạn T của khối u này là gì?",
       "options": [
-        "Khối u chèn ép hoặc xâm lấn vào đường hồi lưu của tĩnh mạch thận bên trái.",
-        "Khối u chèn ép đoạn chậu hông làm tắc nghẽn dòng chảy tĩnh mạch chậu ngoài.",
-        "Khối u phát triển ra trước chèn ép trực tiếp làm hẹp thân tĩnh mạch cửa gan.",
-        "Khối u hoặc huyết khối chèn ép tĩnh mạch chủ dưới"
+        "Giai đoạn T1a",
+        "Giai đoạn T1b",
+        "Giai đoạn T2a",
+        "Giai đoạn T2b"
       ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 5: 'Giãn tĩnh mạch thừng tinh cùng bên u: Do khối u hoặc huyết khối chèn ép / xâm lấn tĩnh mạch thận (bên trái) hoặc tĩnh mạch chủ (bên phải). Đặc điểm: Nằm ngửa tĩnh mạch không xẹp'. Vì bệnh nhân u thận phải, cơ chế là chèn ép tĩnh mạch chủ dưới.",
+      "correct": 1,
+      "explanation": "T1b là u > 4 cm nhưng ≤ 7 cm, giới hạn trong thận. Khối u 5,5 cm giới hạn trong thận nên xếp T1b.",
       "option_explanations": [
-        "Sai — Chèn ép tĩnh mạch thận bên trái gây giãn tĩnh mạch thừng tinh bên trái (do TM tinh hoàn trái đổ vào TM thận trái).",
-        "Sai — Tĩnh mạch tinh hoàn phải đổ trực tiếp vào tĩnh mạch chủ dưới, không qua tĩnh mạch chậu ngoài.",
-        "Sai — Không liên quan tĩnh mạch cửa gan.",
-        "Đúng — Barem Mục 5 ghi rõ: giãn TM thừng tinh bên phải do khối u hoặc huyết khối chèn ép / xâm lấn tĩnh mạch chủ dưới."
+        "T1a là u ≤ 4 cm, giới hạn trong thận; khối u này 5,5 cm nên vượt T1a.",
+        "U > 4 cm nhưng ≤ 7 cm, giới hạn trong thận là T1b.",
+        "T2a là u > 7 cm nhưng ≤ 10 cm, giới hạn trong thận; khối u này 5,5 cm.",
+        "T2b là u > 10 cm, giới hạn trong thận; khối u này 5,5 cm."
       ]
     },
     {
-      "id": "SURG56-A20",
+      "id": "K06-12",
       "type": "vignette",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Hội chứng Wunderlich",
-      "bloom": "sáng tạo",
-      "difficulty": 3,
-      "source": "SURG-56 §5",
-      "text": "Một bệnh nhân nam 61 tuổi có tiền sử u thận phải chưa can thiệp, đột ngột xuất hiện đau dữ dội vùng hố thắt lưng phải, da xanh tái, vã mồ hôi, huyết áp tụt còn 80/50 mmHg. Siêu âm cấp cứu tại giường phát hiện khối máu tụ rất lớn khoang sau phúc mạc quanh thận phải do vỡ u hoại tử. Bệnh cảnh lâm sàng cấp cứu chảy máu sau phúc mạc dữ dội này được gọi tên là hội chứng gì?",
+      "topic": "Phân loại TNM",
+      "subtopic": "T2a — u > 7 cm nhưng ≤ 10 cm, giới hạn trong thận",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Chụp CT phát hiện khối u thận 8 cm, giới hạn trong thận, chưa xâm lấn tĩnh mạch thận hay mỡ quanh thận. Giai đoạn T của khối u này là gì?",
       "options": [
-        "Hội chứng Stauffer trong ung thư tế bào thận.",
-        "Hội chứng Mallory-Weiss xuất huyết cấp tính.",
-        "Hội chứng Zollinger-Ellison kèm xuất huyết.",
-        "Gặp ở khoảng 20% đến 30% bệnh nhân ung thư thận"
+        "Giai đoạn T1a",
+        "Giai đoạn T1b",
+        "Giai đoạn T2a",
+        "Giai đoạn T2b"
       ],
-      "correct": 3,
-      "explanation": "Theo barem Bài 6 Mục 5: Chảy máu sau phúc mạc dữ dội: Khi khối u hoại tử vỡ đột ngột (hội chứng Wunderlich).",
+      "correct": 2,
+      "explanation": "T2a là u > 7 cm nhưng ≤ 10 cm, giới hạn trong thận. Khối u 8 cm giới hạn trong thận nên xếp T2a.",
       "option_explanations": [
-        "Sai — Hội chứng Stauffer là hội chứng cận ung thư gây rối loạn chức năng gan không do di căn (Mục 6 trong barem).",
-        "Sai — Hội chứng Mallory-Weiss là rách tâm vị thực quản gây nôn ra máu sau nôn nhiều trong tiêu hóa.",
-        "Sai — Hội chứng Zollinger-Ellison là u tiết gastrin gây loét dạ dày tá tràng nặng, không phải vỡ u thận sau phúc mạc.",
-        "Đúng — Barem Mục 5 nêu rõ: Chảy máu sau phúc mạc dữ dội khi khối u hoại tử vỡ đột ngột được gọi là hội chứng Wunderlich."
+        "T1a là u ≤ 4 cm, giới hạn trong thận; khối u này 8 cm.",
+        "T1b là u > 4 cm nhưng ≤ 7 cm, giới hạn trong thận; khối u này 8 cm nên vượt T1b.",
+        "U > 7 cm nhưng ≤ 10 cm, giới hạn trong thận là T2a.",
+        "T2b là u > 10 cm, giới hạn trong thận; khối u này 8 cm."
       ]
     },
     {
-      "id": "SURG56-B01",
-      "type": "concept",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Tỷ lệ hội chứng cận ung thư",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §6",
-      "text": "Trong ung thư tế bào thận (RCC), tế bào u có khả năng bài tiết các chất có hoạt tính sinh học vào tuần hoàn.\nTỷ lệ bệnh nhân ung thư tế bào thận có biểu hiện hội chứng cận ung thư chiếm khoảng bao nhiêu?",
+      "id": "K06-13",
+      "type": "vignette",
+      "topic": "Phân loại TNM",
+      "subtopic": "T2b — u > 10 cm, giới hạn trong thận",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Chụp CT phát hiện khối u thận 12 cm, giới hạn trong thận, chưa xâm lấn ra ngoài. Giai đoạn T của khối u này là gì?",
       "options": [
-        "Khoảng 20 - 30% tổng số bệnh nhân",
-        "Khoảng 10 - 15% tổng số bệnh nhân",
-        "Khoảng 50% tổng số bệnh nhân",
-        "Khoảng 75 - 85% tổng số bệnh nhân"
+        "Giai đoạn T1a",
+        "Giai đoạn T1b",
+        "Giai đoạn T2a",
+        "Giai đoạn T2b"
+      ],
+      "correct": 3,
+      "explanation": "T2b là u > 10 cm, giới hạn trong thận. Khối u 12 cm giới hạn trong thận nên xếp T2b.",
+      "option_explanations": [
+        "T1a là u ≤ 4 cm, giới hạn trong thận; khối u này 12 cm.",
+        "T1b là u > 4 cm nhưng ≤ 7 cm, giới hạn trong thận; khối u này 12 cm.",
+        "T2a là u > 7 cm nhưng ≤ 10 cm, giới hạn trong thận; khối u này 12 cm nên vượt T2a.",
+        "U > 10 cm, giới hạn trong thận là T2b."
+      ]
+    },
+    {
+      "id": "K06-14",
+      "type": "vignette",
+      "topic": "Phân loại TNM",
+      "subtopic": "T3a — xâm lấn tĩnh mạch thận/mỡ quanh thận, chưa vượt cân Gerota",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Chụp CT của một bệnh nhân ung thư thận thấy khối u xâm lấn vào tĩnh mạch thận và lớp mỡ quanh thận, nhưng chưa vượt quá cân Gerota và chưa lan vào tĩnh mạch chủ dưới. Giai đoạn T nào sau đây phù hợp nhất?",
+      "options": [
+        "Giai đoạn T2b",
+        "Giai đoạn T3a",
+        "Giai đoạn T3b",
+        "Giai đoạn T4"
+      ],
+      "correct": 1,
+      "explanation": "T3a là u xâm lấn tĩnh mạch thận hoặc các nhánh tĩnh mạch trong thận, hoặc xâm lấn lớp mỡ quanh thận / mỡ rốn thận nhưng chưa vượt quá cân Gerota.",
+      "option_explanations": [
+        "T2b là u > 10 cm, giới hạn trong thận, chưa xâm lấn tĩnh mạch hay mỡ quanh thận.",
+        "Xâm lấn tĩnh mạch thận hoặc mỡ quanh thận nhưng chưa vượt quá cân Gerota là T3a.",
+        "T3b là u lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành; khối u này chưa lan vào tĩnh mạch chủ dưới.",
+        "T4 là u xâm lấn vượt qua cân Gerota hoặc xâm lấn trực tiếp vào tuyến thượng thận cùng bên; khối u này chưa vượt quá cân Gerota."
+      ]
+    },
+    {
+      "id": "K06-15",
+      "type": "vignette",
+      "topic": "Phân loại TNM",
+      "subtopic": "T3b — tĩnh mạch chủ dưới đoạn dưới cơ hoành",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Chụp CT thấy chồi huyết khối u trong tĩnh mạch chủ dưới, đoạn dưới cơ hoành, chưa lan lên trên cơ hoành. Giai đoạn T nào sau đây phù hợp nhất?",
+      "options": [
+        "Giai đoạn T3a",
+        "Giai đoạn T3b",
+        "Giai đoạn T3c",
+        "Giai đoạn T4"
+      ],
+      "correct": 1,
+      "explanation": "T3b là u lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành.",
+      "option_explanations": [
+        "T3a là xâm lấn tĩnh mạch thận hoặc mỡ quanh thận nhưng chưa vượt quá cân Gerota; khối u này đã lan vào tĩnh mạch chủ dưới.",
+        "U lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành là T3b.",
+        "T3c là u lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành hoặc xâm lấn thành tĩnh mạch chủ; chồi huyết khối này còn ở dưới cơ hoành.",
+        "T4 là u xâm lấn vượt qua cân Gerota hoặc xâm lấn trực tiếp vào tuyến thượng thận cùng bên."
+      ]
+    },
+    {
+      "id": "K06-16",
+      "type": "vignette",
+      "topic": "Phân loại TNM",
+      "subtopic": "T3c — tĩnh mạch chủ dưới đoạn trên cơ hoành",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Chụp MRI thấy chồi huyết khối u trong tĩnh mạch chủ dưới lan lên trên cơ hoành. Giai đoạn T nào sau đây phù hợp nhất?",
+      "options": [
+        "Giai đoạn T3a",
+        "Giai đoạn T3b",
+        "Giai đoạn T3c",
+        "Giai đoạn T4"
+      ],
+      "correct": 2,
+      "explanation": "T3c là u lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành hoặc xâm lấn thành tĩnh mạch chủ.",
+      "option_explanations": [
+        "T3a là xâm lấn tĩnh mạch thận hoặc mỡ quanh thận nhưng chưa vượt quá cân Gerota.",
+        "T3b là u lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành; chồi huyết khối này đã lên trên cơ hoành.",
+        "U lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành là T3c.",
+        "T4 là u xâm lấn vượt qua cân Gerota hoặc xâm lấn trực tiếp vào tuyến thượng thận cùng bên."
+      ]
+    },
+    {
+      "id": "K06-17",
+      "type": "vignette",
+      "topic": "Phân loại TNM",
+      "subtopic": "T4 — vượt cân Gerota/xâm lấn tuyến thượng thận",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §4.1 Phân loại TNM — Khối u nguyên phát (T)",
+      "text": "Chụp CT thấy khối u thận xâm lấn trực tiếp vào tuyến thượng thận cùng bên. Giai đoạn T nào sau đây phù hợp nhất?",
+      "options": [
+        "Giai đoạn T3a",
+        "Giai đoạn T3b",
+        "Giai đoạn T3c",
+        "Giai đoạn T4"
+      ],
+      "correct": 3,
+      "explanation": "T4 là u xâm lấn vượt qua cân Gerota hoặc xâm lấn trực tiếp vào tuyến thượng thận cùng bên.",
+      "option_explanations": [
+        "T3a là xâm lấn tĩnh mạch thận hoặc mỡ quanh thận nhưng chưa vượt quá cân Gerota.",
+        "T3b là u lan vào tĩnh mạch chủ dưới đoạn dưới cơ hoành.",
+        "T3c là u lan vào tĩnh mạch chủ dưới đoạn trên cơ hoành hoặc xâm lấn thành tĩnh mạch chủ.",
+        "Xâm lấn trực tiếp vào tuyến thượng thận cùng bên là T4."
+      ]
+    },
+    {
+      "id": "K06-18",
+      "type": "vignette",
+      "topic": "Phân loại TNM",
+      "subtopic": "Nx — không đánh giá được hạch vùng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "K06 §4.2 Phân loại TNM — Hạch bạch huyết vùng (N)",
+      "text": "Một bệnh nhân ung thư thận được chụp CT bụng nhưng hình ảnh không khảo sát được hạch vùng do phạm vi chụp hạn chế, và bệnh nhân chưa được nạo vét hạch. Phân loại N nào sau đây phù hợp nhất?",
+      "options": [
+        "Nx",
+        "N0",
+        "N1",
+        "M1"
       ],
       "correct": 0,
-      "explanation": "Theo barem Mục 6, hội chứng cận ung thư gặp ở khoảng 20 - 30% bệnh nhân ung thư thận do tế bào u tiết các chất có hoạt tính sinh học.",
+      "explanation": "Nx là không đánh giá được hạch vùng. Khi hạch vùng chưa được khảo sát thì phân loại là Nx, không thể kết luận N0 hay N1.",
       "option_explanations": [
-        "Đúng — Hội chứng cận ung thư gặp ở khoảng 20 - 30% bệnh nhân ung thư tế bào thận (§6).",
-        "Sai — 10 - 15% là tỷ lệ bệnh nhân có đầy đủ tam chứng cổ điển Guyon ở giai đoạn muộn (§5).",
-        "Sai — Khoảng 50% là tỷ lệ RCC ngày nay được phát hiện tình cờ qua siêu âm ổ bụng không triệu chứng (§5).",
-        "Sai — 75 - 85% là tỷ lệ ung thư tế bào thận thể tế bào sáng (Clear cell RCC) trong mô học (§3.2)."
+        "Không đánh giá được hạch vùng là Nx.",
+        "N0 là không di căn hạch vùng, chỉ kết luận được khi hạch vùng đã được đánh giá và không có di căn.",
+        "N1 là có di căn hạch vùng, cần bằng chứng di căn hạch; trường hợp này chưa đánh giá được hạch.",
+        "M1 là có di căn xa, thuộc phân loại M chứ không phải phân loại hạch vùng N."
       ]
     },
     {
-      "id": "SURG56-B02",
+      "id": "K06-19",
       "type": "vignette",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
+      "topic": "Phân loại TNM",
+      "subtopic": "M1 — vị trí di căn xa thường gặp nhất",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K06 §4.3 Phân loại TNM — Di căn xa (M)",
+      "text": "Một bệnh nhân ung thư thận sau phẫu thuật được tầm soát di căn xa. Cơ quan nào sau đây cần được khảo sát trước tiên vì là vị trí di căn xa thường gặp nhất?",
+      "options": [
+        "Di căn gan",
+        "Di căn phổi",
+        "Di căn não",
+        "Di căn xương"
+      ],
+      "correct": 1,
+      "explanation": "Di căn xa của ung thư thận thường gặp nhất ở phổi (50%), tiếp theo là xương (30-40%), gan và não; vì vậy phổi là cơ quan cần khảo sát trước tiên khi tầm soát di căn xa.",
+      "option_explanations": [
+        "Gan là một vị trí di căn xa nhưng ít gặp hơn phổi.",
+        "Phổi là vị trí di căn xa thường gặp nhất của ung thư thận (50%), nên được khảo sát trước tiên.",
+        "Não là một vị trí di căn xa nhưng ít gặp hơn phổi.",
+        "Xương là vị trí di căn xa thường gặp thứ hai (30-40%), sau phổi."
+      ]
+    },
+    {
+      "id": "K06-20",
+      "type": "vignette",
+      "topic": "Lâm sàng",
+      "subtopic": "Giai đoạn sớm âm thầm, phát hiện tình cờ",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "K06 §5 Triệu chứng lâm sàng",
+      "text": "Một bệnh nhân đến khám sức khỏe định kỳ, hoàn toàn không có triệu chứng. Siêu âm ổ bụng kiểm tra sức khỏe phát hiện tình cờ một khối u đặc ở thận phải. Phát hiện tình cờ này phù hợp nhất với đặc điểm nào của ung thư thận giai đoạn sớm?",
+      "options": [
+        "Tam chứng cổ điển của Guyon",
+        "Âm thầm, không triệu chứng",
+        "Đái máu toàn bãi tái phát",
+        "Giãn tĩnh mạch thừng tinh"
+      ],
+      "correct": 1,
+      "explanation": "Ung thư thận giai đoạn sớm thường diễn biến âm thầm không triệu chứng; khoảng 50% ung thư tế bào thận ngày nay được phát hiện tình cờ qua siêu âm ổ bụng.",
+      "option_explanations": [
+        "Tam chứng cổ điển của Guyon (đái máu, đau thắt lưng, khối u vùng thắt lưng) thường chỉ gặp ở giai đoạn muộn, khoảng 10-15% bệnh nhân.",
+        "Giai đoạn sớm của ung thư thận thường âm thầm không triệu chứng và được phát hiện tình cờ qua siêu âm.",
+        "Đái máu tự nhiên toàn bãi tái phát là triệu chứng thường gặp nhất nhưng thuộc tam chứng cổ điển, thường gặp ở giai đoạn muộn.",
+        "Giãn tĩnh mạch thừng tinh cùng bên u là triệu chứng của khối u chèn ép hoặc xâm lấn tĩnh mạch, không phải đặc điểm của giai đoạn sớm âm thầm."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Tam chứng cổ điển của Guyon (đái máu, đau thắt lưng, khối u vùng thắt lưng) đầy đủ chỉ gặp ở khoảng 10-15% bệnh nhân, thường ở giai đoạn muộn; thiếu một hoặc hai thành phần của tam chứng không loại trừ ung thư thận. Đái máu đại thể tự nhiên, toàn bãi, tái phát kèm khối đặc ở thận đã đủ căn cứ để tiếp tục khảo sát u thận.",
+      "id": "K06-21",
+      "option_explanations": [
+        "Đúng: tam chứng Guyon đầy đủ hiếm gặp và thường muộn; cần tiếp tục khảo sát khối u thận ngay.",
+        "Sai: đái máu đại thể tự nhiên, toàn bãi, tái phát là triệu chứng thường gặp nhất của ung thư thận, không thể chỉ theo dõi.",
+        "Sai: thiếu tam chứng không loại trừ ung thư thận vì tam chứng đầy đủ chỉ gặp ở 10-15% bệnh nhân, thường ở giai đoạn muộn.",
+        "Sai: chờ đủ tam chứng đồng nghĩa với chờ tới giai đoạn muộn; đái máu tái phát kèm khối đặc đã đủ căn cứ để khảo sát ngay."
+      ],
+      "options": [
+        "Tiếp tục khảo sát u thận dù chưa đủ tam chứng",
+        "Chỉ theo dõi đái máu, không khảo sát thêm",
+        "Loại trừ ung thư thận khi thiếu tam chứng",
+        "Chờ đủ tam chứng Guyon mới chẩn đoán"
+      ],
+      "source": "K06 §5 Tam chứng Guyon",
+      "subtopic": "Tam chứng Guyon",
+      "text": "Một bệnh nhân nam 58 tuổi đến khám vì đái máu đại thể tự nhiên, toàn bãi, không đau buốt, tái phát nhiều lần. Khám không sờ thấy khối vùng thắt lưng, bệnh nhân không đau thắt lưng. Siêu âm phát hiện khối đặc ở cực dưới thận phải.\nThái độ đúng nhất trong trường hợp này là gì?",
+      "topic": "Lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Đái máu trong ung thư thận là đái máu đại thể tự nhiên, toàn bãi, đột ngột, không kèm đau buốt, nước tiểu đỏ tươi hoặc có máu cục khuôn niệu quản, có thể tự cầm rồi tái phát nhiều lần — đúng với diễn biến của bệnh nhân này, kết hợp khối đặc ở thận.",
+      "id": "K06-22",
+      "option_explanations": [
+        "Sai: viêm bàng quang cấp gây đái buốt, đái rắt và thường đái máu cuối bãi, không phải đái máu toàn bãi không đau.",
+        "Sai: viêm cầu thận cấp thường gây đái máu vi thể, nước tiểu màu nâu sẫm kèm protein niệu, không phải đái máu đại thể đỏ tươi có máu cục.",
+        "Sai: sỏi niệu quản thường gây đau quặn thận dữ dội kèm đái máu, không phải đái máu tự nhiên không đau như ở đây.",
+        "Đúng: đái máu toàn bãi không đau, đỏ tươi, có máu cục khuôn niệu quản, tự cầm rồi tái phát là đặc điểm điển hình của đái máu do ung thư thận."
+      ],
+      "options": [
+        "Viêm bàng quang cấp",
+        "Viêm cầu thận cấp",
+        "Sỏi niệu quản",
+        "Ung thư thận"
+      ],
+      "source": "K06 §5 Đái máu",
+      "subtopic": "Đái máu đại thể",
+      "text": "Một bệnh nhân nữ 62 tuổi đái máu đại thể: nước tiểu đỏ tươi toàn bãi, xuất hiện đột ngột, không kèm đau buốt, có máu cục khuôn niệu quản; đái máu tự cầm sau vài ngày rồi tái phát. Siêu âm thấy khối đặc ở thận trái.\nChẩn đoán nào phù hợp nhất với đặc điểm đái máu này?",
+      "topic": "Lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Đau âm ỉ thắt lưng trong ung thư thận do u to làm căng bao thận; trong khi đau quặn thận dữ dội mới do máu cục di chuyển làm tắc nghẽn niệu quản.",
+      "id": "K06-23",
+      "option_explanations": [
+        "Sai: huyết khối tắc tĩnh mạch thận gây giãn tĩnh mạch thừng tinh hoặc ứ trệ, không phải cơ chế của đau âm ỉ này.",
+        "Đúng: u to 9 cm làm căng bao thận gây đau âm ỉ vùng thắt lưng kéo dài.",
+        "Sai: máu cục tắc nghẽn niệu quản gây đau quặn thận dữ dội từng cơn, không phải đau âm ỉ kéo dài.",
+        "Sai: xâm lấn vượt cân Gerota là tiêu chuẩn xếp T4, không phải cơ chế gây đau âm ỉ do căng bao thận ở đây."
+      ],
+      "options": [
+        "Huyết khối tắc tĩnh mạch thận",
+        "U to làm căng bao thận",
+        "Máu cục tắc nghẽn niệu quản",
+        "U xâm lấn vượt cân Gerota"
+      ],
+      "source": "K06 §5 Đau thắt lưng",
+      "subtopic": "Đau thắt lưng",
+      "text": "Một bệnh nhân nam 60 tuổi có khối u thận trái kích thước 9 cm trên CT. Bệnh nhân đau âm ỉ vùng thắt lưng trái kéo dài nhiều tuần, không có cơn đau quặn, không đái máu cục.\nCơ chế nào giải thích cơn đau âm ỉ này?",
+      "topic": "Lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Khối u vùng hố thắt lưng trong ung thư thận sờ thấy chắc, gồ ghề, di động theo nhịp thở; ở giai đoạn muộn u dính chặt không di động — đúng với bệnh nhân này.",
+      "id": "K06-24",
+      "option_explanations": [
+        "Sai: u còn khu trú giai đoạn sớm thường di động theo nhịp thở, không dính chặt.",
+        "Sai: nang thận đơn độc lành tính không gây khối chắc gồ ghề dính chặt và không đái máu.",
+        "Sai: u cơ mỡ mạch là u lành tính gồm mỡ, mạch máu và cơ, không có đặc điểm khối chắc gồ ghề dính chặt như ở đây.",
+        "Đúng: khối u dính chặt không di động theo nhịp thở là dấu hiệu của giai đoạn muộn."
+      ],
+      "options": [
+        "U còn khu trú, ở giai đoạn rất sớm",
+        "Nang thận đơn độc lành tính",
+        "U cơ mỡ mạch lành tính",
+        "U ở giai đoạn muộn, đã dính chặt"
+      ],
+      "source": "K06 §5 Khối u vùng thắt lưng",
+      "subtopic": "Khối u vùng thắt lưng",
+      "text": "Một bệnh nhân nam 65 tuổi có khối u vùng hố thắt lưng phải: sờ thấy chắc, gồ ghề, không di động dù bệnh nhân hít thở sâu. CT cho thấy khối đặc thận phải xâm lấn mô xung quanh.\nĐặc điểm khối u không di động này gợi ý điều gì?",
+      "topic": "Lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Giãn tĩnh mạch thừng tinh cùng bên u thận do khối u hoặc huyết khối chèn ép/xâm lấn tĩnh mạch thận (bên trái) hoặc tĩnh mạch chủ (bên phải); đặc điểm gợi ý là nằm ngửa tĩnh mạch không xẹp. Ở bệnh nhân này u thận trái chèn ép tĩnh mạch thận trái.",
+      "id": "K06-25",
+      "option_explanations": [
+        "Sai: huyết khối tĩnh mạch chi dưới gây phù chi dưới, không gây giãn tĩnh mạch thừng tinh một bên không xẹp khi nằm ngửa.",
+        "Sai: tăng áp lực ổ bụng có thể làm nặng thêm giãn tĩnh mạch thừng tinh nhưng không giải thích được việc tĩnh mạch không xẹp khi nằm ngửa kèm khối u thận.",
+        "Sai: suy van tĩnh mạch tinh hoàn gây giãn tĩnh mạch thừng tinh nguyên phát, thường xẹp khi nằm ngửa, không kèm khối u thận.",
+        "Đúng: u thận trái chèn ép/xâm lấn tĩnh mạch thận trái gây giãn tĩnh mạch thừng tinh cùng bên, đặc điểm là nằm ngửa không xẹp."
+      ],
+      "options": [
+        "Huyết khối tĩnh mạch sâu chi dưới trái",
+        "Tăng áp lực ổ bụng do táo bón mạn",
+        "Suy van tĩnh mạch tinh hoàn trái",
+        "U thận chèn ép tĩnh mạch thận trái"
+      ],
+      "source": "K06 §5 Giãn tĩnh mạch thừng tinh",
+      "subtopic": "Giãn tĩnh mạch thừng tinh",
+      "text": "Một bệnh nhân nam 52 tuổi đến khám vì bìu trái to dần. Khám thấy giãn tĩnh mạch thừng tinh bên trái, khi bệnh nhân nằm ngửa các tĩnh mạch này không xẹp. Siêu âm ổ bụng phát hiện khối đặc ở thận trái.\nNguyên nhân nào giải thích giãn tĩnh mạch thừng tinh ở bệnh nhân này?",
+      "topic": "Lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Khối u thận hoại tử vỡ đột ngột gây chảy máu sau phúc mạc dữ dội (hội chứng Wunderlich): đau thắt lưng dữ dội đột ngột kèm dấu hiệu mất máu cấp — da xanh tái, mạch nhanh, huyết áp tụt.",
+      "id": "K06-26",
+      "option_explanations": [
+        "Đúng: u thận hoại tử vỡ đột ngột gây chảy máu sau phúc mạc dữ dội — hội chứng Wunderlich.",
+        "Sai: áp xe quanh thận gây đau thắt lưng kèm sốt kéo dài, không gây chảy máu sau phúc mạc dữ dội đột ngột với sốc mất máu.",
+        "Sai: vỡ phình động mạch chủ bụng cũng gây đau dữ dội và tụt huyết áp, nhưng bệnh nhân này đã biết có khối u thận, phù hợp với vỡ u thận hơn.",
+        "Sai: cơn đau quặn thận do sỏi gây đau dữ dội từng cơn nhưng không gây mất máu cấp với da xanh tái, mạch nhanh, huyết áp tụt."
+      ],
+      "options": [
+        "Hội chứng Wunderlich",
+        "Áp xe quanh thận cấp",
+        "Vỡ phình động mạch chủ bụng",
+        "Cơn đau quặn thận do sỏi"
+      ],
+      "source": "K06 §5 Hội chứng Wunderlich",
+      "subtopic": "Hội chứng Wunderlich",
+      "text": "Một bệnh nhân nam 68 tuổi đã biết có khối u thận phải. Đột ngột ông đau dữ dội vùng thắt lưng phải, da xanh tái, mạch nhanh, huyết áp tụt.\nChẩn đoán nào phù hợp nhất?",
+      "topic": "Lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Hội chứng cận ung thư gặp ở khoảng 20-30% bệnh nhân ung thư thận do tế bào u tiết các chất có hoạt tính sinh học, gây sốt kéo dài, tăng huyết áp, tăng canxi máu và nhiều biểu hiện toàn thân khác mà không do di căn.",
+      "id": "K06-27",
+      "option_explanations": [
+        "Sai: CT không thấy di căn; các biểu hiện này là cận ung thư do chất tiết của tế bào u, không phải do di căn gan.",
+        "Sai: suy thận mạn tiến triển không gây bộ ba sốt kéo dài, tăng huyết áp mới và tăng canxi máu như ở đây.",
+        "Đúng: tế bào u thận tiết các chất có hoạt tính sinh học gây hội chứng cận ung thư ở 20-30% bệnh nhân.",
+        "Sai: nhiễm trùng tiết niệu mạn tính không giải thích được đồng thời sốt kéo dài, tăng huyết áp mới và tăng canxi máu kèm khối u thận."
+      ],
+      "options": [
+        "Di căn gan chưa phát hiện trên CT",
+        "Suy thận mạn tính đang tiến triển",
+        "U tiết chất có hoạt tính sinh học",
+        "Nhiễm trùng tiết niệu mạn tính"
+      ],
+      "source": "K06 §6 Hội chứng cận ung thư",
+      "subtopic": "Cơ chế chung hội chứng cận ung thư",
+      "text": "Một bệnh nhân nam 57 tuổi có khối u thận phải 6 cm. Thời gian gần đây ông sốt kéo dài không rõ nguyên nhân, tăng huyết áp mới xuất hiện và canxi máu tăng, trong khi CT ngực-bụng không thấy di căn.\nCơ chế chung nào giải thích các biểu hiện ngoài khối u này?",
+      "topic": "Hội chứng cận ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Sốt kéo dài không rõ nguyên nhân là một biểu hiện cận ung thư của ung thư thận, gặp ở khoảng 20% bệnh nhân; khi đã loại trừ nhiễm trùng và phát hiện khối u thận thì sốt cận ung thư là giải thích phù hợp nhất.",
+      "id": "K06-28",
+      "option_explanations": [
+        "Sai: cấy máu và cấy nước tiểu nhiều lần âm tính, không có ổ nhiễm trùng; sốt kéo dài kèm khối u thận hướng tới sốt cận ung thư.",
+        "Sai: lao ngoài phổi có thể gây sốt kéo dài, nhưng bệnh nhân đã có khối đặc thận 5 cm — sốt cận ung thư do ung thư thận phù hợp hơn.",
+        "Sai: viêm thận bể thận cấp gây sốt cao kèm đau hố thắt lưng và đái buốt, cấy nước tiểu thường dương tính, không phải sốt kéo dài nhiều tuần không rõ ổ.",
+        "Đúng: sốt kéo dài không rõ nguyên nhân, không tìm thấy ổ nhiễm trùng, kèm khối u thận là sốt cận ung thư, gặp ở khoảng 20% bệnh nhân ung thư thận."
+      ],
+      "options": [
+        "Nhiễm trùng đường tiểu chưa rõ ổ",
+        "Lao ngoài phổi chưa phát hiện",
+        "Viêm thận bể thận cấp tính",
+        "Sốt cận ung thư do ung thư thận"
+      ],
+      "source": "K06 §6 Sốt kéo dài",
+      "subtopic": "Sốt cận ung thư",
+      "text": "Một bệnh nhân nữ 59 tuổi sốt kéo dài nhiều tuần, đã cấy máu, cấy nước tiểu nhiều lần âm tính, không tìm thấy ổ nhiễm trùng. CT bụng phát hiện khối đặc thận trái 5 cm.\nGiải thích nào phù hợp nhất cho tình trạng sốt kéo dài này?",
+      "topic": "Hội chứng cận ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Tăng huyết áp trong ung thư thận do tăng tiết renin hoặc do chèn ép động mạch thận; ở bệnh nhân này CT cho thấy khối u chèn ép động mạch thận phải nên đó là cơ chế gây tăng huyết áp.",
+      "id": "K06-29",
+      "option_explanations": [
+        "Sai: tăng tiết erythropoietin gây đa hồng cầu, không gây tăng huyết áp.",
+        "Sai: tăng tiết renin là cơ chế còn lại gây tăng huyết áp trong ung thư thận, nhưng ở bệnh nhân này CT đã cho thấy chèn ép động mạch thận.",
+        "Sai: tăng tiết aldosterone gây tăng huyết áp trong cường aldosterone nguyên phát, không phải cơ chế trong ung thư thận theo barem.",
+        "Đúng: CT cho thấy khối u chèn ép động mạch thận phải — một trong hai cơ chế gây tăng huyết áp trong ung thư thận."
+      ],
+      "options": [
+        "Tăng tiết erythropoietin",
+        "Tăng tiết renin từ tế bào u",
+        "Tăng tiết aldosterone quá mức",
+        "Chèn ép động mạch thận"
+      ],
+      "source": "K06 §6 Tăng huyết áp",
+      "subtopic": "Tăng huyết áp do chèn ép động mạch thận",
+      "text": "Một bệnh nhân nam 63 tuổi có khối u thận phải 8 cm. Huyết áp của ông tăng dần gần đây. CT cho thấy khối u chèn ép vào động mạch thận phải.\nCơ chế nào gây tăng huyết áp ở bệnh nhân này?",
+      "topic": "Hội chứng cận ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Đa hồng cầu trong ung thư thận do tăng tiết erythropoietin từ tế bào u; ngược lại bệnh nhân cũng có thể thiếu máu nhược sắc (do mất máu hoặc thiếu sắt), nhưng ở đây hemoglobin tăng cao nên cơ chế là tăng erythropoietin.",
+      "id": "K06-30",
+      "option_explanations": [
+        "Sai: tăng tiết renin gây tăng huyết áp, không gây đa hồng cầu.",
+        "Sai: mất máu mạn do đái máu kéo dài gây thiếu máu nhược sắc, ngược với đa hồng cầu ở bệnh nhân này.",
+        "Đúng: tế bào u thận tăng tiết erythropoietin gây đa hồng cầu.",
+        "Sai: thiếu sắt gây thiếu máu nhược sắc, không gây tăng hemoglobin và hematocrit."
+      ],
+      "options": [
+        "Tăng tiết renin từ tế bào u thận",
+        "Mất máu mạn do đái máu kéo dài",
+        "Tăng tiết erythropoietin từ u",
+        "Thiếu sắt do ăn uống kém kéo dài"
+      ],
+      "source": "K06 §6 Đa hồng cầu",
+      "subtopic": "Đa hồng cầu do erythropoietin",
+      "text": "Một bệnh nhân nam 55 tuổi có khối u thận trái. Xét nghiệm máu cho thấy hemoglobin và hematocrit tăng cao, trong khi bệnh nhân không hút thuốc và không sống ở vùng cao.\nCơ chế nào giải thích tình trạng đa hồng cầu này?",
+      "topic": "Hội chứng cận ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Tăng canxi máu trong ung thư thận do tế bào u tiết chất giống PTH (PTHrP); PTH máu bình thường và không có tổn thương hủy xương trên CT loại trừ di căn xương và cường cận giáp nguyên phát.",
+      "id": "K06-31",
+      "option_explanations": [
+        "Đúng: tế bào u thận tiết PTHrP gây tăng canxi máu — một biểu hiện cận ung thư.",
+        "Sai: di căn xương gây tăng canxi máu do hủy xương, nhưng CT không thấy tổn thương hủy xương ở bệnh nhân này.",
+        "Sai: dùng quá liều vitamin D có thể gây tăng canxi máu, nhưng không giải thích được khi đã có khối u thận với PTH bình thường và không có hủy xương.",
+        "Sai: cường cận giáp nguyên phát gây tăng canxi máu kèm PTH máu tăng cao, trong khi PTH của bệnh nhân bình thường."
+      ],
+      "options": [
+        "Tế bào u tiết chất giống PTH (PTHrP)",
+        "Di căn xương gây hủy xương",
+        "Dùng quá liều vitamin D kéo dài",
+        "Cường cận giáp nguyên phát"
+      ],
+      "source": "K06 §6 Tăng canxi máu",
+      "subtopic": "Tăng canxi máu do PTHrP",
+      "text": "Một bệnh nhân nữ 64 tuổi có khối u thận phải, canxi máu tăng cao, PTH máu bình thường, CT không thấy tổn thương hủy xương.\nCơ chế nào gây tăng canxi máu ở bệnh nhân này?",
+      "topic": "Hội chứng cận ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Hội chứng Stauffer là rối loạn chức năng gan không do di căn trong ung thư thận: gan to, phosphatase kiềm tăng, men gan tăng, chức năng đông máu kéo dài; các chỉ số này trở về bình thường sau khi cắt bỏ thận có u. CT không thấy di căn gan ủng hộ chẩn đoán này.",
+      "id": "K06-32",
+      "option_explanations": [
+        "Sai: xơ gan do rượu gây rối loạn chức năng gan mạn tính, không phù hợp với bệnh cảnh khối u thận kèm xét nghiệm gan bất thường mà không có di căn gan.",
+        "Đúng: gan to, phosphatase kiềm và men gan tăng, đông máu kéo dài mà không có di căn gan là hội chứng Stauffer — rối loạn chức năng gan cận ung thư.",
+        "Sai: di căn gan gây rối loạn chức năng gan do tổn thương di căn, nhưng CT bụng không thấy tổn thương di căn ở gan.",
+        "Sai: viêm gan do thuốc gây men gan tăng nhưng không giải thích được bộ ba gan to, phosphatase kiềm tăng và đông máu kéo dài kèm khối u thận không di căn gan."
+      ],
+      "options": [
+        "Xơ gan do uống rượu",
+        "Hội chứng Stauffer",
+        "Ung thư thận di căn gan",
+        "Viêm gan do thuốc"
+      ],
+      "source": "K06 §6 Hội chứng Stauffer",
       "subtopic": "Hội chứng Stauffer",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-56 §6",
-      "text": "Bệnh nhân ung thư thận xuất hiện tăng huyết áp thứ phát. Cơ chế sinh học nào sau đây giải thích biến chứng cận ung thư này?",
-      "options": [
-        "Tăng tiết enzym Renin hoặc chèn ép động mạch",
-        "Tăng tiết hormon giống tuyến cận giáp PTHrP",
-        "Hội chứng rối loạn chức năng gan Stauffer",
-        "Tăng tiết hormon tạo hồng cầu Erythropoietin"
-      ],
+      "text": "Một bệnh nhân nam 61 tuổi có khối u thận trái. Khám thấy gan to; xét nghiệm phosphatase kiềm tăng, men gan tăng, thời gian đông máu kéo dài. CT bụng không thấy tổn thương di căn ở gan.\nChẩn đoán nào phù hợp nhất với rối loạn chức năng gan này?",
+      "topic": "Hội chứng cận ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
       "correct": 0,
-      "explanation": "Theo barem Mục 6: Hội chứng Stauffer là rối loạn chức năng gan không do di căn (gan to, phosphatase kiềm tăng, men gan tăng, chức năng đông máu kéo dài); các chỉ số này trở về bình thường sau khi cắt bỏ thận có u.",
-      "option_explanations": [
-        "Sai — Tất cả các chỉ số men gan, phosphatase kiềm lẫn đông máu đều hồi phục đồng thời sau khi cắt u (§6).",
-        "Sai — Thuốc TKI chỉ định khi ung thư di căn toàn thân (§9.2), không áp dụng cho phục hồi chức năng gan Stauffer đơn thuần.",
-        "Sai — Tổn thương không phải vĩnh viễn vì không do di căn nhu mô gan mà do hóa chất trung gian từ khối u tiết ra (§6).",
-        "Đúng — Rối loạn chức năng gan trong hội chứng Stauffer mang tính cận ung thư và sẽ hồi phục về bình thường sau khi phẫu thuật loại bỏ khối u nguyên phát (§6)."
-      ]
-    },
-    {
-      "id": "SURG56-B03",
-      "type": "concept",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Cơ chế nội tiết cận u",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-56 §6",
-      "text": "Ở bệnh nhân ung thư biểu mô tế bào thận, tế bào u có thể tiết ra các hormone dị vị gây nên các rối loạn cận ung thư đặc thù.\nChất có hoạt tính sinh học nào do tế bào u tiết ra là nguyên nhân trực tiếp dẫn tới tình trạng tăng huyết áp ở bệnh nhân RCC?",
-      "options": [
-        "Hormone Erythropoietin (EPO)",
-        "Enzym Phosphatase kiềm (ALP)",
-        "Chất giống PTH (peptid PTHrP)",
-        "Enzym Renin kích hoạt co mạch"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 6: Tăng huyết áp do tăng tiết Renin hoặc chèn ép động mạch thận; Đa hồng cầu do tăng tiết Erythropoietin; Tăng canxi máu do tiết chất giống PTH (PTHrP); Phosphatase kiềm tăng trong hội chứng Stauffer.",
-      "option_explanations": [
-        "Sai — Erythropoietin (EPO) gây hội chứng đa hồng cầu cận u (§6).",
-        "Sai — Phosphatase kiềm là enzym tăng thứ phát trong hội chứng Stauffer (§6).",
-        "Sai — Chất giống PTH (PTHrP) là nguyên nhân gây hội chứng tăng canxi máu cận u (§6).",
-        "Đúng — Tăng huyết áp xuất hiện do u tiết Renin hoặc u chèn ép cơ học vào động mạch thận (§6)."
-      ]
-    },
-    {
-      "id": "SURG56-B04",
-      "type": "vignette",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Tăng canxi máu cận u do PTHrP",
-      "bloom": "phân tích",
-      "difficulty": 2,
-      "source": "SURG-56 §6",
-      "text": "Bệnh nhân nam 58 tuổi ung thư thận có xét nghiệm máu ghi nhận số lượng hồng cầu và Hematocrit tăng cao bất thường (đa hồng cầu). Chất có hoạt tính sinh học nào do tế bào u tiết ra gây nên hiện tượng này?",
-      "options": [
-        "Kháng nguyên ung thư phôi thai CEA",
-        "Peptid giống hormon cận giáp (PTHrP)",
-        "Enzym chuyển hóa Renin hệ thống",
-        "Hormon kích thích tạo hồng cầu Erythropoietin"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 6: Tăng canxi máu trong RCC không có di căn xương là do tế bào u tiết chất giống PTH (PTHrP - Parathyroid hormone-related protein).",
-      "option_explanations": [
-        "Sai — Erythropoietin kích thích tủy xương tăng sinh dòng hồng cầu gây đa hồng cầu, không gây hủy xương (§6).",
-        "Sai — Tăng canxi máu cận u là cơ chế nội tiết do PTHrP, không phải do hoại tử giải phóng thụ động (§6).",
-        "Đúng — PTHrP do u thận tiết gắn vào thụ thể PTH ở xương và ống thận gây tăng canxi máu trong khi PTH nội sinh bị feedback ức chế giảm (§6).",
-        "Sai — Tăng tiết Renin gây tăng huyết áp, không tác động trực tiếp lên cân bằng canxi máu (§6)."
-      ]
-    },
-    {
-      "id": "SURG56-B05",
-      "type": "concept",
-      "topic": "Lâm sàng & Hội chứng cận ung thư",
-      "subtopic": "Sốt kéo dài cận ung thư",
-      "bloom": "nhớ",
       "difficulty": 1,
-      "source": "SURG-56 §6",
-      "text": "Trong các biểu hiện của hội chứng cận ung thư ở bệnh nhân ung thư thận, sốt kéo dài không rõ nguyên nhân (không kèm ổ nhiễm trùng trên lâm sàng) chiếm tỷ lệ bao nhiêu?",
-      "options": [
-        "Khoảng 80%",
-        "Khoảng 10%",
-        "Khoảng 50%",
-        "Khoảng 20%"
+      "explanation": "Sút cân, mệt mỏi, suy mòn và tốc độ lắng máu tăng cao là các biểu hiện toàn thân/cận ung thư của ung thư thận, có thể gặp ngay cả khi chưa có di căn xa.",
+      "id": "K06-33",
+      "option_explanations": [
+        "Đúng: sút cân, mệt mỏi, suy mòn và tốc độ lắng máu tăng cao là biểu hiện toàn thân/cận ung thư của ung thư thận.",
+        "Sai: suy thận mạn gây mệt mỏi và sút cân nhưng không phải là nhóm biểu hiện cận ung thư kèm tốc độ lắng máu tăng rất cao trong bệnh cảnh u thận.",
+        "Sai: nhiễm trùng mạn tính chưa rõ ổ có thể gây sút cân và tốc độ lắng máu tăng, nhưng bệnh nhân đã có khối u thận 7 cm — các biểu hiện này là cận ung thư.",
+        "Sai: suy giáp gây mệt mỏi và tăng cân chứ không gây sút cân, suy mòn và tốc độ lắng máu tăng rất cao."
       ],
+      "options": [
+        "Biểu hiện cận ung thư của u thận",
+        "Biến chứng của suy thận mạn tính",
+        "Nhiễm trùng mạn tính chưa rõ ổ",
+        "Bệnh suy giáp chưa được điều trị"
+      ],
+      "source": "K06 §6 Biểu hiện toàn thân",
+      "subtopic": "Sút cân, mệt mỏi, suy mòn, tốc độ lắng máu tăng",
+      "text": "Một bệnh nhân nam 66 tuổi có khối u thận phải 7 cm. Thời gian gần đây ông sút cân rõ rệt, mệt mỏi nhiều, suy mòn dần; tốc độ lắng máu tăng rất cao. CT không thấy di căn xa.\nCác biểu hiện toàn thân này được xếp vào nhóm nào?",
+      "topic": "Hội chứng cận ung thư",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
       "correct": 3,
-      "explanation": "Theo barem Mục 6: Sốt kéo dài không rõ nguyên nhân chiếm khoảng 20% trong các biểu hiện hội chứng cận ung thư của RCC.",
-      "option_explanations": [
-        "Sai — 80% (75 - 85%) là tỷ lệ mô học thể tế bào sáng (§3.2) hoặc tỷ lệ u AML ở nữ giới (§8).",
-        "Sai — 10% (10 - 15%) là tỷ lệ gặp tam chứng Guyon kinh điển ở giai đoạn muộn (§5).",
-        "Sai — 50% là tỷ lệ RCC phát hiện tình cờ không triệu chứng qua siêu âm (§5) hoặc tỷ lệ di căn phổi M1 (§4.3).",
-        "Đúng — Theo barem Mục 6, sốt kéo dài không rõ nguyên nhân chiếm 20% bệnh nhân."
-      ]
-    },
-    {
-      "id": "SURG56-B06",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Vai trò của siêu âm ổ bụng",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §7.1",
-      "text": "Phương tiện chẩn đoán hình ảnh nào được xem là phương tiện sàng lọc ban đầu hàng đầu để phát hiện sớm các khối u thận trong cộng đồng?",
-      "options": [
-        "Chụp cộng hưởng từ (chụp MRI bụng)",
-        "Chụp niệu đồ tĩnh mạch (UIV)",
-        "Chụp cắt lớp vi tính (CT Scanner)",
-        "Siêu âm tổng quát ổ bụng"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 7.1: Siêu âm ổ bụng là phương tiện sàng lọc ban đầu hàng đầu nhờ độ tin cậy cao, xác định vị trí, kích thước, cấu trúc u và khảo sát chồi trong tĩnh mạch.",
-      "option_explanations": [
-        "Sai — MRI chỉ định khi suy thận, dị ứng cản quang hoặc đánh giá chồi huyết khối tĩnh mạch chủ lên cơ hoành/tim (§7.4).",
-        "Sai — UIV hiện nay ít dùng, chỉ thấy hình đè đẩy biến dạng đài bể thận chứ không phải phương tiện sàng lọc đầu tay (§7.2).",
-        "Sai — CT scanner có cản quang là tiêu chuẩn vàng chẩn đoán và phân chia giai đoạn, không phải phương tiện sàng lọc đại trà (§7.3).",
-        "Đúng — Siêu âm ổ bụng là phương tiện sàng lọc đầu tay, phát hiện tình cờ khoảng 50% số ca RCC hiện nay (§5, §7.1)."
-      ]
-    },
-    {
-      "id": "SURG56-B07",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Hình ảnh UIV kinh điển",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §7.2",
-      "text": "Trên phim chụp niệu đồ tĩnh mạch (UIV) ở bệnh nhân có khối u lớn nhu mô thận phát triển chèn ép đường bài xuất trong thận, dấu hiệu kinh điển thường được mô tả là gì?",
-      "options": [
-        "Khuyết thuốc cản quang bờ nham nhở dạng thâm nhiễm",
-        "Hệ thống đài bể biến dạng kéo dài tạo hình chân nhện",
-        "Mất bóng thận trên phim kèm cản quang dạng vỏ hành",
-        "Giãn ứ nước toàn bộ nhu mô thận dạng hoa cúc nở"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 7.2: Chụp niệu đồ tĩnh mạch (UIV) cho hình ảnh đè đẩy, chèn ép làm biến dạng các đài bể thận (hình chèn ép, kéo dài, hình \"chân nhện\").",
-      "option_explanations": [
-        "Sai — Dạng thâm nhiễm đáy bàng quang gặp trong u bàng quang xâm lấn niệu quản.",
-        "Đúng — UIV thấy các cổ đài thận bị khối u chèn ép, kéo dài và tách xa nhau tạo hình mạng nhện hay chân nhện đặc trưng (§7.2).",
-        "Sai — Dạng vỏ củ hành không phải mô tả kinh điển của đài bể thận trên UIV trong RCC.",
-        "Sai — Hình hoa cúc nở hay gặp trong sỏi san hô gây giãn đài thận ứ nước nặng."
-      ]
-    },
-    {
-      "id": "SURG56-B08",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Tiêu chuẩn vàng CT Scanner",
-      "bloom": "hiểu",
       "difficulty": 2,
-      "source": "SURG-56 §7.3",
-      "text": "Chụp cắt lớp vi tính (CT Scanner) có tiêm thuốc cản quang được xem là tiêu chuẩn vàng trong chẩn đoán ung thư biểu mô tế bào thận vì đặc điểm huyết động học nào của khối u?",
-      "options": [
-        "Khối u ngấm thuốc viền liên tục ở thì động mạch và ngấm dần dần lấp đầy đồng nhất ở thì muộn",
-        "Khối u không ngấm thuốc cản quang ở cả thì động mạch và thì tĩnh mạch",
-        "Khối u đặc ngấm thuốc cản quang mạnh không đồng nhất ở thì động mạch và thải thuốc ở thì muộn",
-        "Khối u giảm tỷ trọng đồng nhất và giữ thuốc cản quang kéo dài không thải ở thì bài xuất"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 7.3: CT Scanner có cản quang là tiêu chuẩn vàng: xác định u đặc, ngấm thuốc cản quang mạnh và không đồng nhất ở thì động mạch, thải thuốc ở thì muộn.",
+      "explanation": "Siêu âm ổ bụng là phương tiện sàng lọc ban đầu hàng đầu trong ung thư thận: xác định vị trí, kích thước, cấu trúc âm (u đặc hay u nang, bờ không đều) và khảo sát chồi u trong tĩnh mạch thận/tĩnh mạch chủ.",
+      "id": "K06-34",
       "option_explanations": [
-        "Sai — Ngấm thuốc viền và ngấm dần đồng nhất vào trung tâm ở thì muộn là hình ảnh kinh điển của u máu thể hang ở gan.",
-        "Sai — Không ngấm thuốc sau tiêm là đặc điểm của nang thận lành tính Bosniak I-II (§8).",
-        "Đúng — RCC giàu mạch máu tân tạo nên bắt thuốc rất mạnh, không đều ở thì ĐM và thải thuốc nhanh ở thì muộn (§7.3).",
-        "Sai — Giữ thuốc cản quang kéo dài không thải thường gặp trong các khối u xơ hoặc sẹo xơ trung tâm lành tính."
-      ]
+        "Sai: MRI rất có giá trị khi dị ứng thuốc cản quang hoặc suy thận, nhưng không phải phương tiện sàng lọc ban đầu.",
+        "Sai: CT có cản quang là tiêu chuẩn vàng trong chẩn đoán ung thư thận, nhưng không phải phương tiện sàng lọc ban đầu — siêu âm được chọn trước.",
+        "Sai: niệu đồ tĩnh mạch (UIV) hiện ít dùng do đã có CT, không phải phương tiện sàng lọc ban đầu.",
+        "Đúng: siêu âm ổ bụng là phương tiện sàng lọc ban đầu hàng đầu khi nghi ngờ khối u thận."
+      ],
+      "options": [
+        "Chụp MRI ổ bụng",
+        "CT có cản quang",
+        "Niệu đồ tĩnh mạch",
+        "Siêu âm ổ bụng"
+      ],
+      "source": "K06 §7 Siêu âm",
+      "subtopic": "Siêu âm sàng lọc ban đầu",
+      "text": "Một bệnh nhân nam 58 tuổi đến khám vì đái máu đại thể không đau. Bác sĩ nghi ngờ khối u thận và muốn chọn phương tiện khảo sát ban đầu.\nPhương tiện nào là lựa chọn ban đầu hàng đầu?",
+      "topic": "Cận lâm sàng",
+      "type": "vignette"
     },
     {
-      "id": "SURG56-B09",
-      "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Chỉ định chụp MRI",
-      "bloom": "vận dụng",
-      "difficulty": 2,
-      "source": "SURG-56 §7.4",
-      "text": "Bệnh nhân nam 62 tuổi, tiền sử suy thận mạn giai đoạn 3b với mức lọc cầu thận eGFR 32 mL/ph/1,73m2 và từng có sốc phản vệ độ 3 với thuốc cản quang chứa iod khi chụp mạch vành. Siêu âm ổ bụng phát hiện khối u đặc cực trên thận phải 6 cm nghi ngờ RCC có chồi u xâm lấn vào tĩnh mạch chủ dưới.\nPhương tiện chẩn đoán hình ảnh tối ưu nhất để đánh giá chính xác giới hạn trên của chồi huyết khối tĩnh mạch chủ dưới ở bệnh nhân này là gì?",
-      "options": [
-        "Chụp cắt lớp vi tính (CT Scanner) có tiêm cản quang liều cao",
-        "Chụp cộng hưởng từ (MRI) hệ mạch máu và ổ bụng",
-        "Chụp X-quang hệ tiết niệu không chuẩn bị (KUB) tư thế nghiêng",
-        "Chụp niệu đồ tĩnh mạch (UIV) phối hợp siêu âm Doppler tim"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 7.4: Chụp cộng hưởng từ (MRI) rất có giá trị khi bệnh nhân dị ứng thuốc cản quang hoặc suy thận, đặc biệt ưu thế trong đánh giá mức độ lan rộng của chồi huyết khối tĩnh mạch chủ dưới lên tới cơ hoành hoặc tâm nhĩ phải.",
-      "option_explanations": [
-        "Sai — Bệnh nhân có tiền sử sốc phản vệ độ 3 với thuốc cản quang iod và suy thận nên chống chỉ định tuyệt đối tiêm cản quang iod CT (§7.4).",
-        "Đúng — MRI là lựa chọn hoàn hảo khi chống chỉ định thuốc cản quang iod do suy thận/dị ứng và có độ phân giải mô mềm tuyệt vời để khảo sát huyết khối TMC (§7.4).",
-        "Sai — X-quang KUB không thể phân định được chồi huyết khối trong lòng mạch máu lớn.",
-        "Sai — UIV cũng sử dụng thuốc cản quang iod đường tĩnh mạch nên bị chống chỉ định và độ phân giải không khảo sát được huyết khối lòng mạch (§7.2, §7.4)."
-      ]
-    },
-    {
-      "id": "SURG56-B10",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Chỉ định chụp động mạch thận",
-      "bloom": "hiểu",
-      "difficulty": 2,
-      "source": "SURG-56 §7.5",
-      "text": "Trong chẩn đoán và lập kế hoạch điều trị ung thư tế bào thận, chụp động mạch thận có can thiệp nút mạch u trước mổ nhằm mục đích chính nào sau đây?",
-      "options": [
-        "Tiêu diệt tế bào u nhằm thay thế phẫu thuật cắt bỏ",
-        "Xác định chính xác giai đoạn di căn hạch bạch huyết vùng quanh động mạch",
-        "Giảm thể tích máu nuôi để hạn chế lượng máu mất trong cuộc mổ",
-        "Khai thông dòng máu tĩnh mạch chủ dưới bị chèn ép bởi chồi huyết khối u"
-      ],
-      "correct": 2,
-      "explanation": "Theo barem Mục 7.5: Chụp động mạch thận chỉ định khi u quá to dự kiến cắt bán phần hoặc chụp để nút mạch (tắc mạch u trước mổ) nhằm giảm lượng máu mất trong mổ.",
-      "option_explanations": [
-        "Sai — Nút mạch không thể thay thế phẫu thuật triệt căn, phẫu thuật vẫn là phương pháp cơ bản và hiệu quả nhất (§9.1).",
-        "Sai — Đánh giá di căn hạch vùng dựa vào CT scanner hoặc MRI, không dựa vào chụp ĐM thận (§7.3, §7.4).",
-        "Đúng — Nút mạch trước mổ làm tắc nguồn cấp máu chính cho u, hạn chế mất máu ồ ạt khi phẫu tích giải phóng khối u to (§7.5).",
-        "Sai — Nút mạch động mạch thận không giải quyết được chồi huyết khối tĩnh mạch chủ dưới (phải phẫu thuật mở TMC lấy huyết khối) (§9.1)."
-      ]
-    },
-    {
-      "id": "SURG56-B11",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Đặc điểm U cơ mỡ mạch thận (AML)",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §8",
-      "text": "Trên phim chụp cắt lớp vi tính (CT Scanner), dấu hiệu quan trọng nhất cho phép chẩn đoán xác định u cơ mỡ mạch thận (Angiomyolipoma - AML) và phân biệt rõ với ung thư biểu mô tế bào thận là gì?",
-      "options": [
-        "Phát hiện thành phần mô có tỷ trọng mỡ âm tính từ -20 đến -80 HU trong u",
-        "Phát hiện tổn thương dạng nang có vách mỏng không ngấm thuốc cản quang",
-        "Phát hiện chồi u ngấm thuốc cản quang lan vào lòng tĩnh mạch chủ dưới",
-        "Phát hiện sỏi san hô lấp đầy các đài bể thận gây giãn ứ mủ quanh thận"
-      ],
+      "bloom": "Apply",
       "correct": 0,
-      "explanation": "Theo barem Mục 8: U cơ mỡ mạch thận (AML) là u lành tính ở thận gồm mỡ, mạch máu và cơ (80% ở nữ, đơn độc bên phải); CT Scanner thấy rõ thành phần tỷ trọng mỡ âm tính (-20 đến -80 HU) trong khối u.",
-      "option_explanations": [
-        "Đúng — Tỷ trọng mỡ âm tính (-20 đến -80 HU) trên CT là dấu ấn đặc trưng giúp khẳng định u cơ mỡ mạch lành tính (§8).",
-        "Sai — Nang thận vách mỏng dịch đồng nhất không ngấm thuốc là nang thận lành tính Bosniak I-II (§8).",
-        "Sai — Chồi u ngấm thuốc cản quang lan vào lòng tĩnh mạch chủ dưới là dấu hiệu xâm lấn mạch máu của RCC (T3b/T3c) (§4.1, §7.3).",
-        "Sai — Sỏi san hô đài bể thận là bệnh lý sỏi tiết niệu, không phải khối u cơ mỡ mạch AML (§8)."
-      ]
-    },
-    {
-      "id": "SURG56-B12",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Dịch tễ u cơ mỡ mạch thận (AML)",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §8",
-      "text": "Theo đặc điểm dịch tễ học được mô tả trong barem ung thư thận, bệnh u cơ mỡ mạch thận (AML) thường gặp nhất ở đối tượng và vị trí nào?",
-      "options": [
-        "Gặp 80% ở phụ nữ và thường là khối u đơn độc ở thận bên phải",
-        "Gặp 80% ở nam giới cao tuổi và thường xuất hiện ở hai bên thận",
-        "Gặp chủ yếu ở trẻ em dưới 5 tuổi kèm theo dị tật hệ tiết niệu bẩm sinh",
-        "Gặp với tỷ lệ nam/nữ ngang nhau và thường phối hợp đa nang gan đồng thời"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 8: U cơ mỡ mạch thận (Angiomyolipoma - AML): 80% ở nữ, đơn độc bên phải.",
-      "option_explanations": [
-        "Đúng — Bare me Mục 8 nêu rõ: AML 80% ở nữ, đơn độc bên phải.",
-        "Sai — RCC gặp ở nam nhiều hơn nữ (nam/nữ là 2/1, Mục 1), còn AML lại gặp 80% ở nữ (§8).",
-        "Sai — Khối u thận ở trẻ em dưới 5 tuổi thường là u Wilms (u nguyên bào thận), không phải AML kinh điển của người lớn.",
-        "Sai — Bệnh lý gặp ở hai bên thận và phối hợp đa nang gan đồng thời là bệnh thận đa nang di truyền (§8)."
-      ]
-    },
-    {
-      "id": "SURG56-B13",
-      "type": "vignette",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Phân biệt nang thận lành tính Bosniak I-II",
-      "bloom": "phân tích",
       "difficulty": 2,
-      "source": "SURG-56 §8",
-      "text": "Bệnh nhân nam 50 tuổi, đi khám sức khỏe định kỳ không có triệu chứng lâm sàng. Siêu âm ghi nhận tổn thương dạng nang kích thước 3,5 cm ở vỏ thận trái, bờ đều rõ, dịch bên trong hoàn toàn đồng nhất, có hiện tượng tăng âm mạnh phía sau. Chụp CT bụng có tiêm cản quang xác định nang thành mỏng nhẵn, không có vôi hóa, hoàn toàn không ngấm thuốc cản quang sau tiêm (Bosniak I).\nThái độ xử trí và giải thích phù hợp nhất cho bệnh nhân này là gì?",
-      "options": [
-        "Chỉ định phẫu thuật cắt thận bán phần (NSS) bảo tồn nhu mô vì u kích thước ≤ 4 cm",
-        "Chỉ định nút động mạch thận chọn lọc để ngăn ngừa nang vỡ gây hội chứng Wunderlich",
-        "Bắt đầu điều trị toàn thân với thuốc ức chế thụ thể tăng sinh mạch Tyrosine Kinase",
-        "Phẫu thuật cắt thận bán phần bảo tồn nhu mô (NSS)"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 8: Nang thận đơn độc lành tính: không đái máu, siêu âm thành mỏng, dịch đồng nhất, tăng âm phía sau; CT không ngấm thuốc cản quang (phân loại Bosniak I-II) - là tổn thương lành tính không cần can thiệp ung thư.",
+      "explanation": "Chụp niệu đồ tĩnh mạch (UIV) trong ung thư thận cho hình ảnh đè đẩy, chèn ép làm biến dạng các đài bể thận (hình chèn ép, kéo dài, hình \"chân nhện\"); UIV hiện ít dùng do đã có CT.",
+      "id": "K06-35",
       "option_explanations": [
-        "Sai — Cắt thận bán phần NSS chỉ định cho khối u ác tính T1a ≤ 4 cm hoặc chỉ định bắt buộc (§9.1), không mổ cho nang đơn độc lành tính.",
-        "Sai — Nút mạch áp dụng trước mổ RCC hoặc AML vỡ chảy máu, không dùng cho nang nước lành tính (§7.5, §8).",
-        "Sai — Thuốc TKI chỉ dùng trong điều trị ung thư biểu mô tế bào thận giai đoạn di căn xa (§9.2).",
-        "Đúng — Nang Bosniak I-II điển hình hoàn toàn lành tính, không ngấm thuốc cản quang nên không có chỉ định mổ cắt u hay điều trị ung bướu (§8)."
-      ]
+        "Đúng: khối u thận đè đẩy, chèn ép làm biến dạng các đài bể thận thành hình \"chân nhện\" trên UIV.",
+        "Sai: sỏi đài bể thận gây hình khuyết thuốc cản quang và tắc nghẽn, không gây hình đè đẩy, kéo dài, biến dạng \"chân nhện\" của toàn bộ đài bể.",
+        "Sai: thận đa nang thường ở cả 2 bên thận kèm đa nang gan và suy thận tiến triển; hình \"chân nhện\" trên UIV trong barem là hình ảnh của khối u thận chèn ép đài bể thận.",
+        "Sai: lao thận gây xơ hóa, biến dạng đài bể kiểu khác (đài bể méo mó, hang lao), không phải hình chèn ép, kéo dài \"chân nhện\" do khối choán chỗ."
+      ],
+      "options": [
+        "Khối u thận chèn ép đài bể thận",
+        "Sỏi đài bể thận gây tắc nghẽn",
+        "Bệnh thận đa nang chèn ép đài bể thận",
+        "Lao thận gây xơ hóa đài bể"
+      ],
+      "source": "K06 §7 UIV",
+      "subtopic": "UIV hình chân nhện",
+      "text": "Một bệnh nhân được chụp niệu đồ tĩnh mạch vì nghi ngờ khối thận. Hình ảnh cho thấy các đài bể thận bị đè đẩy, kéo dài và biến dạng hình \"chân nhện\".\nHình ảnh này gợi ý tổn thương nào?",
+      "topic": "Cận lâm sàng",
+      "type": "vignette"
     },
     {
-      "id": "SURG56-B14",
-      "type": "concept",
-      "topic": "Cận lâm sàng & Chẩn đoán phân biệt",
-      "subtopic": "Chẩn đoán phân biệt bệnh thận đa nang",
-      "bloom": "hiểu",
-      "difficulty": 1,
-      "source": "SURG-56 §8",
-      "text": "Trong các bệnh lý thận lành tính cần chẩn đoán phân biệt với ung thư biểu mô tế bào thận, đặc điểm kinh điển của bệnh thận đa nang là gì?",
-      "options": [
-        "Tổn thương dạng nang đơn độc thành mỏng ngấm thuốc cản quang mạnh không đồng nhất thì động mạch",
-        "Tổn thương khối đặc đơn độc cực trên thận phải kèm tỷ trọng mỡ âm tính từ -20 đến -80 HU",
-        "Tổn thương nang chiếm diện tích ở hai bên thận, thường kèm nang ở gan và suy thận tiến triển",
-        "Tổn thương u xuất phát từ khoang sau phúc mạc đè đẩy làm dẹt cuống mạch thận cùng bên"
-      ],
+      "bloom": "Apply",
       "correct": 2,
-      "explanation": "Theo barem Mục 8: Bệnh thận đa nang thường biểu hiện ở cả 2 bên thận, kèm theo đa nang gan và dẫn tới suy thận tiến triển.",
-      "option_explanations": [
-        "Sai — Nang thành mỏng không ngấm thuốc là nang Bosniak I-II; còn ngấm thuốc cản quang mạnh không đồng nhất là khối u ác tính RCC (§7.3, §8).",
-        "Sai — Khối u đơn độc cực trên có tỷ trọng mỡ âm tính là u cơ mỡ mạch AML (§8).",
-        "Đúng — Theo barem Mục 8: Thận đa nang thường xuất hiện ở hai bên thận, kèm đa nang gan và suy thận tiến triển.",
-        "Sai — Tổn thương ngoài thận đè đẩy nhu mô là đặc điểm của u sau phúc mạc hoặc u thượng thận (§8)."
-      ]
-    },
-    {
-      "id": "SURG56-B15",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật & Toàn thân",
-      "subtopic": "Phẫu thuật cắt thận triệt căn Robson",
-      "bloom": "hiểu",
       "difficulty": 2,
-      "source": "SURG-56 §9.1",
-      "text": "Trong phẫu thuật cắt thận triệt căn kinh điển theo phương pháp Robson, nguyên tắc kỹ thuật bắt buộc phải thực hiện trước khi giải phóng khối u nhằm tránh làm phát tán tế bào ung thư vào hệ tuần hoàn là gì?",
-      "options": [
-        "Cắt rời niệu quản sát bàng quang và thắt trước",
-        "Bộc lộ và thắt động mạch cùng tĩnh mạch thận trước",
-        "Cắt bỏ tuyến thượng thận cùng bên và tĩnh mạch chủ trước",
-        "Bóc tách giải phóng lớp mỡ quanh thận trước"
-      ],
-      "correct": 1,
-      "explanation": "Theo barem Mục 9.1: Nguyên tắc của phẫu thuật Robson là: Thắt động mạch và tĩnh mạch thận trước khi đụng chạm giải phóng khối u nhằm tránh làm phát tán tế bào ung thư vào hệ tuần hoàn.",
+      "explanation": "CT có cản quang là tiêu chuẩn vàng trong chẩn đoán ung thư thận: khối u đặc ngấm thuốc cản quang mạnh và không đồng nhất ở thì động mạch, thải thuốc ở thì muộn — đúng với hình ảnh của bệnh nhân này.",
+      "id": "K06-36",
       "option_explanations": [
-        "Sai — Cắt rời niệu quản sát thành bàng quang lấy cả cuff bàng quang là nguyên tắc mổ ung thư biểu mô đường niệu trên (đài bể thận - niệu quản), không phải mổ RCC Robson (§9.1).",
-        "Đúng — Thắt cuống mạch thận (ĐM và TM thận) đầu tiên trước khi động chạm khối u là nguyên tắc cốt lõi của phẫu thuật cắt thận triệt căn Robson (§9.1).",
-        "Sai — Tuyến thượng thận được lấy cùng khối thận và cân Gerota chứ không phải thắt tĩnh mạch chủ trước (§9.1).",
-        "Sai — Nếu bóc tách giải phóng khối u trước khi thắt mạch sẽ làm tăng áp lực trong u và đẩy tế bào ác tính vào tĩnh mạch thận (§9.1)."
-      ]
+        "Sai: u cơ mỡ mạch thận có thành phần tỷ trọng mỡ âm tính (-20 đến -80 HU) trên CT, không phải khối đặc ngấm thuốc mạnh không đồng nhất.",
+        "Sai: áp xe nhu mô thận thường có thành dày, ngấm thuốc dạng viền kèm biểu hiện nhiễm trùng, không phải khối đặc ngấm thuốc mạnh không đồng nhất ở thì động mạch.",
+        "Đúng: khối u đặc ngấm thuốc cản quang mạnh, không đồng nhất ở thì động mạch và thải thuốc ở thì muộn là hình ảnh điển hình của ung thư tế bào thận trên CT.",
+        "Sai: nang thận đơn độc lành tính không ngấm thuốc cản quang trên CT, ngược với khối ngấm thuốc mạnh không đồng nhất ở đây."
+      ],
+      "options": [
+        "U cơ mỡ mạch thận",
+        "Áp xe nhu mô thận cấp",
+        "Ung thư tế bào thận",
+        "Nang thận đơn độc"
+      ],
+      "source": "K06 §7 CT Scanner",
+      "subtopic": "CT tiêu chuẩn vàng",
+      "text": "Một bệnh nhân nam 60 tuổi có khối đặc thận phải 5 cm trên siêu âm. CT có cản quang cho thấy khối u đặc, ngấm thuốc cản quang mạnh và không đồng nhất ở thì động mạch, thải thuốc ở thì muộn.\nChẩn đoán hình ảnh nào phù hợp nhất?",
+      "topic": "Cận lâm sàng",
+      "type": "vignette"
     },
     {
-      "id": "SURG56-B16",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật & Toàn thân",
-      "subtopic": "Chỉ định cắt thận bán phần (NSS)",
-      "bloom": "đánh giá",
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "CT đánh giá chính xác sự xâm lấn qua bao thận ra lớp mỡ quanh thận, xâm lấn cân Gerota, di căn hạch và phát hiện chồi huyết khối trong tĩnh mạch thận và tĩnh mạch chủ dưới — đúng những thông tin cần thiết để quyết định phương pháp mổ.",
+      "id": "K06-37",
+      "option_explanations": [
+        "Sai: niệu đồ tĩnh mạch chỉ cho hình ảnh đài bể thận bị chèn ép, biến dạng, hiện ít dùng và không đánh giá được xâm lấn, di căn hạch hay chồi huyết khối.",
+        "Sai: siêu âm là phương tiện sàng lọc ban đầu, xác định vị trí và kích thước, nhưng không đánh giá chính xác xâm lấn cân Gerota và di căn hạch như CT.",
+        "Đúng: CT đánh giá chính xác xâm lấn bao thận, mỡ quanh thận, cân Gerota, di căn hạch và chồi huyết khối trong tĩnh mạch thận/tĩnh mạch chủ dưới.",
+        "Sai: X-quang bụng không đánh giá được bản chất khối u thận, mức độ xâm lấn hay chồi huyết khối."
+      ],
+      "options": [
+        "Niệu đồ tĩnh mạch",
+        "Siêu âm ổ bụng",
+        "CT có cản quang",
+        "Chụp X-quang bụng"
+      ],
+      "source": "K06 §7 CT Scanner",
+      "subtopic": "CT đánh giá xâm lấn, di căn hạch, chồi huyết khối",
+      "text": "Một bệnh nhân nữ 57 tuổi có khối đặc thận trái trên siêu âm. Trước khi quyết định phương pháp mổ, bác sĩ cần biết chính xác u đã xâm lấn qua bao thận ra mỡ quanh thận chưa, có vượt cân Gerota không, có di căn hạch không và có chồi huyết khối trong tĩnh mạch thận không.\nPhương tiện nào đáp ứng tốt nhất nhu cầu đánh giá này?",
+      "topic": "Cận lâm sàng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
       "difficulty": 3,
-      "source": "SURG-56 §9.1",
-      "text": "Bệnh nhân nam 48 tuổi, tình cờ phát hiện khối u đặc kích thước 3,2 cm ở cực dưới thận trái trên siêu âm và CT Scanner bụng (T1aN0M0). Khối u nằm ở ngoại vi, lồi ra ngoài bề mặt vỏ thận, thận phải bình thường, chức năng thận hai bên hoàn toàn tốt.\nLựa chọn phương pháp phẫu thuật tối ưu nhất được khuyến cáo cho bệnh nhân này là gì?",
-      "options": [
-        "Phẫu thuật cắt thận bán phần bảo tồn nhu mô (NSS)",
-        "Phẫu thuật cắt thận triệt căn theo phương pháp Robson",
-        "Phẫu thuật thắt động mạch thận chọn lọc kết hợp xạ trị ngoài",
-        "Nạo vét hạch cuống thận đơn thuần kết hợp điều trị hóa chất toàn thân"
-      ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 9.1: Chỉ định tương đối của cắt thận bán phần (NSS): U thận giai đoạn sớm T1a (kích thước ≤ 4 cm), nằm ở vị trí ngoại vi hoặc cực thận.",
+      "explanation": "MRI rất có giá trị khi bệnh nhân dị ứng thuốc cản quang hoặc suy thận, đặc biệt ưu thế trong việc đánh giá mức độ lan rộng của chồi huyết khối trong lòng tĩnh mạch chủ dưới lên tới cơ hoành hoặc tâm nhĩ phải.",
+      "id": "K06-38",
       "option_explanations": [
-        "Đúng — Khối u T1a (3,2 cm ≤ 4 cm) ở cực thận và vị trí ngoại vi là chỉ định kinh điển của phẫu thuật cắt thận bán phần bảo tồn nhu mô NSS (§9.1).",
-        "Sai — Cắt thận triệt căn Robson chỉ định cho T2, T3 hoặc u T1 không đủ điều kiện cắt bán phần (như u nằm sâu rốn thận) (§9.1).",
-        "Sai — RCC kháng xạ trị truyền thống và thắt động mạch đơn thuần không diệt được u (§9.1, §9.2).",
-        "Sai — Khối u T1aN0M0 không có chỉ định nạo vét hạch đơn thuần hay hóa trị toàn thân (§9.1, §9.2)."
-      ]
+        "Sai: siêu âm khảo sát được chồi u trong tĩnh mạch thận/tĩnh mạch chủ nhưng không đánh giá chính xác mức độ lan rộng của chồi huyết khối lên tới cơ hoành như MRI.",
+        "Sai: CT có cản quang là tiêu chuẩn vàng, nhưng bệnh nhân dị ứng nặng với thuốc cản quang iod và suy thận mạn nên không dùng được.",
+        "Sai: chụp động mạch thận chỉ định khi u quá to dự kiến cắt bán phần hoặc để nút mạch trước mổ, không phải để đánh giá chồi huyết khối trong tĩnh mạch chủ.",
+        "Đúng: MRI là lựa chọn khi dị ứng thuốc cản quang hoặc suy thận, và ưu thế nhất trong đánh giá mức lan rộng của chồi huyết khối trong tĩnh mạch chủ dưới."
+      ],
+      "options": [
+        "Siêu âm ổ bụng",
+        "Chụp CT có cản quang",
+        "Chụp động mạch thận",
+        "Chụp MRI ổ bụng"
+      ],
+      "source": "K06 §7 MRI",
+      "subtopic": "MRI khi dị ứng cản quang hoặc suy thận",
+      "text": "Một bệnh nhân nam 64 tuổi có khối u thận phải và chồi huyết khối trong tĩnh mạch chủ dưới. Bệnh nhân có tiền sử dị ứng nặng với thuốc cản quang iod và suy thận mạn. Bác sĩ cần đánh giá mức độ lan rộng của chồi huyết khối lên tới cơ hoành.\nPhương tiện nào phù hợp nhất?",
+      "topic": "Cận lâm sàng",
+      "type": "vignette"
     },
     {
-      "id": "SURG56-B17",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật & Toàn thân",
-      "subtopic": "Chỉ định bắt buộc của NSS",
-      "bloom": "phân tích",
-      "difficulty": 3,
-      "source": "SURG-56 §9.1",
-      "text": "Bệnh nhân nữ 52 tuổi, tiền sử cắt thận phải do chấn thương vỡ thận cách đây 10 năm. Hiện tại, siêu âm và CT kiểm tra phát hiện khối u đặc cực trên thận trái đơn độc kích thước 4,5 cm (T1bN0M0), không có huyết khối tĩnh mạch, mức lọc cầu thận eGFR là 50 mL/ph/1,73m2.\nPhương pháp điều trị ngoại khoa bắt buộc phải đặt ra hàng đầu cho bệnh nhân này là gì?",
-      "options": [
-        "Phẫu thuật cắt thận triệt căn mở rộng kèm mở tĩnh mạch chủ",
-        "Chỉ định đốt lạnh (Cryoablation) thay thế cho phẫu thuật",
-        "Điều trị toàn thân bằng thuốc ức chế mTOR không can thiệp ngoại khoa",
-        "Phẫu thuật cắt thận bán phần / bảo tồn nhu mô (NSS)"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 9.1: Chỉ định bắt buộc của cắt thận bán phần (NSS): Khối u ở thận duy nhất, ung thư cả 2 bên thận, hoặc bệnh nhân suy thận mãn tính.",
-      "option_explanations": [
-        "Sai — Cắt thận triệt căn toàn bộ thận duy nhất sẽ khiến bệnh nhân mất hết nhu mô thận và phải chạy thận nhân tạo chu kỳ suốt đời (§9.1).",
-        "Sai — Đốt lạnh chỉ dành cho u nhỏ < 3-4 cm ở bệnh nhân già yếu không thể phẫu thuật (§9.1). Khối u 4,5 cm vẫn ưu tiên mổ mở/nội soi cắt bán phần.",
-        "Sai — Thuốc ức chế mTOR chỉ dùng cho ung thư thận di căn toàn thân kháng TKI (§9.2), không thể thay thế phẫu thuật loại bỏ khối u còn khu trú.",
-        "Đúng — Bệnh nhân chỉ còn một thận duy nhất nên cắt thận bán phần bảo tồn nhu mô (NSS) là chỉ định bắt buộc tuyệt đối nhằm tránh biến bệnh nhân thành vô niệu vĩnh viễn (§9.1)."
-      ]
-    },
-    {
-      "id": "SURG56-B18",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật & Toàn thân",
-      "subtopic": "Can thiệp nhiệt xâm lấn tối thiểu",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §9.1",
-      "text": "Các phương pháp can thiệp xâm lấn tối thiểu như đốt sóng cao tần (RFA) hoặc áp lạnh (Cryoablation) được chỉ định chủ yếu cho nhóm bệnh nhân nào?",
-      "options": [
-        "Bệnh nhân trẻ tuổi có khối u kích thước lớn > 7 cm xâm lấn cuống mạch thận",
-        "Bệnh nhân già yếu có khối u nhỏ < 3 - 4 cm không chịu đựng được cuộc mổ lớn",
-        "Bệnh nhân ung thư thận đã có chồi huyết khối tĩnh mạch chủ đoạn trên cơ hoành",
-        "Bệnh nhân ung thư thận có nhiều ổ di căn xương gây đau nhức dữ dội toàn thân"
-      ],
+      "bloom": "Apply",
       "correct": 1,
-      "explanation": "Theo barem Mục 9.1: Can thiệp xâm lấn tối thiểu: Đốt sóng cao tần (RFA) hoặc áp lạnh (Cryoablation): Dành cho bệnh nhân già yếu, u nhỏ < 3-4 cm không thể chịu đựng cuộc mổ lớn.",
+      "difficulty": 2,
+      "explanation": "Chụp động mạch thận chỉ định khi u quá to dự kiến cắt bán phần hoặc để nút mạch u trước mổ nhằm giảm lượng máu mất trong mổ — đúng với tình huống của bệnh nhân này.",
+      "id": "K06-39",
       "option_explanations": [
-        "Sai — U lớn > 7 cm xâm lấn mạch máu là chỉ định cắt thận triệt căn Robson kèm mở TMC (§9.1).",
-        "Đúng — Barem Mục 9.1 nêu rõ chỉ định RFA/Cryo cho bệnh nhân già yếu, khối u nhỏ < 3-4 cm không chịu được đại phẫu.",
-        "Sai — U có huyết khối TMC cần phẫu thuật mở tĩnh mạch chủ lấy huyết khối u (§9.1).",
-        "Sai — Di căn xương gây đau nhức toàn thân được chỉ định xạ trị giảm đau (§9.2)."
-      ]
+        "Sai: MRI có giá trị khi dị ứng cản quang hoặc suy thận và đánh giá chồi huyết khối, không phải để khảo sát mạch máu phục vụ nút mạch trước mổ.",
+        "Đúng: u quá to dự kiến cắt bán phần và cần nút mạch trước mổ là chỉ định của chụp động mạch thận.",
+        "Sai: CT có cản quang đã dùng để chẩn đoán và đánh giá xâm lấn; khảo sát mạch máu để nút mạch trước mổ là chỉ định của chụp động mạch thận.",
+        "Sai: siêu âm Doppler khảo sát được dòng chảy mạch máu nhưng không thay thế chụp động mạch thận khi cần nút mạch u trước mổ."
+      ],
+      "options": [
+        "Chụp MRI ổ bụng",
+        "Chụp động mạch thận",
+        "Chụp CT có cản quang",
+        "Doppler mạch thận"
+      ],
+      "source": "K06 §7 Chụp động mạch thận",
+      "subtopic": "Chụp động mạch thận",
+      "text": "Một bệnh nhân nam 59 tuổi có khối u thận trái rất to, dự kiến cắt thận bán phần. Bác sĩ muốn khảo sát hệ mạch máu của u và cân nhắc nút mạch u trước mổ để giảm lượng máu mất trong mổ.\nXét nghiệm nào sau đây là phù hợp?",
+      "topic": "Cận lâm sàng",
+      "type": "vignette"
     },
     {
-      "id": "SURG56-B19",
-      "type": "concept",
-      "topic": "Điều trị phẫu thuật & Toàn thân",
-      "subtopic": "Nhóm thuốc ức chế tăng sinh mạch TKI",
-      "bloom": "nhớ",
-      "difficulty": 1,
-      "source": "SURG-56 §9.2",
-      "text": "Trong điều trị toàn thân cho bệnh nhân ung thư biểu mô tế bào thận giai đoạn di căn, thuốc nào sau đây thuộc nhóm ức chế tăng sinh mạch (TKI - Tyrosine Kinase Inhibitors)?",
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "U cơ mỡ mạch thận (AML) là u lành tính gồm mỡ, mạch máu và cơ (80% ở nữ, đơn độc bên phải); trên CT thấy rõ thành phần tỷ trọng mỡ âm tính (-20 đến -80 HU) trong khối u — giá trị -50 HU của bệnh nhân nằm trong khoảng này, phù hợp với AML ở nữ, khối đơn độc bên phải, không đái máu.",
+      "id": "K06-40",
+      "option_explanations": [
+        "Đúng: khối đơn độc bên phải ở nữ, CT có thành phần mỡ -50 HU (trong khoảng -20 đến -80 HU), không đái máu — phù hợp u cơ mỡ mạch thận.",
+        "Sai: nang thận đơn độc lành tính không đái máu, siêu âm thành mỏng dịch đồng nhất, CT không ngấm thuốc — không có thành phần mỡ âm tính trong khối.",
+        "Sai: bệnh thận đa nang thường ở cả 2 bên thận kèm đa nang gan và suy thận tiến triển, không phải một khối đơn độc có mỡ trong u.",
+        "Sai: ung thư tế bào thận là khối u đặc ngấm thuốc cản quang mạnh, không có thành phần tỷ trọng mỡ âm tính -20 đến -80 HU trên CT."
+      ],
       "options": [
-        "Sunitinib",
+        "U cơ mỡ mạch thận",
+        "Nang thận đơn độc",
+        "Bệnh thận đa nang",
+        "Ung thư tế bào thận"
+      ],
+      "source": "K06 §8 Angiomyolipoma",
+      "subtopic": "U cơ mỡ mạch thận (AML)",
+      "text": "Một bệnh nhân nữ 45 tuổi phát hiện tình cờ khối ở thận phải, đơn độc. CT cho thấy trong khối u có thành phần tỷ trọng mỡ âm tính -50 HU; bệnh nhân không đái máu.\nChẩn đoán nào phù hợp nhất?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Khối thận không gây đái máu, siêu âm thành mỏng, dịch đồng nhất, tăng âm phía sau và CT không ngấm thuốc cản quang là hình ảnh điển hình của nang thận đơn độc lành tính (Bosniak I–II), khác với khối u đặc ngấm thuốc của ung thư biểu mô tế bào thận.",
+      "id": "K06-41",
+      "option_explanations": [
+        "Sai: u cơ mỡ mạch thận chứa thành phần mỡ tỷ trọng âm tính trên CT (-20 đến -80 HU), không phải nang dịch đồng nhất.",
+        "Đúng: nang lành không gây đái máu, thành mỏng, dịch đồng nhất, tăng âm phía sau, CT không ngấm thuốc (Bosniak I–II).",
+        "Sai: bệnh thận đa nang có nhiều nang ở cả hai thận, kèm đa nang gan và suy thận tiến triển, không phải một nang đơn độc.",
+        "Sai: ung thư biểu mô tế bào thận là khối u đặc, ngấm thuốc cản quang mạnh và không đồng nhất, thường gây đái máu."
+      ],
+      "options": [
+        "U cơ mỡ mạch thận (angiomyolipoma)",
+        "Nang thận đơn độc lành tính (Bosniak I–II)",
+        "Bệnh thận đa nang hai bên thận",
+        "Ung thư biểu mô tế bào thận, thể tế bào sáng"
+      ],
+      "source": "K06 §8 Chẩn đoán phân biệt",
+      "subtopic": "Nang thận đơn độc lành tính",
+      "text": "Một bệnh nhân 52 tuổi đi khám sức khỏe định kỳ, siêu âm tình cờ phát hiện một khối ở thận phải. Bệnh nhân không đái máu, không đau thắt lưng. Siêu âm thấy khối thành mỏng, dịch đồng nhất, tăng âm phía sau; chụp CT thấy khối không ngấm thuốc cản quang.\nChẩn đoán nào phù hợp nhất?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nhiều nang ở cả hai thận to, kèm đa nang gan và suy thận tiến triển là hình ảnh điển hình của bệnh thận đa nang, khác với nang đơn độc chỉ là một nang và không gây suy thận.",
+      "id": "K06-42",
+      "option_explanations": [
+        "Đúng: bệnh thận đa nang thường ở cả hai bên thận, kèm đa nang gan và suy thận tiến triển.",
+        "Sai: u cơ mỡ mạch thận là u lành gồm mỡ, mạch máu và cơ, thấy mỡ âm tính trên CT, không phải đa nang hai bên.",
+        "Sai: nang đơn độc chỉ là một nang, không gây suy thận tiến triển và không kèm đa nang gan.",
+        "Sai: ung thư biểu mô tế bào thận là khối u đặc ngấm thuốc, không phải nhiều nang hai bên kèm nang gan."
+      ],
+      "options": [
+        "Bệnh thận đa nang",
+        "U cơ mỡ mạch thận",
+        "Nang thận đơn độc lành tính",
+        "Ung thư biểu mô tế bào thận"
+      ],
+      "source": "K06 §8 Chẩn đoán phân biệt",
+      "subtopic": "Bệnh thận đa nang",
+      "text": "Một bệnh nhân 48 tuổi đến khám vì đau tức hai bên thắt lưng và tăng huyết áp. Siêu âm thấy cả hai thận to, chứa nhiều nang ở cả hai bên; gan cũng có nhiều nang; chức năng thận suy giảm tiến triển.\nChẩn đoán nào phù hợp nhất?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "CT/MRI phân định rõ nguồn gốc khối u nằm ngoài nhu mô thận; khối tách biệt với thận, nguồn gốc từ vùng sau phúc mạc thì không phải u thận mà là khối u sau phúc mạc (hoặc u tuyến thượng thận).",
+      "id": "K06-43",
+      "option_explanations": [
+        "Sai: nang thận đơn độc nằm trong thận, thành mỏng, dịch đồng nhất, CT không ngấm thuốc.",
+        "Đúng: CT/MRI xác định khối nằm ngoài nhu mô thận thì nguồn gốc là sau phúc mạc hoặc tuyến thượng thận.",
+        "Sai: bệnh thận đa nang có nhiều nang ở cả hai thận, không phải một khối đặc ngoài nhu mô.",
+        "Sai: ung thư biểu mô tế bào thận bắt nguồn từ nhu mô thận, còn khối này nằm ngoài nhu mô thận."
+      ],
+      "options": [
+        "Nang thận đơn độc lành tính trong thận",
+        "Khối u sau phúc mạc ngoài nhu mô thận",
+        "Bệnh thận đa nang ở cả hai bên thận",
+        "Ung thư biểu mô tế bào thận nguyên phát"
+      ],
+      "source": "K06 §8 Chẩn đoán phân biệt",
+      "subtopic": "Khối u sau phúc mạc / tuyến thượng thận",
+      "text": "Một bệnh nhân 55 tuổi đến khám vì sờ thấy khối ở vùng thắt lưng trái. Chụp CT thấy khối nằm ngoài nhu mô thận, tách biệt rõ với thận.\nChẩn đoán nào phù hợp nhất?",
+      "topic": "Chẩn đoán phân biệt",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Phẫu thuật là phương pháp điều trị cơ bản và hiệu quả nhất của ung thư thận khu trú; ung thư tế bào thận rất kháng với hóa trị và xạ trị truyền thống nên hai phương pháp này không phải điều trị cơ bản.",
+      "id": "K06-44",
+      "option_explanations": [
+        "Sai: theo dõi đơn thuần bỏ lỡ điều trị triệt căn ở bệnh nhân thể trạng tốt, u khu trú.",
+        "Sai: ung thư tế bào thận rất kháng với hóa trị truyền thống.",
+        "Đúng: phẫu thuật là phương pháp điều trị cơ bản và hiệu quả nhất của ung thư thận.",
+        "Sai: ung thư tế bào thận rất kháng với xạ trị truyền thống; xạ trị chỉ có vai trò giảm đau khi di căn xương hoặc giảm áp lực khi di căn não."
+      ],
+      "options": [
+        "Theo dõi định kỳ",
+        "Hóa trị toàn thân",
+        "Phẫu thuật cắt bỏ u",
+        "Xạ trị triệt căn u thận"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Phẫu thuật là điều trị cơ bản",
+      "text": "Một bệnh nhân 58 tuổi được chẩn đoán ung thư biểu mô tế bào thận khu trú ở thận phải, chưa có di căn xa, thể trạng tốt.\nPhương pháp điều trị cơ bản và hiệu quả nhất là gì?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "U 8 cm giới hạn trong thận là T2a; phẫu thuật cắt thận triệt căn (Robson) được chỉ định cho giai đoạn I, II, III (T2, T3 hoặc T1 không đủ điều kiện cắt bán phần). U đã vượt ngưỡng T1a (≤ 4 cm) nên không thuộc chỉ định tương đối của cắt bán phần.",
+      "id": "K06-45",
+      "option_explanations": [
+        "Sai: cắt bán phần có chỉ định tương đối với u T1a (≤ 4 cm) ngoại vi hoặc cực thận; u 8 cm đã vượt ngưỡng này.",
+        "Sai: đốt sóng cao tần dành cho bệnh nhân già yếu, u nhỏ < 3–4 cm không chịu được mổ lớn.",
+        "Sai: theo dõi bỏ lỡ điều trị triệt căn ở bệnh nhân thể trạng tốt.",
+        "Đúng: u T2a thuộc chỉ định cắt thận triệt căn (Robson) cho giai đoạn I, II, III."
+      ],
+      "options": [
+        "Cắt thận bán phần",
+        "Đốt sóng cao tần (RFA)",
+        "Theo dõi định kỳ",
+        "Cắt thận triệt căn"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Chỉ định cắt thận triệt căn (Robson)",
+      "text": "Một bệnh nhân 60 tuổi có khối u thận phải kích thước 8 cm, giới hạn trong thận, chưa xâm lấn tĩnh mạch hay mô quanh thận; thận trái bình thường.\nPhương pháp phẫu thuật nào được chỉ định?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Phẫu thuật Robson cắt bỏ toàn bộ thận cùng lớp mỡ quanh thận nằm trong cân Gerota, tuyến thượng thận cùng bên và nạo vét hạch cuống thận dọc động mạch chủ/tĩnh mạch chủ.",
+      "id": "K06-46",
+      "option_explanations": [
+        "Sai: tuyến thượng thận cùng bên bị bỏ sót và không nạo hạch, trong khi Robson gồm cả hai.",
+        "Sai: cắt tuyến thượng thận đối bên, trong khi Robson cắt tuyến thượng thận cùng bên.",
+        "Sai: mỡ quanh thận phải lấy trong cân Gerota, và tuyến thượng thận phải là cùng bên.",
+        "Đúng: Robson cắt toàn bộ thận, mỡ quanh thận trong cân Gerota, tuyến thượng thận cùng bên và nạo vét hạch cuống thận."
+      ],
+      "options": [
+        "Thận, mỡ quanh thận trong cân Gerota, tuyến thượng thận đối bên, không nạo hạch",
+        "Thận, mỡ quanh thận trong cân Gerota, tuyến thượng thận đối bên, nạo hạch cuống thận",
+        "Thận, mỡ quanh thận ngoài cân Gerota, tuyến thượng thận đối bên, nạo hạch cuống thận",
+        "Thận, mỡ quanh thận trong cân Gerota, tuyến thượng thận cùng bên, nạo hạch cuống thận"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Phạm vi cắt bỏ của phẫu thuật Robson",
+      "text": "Một phẫu thuật viên chuẩn bị mổ cắt thận triệt căn (phẫu thuật Robson) cho bệnh nhân ung thư thận.\nTrong kế hoạch mổ, những cấu trúc nào cần được cắt bỏ?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nguyên tắc của phẫu thuật Robson là thắt động mạch và tĩnh mạch thận trước khi đụng chạm giải phóng khối u, nhằm tránh làm phát tán tế bào ung thư vào hệ tuần hoàn.",
+      "id": "K06-47",
+      "option_explanations": [
+        "Đúng: thắt động mạch và tĩnh mạch thận trước khi giải phóng khối u để tránh phát tán tế bào ung thư.",
+        "Sai: nạo hạch là một phần của Robson nhưng không phải bước đầu tiên trước khi đụng chạm khối u.",
+        "Sai: cắt tuyến thượng thận cùng bên thuộc phạm vi cắt bỏ của Robson nhưng không phải bước đầu tiên.",
+        "Sai: giải phóng khối u trước khi thắt mạch làm tăng nguy cơ phát tán tế bào ung thư vào tuần hoàn."
+      ],
+      "options": [
+        "Thắt động mạch và tĩnh mạch thận",
+        "Nạo vét hạch cuống thận",
+        "Cắt bỏ tuyến thượng thận cùng bên",
+        "Giải phóng và di động khối u"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Nguyên tắc thắt mạch trước của Robson",
+      "text": "Trong mổ cắt thận triệt căn cho bệnh nhân ung thư thận, trước khi giải phóng và di động khối u, phẫu thuật viên cần làm bước nào trước tiên?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Có huyết khối u trong tĩnh mạch chủ thì phẫu thuật phối hợp mở tĩnh mạch chủ dưới để lấy sạch huyết khối u, cùng với cắt thận triệt căn.",
+      "id": "K06-48",
+      "option_explanations": [
+        "Sai: đốt sóng cao tần chỉ dành cho u nhỏ < 3–4 cm ở bệnh nhân già yếu không mổ được, không lấy được huyết khối tĩnh mạch chủ.",
+        "Sai: cắt bán phần không xử trí được huyết khối u trong tĩnh mạch chủ.",
+        "Đúng: cắt thận triệt căn phối hợp mở tĩnh mạch chủ dưới lấy sạch huyết khối u.",
+        "Sai: điều trị nội khoa đơn thuần không lấy được huyết khối u trong tĩnh mạch chủ."
+      ],
+      "options": [
+        "Đốt sóng cao tần khối u thận nhỏ qua da",
+        "Cắt thận bán phần để bảo tồn nhu mô thận",
+        "Cắt thận triệt căn + mở tĩnh mạch chủ dưới",
+        "Chỉ điều trị nội khoa, không phẫu thuật"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Huyết khối u trong tĩnh mạch chủ dưới",
+      "text": "Một bệnh nhân 62 tuổi có ung thư thận phải với chồi huyết khối u trong tĩnh mạch chủ dưới đoạn dưới cơ hoành, chưa di căn xa.\nPhương pháp phẫu thuật nào phù hợp nhất?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Khối u ở thận duy nhất là chỉ định bắt buộc của cắt thận bán phần (NSS), nhằm bảo tồn chức năng thận; chỉ định bắt buộc này vượt trên ngưỡng kích thước T1a của chỉ định tương đối.",
+      "id": "K06-49",
+      "option_explanations": [
+        "Sai: xạ trị chỉ có vai trò giảm đau khi di căn xương, không điều trị được u thận nguyên phát.",
+        "Đúng: u ở thận duy nhất là chỉ định bắt buộc của cắt thận bán phần để bảo tồn nhu mô thận.",
+        "Sai: cắt thận triệt căn ở thận duy nhất sẽ làm bệnh nhân mất hoàn toàn chức năng thận.",
+        "Sai: đốt sóng cao tần dành cho bệnh nhân già yếu không chịu được mổ lớn, không phải lựa chọn bắt buộc ở bệnh nhân này."
+      ],
+      "options": [
+        "Xạ trị giảm đau",
+        "Cắt thận bán phần",
+        "Cắt thận triệt căn",
+        "Đốt sóng cao tần"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Chỉ định bắt buộc của cắt thận bán phần",
+      "text": "Một bệnh nhân 57 tuổi có ung thư thận ở thận trái; thận phải đã được cắt bỏ trước đây vì chấn thương nặng. Khối u 5 cm, giới hạn trong thận.\nPhương pháp phẫu thuật nào bắt buộc phải chọn để bảo tồn chức năng thận?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "U 3 cm (T1a, ≤ 4 cm) ở cực thận, thận đối bên bình thường, là chỉ định tương đối của cắt thận bán phần: u thận giai đoạn sớm T1a nằm ở vị trí ngoại vi hoặc cực thận.",
+      "id": "K06-50",
+      "option_explanations": [
+        "Sai: đốt sóng cao tần dành cho bệnh nhân già yếu, u nhỏ < 3–4 cm không chịu được mổ lớn; bệnh nhân này mổ được.",
+        "Đúng: u T1a (≤ 4 cm) ở cực thận là chỉ định tương đối của cắt thận bán phần.",
+        "Sai: u T1a ngoại vi ở cực thận đủ điều kiện cắt bán phần, không cần cắt triệt căn.",
+        "Sai: theo dõi bỏ lỡ cơ hội điều trị bảo tồn nhu mô ở u giai đoạn sớm."
+      ],
+      "options": [
+        "Đốt sóng cao tần",
+        "Cắt thận bán phần",
+        "Cắt thận triệt căn",
+        "Theo dõi định kỳ"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Chỉ định tương đối của cắt thận bán phần",
+      "text": "Một bệnh nhân 54 tuổi có khối u thận phải 3 cm ở cực dưới thận, giới hạn trong thận; thận trái bình thường, chức năng thận tốt.\nPhương pháp phẫu thuật nào phù hợp nhất?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Đốt sóng cao tần (RFA) hoặc áp lạnh dành cho bệnh nhân già yếu, u nhỏ < 3–4 cm không thể chịu đựng cuộc mổ lớn; u 2,5 cm ở bệnh nhân 82 tuổi thể trạng yếu phù hợp với can thiệp này.",
+      "id": "K06-51",
+      "option_explanations": [
+        "Sai: cắt thận triệt căn là cuộc mổ lớn mà bệnh nhân già yếu không chịu đựng được.",
+        "Sai: ung thư tế bào thận rất kháng với hóa trị truyền thống.",
+        "Đúng: đốt sóng cao tần dành cho bệnh nhân già yếu, u nhỏ < 3–4 cm không chịu được mổ lớn.",
+        "Sai: cắt thận bán phần cũng là cuộc mổ lớn, không phù hợp với bệnh nhân không chịu được mổ."
+      ],
+      "options": [
+        "Cắt thận triệt căn",
+        "Hóa trị toàn thân",
+        "Đốt sóng cao tần",
+        "Cắt thận bán phần"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Đốt sóng cao tần / áp lạnh",
+      "text": "Một bệnh nhân 82 tuổi, thể trạng già yếu, nhiều bệnh kèm theo, không thể chịu đựng cuộc mổ lớn, có khối u thận 2,5 cm.\nCan thiệp nào phù hợp nhất?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Ung thư tế bào thận rất kháng với hóa trị và xạ trị truyền thống; trong các phương pháp toàn thân, hóa trị truyền thống ít hiệu quả nhất, trong khi liệu pháp nhắm trúng đích và miễn dịch là điều trị toàn thân chính, còn xạ trị vẫn giữ vai trò giảm đau khi di căn xương.",
+      "id": "K06-52",
+      "option_explanations": [
+        "Sai: thuốc ức chế điểm kiểm soát miễn dịch là liệu pháp miễn dịch hiện đại cho RCC di căn.",
+        "Đúng: ung thư tế bào thận rất kháng với hóa trị truyền thống.",
+        "Sai: xạ trị giảm đau vẫn có vai trò rõ ràng khi di căn xương, không phải phương pháp ít hiệu quả nhất.",
+        "Sai: thuốc ức chế tăng sinh mạch (TKI) là liệu pháp nhắm trúng đích chính cho RCC di căn."
+      ],
+      "options": [
+        "Thuốc ức chế điểm kiểm soát miễn dịch",
+        "Hóa trị truyền thống toàn thân",
+        "Xạ trị giảm đau khi di căn xương",
+        "Thuốc ức chế tăng sinh mạch (TKI)"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "RCC kháng hóa trị và xạ trị",
+      "text": "Một bệnh nhân 63 tuổi có ung thư biểu mô tế bào thận đã di căn phổi, thể trạng còn tốt. Khi bàn về các phương pháp điều trị toàn thân, phương pháp nào ít hiệu quả nhất với loại ung thư này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Sunitinib thuộc nhóm thuốc ức chế tăng sinh mạch (TKI) trong liệu pháp nhắm trúng đích cho RCC di căn, cùng với sorafenib, pazopanib và axitinib.",
+      "id": "K06-53",
+      "option_explanations": [
+        "Sai: nivolumab là thuốc ức chế điểm kiểm soát miễn dịch, không phải TKI.",
+        "Đúng: sunitinib là thuốc ức chế tăng sinh mạch (TKI) cho RCC di căn.",
+        "Sai: everolimus là thuốc ức chế mTOR, không phải TKI.",
+        "Sai: temsirolimus là thuốc ức chế mTOR, không phải TKI."
+      ],
+      "options": [
         "Nivolumab",
+        "Sunitinib",
         "Everolimus",
-        "Interferon-alpha"
+        "Temsirolimus"
       ],
-      "correct": 0,
-      "explanation": "Theo barem Mục 9.2: Liệu pháp nhắm trúng đích TKI gồm: Sunitinib, Sorafenib, Pazopanib, Axitinib. Everolimus thuộc nhóm ức chế mTOR; Nivolumab thuộc thuốc ức chế điểm kiểm soát miễn dịch; Interferon-alpha là miễn dịch cổ điển.",
-      "option_explanations": [
-        "Đúng — Sunitinib (cùng Sorafenib, Pazopanib, Axitinib) thuộc nhóm ức chế tyrosine kinase thụ thể VEGF chống tăng sinh mạch (§9.2).",
-        "Sai — Nivolumab (cùng Pembrolizumab, Ipilimumab) thuộc nhóm ức chế điểm kiểm soát miễn dịch (Checkpoint inhibitors) (§9.2).",
-        "Sai — Everolimus (cùng Temsirolimus) thuộc nhóm ức chế mTOR (§9.2).",
-        "Sai — Interferon-alpha (cùng IL-2 liều cao) là liệu pháp miễn dịch cổ điển (§9.2)."
-      ]
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Thuốc ức chế tăng sinh mạch (TKI)",
+      "text": "Một bệnh nhân 61 tuổi có ung thư biểu mô tế bào thận di căn phổi. Bác sĩ quyết định dùng liệu pháp nhắm trúng đích nhóm thuốc ức chế tăng sinh mạch (TKI).\nThuốc nào sau đây thuộc nhóm này?",
+      "topic": "Điều trị",
+      "type": "vignette"
     },
     {
-      "id": "SURG56-B20",
-      "type": "vignette",
-      "topic": "Điều trị phẫu thuật & Toàn thân",
-      "subtopic": "Vai trò của xạ trị và hóa trị toàn thân",
-      "bloom": "đánh giá",
-      "difficulty": 3,
-      "source": "SURG-56 §9.2",
-      "text": "Bệnh nhân nam 65 tuổi, ung thư thận phải đã phẫu thuật cắt thận triệt căn cách đây 1 năm. Hiện tại xuất hiện đau nhức dữ dội ở vùng xương chậu phải và lưng do di căn xương (M1 xương), không thể đi lại được. Người nhà đề nghị điều trị hóa chất truyền tĩnh mạch kết hợp xạ trị triệt căn khối u.\nNhận định nào sau đây là chính xác nhất về vai trò của hóa trị và xạ trị ở bệnh nhân này theo barem?",
-      "options": [
-        "Hóa trị phác đồ đa hóa chất kết hợp xạ trị liều cao là phương pháp điều trị triệt căn hàng đầu cho di căn xương",
-        "Xạ trị ngoài liều cao có khả năng kiểm soát triệt để các ổ di căn xương mà không cần dùng thuốc nhắm trúng đích",
-        "Hóa chất truyền thống có độ nhạy rất cao với ung thư tế bào thận và nên bắt đầu ngay trước khi xạ trị",
-        "RCC kháng hóa - xạ truyền thống, xạ trị chỉ có vai trò điều trị giảm nhẹ giảm đau cho di căn xương"
-      ],
-      "correct": 3,
-      "explanation": "Theo barem Mục 9.2: Ung thư tế bào thận rất kháng với hóa trị và xạ trị truyền thống. Xạ trị chỉ dùng để xạ giảm đau trong di căn xương hoặc giảm áp lực trong di căn não.",
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Temsirolimus thuộc nhóm thuốc ức chế mTOR trong liệu pháp nhắm trúng đích cho RCC di căn, cùng với everolimus.",
+      "id": "K06-54",
       "option_explanations": [
-        "Sai — Barem nêu rõ RCC rất kháng với hóa trị và xạ trị truyền thống nên không có vai trò triệt căn trong giai đoạn di căn xương (§9.2).",
-        "Sai — Xạ trị không thể kiểm soát triệt để hay chữa khỏi RCC mà chỉ có tác dụng giảm đau triệu chứng (§9.2).",
-        "Sai — RCC có tính chất đề kháng tự nhiên với các thuốc hóa chất độc tế bào cổ điển (§9.2).",
-        "Đúng — Barem Mục 9.2 khẳng định RCC rất kháng hóa - xạ truyền thống, xạ trị chỉ dùng giảm đau trong di căn xương hoặc giảm áp lực di căn não."
-      ]
+        "Đúng: temsirolimus là thuốc ức chế mTOR cho RCC di căn.",
+        "Sai: pembrolizumab là thuốc ức chế điểm kiểm soát miễn dịch, không phải ức chế mTOR.",
+        "Sai: axitinib là thuốc ức chế tăng sinh mạch (TKI), không phải ức chế mTOR.",
+        "Sai: sunitinib là thuốc ức chế tăng sinh mạch (TKI), không phải ức chế mTOR."
+      ],
+      "options": [
+        "Temsirolimus",
+        "Pembrolizumab",
+        "Axitinib",
+        "Sunitinib"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Thuốc ức chế mTOR",
+      "text": "Một bệnh nhân 64 tuổi có ung thư biểu mô tế bào thận di căn. Bác sĩ quyết định dùng liệu pháp nhắm trúng đích nhóm thuốc ức chế mTOR.\nThuốc nào sau đây thuộc nhóm này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Interleukin-2 liều cao thuộc liệu pháp miễn dịch cổ điển cho RCC di căn, cùng với interferon-alpha.",
+      "id": "K06-55",
+      "option_explanations": [
+        "Đúng: interleukin-2 liều cao là liệu pháp miễn dịch cổ điển cho RCC di căn.",
+        "Sai: temsirolimus là thuốc ức chế mTOR, không phải liệu pháp miễn dịch.",
+        "Sai: axitinib là thuốc ức chế tăng sinh mạch (TKI), không phải liệu pháp miễn dịch.",
+        "Sai: nivolumab là thuốc ức chế điểm kiểm soát miễn dịch hiện đại, không phải miễn dịch cổ điển."
+      ],
+      "options": [
+        "Interleukin-2",
+        "Temsirolimus",
+        "Axitinib",
+        "Nivolumab"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Liệu pháp miễn dịch cổ điển",
+      "text": "Một bệnh nhân 59 tuổi có ung thư biểu mô tế bào thận di căn. Bác sĩ quyết định dùng liệu pháp miễn dịch cổ điển.\nThuốc nào sau đây thuộc nhóm này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Nivolumab thuộc nhóm thuốc ức chế điểm kiểm soát miễn dịch (liệu pháp miễn dịch hiện đại) cho RCC di căn, cùng với pembrolizumab và ipilimumab.",
+      "id": "K06-56",
+      "option_explanations": [
+        "Sai: sorafenib là thuốc ức chế tăng sinh mạch (TKI), không phải ức chế điểm kiểm soát.",
+        "Đúng: nivolumab là thuốc ức chế điểm kiểm soát miễn dịch cho RCC di căn.",
+        "Sai: axitinib là thuốc ức chế tăng sinh mạch (TKI), không phải ức chế điểm kiểm soát.",
+        "Sai: everolimus là thuốc ức chế mTOR, không phải ức chế điểm kiểm soát."
+      ],
+      "options": [
+        "Sorafenib",
+        "Nivolumab",
+        "Axitinib",
+        "Everolimus"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Thuốc ức chế điểm kiểm soát miễn dịch",
+      "text": "Một bệnh nhân 66 tuổi có ung thư biểu mô tế bào thận di căn. Bác sĩ quyết định dùng liệu pháp miễn dịch hiện đại nhóm thuốc ức chế điểm kiểm soát miễn dịch.\nThuốc nào sau đây thuộc nhóm này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Xạ trị trong ung thư thận chỉ dùng để xạ giảm đau trong di căn xương hoặc giảm áp lực trong di căn não; ung thư tế bào thận rất kháng với xạ trị nên không dùng xạ trị triệt căn u nguyên phát.",
+      "id": "K06-57",
+      "option_explanations": [
+        "Sai: xạ trị không dùng để dự phòng di căn não; vai trò của xạ trị ở di căn não là giảm áp lực khi đã có di căn.",
+        "Sai: xạ trị không thay thế được liệu pháp nhắm trúng đích trong điều trị toàn thân RCC di căn.",
+        "Sai: ung thư tế bào thận rất kháng với xạ trị truyền thống nên không xạ trị triệt căn u nguyên phát.",
+        "Đúng: xạ trị chỉ dùng để xạ giảm đau trong di căn xương hoặc giảm áp lực trong di căn não."
+      ],
+      "options": [
+        "Xạ trị dự phòng di căn não",
+        "Xạ trị thay liệu pháp nhắm trúng đích",
+        "Xạ trị triệt căn khối u thận",
+        "Xạ giảm đau tại vị trí di căn xương"
+      ],
+      "source": "K06 §9 Điều trị",
+      "subtopic": "Vai trò của xạ trị",
+      "text": "Một bệnh nhân 65 tuổi có ung thư biểu mô tế bào thận di căn xương gây đau nhiều ở cột sống, đã được điều trị toàn thân.\nVai trò của xạ trị ở bệnh nhân này là gì?",
+      "topic": "Điều trị",
+      "type": "vignette"
     }
   ]
 }
