@@ -1,0 +1,1548 @@
+{
+ "format": "medmcq-bank",
+ "version": 1,
+ "id": "bank_baremy6_05_dai_cuong_u_nao",
+ "lesson": "CT-34",
+ "group": "Ngoại khoa",
+ "title": "Barem Y6 Chấn thương 05: Đại cương u não",
+ "description": "Bank MCQ SBA 4 lựa chọn từ barem gốc Y6 Chấn thương bài 05 (Đại cương u não), 64 câu phủ 64 ý testable.",
+ "updated": "2026-12-15T10:25:00+07:00",
+ "questions": [
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 1,
+   "explanation": "Barem định nghĩa u não là khối u trong hộp sọ được xác định bằng mô học, phẫu thuật, pháp y hoặc các phương tiện chẩn đoán hình ảnh. Bệnh nhân này đã có MRI xác định khối trong hộp sọ nên đã đủ gọi là u não, dù chưa sinh thiết và chưa phẫu thuật.",
+   "id": "BY605-001",
+   "option_explanations": [
+    "Sai: mô học là một cách xác định u não, nhưng bệnh nhân chưa sinh thiết và mô học không phải điều kiện bắt buộc duy nhất.",
+    "Sai: pháp y là một cách xác định u não, nhưng bệnh nhân còn sống và cách này không phải điều kiện bắt buộc duy nhất.",
+    "Sai: phẫu thuật là một cách xác định u não, nhưng bệnh nhân chưa phẫu thuật và cách này không phải điều kiện bắt buộc duy nhất.",
+    "Đúng: khối u trong hộp sọ xác định bằng phương tiện chẩn đoán hình ảnh thuộc định nghĩa u não của barem."
+   ],
+   "options": [
+    "Xác định bằng xét nghiệm mô bệnh học của khối u",
+    "Xác định bằng khám nghiệm pháp y sau tử vong",
+    "Xác định bằng phẫu thuật mở hộp sọ lấy khối u",
+    "Xác định bằng chẩn đoán hình ảnh học sọ não"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "Định nghĩa u não",
+   "text": "Bệnh nhân 58 tuổi đau đầu tăng dần, MRI cho thấy một khối choán chỗ trong hộp sọ, chưa sinh thiết và chưa phẫu thuật. Theo định nghĩa trong barem, cách xác định nào đã đủ để gọi khối này là u não?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Barem nêu u não phát sinh từ chính tổ chức nhu mô não thực thụ hoặc từ màng não, các dây thần kinh sọ, các tuyến và u di căn trong sọ. Hệ thống não thất và xương sọ là vị trí xuất phát của u ngoài trục ở §2.1, không nằm trong danh sách nguồn phát sinh ở §1.",
+   "id": "BY605-002",
+   "option_explanations": [
+    "Sai: tập hợp này thiếu u di căn trong sọ, xương hộp sọ thuộc vị trí u ngoài trục ở §2.1.",
+    "Sai: tập hợp này thiếu nhu mô não thực thụ, hệ thống não thất thuộc vị trí u ngoài trục ở §2.1.",
+    "Đúng: đủ năm nguồn theo barem gồm nhu mô não thực thụ, màng não, dây thần kinh sọ, các tuyến và u di căn trong sọ.",
+    "Sai: tập hợp này thiếu các dây thần kinh sọ, mạch máu não không nằm trong danh sách nguồn phát sinh của barem."
+   ],
+   "options": [
+    "Nhu mô não, màng não, dây thần kinh sọ, các tuyến, xương hộp sọ",
+    "Màng não, dây thần kinh sọ, các tuyến, u di căn trong sọ, hệ thống não thất",
+    "Nhu mô não, màng não, dây thần kinh sọ, các tuyến, u di căn trong sọ",
+    "Nhu mô não, màng não, các tuyến, u di căn trong sọ, mạch máu não"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "Nguồn phát sinh của u não",
+   "text": "Theo barem, tập hợp nào gồm đúng các nguồn phát sinh của u não?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Barem ghi Việt Nam chưa có thống kê dịch tễ u não; tại Mỹ u não nguyên phát được chẩn đoán khoảng 52.000 ca mỗi năm, ít nhất một nửa là ác tính và có tỉ lệ tử vong cao. Con số khoảng 150.000 người mỗi năm là của u di căn não, không phải u nguyên phát.",
+   "id": "BY605-003",
+   "option_explanations": [
+    "Đúng: u nguyên phát tại Mỹ khoảng 52.000 ca mỗi năm và có tỉ lệ tử vong cao theo barem.",
+    "Sai: số ca khoảng 52.000 mỗi năm đúng, nhưng barem ghi tỉ lệ tử vong cao.",
+    "Sai: khoảng 150.000 người mỗi năm là số u di căn não tại Mỹ, không phải u nguyên phát.",
+    "Sai: khoảng 150.000 người mỗi năm là số u di căn não tại Mỹ, và tỉ lệ tử vong của u nguyên phát là cao."
+   ],
+   "options": [
+    "Khoảng 52.000 ca mỗi năm, tỉ lệ tử vong cao",
+    "Khoảng 52.000 ca mỗi năm, tỉ lệ tử vong thấp",
+    "Khoảng 150.000 ca mỗi năm, tỉ lệ tử vong cao",
+    "Khoảng 150.000 ca mỗi năm, tỉ lệ tử vong thấp"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "Dịch tễ u não nguyên phát",
+   "text": "Bệnh nhân hỏi về gánh nặng u não nguyên phát tại Mỹ theo số liệu trong barem. Nhận định nào đúng về số ca mỗi năm và tỉ lệ tử vong của nhóm u này?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Barem ghi u thần kinh đệm chiếm khoảng 30% tổng số u não nguyên phát và 80% trong số đó là ác tính. Tính theo 52.000 ca: 52.000 × 30% = 15.600 ca u thần kinh đệm, rồi 15.600 × 80% = 12.480 ca ác tính mỗi năm.",
+   "id": "BY605-004",
+   "option_explanations": [
+    "Sai: 15.600 là tổng số u thần kinh đệm, chưa nhân với tỉ lệ 80% ác tính trong nhóm này.",
+    "Sai: 41.600 là 80% của toàn bộ 52.000 ca u nguyên phát, bỏ qua tỉ lệ 30% là u thần kinh đệm.",
+    "Đúng: 52.000 × 30% × 80% = 12.480 ca u thần kinh đệm ác tính mỗi năm.",
+    "Sai: 4.160 là phần không ác tính còn lại của 15.600 ca u thần kinh đệm sau khi trừ 80% ác tính."
+   ],
+   "options": [
+    "Khoảng 15.600 ca u thần kinh đệm ác tính mỗi năm",
+    "Khoảng 41.600 ca u thần kinh đệm ác tính mỗi năm",
+    "Khoảng 12.480 ca u thần kinh đệm ác tính mỗi năm",
+    "Khoảng 4.160 ca u thần kinh đệm ác tính mỗi năm"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "U thần kinh đệm trong u nguyên phát",
+   "text": "Dựa trên số liệu barem về 52.000 ca u não nguyên phát mỗi năm tại Mỹ, ước tính số ca u thần kinh đệm ác tính mỗi năm gần nhất là bao nhiêu?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "calc"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Barem ghi u màng não chiếm khoảng 35%, u thần kinh tiền đình (u dây thần kinh thính giác) khoảng 10% và u lympho của hệ thần kinh trung ương khoảng 2% tổng số u não nguyên phát. Theo thứ tự u lympho, u màng não, u thần kinh tiền đình, dãy tỉ lệ là 2%, 35%, 10%.",
+   "id": "BY605-005",
+   "option_explanations": [
+    "Sai: dãy này gán 35% cho u lympho và 2% cho u thần kinh tiền đình, ngược với tỉ lệ trong barem.",
+    "Sai: dãy này gán 35% cho u thần kinh tiền đình, trong khi barem ghi loại này khoảng 10%.",
+    "Đúng: u lympho TKTW khoảng 2%, u màng não khoảng 35%, u thần kinh tiền đình khoảng 10%.",
+    "Sai: dãy này gán 10% cho u màng não và 35% cho u thần kinh tiền đình, ngược với tỉ lệ trong barem."
+   ],
+   "options": [
+    "Khoảng 35%, khoảng 10%, khoảng 2%",
+    "Khoảng 10%, khoảng 2%, khoảng 35%",
+    "Khoảng 2%, khoảng 35%, khoảng 10%",
+    "Khoảng 2%, khoảng 10%, khoảng 35%"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "Tỉ lệ u màng não, u tiền đình và u lympho",
+   "text": "Ba bệnh nhân lần lượt được chẩn đoán u lympho hệ thần kinh trung ương, u màng não và u thần kinh tiền đình. Theo barem, tỉ lệ của từng loại trong tổng số u não nguyên phát, theo đúng thứ tự ba bệnh nhân, là gì?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 3,
+   "explanation": "Barem ghi u di căn não phổ biến hơn gấp 3 lần các khối u não nguyên phát kết hợp lại, khoảng 150.000 người mỗi năm tại Mỹ, trong khi u nguyên phát khoảng 52.000 ca mỗi năm. Vì vậy ở bệnh nhân có tiền sử ung thư ngoài sọ, không được xem nhẹ khả năng di căn não vì lí do tần suất.",
+   "id": "BY605-006",
+   "option_explanations": [
+    "Sai: khoảng 52.000 ca mỗi năm là số u não nguyên phát, không phải u di căn não.",
+    "Sai: quan hệ bị đảo ngược, u nguyên phát không phổ biến gấp 3 lần u di căn não.",
+    "Sai: quan hệ bị đảo ngược và khoảng 52.000 ca mỗi năm là số u não nguyên phát.",
+    "Đúng: u di căn não gấp 3 lần u nguyên phát cộng lại và khoảng 150.000 người mỗi năm tại Mỹ."
+   ],
+   "options": [
+    "U di căn phổ biến gấp 3 lần u nguyên phát, khoảng 52.000 ca/năm tại Mỹ",
+    "U nguyên phát phổ biến gấp 3 lần u di căn, khoảng 150.000 ca/năm tại Mỹ",
+    "U nguyên phát phổ biến gấp 3 lần u di căn, khoảng 52.000 ca/năm tại Mỹ",
+    "U di căn phổ biến gấp 3 lần u nguyên phát, khoảng 150.000 ca/năm tại Mỹ"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "U di căn não so với u nguyên phát",
+   "text": "Bệnh nhân có tiền sử ung thư ngoài sọ, MRI phát hiện nhiều tổn thương trong nhu mô não. Một đồng nghiệp cho rằng u não nguyên phát vẫn phổ biến hơn u di căn não. Đánh giá nào đúng theo barem?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Remember",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Barem liệt kê yếu tố nguy cơ chung của u não gồm tuổi, bức xạ, tiền sử ung thư và suy giảm miễn dịch. Hội chứng Gorlin và Turcot thuộc nhóm hội chứng hiếm gặp có nguy cơ cao được liệt kê riêng, còn chấn thương vùng đầu là bối cảnh phát hiện u tình cờ khi chụp CT, không phải yếu tố nguy cơ chung.",
+   "id": "BY605-007",
+   "option_explanations": [
+    "Sai: chấn thương vùng đầu là bối cảnh phát hiện u tình cờ và tập hợp này thiếu tiền sử ung thư.",
+    "Đúng: đủ bốn yếu tố nguy cơ chung theo barem là tuổi, bức xạ, tiền sử ung thư và suy giảm miễn dịch.",
+    "Sai: hội chứng Turcot thuộc nhóm hội chứng hiếm gặp liệt kê riêng và tập hợp này thiếu yếu tố tuổi.",
+    "Sai: hội chứng Gorlin thuộc nhóm hội chứng hiếm gặp liệt kê riêng và tập hợp này thiếu suy giảm miễn dịch."
+   ],
+   "options": [
+    "Tuổi, bức xạ, suy giảm miễn dịch, tiền sử chấn thương đầu",
+    "Tuổi, bức xạ, tiền sử ung thư, suy giảm miễn dịch",
+    "Bức xạ, tiền sử ung thư, suy giảm miễn dịch, hội chứng Turcot",
+    "Tuổi, bức xạ, tiền sử ung thư, hội chứng Gorlin di truyền"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "Yếu tố nguy cơ chung của u não",
+   "text": "Khi khai thác tiền sử để đánh giá nguy cơ mắc u não, không kể nhóm hội chứng hiếm gặp, tập hợp bốn yếu tố nguy cơ nào đúng theo barem?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "concept"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Barem mô tả bệnh Sturge-Weber là u mạch máu da mặt và não, thuộc nhóm hội chứng hiếm gặp có nguy cơ mắc u não cao hơn. Cùng nhóm này barem còn liệt kê bệnh u xơ thần kinh NF1, NF2, Von Hippel-Lindau (u mạch võng mạc), hội chứng Gorlin, Turcot và Gardener.",
+   "id": "BY605-008",
+   "option_explanations": [
+    "Sai: Gardener thuộc nhóm hội chứng nguy cơ cao nhưng không khớp mô tả u mạch máu da mặt và não trong stem.",
+    "Sai: Von Hippel-Lindau được barem gắn với u mạch võng mạc, không phải u mạch da mặt kèm tổn thương mạch não.",
+    "Đúng: Sturge-Weber được barem mô tả là u mạch máu da mặt và não, thuộc nhóm nguy cơ u não cao.",
+    "Sai: NF1 là bệnh u xơ thần kinh, không được barem mô tả bằng u mạch máu da mặt và não."
+   ],
+   "options": [
+    "Hội chứng Gardener",
+    "Hội chứng Von Hippel-Lindau",
+    "Hội chứng Sturge-Weber",
+    "Hội chứng u xơ thần kinh NF1"
+   ],
+   "source": "Barem Y6 CT 05 §1",
+   "subtopic": "Hội chứng di truyền nguy cơ cao",
+   "text": "Trẻ có u mạch máu da mặt kèm tổn thương mạch máu trong não, được cảnh báo có nguy cơ mắc u não cao hơn. Hội chứng nào phù hợp với mô tả này theo barem?",
+   "topic": "Đại cương & dịch tễ",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Barem phân loại u não theo ba trục: theo vị trí (§2.1), theo tuổi (§2.2) và theo nguồn gốc tế bào (§2.3). Độ ác tính WHO là phân độ trong §2.3, còn trong trục/ngoài trục và trên lều/dưới lều là phân loại con của trục vị trí ở §2.1.",
+   "id": "BY605-009",
+   "option_explanations": [
+    "Sai: độ ác tính theo WHO là phân độ ở §2.3, trục phân loại chính còn thiếu là nguồn gốc tế bào.",
+    "Đúng: ba trục phân loại chính của barem là vị trí, tuổi và nguồn gốc tế bào.",
+    "Sai: trong trục/ngoài trục là phân loại con của vị trí ở §2.1, trục còn thiếu là tuổi.",
+    "Sai: trên lều/dưới lều là phân loại con của vị trí ở §2.1, trục còn thiếu là vị trí."
+   ],
+   "options": [
+    "Vị trí khối u, tuổi bệnh nhân và độ ác tính theo WHO",
+    "Vị trí khối u, tuổi bệnh nhân và nguồn gốc tế bào u",
+    "Vị trí khối u, nguồn gốc tế bào và trong trục/ngoài trục",
+    "Tuổi bệnh nhân, nguồn gốc tế bào và trên lều/dưới lều"
+   ],
+   "source": "Barem Y6 CT 05 §2",
+   "subtopic": "Ba trục phân loại u não",
+   "text": "Bệnh nhân người lớn có u màng não nằm trên lều tiểu não, hồ sơ cần ghi phân loại đầy đủ theo barem. Tập hợp ba trục phân loại chính nào đúng?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Barem nêu lều tiểu não chia hộp sọ làm 2 tầng: tầng trên lều tiểu não và tầng dưới lều tiểu não, tương ứng phân loại u trên lều và u dưới lều. U bán cầu đại não phía trên lều là u trên lều, u tiểu não phía dưới lều là u dưới lều.",
+   "id": "BY605-010",
+   "option_explanations": [
+    "Đúng: bệnh nhân 1 u trên lều, bệnh nhân 2 u dưới lều theo vị trí so với lều tiểu não.",
+    "Sai: bệnh nhân 2 có u phía dưới lều tiểu não nên thuộc tầng dưới lều.",
+    "Sai: hai bệnh nhân bị gán ngược tầng so với vị trí so với lều tiểu não trong stem.",
+    "Sai: bệnh nhân 1 có u phía trên lều tiểu não nên thuộc tầng trên lều."
+   ],
+   "options": [
+    "Bệnh nhân 1 trên lều, bệnh nhân 2 dưới lều",
+    "Bệnh nhân 1 trên lều, bệnh nhân 2 trên lều",
+    "Bệnh nhân 1 dưới lều, bệnh nhân 2 trên lều",
+    "Bệnh nhân 1 dưới lều, bệnh nhân 2 dưới lều"
+   ],
+   "source": "Barem Y6 CT 05 §2.1",
+   "subtopic": "U trên lều và u dưới lều",
+   "text": "Bệnh nhân 1 có khối u ở bán cầu đại não, nằm phía trên lều tiểu não. Bệnh nhân 2 có khối u ở tiểu não, nằm phía dưới lều tiểu não. Phân loại theo tầng hộp sọ nào đúng?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 3,
+   "explanation": "Barem nhấn mạnh sự phân biệt u trong trục và u ngoài trục là rất quan trọng trong việc lập kế hoạch phẫu thuật và tiên lượng. Xác định nguồn gốc tế bào và phân độ ác tính thuộc phân loại WHO ở §2.3, còn thuốc chống động kinh dự phòng sau mở sọ thuộc điều trị triệu chứng ở §4.1.",
+   "id": "BY605-011",
+   "option_explanations": [
+    "Sai: phân độ ác tính WHO ở §2.3 dựa trên mức độ ác tính của tế bào u, không dựa trên phân biệt trong trục/ngoài trục.",
+    "Sai: nguồn gốc tế bào là trục phân loại WHO ở §2.3, không phải lí do barem nêu cho phân biệt trong trục/ngoài trục.",
+    "Sai: thuốc chống động kinh dự phòng sau mở sọ thuộc điều trị triệu chứng, không quyết định theo phân biệt trong trục/ngoài trục.",
+    "Đúng: barem nêu phân biệt này rất quan trọng cho lập kế hoạch phẫu thuật và tiên lượng."
+   ],
+   "options": [
+    "Để phân độ ác tính WHO và dự báo khả năng tái phát u",
+    "Để xác định nguồn gốc tế bào và phân nhóm WHO của u",
+    "Để chọn thuốc chống động kinh dự phòng sau mở sọ não",
+    "Để lập kế hoạch phẫu thuật và đánh giá tiên lượng"
+   ],
+   "source": "Barem Y6 CT 05 §2.1",
+   "subtopic": "Ý nghĩa phân biệt trong trục và ngoài trục",
+   "text": "Trước phẫu thuật, bác sĩ hình ảnh nhấn mạnh phải phân biệt khối u là trong trục hay ngoài trục, dù chưa có kết quả mô học. Lí do chính của việc phân biệt này theo barem là gì?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Barem định nghĩa u ngoài trục là u xuất phát từ mọi vị trí ngoài não như khoang dưới nhện, màng não, xoang màng cứng, xương sọ, hệ thống não thất. Nhu mô não thực thụ là nguồn của u trong trục nên bất kỳ tập hợp nào chứa nhu mô não đều không chỉ gồm vị trí ngoài trục.",
+   "id": "BY605-012",
+   "option_explanations": [
+    "Sai: nhu mô não trong tập hợp này làm tập hợp không còn chỉ gồm vị trí ngoài não.",
+    "Sai: nhu mô não thực thụ thuộc trong trục, dù màng não, xương sọ và hệ thống não thất thuộc ngoài trục theo barem.",
+    "Đúng: khoang dưới nhện, màng não, xoang màng cứng và xương sọ đều là vị trí ngoài não theo barem.",
+    "Sai: nhu mô não thực thụ là vị trí phát sinh u trong trục, không phải ngoài trục."
+   ],
+   "options": [
+    "Khoang dưới nhện, màng não, xoang màng cứng, nhu mô não",
+    "Màng não, xương sọ, hệ thống não thất, nhu mô não thực thụ",
+    "Khoang dưới nhện, màng não, xoang màng cứng, xương sọ",
+    "Nhu mô não thực thụ, màng não, xoang màng cứng, xương sọ"
+   ],
+   "source": "Barem Y6 CT 05 §2.1",
+   "subtopic": "Vị trí xuất phát của u ngoài trục",
+   "text": "Bệnh nhân có khối u xuất phát từ xoang màng cứng, nằm ngoài nhu mô não. Tập hợp vị trí xuất phát nào chỉ gồm các vị trí ngoài não của u ngoài trục theo barem?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 3,
+   "explanation": "Barem mô tả các u ngoài trục thường liên quan đến màng cứng, xương, làm thay đổi xương, đẩy vỏ não hay vùng ranh giới chất xám – chất trắng xa bản xương, và có thể có viền dịch não tủy xung quanh. Đè đẩy đường giữa và giãn não thất thuộc hiệu ứng khối trên CT, bào mòn lưng yên là dấu hiệu tăng áp lực nội sọ trên Xquang sọ.",
+   "id": "BY605-013",
+   "option_explanations": [
+    "Sai: bào mòn lưng yên là dấu hiệu tăng áp lực nội sọ trên Xquang sọ, không thuộc tổ hợp dấu hiệu u ngoài trục.",
+    "Sai: đè đẩy đường giữa là hiệu ứng khối trên CT, không thuộc tổ hợp dấu hiệu u ngoài trục của barem.",
+    "Sai: giãn não thất do tắc lưu thông dịch não tủy thuộc hiệu ứng khối, và tổ hợp này thiếu liên quan màng cứng.",
+    "Đúng: liên quan màng cứng, thay đổi xương, đẩy vỏ não xa bản xương và viền dịch não tủy là mô tả u ngoài trục của barem."
+   ],
+   "options": [
+    "Liên quan màng cứng, bào mòn lưng yên, đẩy vỏ não xa bản xương, viền dịch não tủy",
+    "Liên quan màng cứng, thay đổi xương, đè đẩy đường giữa, viền dịch não tủy",
+    "Thay đổi xương, đẩy vỏ não xa bản xương, viền dịch não tủy, giãn não thất",
+    "Liên quan màng cứng, thay đổi xương, đẩy vỏ não xa bản xương, viền dịch não tủy"
+   ],
+   "source": "Barem Y6 CT 05 §2.1",
+   "subtopic": "Dấu hiệu hình ảnh của u ngoài trục",
+   "text": "Bệnh nhân có u màng não được xếp nhóm u ngoài trục. Tổ hợp dấu hiệu hình ảnh nào đúng với mô tả u ngoài trục trong barem?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Barem cho ví dụ u ngoài trục gồm u màng não, u tuyến yên, u tuyến tùng và u dây thần kinh. Ngược lại u thần kinh đệm và u di căn não là ví dụ u trong trục vì phát sinh hoặc nằm trong nhu mô não.",
+   "id": "BY605-014",
+   "option_explanations": [
+    "Đúng: u màng não là ví dụ u ngoài trục được barem liệt kê trực tiếp.",
+    "Sai: u thần kinh đệm là ví dụ u trong trục phát sinh từ nhu mô não.",
+    "Sai: u di căn não được barem xếp vào ví dụ u trong trục.",
+    "Sai: u sao bào lan tỏa nằm trong nhu mô não nên không phải ví dụ u ngoài trục."
+   ],
+   "options": [
+    "Bệnh nhân có u màng não bám vào màng cứng vùng vòm sọ",
+    "Bệnh nhân có u thần kinh đệm nằm sâu trong nhu mô não",
+    "Bệnh nhân có u di căn não nằm trong nhu mô bán cầu não",
+    "Bệnh nhân có u sao bào lan tỏa xâm nhập nhu mô não"
+   ],
+   "source": "Barem Y6 CT 05 §2.1",
+   "subtopic": "Ví dụ u ngoài trục",
+   "text": "Trong bốn bệnh nhân sau, bệnh nhân nào có khối u thuộc ví dụ u ngoài trục theo barem?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Barem định nghĩa u trong trục là u phát sinh từ nhu mô não, ví dụ u thần kinh đệm và u di căn não. U thần kinh đệm phát sinh từ nhu mô, còn u di căn nằm trong nhu mô não nên vẫn xếp u trong trục; stem chưa cho vị trí so với lều tiểu não nên không kết luận trên lều hay dưới lều.",
+   "id": "BY605-015",
+   "option_explanations": [
+    "Sai: u ngoài trục xuất phát từ vị trí ngoài não, trong khi cả hai khối u ở đây gắn với nhu mô não.",
+    "Sai: stem chưa cho vị trí so với lều tiểu não nên không kết luận được u dưới lều.",
+    "Sai: stem chưa cho vị trí so với lều tiểu não nên không kết luận được u trên lều.",
+    "Đúng: u thần kinh đệm và u di căn não là hai ví dụ u trong trục nằm trong nhu mô não của barem."
+   ],
+   "options": [
+    "U ngoài trục, nằm ngoài nhu mô não thực thụ",
+    "U dưới lều, nằm phía dưới lều tiểu não của sọ",
+    "U trên lều, nằm phía trên lều tiểu não của sọ",
+    "U trong trục, nằm trong nhu mô não thực thụ"
+   ],
+   "source": "Barem Y6 CT 05 §2.1",
+   "subtopic": "U trong trục",
+   "text": "Bệnh nhân thứ nhất có u thần kinh đệm phát sinh từ nhu mô não. Bệnh nhân thứ hai có u di căn nằm trong nhu mô não, chưa rõ vị trí so với lều tiểu não. Cả hai khối u thuộc nhóm nào theo barem?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Barem phân loại theo tuổi thành hai nhóm: u não trẻ em và u não người lớn. Vì vậy trẻ 8 tuổi thuộc nhóm u não trẻ em, người 65 tuổi thuộc nhóm u não người lớn.",
+   "id": "BY605-016",
+   "option_explanations": [
+    "Sai: bệnh nhân 1 là trẻ 8 tuổi nên xếp u não trẻ em, không phải u não người lớn.",
+    "Sai: bệnh nhân 2 là người 65 tuổi nên xếp u não người lớn, không phải u não trẻ em.",
+    "Sai: hai bệnh nhân bị gán ngược nhóm tuổi so với phân loại của barem.",
+    "Đúng: bệnh nhân 1 thuộc u não trẻ em và bệnh nhân 2 thuộc u não người lớn."
+   ],
+   "options": [
+    "Bệnh nhân 1 u não người lớn, bệnh nhân 2 u não người lớn",
+    "Bệnh nhân 1 u não trẻ em, bệnh nhân 2 u não trẻ em",
+    "Bệnh nhân 1 u não người lớn, bệnh nhân 2 u não trẻ em",
+    "Bệnh nhân 1 u não trẻ em, bệnh nhân 2 u não người lớn"
+   ],
+   "source": "Barem Y6 CT 05 §2.2",
+   "subtopic": "Phân loại u não theo tuổi",
+   "text": "Bệnh nhân 1 là trẻ 8 tuổi và bệnh nhân 2 là người 65 tuổi, cùng được chẩn đoán u não và cần ghi phân loại theo tuổi. Cách ghi nào đúng theo barem?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Theo barem, WHO 2016 phân loại u theo nguồn gốc tế bào thành các nhóm chính: u biểu mô thần kinh; u dây thần kinh sọ và cạnh sống; u màng não; u trung mô không phải biểu mô màng não; u tế bào hắc tố; u lympho; u mô bào; u tế bào mầm; u vùng tuyến yên; u di căn. U màng não thuộc nhóm u màng não.",
+   "id": "BY605-017",
+   "option_explanations": [
+    "Đúng: u màng não là một nhóm chính riêng theo nguồn gốc tế bào trong phân loại WHO 2016.",
+    "Sai: u tế bào hắc tố là một nhóm chính khác, không bao gồm u màng não.",
+    "Sai: u vùng tuyến yên là một nhóm chính khác, không bao gồm u màng não.",
+    "Sai: u biểu mô thần kinh là một nhóm chính khác trong phân loại WHO 2016, không phải nhóm của u màng não."
+   ],
+   "options": [
+    "U thuộc nhóm màng não",
+    "U thuộc tế bào hắc tố",
+    "U thuộc vùng tuyến yên",
+    "U thuộc biểu mô thần kinh"
+   ],
+   "source": "Barem Y6 CT 05 §2.3",
+   "subtopic": "WHO 2016 theo nguồn gốc tế bào",
+   "text": "Một phụ nữ 45 tuổi có khối u trong sọ, kết quả mô bệnh học xác định là u màng não. Theo phân loại WHO 2016 dựa trên nguồn gốc tế bào, khối u này thuộc nhóm chính nào?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Theo barem, u biểu mô thần kinh gồm các phân nhóm: u sao bào lan tỏa và u thần kinh đệm ít nhánh; các loại u sao bào khác; u thần kinh đệm khác; u màng ống nội tủy; u đám rối màng mạch; u thần kinh và hỗn hợp tế bào thần kinh - đệm; u vùng tuyến tùng; u nguồn gốc phôi thai. U màng não, u lympho và u tế bào mầm là các nhóm chính riêng.",
+   "id": "BY605-018",
+   "option_explanations": [
+    "Đúng: u màng ống nội tủy là một phân nhóm của u biểu mô thần kinh theo barem.",
+    "Sai: u lympho là một nhóm chính riêng theo nguồn gốc tế bào, không nằm trong u biểu mô thần kinh.",
+    "Sai: u tế bào mầm là một nhóm chính riêng theo nguồn gốc tế bào, không nằm trong u biểu mô thần kinh.",
+    "Sai: u màng não là một nhóm chính riêng theo nguồn gốc tế bào, không nằm trong u biểu mô thần kinh."
+   ],
+   "options": [
+    "U màng ống nội tủy não",
+    "U lympho hệ thần kinh",
+    "U tế bào mầm trong sọ",
+    "U màng não nguyên phát"
+   ],
+   "source": "Barem Y6 CT 05 §2.3",
+   "subtopic": "Phân nhóm u biểu mô thần kinh",
+   "text": "Trong phân loại WHO 2016, một khối u được xếp vào nhóm u biểu mô thần kinh. Khối u nào sau đây thuộc các phân nhóm của nhóm u biểu mô thần kinh này?",
+   "topic": "Phân loại u não",
+   "type": "concept"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Theo barem, WHO độ 1 là u phát triển chậm, phẫu thuật lấy hết u sẽ cho kết quả tiên lượng tốt. Độ 2 lan tỏa, tái phát cao, sống thường trên 5 năm; độ 3 ranh giới không rõ, xâm lấn, nhiều nhân bất thường; độ 4 lan tỏa, ranh giới không rõ, tế bào đa dạng, nhiều nhân bất thường.",
+   "id": "BY605-019",
+   "option_explanations": [
+    "Sai: đây là mô tả độ 2, với tính lan tỏa và tỉ lệ tái phát cao, không khớp u tăng rất chậm được lấy hết.",
+    "Đúng: độ 1 phát triển chậm và phẫu thuật lấy hết u cho tiên lượng tốt.",
+    "Sai: đây là mô tả độ 4, với tính lan tỏa, tế bào đa dạng và nhiều nhân bất thường.",
+    "Sai: đây là mô tả độ 3, với ranh giới không rõ, xâm lấn và nhiều nhân bất thường."
+   ],
+   "options": [
+    "U lan tỏa, tái phát cao, thời gian sống thường trên 5 năm",
+    "U phát triển chậm, mổ lấy hết u cho tiên lượng tốt",
+    "U lan tỏa, tế bào đa dạng, nhiều nhân bất thường",
+    "U ranh giới không rõ, xâm lấn, nhiều nhân bất thường"
+   ],
+   "source": "Barem Y6 CT 05 §2.3",
+   "subtopic": "Phân độ WHO độ 1",
+   "text": "Một khối u não tăng kích thước rất chậm qua nhiều lần chụp theo dõi, được phẫu thuật loại bỏ toàn bộ và kết quả lâu dài sau mổ được đánh giá khả quan. Mô tả phân độ ác tính nào của WHO khớp với khối u này?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Theo barem, u độ 2 phát triển lan tỏa, tỉ lệ tái phát cao và thời gian sống thường trên 5 năm. Mô tả trong câu hỏi khớp với độ 2.",
+   "id": "BY605-020",
+   "option_explanations": [
+    "Sai: độ 3 được mô tả bằng ranh giới không rõ, xâm lấn và nhiều nhân bất thường.",
+    "Đúng: độ 2 là u phát triển lan tỏa, tái phát cao, thời gian sống thường trên 5 năm.",
+    "Sai: độ 1 là u phát triển chậm và mổ lấy hết cho tiên lượng tốt, không mô tả lan tỏa kèm tái phát cao.",
+    "Sai: độ 4 được mô tả bằng lan tỏa, ranh giới không rõ, tế bào đa dạng và nhiều nhân bất thường."
+   ],
+   "options": [
+    "Độ 3",
+    "Độ 2",
+    "Độ 1",
+    "Độ 4"
+   ],
+   "source": "Barem Y6 CT 05 §2.3",
+   "subtopic": "Phân độ WHO độ 2",
+   "text": "Một bệnh nhân có khối u não phát triển lan tỏa, đã tái phát sau điều trị và thời gian sống thường được ghi nhận trên 5 năm. Khối u này thuộc phân độ ác tính nào của WHO?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Theo barem, u độ 3 thường có ranh giới không rõ, xâm lấn và nhiều tế bào có nhân bất thường. Mô tả trong câu hỏi khớp với độ 3, chưa có đặc điểm tế bào đa dạng của độ 4.",
+   "id": "BY605-021",
+   "option_explanations": [
+    "Đúng: độ 3 là u ranh giới không rõ, xâm lấn, nhiều tế bào có nhân bất thường.",
+    "Sai: độ 4 ngoài ranh giới không rõ và nhiều nhân bất thường còn có tế bào đa dạng và tính lan tỏa.",
+    "Sai: độ 2 là u phát triển lan tỏa, tái phát cao, thời gian sống thường trên 5 năm.",
+    "Sai: độ 1 là u phát triển chậm và mổ lấy hết cho tiên lượng tốt."
+   ],
+   "options": [
+    "Độ 3",
+    "Độ 4",
+    "Độ 2",
+    "Độ 1"
+   ],
+   "source": "Barem Y6 CT 05 §2.3",
+   "subtopic": "Phân độ WHO độ 3",
+   "text": "Một bệnh nhân có khối u não ranh giới không rõ, xâm lấn tổ chức xung quanh và nhiều tế bào có nhân bất thường, nhưng không ghi nhận tế bào đa dạng. Khối u này thuộc phân độ ác tính nào của WHO?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 3,
+   "explanation": "Theo barem, WHO độ 4 là khối u lan tỏa, ranh giới không rõ, tế bào đa dạng và có nhiều nhân bất thường. Điểm phân biệt với độ 3 trong barem là độ 4 có thêm tính lan tỏa và tế bào đa dạng.",
+   "id": "BY605-022",
+   "option_explanations": [
+    "Đúng: độ 4 lan tỏa, ranh giới không rõ, tế bào đa dạng, nhiều nhân bất thường.",
+    "Sai: đây là mô tả độ 3; bệnh phẩm còn có tính lan tỏa và tế bào đa dạng của độ 4.",
+    "Sai: đây là mô tả độ 2, u lan tỏa, tái phát cao, thời gian sống thường trên 5 năm.",
+    "Sai: đây là mô tả độ 1, u phát triển chậm và mổ lấy hết cho tiên lượng tốt."
+   ],
+   "options": [
+    "U lan tỏa, ranh giới không rõ, tế bào đa dạng, nhiều nhân bất thường",
+    "U ranh giới không rõ, xâm lấn tổ chức xung quanh, nhiều nhân bất thường",
+    "U phát triển lan tỏa, tỉ lệ tái phát cao, thời gian sống thường trên 5 năm",
+    "U phát triển chậm, phẫu thuật lấy hết u cho tiên lượng tốt"
+   ],
+   "source": "Barem Y6 CT 05 §2.3",
+   "subtopic": "Phân độ WHO độ 4",
+   "text": "Mẫu mô bệnh học của một khối u não cho thấy bờ u mờ, u lan tỏa vào tổ chức quanh, tế bào u không đồng nhất về hình dạng và nhiều nhân bất thường. Mô tả phân độ ác tính nào của WHO khớp với khối u này?",
+   "topic": "Phân loại u não",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo barem, triệu chứng lâm sàng của u não tùy thuộc vào vị trí, kích thước của khối u, mức độ tiến triển và chèn ép tổ chức xung quanh. Vì vậy một số trường hợp được phát hiện tình cờ khi khám sức khỏe hoặc chấn thương đầu chụp CT mà trước đó không có triệu chứng gợi ý.",
+   "id": "BY605-023",
+   "option_explanations": [
+    "Sai: loại mô học, tuổi khởi phát và tiền sử ung thư không phải nhóm yếu tố barem nêu cho biểu hiện lâm sàng.",
+    "Sai: vị trí so với lều và trong hay ngoài trục là trục phân loại, không phải nhóm yếu tố barem nêu cho triệu chứng.",
+    "Sai: tuổi, giới tính và loại mô học thuộc phân loại, nguy cơ; barem không nêu nhóm này quyết định triệu chứng.",
+    "Đúng: triệu chứng tùy thuộc vị trí, kích thước, mức độ tiến triển và chèn ép tổ chức xung quanh."
+   ],
+   "options": [
+    "Loại mô học, mức phù quanh u, tuổi khởi phát và tiền sử ung thư",
+    "Vị trí so với lều, trong hay ngoài trục, tuổi và giới tính bệnh nhân",
+    "Tuổi, giới tính, loại mô học và vị trí so với lều tiểu não",
+    "Vị trí, kích thước, mức tiến triển và mức chèn ép tổ chức quanh"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Biểu hiện không triệu chứng và yếu tố quyết định triệu chứng",
+   "text": "Bệnh nhân A bị chấn thương đầu, chụp CT sọ não phát hiện tình cờ một khối u não nhỏ, trước đó hoàn toàn không có triệu chứng gợi ý. Bệnh nhân B có khối u lớn, tiến triển nhanh, chèn ép tổ chức quanh gây đau đầu và yếu liệt. Theo barem, sự khác biệt biểu hiện giữa hai bệnh nhân được giải thích chủ yếu bởi nhóm yếu tố nào?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo barem, các u trong sọ có 2 loại triệu chứng: hội chứng tăng áp lực nội sọ (đau đầu, nôn, phù gai thị) và triệu chứng thần kinh khu trú do vị trí u gây ra (như yếu nửa người); động kinh được trình bày như một biểu hiện riêng, với cơn toàn thể hoặc cục bộ.",
+   "id": "BY605-024",
+   "option_explanations": [
+    "Sai: đau đầu, nôn và phù gai thuộc hội chứng tăng áp lực nội sọ, còn co giật là biểu hiện riêng.",
+    "Sai: đau đầu, nôn và phù gai thuộc hội chứng tăng áp lực nội sọ, còn yếu nửa người là triệu chứng khu trú.",
+    "Sai: yếu nửa người do vị trí u gây ra là triệu chứng khu trú, không phải biểu hiện riêng như động kinh.",
+    "Đúng: đau đầu, nôn, phù gai thuộc tăng áp lực nội sọ; yếu nửa người thuộc khu trú; co giật là biểu hiện riêng."
+   ],
+   "options": [
+    "Đau đầu, nôn, phù gai là biểu hiện riêng; yếu nửa người thuộc khu trú; co giật thuộc tăng áp lực nội sọ",
+    "Đau đầu, nôn, phù gai thuộc khu trú; yếu nửa người thuộc tăng áp lực nội sọ; co giật là biểu hiện riêng",
+    "Đau đầu, nôn, phù gai thuộc tăng áp lực nội sọ; yếu nửa người là biểu hiện riêng; co giật thuộc khu trú",
+    "Đau đầu, nôn, phù gai thuộc tăng áp lực nội sọ; yếu nửa người thuộc khu trú; co giật là biểu hiện riêng"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Hai loại triệu chứng của u trong sọ",
+   "text": "Một bệnh nhân u não có đau đầu, nôn buổi sáng và phù gai thị; đồng thời yếu nửa người đối bên khối u và từng có một cơn co giật toàn thể. Cách xếp các biểu hiện này vào các nhóm triệu chứng theo barem là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 0,
+   "difficulty": 3,
+   "explanation": "Theo barem, đau đầu trong u não có thể xảy ra khi có hoặc không có tăng áp lực nội sọ. Đau đầu khu trú do khối u trực tiếp chèn ép các màng não hoặc các mạch máu; đau đầu toàn bộ do tăng áp lực nội sọ. Bệnh nhân đau khu trú và không có tăng áp lực nội sọ nên cơ chế là chèn ép trực tiếp tại chỗ.",
+   "id": "BY605-025",
+   "option_explanations": [
+    "Đúng: đau đầu khu trú do khối u trực tiếp chèn ép màng não hoặc mạch máu.",
+    "Sai: kích thích vỏ não là cơ chế gây động kinh, không phải cơ chế đau đầu khu trú trong trường hợp này.",
+    "Sai: ứ máu tĩnh mạch võng mạc gây phù gai thị, nhưng bệnh nhân không có phù gai thị.",
+    "Sai: tăng áp lực nội sọ gây đau đầu toàn bộ, trong khi bệnh nhân đau khu trú và không có dấu hiệu tăng áp lực nội sọ."
+   ],
+   "options": [
+    "Chèn ép trực tiếp màng não hoặc mạch máu tại chỗ",
+    "Kích thích vỏ não gây cơn động kinh cục bộ",
+    "Ứ máu tĩnh mạch võng mạc gây phù gai thị giác",
+    "Tăng áp lực nội sọ gây đau đầu toàn bộ lan tỏa"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Đau đầu khu trú do u não",
+   "text": "Một bệnh nhân u não đau đầu khu trú tại một vùng cố định, không nôn, không phù gai thị và không có dấu hiệu tăng áp lực nội sọ. Hình ảnh cho thấy khối u tiếp xúc và đè lên cấu trúc lân cận tại vùng đau. Cơ chế đau đầu ở bệnh nhân này là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 1,
+   "explanation": "Theo barem, đau đầu do u não có tính chất âm ỉ, dai dẳng, tăng dần và đau tăng lên lúc nửa đêm về sáng.",
+   "id": "BY605-026",
+   "option_explanations": [
+    "Sai: đau cuối chiều kèm mỏi mắt khi đọc gợi mỏi điều tiết, không phải mẫu đau đầu u não theo barem.",
+    "Sai: đau tăng sau bữa ăn kèm ợ hơi gợi nguyên nhân tiêu hóa, không phải mẫu đau đầu u não theo barem.",
+    "Sai: đau tăng buổi tối sau căng thẳng là mẫu đau đầu căng thẳng, không phải mẫu barem mô tả cho u não.",
+    "Đúng: đau đầu u não tăng lên lúc nửa đêm về sáng."
+   ],
+   "options": [
+    "Đau tăng rõ cuối chiều, kèm mỏi mắt khi đọc sách lâu",
+    "Đau tăng rõ sau bữa ăn, kèm buồn nôn và ợ hơi nhiều",
+    "Đau tăng rõ buổi tối, sau ngày làm việc căng thẳng",
+    "Đau tăng rõ lúc nửa đêm về sáng, gần lúc thức dậy"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Tính chất đau đầu do u não",
+   "text": "Một bệnh nhân đau đầu âm ỉ, dai dẳng và tăng dần trong nhiều tuần, được phát hiện có khối u não kèm tăng áp lực nội sọ. Nhật ký đau của bệnh nhân này phù hợp nhất với mẫu thời gian nào?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Theo barem, nôn trong u não thường xuất hiện vào buổi sáng kèm đau đầu, xảy ra khi thay đổi tư thế đột ngột, là nôn vọt không có dấu hiệu báo trước, không liên quan đến bữa ăn, và nôn xong thường đau đầu giảm.",
+   "id": "BY605-027",
+   "option_explanations": [
+    "Sai: nôn sau ăn nhiều mỡ kèm đau hạ sườn phải gợi bệnh đường mật, không phải nôn do u não theo barem.",
+    "Sai: nôn kèm tiêu chảy, đau quặn và sốt gợi viêm dạ dày ruột, không phải nôn do u não theo barem.",
+    "Đúng: nôn do u não là nôn vọt, không báo trước và không liên quan đến bữa ăn.",
+    "Sai: nôn sau ăn có buồn nôn báo trước và đau thượng vị là mẫu nôn tiêu hóa, không phải nôn do u não."
+   ],
+   "options": [
+    "Nôn buổi tối sau ăn nhiều mỡ, kèm đau hạ sườn phải từng cơn",
+    "Nôn kèm tiêu chảy, đau quặn bụng và sốt nhẹ sau bữa ăn",
+    "Nôn vọt, không báo trước, không liên quan đến bữa ăn",
+    "Nôn sau ăn, buồn nôn báo trước, đau thượng vị giảm sau nôn"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Nôn do u não",
+   "text": "Một bệnh nhân u não thường nôn vào buổi sáng kèm đau đầu, nôn khi thay đổi tư thế đột ngột và sau nôn cảm giác đau đầu giảm. Kiểu nôn cần ghi nhận ở bệnh nhân này, phân biệt với nôn do bệnh tiêu hóa, là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 0,
+   "difficulty": 3,
+   "explanation": "Theo barem, khi áp lực trong sọ tăng cao sẽ cản trở máu từ tĩnh mạch trung tâm võng mạc trở về, kết quả là ứ máu tĩnh mạch dẫn đến phù gai thị.",
+   "id": "BY605-028",
+   "option_explanations": [
+    "Đúng: áp lực sọ tăng cản trở máu tĩnh mạch trung tâm võng mạc trở về, gây ứ máu tĩnh mạch và phù gai.",
+    "Sai: đẩy vỏ não và rãnh xám, trắng xa bản xương là dấu hiệu u ngoài trục, không phải cơ chế phù gai.",
+    "Sai: chèn tắc lưu thông dịch não tủy gây giãn não thất là hiệu ứng khối, không phải cơ chế trực tiếp của phù gai.",
+    "Sai: chèn ép dây thị giác gây giảm thị lực hoặc mù, không phải cơ chế phù gai do tăng áp lực nội sọ theo barem."
+   ],
+   "options": [
+    "Áp lực trong sọ tăng cản trở máu tĩnh mạch trung tâm võng mạc trở về",
+    "Áp lực trong sọ tăng đẩy vỏ não và rãnh xám, trắng xa bản xương sọ",
+    "Áp lực trong sọ tăng chèn tắc lưu thông dịch não tủy, giãn não thất rõ",
+    "Áp lực trong sọ tăng chèn ép trực tiếp dây thị giác tại vùng hố yên sọ"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Cơ chế phù gai thị",
+   "text": "Một bệnh nhân u não có tăng áp lực nội sọ, khám đáy mắt thấy phù gai thị giác hai bên. Cơ chế trực tiếp gây phù gai thị ở bệnh nhân này là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo barem, ứ máu tĩnh mạch dẫn đến phù gai thị, xuất huyết, có khi xuất tiết ở gai thị và võng mạc; cuối cùng là teo gai thị gây mất thị lực.",
+   "id": "BY605-029",
+   "option_explanations": [
+    "Sai: tăng sinh mạch võng mạc kèm xuất tiết cứng gợi bệnh võng mạc khác, không phải hậu quả cuối cùng theo barem.",
+    "Sai: viêm gai thị kèm đau khi vận động nhãn cầu là bệnh lý khác, không phải tiến triển phù gai do tăng áp lực nội sọ.",
+    "Sai: hồi phục hoàn toàn không phải tiến triển cuối cùng khi tăng áp lực nội sọ kéo dài không được giải quyết.",
+    "Đúng: cuối cùng phù gai thị tiến triển thành teo gai thị gây mất thị lực."
+   ],
+   "options": [
+    "Tăng sinh mạch võng mạc, kèm xuất tiết cứng lan tỏa",
+    "Viêm gai thị cấp tính, kèm đau khi vận động nhãn cầu",
+    "Xuất huyết võng mạc tự tiêu, gai thị trở lại bình thường",
+    "Teo gai thị, dẫn tới mất thị lực do tổn thương kéo dài"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Tiến triển phù gai thị",
+   "text": "Một bệnh nhân u não tăng áp lực nội sọ kéo dài không được giải quyết, khám đáy mắt có phù gai thị, xuất huyết và xuất tiết ở gai thị, võng mạc, thị lực giảm dần. Nếu tiến triển tiếp, hậu quả cuối cùng ở gai thị là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Theo barem, động kinh trong u não biểu hiện bằng cơn toàn thể hoặc cơn cục bộ, có thể do u kích thích trực tiếp vào vỏ não hoặc do ảnh hưởng của áp lực trong sọ cao.",
+   "id": "BY605-030",
+   "option_explanations": [
+    "Sai: ngừng rượu và hạ natri máu gây co giật ở bệnh nhân khác, không khớp bệnh nhân u não này.",
+    "Đúng: động kinh do u kích thích trực tiếp vỏ não hoặc do áp lực trong sọ cao.",
+    "Sai: hạ đường huyết và rối loạn điện giải gây co giật ở bệnh nhân khác, nhưng bệnh nhân này có đường huyết, điện giải bình thường.",
+    "Sai: sốt cao và thiếu ngủ là yếu tố gây, thúc đẩy co giật ở tình huống khác, bệnh nhân này không sốt và có u sát vỏ vận động."
+   ],
+   "options": [
+    "Kích thích vỏ não do ngừng rượu đột ngột, hoặc hạ natri máu nặng",
+    "Kích thích trực tiếp vỏ não bởi khối u, hoặc áp lực trong sọ cao",
+    "Kích thích vỏ não do hạ đường huyết kéo dài, hoặc rối loạn điện giải",
+    "Kích thích vỏ não do sốt cao kéo dài, hoặc thiếu ngủ nhiều đêm liền"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "Động kinh do u não",
+   "text": "Một bệnh nhân u não sát vỏ não vận động xuất hiện cơn co giật bắt đầu ở một tay rồi lan ra toàn thân, đồng thời có tăng áp lực nội sọ; đường huyết, điện giải bình thường và không sốt. Theo barem, cơ chế gây động kinh ở bệnh nhân này là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Theo barem, u não thùy trán có thể gây rối loạn tâm thần như tinh thần trì trệ, giảm trí nhớ và sức chú ý.",
+   "id": "BY605-031",
+   "option_explanations": [
+    "Sai: u thùy chẩm theo barem gây giảm thị lực và bán manh, không phải biểu hiện tâm thần mô tả.",
+    "Đúng: u thùy trán gây rối loạn tâm thần, trì trệ, giảm trí nhớ và sức chú ý.",
+    "Sai: u thùy thái dương đè hồi móc gây ảo thính, ảo khứu, ảo vị và tổn thương trung khu ngôn ngữ gây rối loạn ngôn ngữ.",
+    "Sai: u thùy đỉnh chèn ép vùng vận động gây yếu liệt nửa người đối bên, bệnh nhân không có biểu hiện này."
+   ],
+   "options": [
+    "U ở thùy chẩm bán cầu não",
+    "U ở thùy trán bán cầu não",
+    "U ở thùy thái dương não bộ",
+    "U ở thùy đỉnh bán cầu não"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "U thùy trán gây rối loạn tâm thần",
+   "text": "Một bệnh nhân thay đổi tính tình, tinh thần trì trệ, giảm trí nhớ và giảm sức chú ý trong nhiều tháng, không yếu liệt nửa người. Hình ảnh sọ não phát hiện một khối u. Vị trí khối u phù hợp nhất với biểu hiện này là ở đâu?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 1,
+   "difficulty": 3,
+   "explanation": "Theo barem, u thùy trán nếu đè ép vào dây khứu giác sẽ làm mất ngửi, và giảm thị lực hoặc mù khi chèn ép vào dây thị giác.",
+   "id": "BY605-032",
+   "option_explanations": [
+    "Sai: u vùng tuyến yên chèn ép gây rối loạn nội tiết, bệnh nhân không có rối loạn nội tiết.",
+    "Đúng: chèn ép dây khứu giác gây mất ngửi, chèn ép dây thị giác gây giảm thị lực hoặc mù.",
+    "Sai: u thùy thái dương đè hồi móc gây ảo thính, ảo khứu, ảo vị, không phải mất ngửi kèm gần mù.",
+    "Sai: u hố sau chèn ép dây 7, 8 gây liệt mặt, ù tai, điếc, bệnh nhân không có các biểu hiện này."
+   ],
+   "options": [
+    "U vùng tuyến yên chèn ép, gây rối loạn nội tiết rõ",
+    "U thùy trán chèn ép dây khứu giác và dây thị giác",
+    "U thùy thái dương đè hồi móc, gây ảo khứu và ảo vị",
+    "U vùng hố sau chèn ép dây 7, 8, gây liệt mặt, ù tai"
+   ],
+   "source": "Barem Y6 CT 05 §3.1",
+   "subtopic": "U thùy trán chèn ép dây khứu và dây thị",
+   "text": "Một bệnh nhân mất khả năng ngửi hoàn toàn, đồng thời thị lực giảm dần tới gần mù, không liệt mặt, không ù tai và không rối loạn nội tiết. Vị trí u và cấu trúc bị chèn ép phù hợp nhất với tổ hợp biểu hiện này là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo barem, u thùy thái dương đè ép vào hồi móc gây ảo thính, ảo khứu và ảo vị. Đây là ảo giác, khác với mất ngửi do u thùy trán chèn ép dây khứu.",
+   "id": "BY605-033",
+   "option_explanations": [
+    "Sai: u thùy trán chèn ép dây khứu gây mất ngửi, không gây ảo thính, ảo khứu, ảo vị.",
+    "Sai: u thùy đỉnh chèn ép vùng vận động gây yếu liệt nửa người đối bên.",
+    "Sai: u thùy chẩm gây giảm thị lực và bán manh, không gây ảo giác mùi, vị, tiếng.",
+    "Đúng: u thùy thái dương đè ép hồi móc gây ảo thính, ảo khứu và ảo vị theo barem."
+   ],
+   "options": [
+    "U thùy trán chèn ép dây khứu giác",
+    "U thùy đỉnh chèn ép vùng vận động",
+    "U thùy chẩm gây tổn thương thị giác",
+    "U thùy thái dương đè ép hồi móc"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.1 Triệu chứng lâm sàng",
+   "subtopic": "U thùy thái dương đè hồi móc",
+   "text": "Một bệnh nhân thỉnh thoảng ngửi thấy mùi lạ, nếm vị lạ và nghe tiếng không có thật, trong khi khứu giác, thị lực và vận động vẫn bình thường. Vị trí khối u phù hợp nhất với các triệu chứng này là ở đâu?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Theo barem, rối loạn hoặc mất ngôn ngữ do tổn thương trung khu ngôn ngữ ở thùy thái dương bán cầu ưu thế. Ảo thính, ảo khứu, ảo vị thuộc u thùy thái dương đè ép hồi móc, tình huống đã bị loại trừ trong stem.",
+   "id": "BY605-034",
+   "option_explanations": [
+    "Sai: mất ngửi do u thùy trán chèn ép dây khứu và giảm thị lực do chèn ép dây thị, stem đã loại trừ hai chèn ép này.",
+    "Sai: yếu liệt nửa người đối bên do u thùy đỉnh chèn ép vùng vận động, stem đã nêu không chèn ép vùng vận động.",
+    "Đúng: tổn thương trung khu ngôn ngữ ở thùy thái dương bán cầu ưu thế gây rối loạn hoặc mất ngôn ngữ theo barem.",
+    "Sai: ảo thính, ảo khứu và ảo vị do u thùy thái dương đè ép hồi móc, stem đã nêu khối u không đè ép hồi móc."
+   ],
+   "options": [
+    "Mất ngửi kèm giảm thị lực một bên",
+    "Yếu liệt nửa người đối bên khối u",
+    "Rối loạn hoặc mất ngôn ngữ rõ",
+    "Ảo thính, ảo khứu và ảo vị giác"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.1 Triệu chứng lâm sàng",
+   "subtopic": "U thùy thái dương bán cầu ưu thế và ngôn ngữ",
+   "text": "Một bệnh nhân có khối u thùy thái dương bán cầu ưu thế, không đè ép hồi móc và không chèn ép dây khứu, dây thị hay vùng vận động. Triệu chứng thần kinh khu trú dự kiến ở bệnh nhân này là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo barem, u thùy chẩm gây giảm thị lực và bán manh cùng bên. Key giữ đúng chữ của barem gốc.",
+   "id": "BY605-035",
+   "option_explanations": [
+    "Sai: mất ngửi là biểu hiện u thùy trán chèn ép dây khứu giác.",
+    "Sai: barem ghi bán manh cùng bên, không ghi bán manh đối bên cho u thùy chẩm.",
+    "Sai: yếu liệt nửa người đối bên là biểu hiện u thùy đỉnh chèn ép vùng vận động.",
+    "Đúng: barem ghi u thùy chẩm gây giảm thị lực và bán manh cùng bên."
+   ],
+   "options": [
+    "Mất ngửi kèm giảm thị lực một bên rõ",
+    "Giảm thị lực kèm bán manh đối bên rõ",
+    "Yếu liệt nửa người đối bên rõ rệt",
+    "Giảm thị lực kèm bán manh cùng bên rõ"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.1 Triệu chứng lâm sàng",
+   "subtopic": "U thùy chẩm và thị trường theo barem",
+   "text": "Một bệnh nhân được chẩn đoán u thùy chẩm. Theo barem, khám thị lực và thị trường ở bệnh nhân này dự kiến ghi nhận biểu hiện nào?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Theo barem, u thùy đỉnh chèn ép vùng vận động gây yếu liệt nửa người đối bên, nên u bên phải gây yếu liệt nửa người bên trái.",
+   "id": "BY605-036",
+   "option_explanations": [
+    "Sai: bán manh kèm giảm thị lực thuộc u thùy chẩm theo barem.",
+    "Đúng: u thùy đỉnh phải chèn ép vùng vận động gây yếu liệt nửa người đối bên là bên trái.",
+    "Sai: yếu liệt do u thùy đỉnh chèn ép vùng vận động ở phía đối bên khối u, không cùng bên phải.",
+    "Sai: mất ngôn ngữ và ảo khứu thuộc tổn thương thùy thái dương."
+   ],
+   "options": [
+    "Bán manh cùng bên kèm giảm thị lực",
+    "Yếu liệt nửa người bên trái rõ",
+    "Yếu liệt nửa người bên phải rõ",
+    "Mất ngôn ngữ kèm ảo khứu giác"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.1 Triệu chứng lâm sàng",
+   "subtopic": "U thùy đỉnh chèn ép vùng vận động",
+   "text": "Một bệnh nhân có khối u thùy đỉnh phải chèn ép vùng vận động. Khám thần kinh ở bệnh nhân này dự kiến ghi nhận biểu hiện nào?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 1,
+   "difficulty": 3,
+   "explanation": "Theo barem, u vùng hố sau gây run tay chân, rối loạn vận động, thăng bằng và chèn ép tổn thương dây 7, 8 gây liệt mặt, ù tai, điếc. Tổ hợp cả hai nhóm dấu hiệu cùng chỉ về hố sau.",
+   "id": "BY605-037",
+   "option_explanations": [
+    "Sai: u thùy đỉnh chèn ép vùng vận động gây yếu liệt nửa người đối bên, không gây ù tai, điếc, liệt mặt.",
+    "Đúng: u hố sau gây run, rối loạn vận động, thăng bằng và tổn thương dây 7, 8 gây liệt mặt, ù tai, điếc.",
+    "Sai: u thùy thái dương đè hồi móc gây ảo thính, ảo khứu, ảo vị, không gây liệt mặt và rối loạn thăng bằng.",
+    "Sai: u vùng tuyến yên chèn ép gây rối loạn nội tiết theo barem."
+   ],
+   "options": [
+    "U thùy đỉnh chèn ép vùng vận động",
+    "U vùng hố sau chèn ép dây 7, 8",
+    "U thùy thái dương đè ép hồi móc",
+    "U vùng tuyến yên chèn ép quanh yên"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.1 Triệu chứng lâm sàng",
+   "subtopic": "U hố sau và dây thần kinh 7, 8",
+   "text": "Một bệnh nhân run tay chân, rối loạn vận động và thăng bằng, kèm liệt mặt, ù tai và giảm thính lực một bên. Tổ hợp triệu chứng này định khu khối u ở vùng nào?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 1,
+   "explanation": "Theo barem, u vùng tuyến yên chèn ép có thể gây ra các rối loạn về nội tiết.",
+   "id": "BY605-038",
+   "option_explanations": [
+    "Sai: ảo thính, ảo khứu, ảo vị do u thùy thái dương đè ép hồi móc.",
+    "Sai: run tay chân và rối loạn thăng bằng thuộc u vùng hố sau.",
+    "Sai: yếu liệt nửa người đối bên do u thùy đỉnh chèn ép vùng vận động.",
+    "Đúng: u vùng tuyến yên chèn ép gây rối loạn nội tiết theo barem."
+   ],
+   "options": [
+    "Ảo thính, ảo khứu và ảo vị giác",
+    "Run tay chân và rối loạn thăng bằng",
+    "Yếu liệt nửa người đối bên u",
+    "Rối loạn nội tiết do chèn ép"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.1 Triệu chứng lâm sàng",
+   "subtopic": "U vùng tuyến yên và nội tiết",
+   "text": "Một bệnh nhân có khối u vùng tuyến yên đang chèn ép các cấu trúc lân cận. Theo barem, nhóm rối loạn đặc trưng cần theo dõi ở bệnh nhân này là gì?",
+   "topic": "Triệu chứng lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo barem, bào mòn lưng yên, rộng hố yên, giãn khớp sọ, mỏng vòm sọ và dấu ấn ngón tay là các dấu hiệu trên Xquang sọ thường có thể gặp trong tăng áp lực nội sọ. Đè đẩy đường giữa, phù não quanh u và ngấm thuốc cản quang không thuộc tổ hợp dấu hiệu xương trên Xquang sọ thường này.",
+   "id": "BY605-039",
+   "option_explanations": [
+    "Sai: đè đẩy đường giữa là dấu hiệu hiệu ứng khối trên CT hoặc MRI, không thuộc tổ hợp dấu hiệu Xquang sọ thường của tăng áp lực nội sọ.",
+    "Sai: ngấm thuốc cản quang là thông tin của CT có tiêm thuốc, không thuộc tổ hợp dấu hiệu Xquang sọ thường này.",
+    "Sai: phù não quanh u là thông tin đánh giá trên MRI, không phải dấu hiệu xương trên Xquang sọ thường.",
+    "Đúng: bào mòn lưng yên, rộng hố yên, giãn khớp sọ và mỏng vòm sọ đều nằm trong nhóm dấu hiệu tăng áp lực nội sọ trên Xquang sọ thường theo barem."
+   ],
+   "options": [
+    "Bào mòn lưng yên, rộng hố yên, đè đẩy đường giữa, giãn khớp sọ",
+    "Dấu ấn ngón tay, mỏng vòm sọ, ngấm thuốc cản quang, bào mòn lưng yên",
+    "Rộng hố yên, giãn khớp sọ, phù não quanh u, mỏng vòm sọ",
+    "Bào mòn lưng yên, rộng hố yên, giãn khớp sọ, mỏng vòm sọ"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2.1 Xquang sọ thường",
+   "subtopic": "Xquang sọ dấu hiệu tăng áp lực nội sọ",
+   "text": "Một bệnh nhân u não có tăng áp lực nội sọ kéo dài được chụp Xquang sọ thường. Tổ hợp dấu hiệu nào trên phim phù hợp với tình trạng này theo barem?",
+   "topic": "Cận lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Barem ghi MRI thường qui là kỹ thuật chính được lựa chọn trong khảo sát hình ảnh u não, còn Xquang sọ thường ngày nay ít dùng. CT và MRI nâng cao giữ vai trò bổ sung trong các tình huống tương ứng, không thay vai trò khảo sát chính của MRI thường qui.",
+   "id": "BY605-040",
+   "option_explanations": [
+    "Sai: MRI nâng cao là nhóm kỹ thuật bổ sung thêm thông tin, không phải kỹ thuật khảo sát chính thay MRI thường qui.",
+    "Sai: MRI thường qui là kỹ thuật chính, nhưng barem ghi Xquang sọ thường ngày nay ít dùng, không dùng thường qui.",
+    "Đúng: MRI thường qui là kỹ thuật chính khảo sát u não và Xquang sọ thường ngày nay ít dùng theo barem.",
+    "Sai: Xquang sọ thường ít dùng là đúng, nhưng kỹ thuật khảo sát chính là MRI thường qui, không phải CT tiêm cản quang."
+   ],
+   "options": [
+    "MRI nâng cao là chính, Xquang sọ thường ít dùng thêm",
+    "MRI thường qui là chính, Xquang sọ thường dùng thường qui",
+    "MRI thường qui là chính, Xquang sọ thường ít dùng",
+    "CT tiêm cản quang là chính, Xquang sọ thường ít dùng"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2.1 Xquang sọ thường",
+   "subtopic": "Vai trò hiện nay của Xquang sọ thường",
+   "text": "Một bệnh nhân nghi ngờ u não cần khảo sát chính về cấu trúc, giải phẫu nhu mô não và khối u, đồng thời cần xác định đúng vai trò hiện nay của Xquang sọ thường. Kế hoạch hình ảnh nào phù hợp nhất theo barem?",
+   "topic": "Cận lâm sàng",
+   "type": "concept"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 1,
+   "difficulty": 3,
+   "explanation": "Theo barem, hiệu ứng khối trên CT gồm chèn ép não thất, đè đẩy đường giữa và chèn tắc đường lưu thông dịch não tủy gây não úng thủy. Giảm tỉ trọng, ngấm thuốc cản quang và tình trạng xương sọ là các chiều thông tin khác của CT, không thay thế thành phần tắc lưu thông dịch não tủy trong kết luận này.",
+   "id": "BY605-041",
+   "option_explanations": [
+    "Sai: tổ hợp này có chèn ép não thất và đè đẩy đường giữa nhưng thay tắc lưu thông dịch não tủy bằng tình trạng xương sọ, chưa chứng tỏ não úng thủy do tắc dịch.",
+    "Đúng: chèn ép não thất, đè đẩy đường giữa và tắc lưu thông dịch não tủy là tổ hợp hiệu ứng khối gây não úng thủy theo barem.",
+    "Sai: ngấm thuốc cản quang và phá hủy xương sọ là thông tin CT ghi nhận, nhưng tổ hợp này thiếu chèn ép não thất và tắc lưu thông dịch não tủy.",
+    "Sai: tổ hợp này có tắc lưu thông dịch não tủy nhưng thay đè đẩy đường giữa bằng giảm tỉ trọng, chưa đủ tổ hợp hiệu ứng khối theo barem."
+   ],
+   "options": [
+    "Chèn ép não thất, đè đẩy đường giữa, còn nguyên xương sọ rõ",
+    "Chèn ép não thất, đè đẩy đường giữa, tắc lưu thông dịch não tủy",
+    "Đè đẩy đường giữa, ngấm thuốc cản quang, phá hủy xương sọ rõ",
+    "Chèn ép não thất, giảm tỉ trọng rõ, tắc lưu thông dịch não tủy"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2.2 CT scanner sọ não",
+   "subtopic": "CT hiệu ứng khối và não úng thủy",
+   "text": "Trên CT sọ não của một bệnh nhân u não, bác sĩ muốn xác nhận hiệu ứng khối đã chèn tắc đường lưu thông dịch não tủy và gây não úng thủy. Tổ hợp dấu hiệu nào trên CT tương ứng đầy đủ với kết luận này?",
+   "topic": "Cận lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Theo barem, CT cho biết vùng tổn thương tăng, giảm hay đồng tỉ trọng so với nhu mô não, có ngấm thuốc cản quang hay không và có xâm lấn, phá hủy xương sọ hay không. Vùng nhạt hơn nhu mô là giảm tỉ trọng, tăng đậm sau tiêm là ngấm thuốc, xương kề bên mất liên tục do xâm lấn là phá hủy xương sọ.",
+   "id": "BY605-042",
+   "option_explanations": [
+    "Sai: vùng tổn thương nhạt hơn nhu mô là giảm tỉ trọng, không phải tăng tỉ trọng, và xương kề bên đã mất liên tục.",
+    "Sai: tổn thương tăng đậm sau tiêm là có ngấm thuốc và xương kề bên đã mất liên tục, không phải không ngấm thuốc và còn nguyên xương.",
+    "Đúng: giảm tỉ trọng, ngấm thuốc cản quang và phá hủy xương sọ khớp cả ba dữ kiện được mô tả gián tiếp trong stem.",
+    "Sai: tổn thương giảm tỉ trọng và có ngấm thuốc là đúng, nhưng xương kề bên mất liên tục do xâm lấn nên không còn nguyên xương."
+   ],
+   "options": [
+    "Tăng tỉ trọng rõ, ngấm thuốc rõ, còn nguyên xương sọ",
+    "Giảm tỉ trọng, không ngấm thuốc, còn nguyên xương",
+    "Giảm tỉ trọng rõ, ngấm thuốc rõ, phá hủy xương sọ rõ",
+    "Tăng tỉ trọng, không ngấm thuốc, phá hủy xương sọ"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2.2 CT scanner sọ não",
+   "subtopic": "CT tỉ trọng, ngấm thuốc và xương sọ",
+   "text": "CT sọ não có tiêm thuốc cản quang cho thấy vùng tổn thương nhạt hơn nhu mô não xung quanh, tăng đậm sau tiêm và bản xương kề bên mất liên tục do xâm lấn. Tổ hợp mô tả nào đúng với hình ảnh này?",
+   "topic": "Cận lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Theo barem, cộng hưởng từ thường qui gồm T1W, T2W, FLAIR và T1W có tiêm thuốc tương phản từ là kỹ thuật chính được lựa chọn trong khảo sát hình ảnh u não. DWI thuộc nhóm MRI nâng cao bổ sung, còn CT giữ vai trò bổ sung trong các tình huống tương ứng.",
+   "id": "BY605-043",
+   "option_explanations": [
+    "Đúng: MRI thường qui T1W, T2W, FLAIR và T1W tiêm thuốc tương phản từ là kỹ thuật chính khảo sát u não theo barem.",
+    "Sai: DWI thuộc nhóm MRI nâng cao và bộ chuỗi này thiếu T2W, không phải bộ chuỗi MRI thường qui theo barem.",
+    "Sai: bộ chuỗi này thiếu T1W có tiêm thuốc tương phản từ trong MRI thường qui theo barem.",
+    "Sai: CT cho thông tin hiệu ứng khối, tỉ trọng, ngấm thuốc và xương sọ, nhưng kỹ thuật khảo sát chính là MRI thường qui."
+   ],
+   "options": [
+    "MRI thường qui T1W, T2W, FLAIR, T1W tiêm từ, là chính",
+    "MRI thường qui T1W, FLAIR, DWI, T1W tiêm từ, là chính",
+    "MRI thường qui T1W, T2W, FLAIR, không tiêm từ, là chính",
+    "CT tiêm thuốc cản quang là chính, MRI thường qui bổ sung"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2.3 Chụp MRI sọ não",
+   "subtopic": "MRI thường qui là kỹ thuật chính",
+   "text": "Một bệnh nhân nghi ngờ u não cần kỹ thuật hình ảnh chính để khảo sát cấu trúc, giải phẫu nhu mô não và khối u với bộ chuỗi xung thường qui đầy đủ. Kế hoạch hình ảnh nào phù hợp nhất theo barem?",
+   "topic": "Cận lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Theo barem, MRI thường qui cho biết thông tin về cấu trúc, giải phẫu của nhu mô não và khối u: số lượng khối u, tín hiệu của khối u, bờ khối u, phù não, hiệu ứng khối và thoát vị não. Tỉ trọng, ngấm thuốc cản quang và xương sọ thuộc thông tin CT; các dấu hiệu xương thuộc Xquang sọ thường; tế bào u, chuyển hóa và huyết động thuộc nhóm thông tin MRI nâng cao bổ sung.",
+   "id": "BY605-044",
+   "option_explanations": [
+    "Sai: bào mòn lưng yên, rộng hố yên, giãn khớp sọ, mỏng vòm sọ và dấu ấn ngón tay là dấu hiệu tăng áp lực nội sọ trên Xquang sọ thường.",
+    "Đúng: số lượng u, tín hiệu, bờ u, phù não, hiệu ứng khối và thoát vị não là nhóm thông tin MRI thường qui cung cấp theo barem.",
+    "Sai: tế bào u, chuyển hóa, huyết động và xâm lấn xung quanh là nhóm thông tin MRI nâng cao bổ sung, không phải nhóm thông tin chính của MRI thường qui.",
+    "Sai: tỉ trọng, ngấm thuốc và xương sọ là thông tin của CT, dù hiệu ứng khối và não thất cũng được CT ghi nhận."
+   ],
+   "options": [
+    "Bào mòn lưng yên, rộng hố yên, giãn khớp, mỏng vòm, dấu ấn ngón tay",
+    "Số lượng, tín hiệu, bờ u, phù não, hiệu ứng khối, thoát vị não",
+    "Tế bào u, chuyển hóa, huyết động, xâm lấn quanh u, tín hiệu, bờ u",
+    "Tỉ trọng, ngấm thuốc, xương, hiệu ứng khối, não thất, đường giữa"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2.3 Chụp MRI sọ não",
+   "subtopic": "Thông tin MRI thường qui cung cấp",
+   "text": "Trước phẫu thuật, bác sĩ chọn MRI thường qui để đánh giá khối u và nhu mô não xung quanh. Nhóm thông tin đầy đủ phương tiện này cung cấp cho bác sĩ là gì?",
+   "topic": "Cận lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 1,
+   "difficulty": 3,
+   "explanation": "Theo barem, MRI khuếch tán (DWI), MRI tưới máu (PMR), MRI phổ (MRS) và MRI chức năng (fMRI) giúp cung cấp thêm các thông tin về tế bào u, chuyển hóa, huyết động và xâm lấn xung quanh. Barem liệt kê chung nhóm kỹ thuật và nhóm thông tin, không gán riêng từng kỹ thuật cho từng loại thông tin, và các kỹ thuật này bổ sung cho MRI thường qui là kỹ thuật chính.",
+   "id": "BY605-045",
+   "option_explanations": [
+    "Sai: CT tiêm cản quang bổ sung thông tin tỉ trọng, ngấm thuốc, hiệu ứng khối và xương sọ, không phải nhóm thông tin tế bào, chuyển hóa và huyết động trong stem.",
+    "Đúng: giữ MRI thường qui và bổ sung nhóm DWI, PMR, MRS, fMRI khớp nhu cầu thêm thông tin tế bào u, chuyển hóa, huyết động và xâm lấn xung quanh.",
+    "Sai: DWI, PMR, MRS và fMRI là kỹ thuật bổ sung, không thay thế MRI thường qui là kỹ thuật chính khảo sát cấu trúc và giải phẫu.",
+    "Sai: Xquang sọ thường ngày nay ít dùng và cho dấu hiệu xương của tăng áp lực nội sọ, không bổ sung nhóm thông tin trong stem."
+   ],
+   "options": [
+    "Giữ MRI thường qui, thêm CT tiêm cản quang để bổ sung",
+    "Giữ MRI thường qui, thêm DWI, PMR, MRS, fMRI bổ sung",
+    "Bỏ MRI thường qui, dùng DWI, PMR, MRS, fMRI thay thế",
+    "Giữ MRI thường qui, thêm Xquang sọ thường để bổ sung"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2.3 Chụp MRI sọ não",
+   "subtopic": "MRI nâng cao DWI, PMR, MRS, fMRI",
+   "text": "MRI thường qui đã xác định khối u và vẫn cần giữ vai trò khảo sát cấu trúc, nhưng bác sĩ cần thêm thông tin về tế bào u, chuyển hóa, huyết động và xâm lấn xung quanh. Kế hoạch hình ảnh bổ sung nào phù hợp với nhu cầu này?",
+   "topic": "Cận lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Evaluate",
+   "correct": 1,
+   "difficulty": 3,
+   "explanation": "Theo barem, MRI thường qui là kỹ thuật chính khảo sát u não, cho biết số lượng, tín hiệu, bờ u, phù não, hiệu ứng khối và thoát vị não. CT bổ sung thông tin hiệu ứng khối, tỉ trọng, ngấm thuốc cản quang và xâm lấn, phá hủy xương sọ khi cần; MRI nâng cao bổ sung thêm thông tin khác và Xquang sọ thường ngày nay ít dùng.",
+   "id": "BY605-046",
+   "option_explanations": [
+    "Sai: CT bổ sung thông tin tỉ trọng, ngấm thuốc và xương sọ, nhưng kỹ thuật khảo sát chính về số lượng, bờ u, phù não và thoát vị não là MRI thường qui.",
+    "Đúng: MRI thường qui là kỹ thuật chính và CT tiêm cản quang bổ sung khi cần thông tin tỉ trọng, ngấm thuốc và xương sọ.",
+    "Sai: MRI thường qui là kỹ thuật chính là đúng, nhưng Xquang sọ thường ngày nay ít dùng và không bổ sung thông tin tỉ trọng, ngấm thuốc, xương sọ như CT trong stem.",
+    "Sai: MRI nâng cao là nhóm kỹ thuật bổ sung thêm thông tin, không giữ vai trò khảo sát chính thay MRI thường qui."
+   ],
+   "options": [
+    "CT tiêm cản quang là chính, MRI thường qui bổ sung khi cần",
+    "MRI thường qui là chính, CT tiêm cản quang bổ sung khi cần",
+    "MRI thường qui là chính, Xquang sọ thường bổ sung thường qui",
+    "MRI nâng cao là chính, MRI thường qui bổ sung khi cần thiết"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §3.2 Cận lâm sàng",
+   "subtopic": "Chọn phương tiện hình ảnh khảo sát u não",
+   "text": "Một bệnh nhân nghi ngờ u não cần khảo sát chính về số lượng u, bờ u, phù não và thoát vị não, đồng thời khi cần thêm thông tin tỉ trọng, ngấm thuốc và xương sọ thì bổ sung phương tiện phù hợp. Kế hoạch hình ảnh nào phù hợp nhất theo barem?",
+   "topic": "Cận lâm sàng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Theo barem, corticosteroid được sử dụng ở bệnh nhân u não kèm phù quanh u; cơ chế chính xác vẫn chưa rõ ràng, tác dụng giảm phù não có thể do giảm tính thấm của mao mạch khối u. Diệt tế bào chia nhanh là cơ chế thuốc hóa trị độc tế bào, chẹn cơn co giật là vai trò thuốc chống động kinh, còn giữ muối và nước là tác dụng phụ mà dexamethasone ít gây.",
+   "id": "BY605-047",
+   "option_explanations": [
+    "Đúng: barem nêu cơ chế chính xác chưa rõ, tác dụng giảm phù có thể do giảm tính thấm mao mạch của khối u.",
+    "Sai: giữ muối và nước là tác dụng phụ của steroid mà dexamethasone ít gây, không phải cơ chế giảm phù được barem nêu.",
+    "Sai: diệt các tế bào đang phân chia nhanh là cơ chế của thuốc hóa trị độc tế bào, không phải cơ chế giảm phù của corticosteroid.",
+    "Sai: chẹn cơn co giật do kích thích vỏ não là vai trò của thuốc chống động kinh, không phải cơ chế giảm phù quanh u."
+   ],
+   "options": [
+    "Giảm tính thấm mao mạch của khối u gây phù não",
+    "Giữ muối và nước để tăng thể tích tuần hoàn não",
+    "Diệt tế bào u đang phân chia nhanh trong khối u",
+    "Chẹn cơn co giật do vỏ não bị kích thích mạnh"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §4.1 Điều trị triệu chứng",
+   "subtopic": "Corticosteroid cho phù quanh u và cơ chế",
+   "text": "Một bệnh nhân u não kèm phù quanh u được chỉ định corticosteroid để giảm phù. Theo barem, cơ chế giảm phù có thể của thuốc này là gì?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Theo barem, việc sử dụng steroid để điều trị phù não do u trong u di căn não có hiệu quả nhiều hơn so với u thần kinh đệm nguyên phát thâm nhiễm. Liều gấp đôi là quy tắc cho bệnh nhân đã dùng steroid, còn thuốc chống động kinh được chỉ định cho bệnh nhân đã có cơn co giật, cả hai không làm thay đổi so sánh hiệu quả giảm phù trong stem.",
+   "id": "BY605-048",
+   "option_explanations": [
+    "Sai: barem không đặt điều kiện phối hợp xạ trị cho hiệu quả giảm phù của steroid ở u di căn não.",
+    "Sai: u thần kinh đệm nguyên phát thâm nhiễm đáp ứng giảm phù với steroid kém hơn u di căn não, không phải ngược lại.",
+    "Sai: barem ghi steroid giảm phù hiệu quả nhiều hơn ở u di căn não so với u thần kinh đệm nguyên phát thâm nhiễm, không bằng nhau ở cùng liều thông thường.",
+    "Đúng: steroid giảm phù hiệu quả hơn ở u di căn não so với u thần kinh đệm nguyên phát thâm nhiễm theo barem."
+   ],
+   "options": [
+    "Phù quanh u di căn chỉ giảm khi phối hợp thêm xạ trị",
+    "Phù quanh u thần kinh đệm giảm rõ hơn phù quanh u di căn",
+    "Phù quanh hai loại u giảm rõ như nhau ở liều thông thường",
+    "Phù quanh u di căn giảm rõ hơn phù quanh u thần kinh đệm"
+   ],
+   "source": "Barem Y6 Chấn thương 05, §4.1 Điều trị triệu chứng",
+   "subtopic": "Steroid giảm phù: u di căn so với u thần kinh đệm",
+   "text": "Hai bệnh nhân có phù quanh u tương đương và cùng dùng corticosteroid giảm phù ở liều thông thường: một người u di căn não, một người u thần kinh đệm nguyên phát thâm nhiễm. Đáp ứng giảm phù dự kiến ở hai bệnh nhân này khác nhau như thế nào?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 0,
+   "difficulty": 1,
+   "explanation": "Theo barem, dexamethasone được lựa chọn nhiều vì ít tác dụng phụ giữ muối, nước, thời gian tác dụng dài, hiệu quả cao, giúp kiểm soát đau liên quan đến khối u, giảm buồn nôn, nôn mửa và cải thiện sự ngon miệng ở bệnh nhân ung thư.",
+   "id": "BY605-049",
+   "option_explanations": [
+    "Đúng: ít giữ muối nước, tác dụng dài, hiệu quả cao, giảm đau, buồn nôn và cải thiện ngon miệng.",
+    "Sai: barem ghi dexamethasone hiệu quả cao và cải thiện sự ngon miệng.",
+    "Sai: dexamethasone ít giữ muối nước, đây là ưu điểm khiến thuốc được lựa chọn nhiều.",
+    "Sai: dexamethasone có thời gian tác dụng dài, không phải tác dụng trung bình."
+   ],
+   "options": [
+    "Ít giữ muối nước, tác dụng dài, giảm đau và buồn nôn, ăn ngon hơn",
+    "Ít giữ muối nước, tác dụng dài, hiệu quả vừa, giảm đau và buồn nôn",
+    "Giữ muối nước vừa, tác dụng dài, giảm đau và buồn nôn, ăn ngon hơn",
+    "Ít giữ muối nước, tác dụng trung bình, giảm đau và buồn nôn, ăn ngon hơn"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — corticosteroid",
+   "subtopic": "Lựa chọn dexamethasone",
+   "text": "Bệnh nhân u não kèm phù quanh u, đau đầu, buồn nôn, ăn kém và có nguy cơ giữ muối nước. Hồ sơ đặc tính nào của dexamethasone phù hợp nhất với lựa chọn điều trị cho bệnh nhân này?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Người lớn chưa từng dùng steroid, phù thông thường: tiêm tĩnh mạch 10 mg, sau đó 6 mg uống hoặc tiêm tĩnh mạch cách nhau 6 giờ. Khoảng cách 4 giờ với liều 10 mg dành cho phù vận mạch nặng; gấp đôi liều thông thường dành cho bệnh nhân đã dùng steroid.",
+   "id": "BY605-050",
+   "option_explanations": [
+    "Đúng: tiêm tĩnh mạch 10 mg, sau đó 6 mg uống hoặc tiêm tĩnh mạch mỗi 6 giờ.",
+    "Sai: duy trì mỗi 4 giờ thuộc mức liều khi phù vận mạch nặng, bệnh nhân này phù thông thường.",
+    "Sai: cả mức gấp đôi liều và khoảng cách 4 giờ đều dành cho tình huống khác với bệnh nhân này.",
+    "Sai: gấp đôi liều thông thường dành cho bệnh nhân đã dùng steroid, bệnh nhân này chưa từng dùng."
+   ],
+   "options": [
+    "Tiêm tĩnh mạch 10 mg, sau đó 6 mg uống hoặc tiêm tĩnh mạch mỗi 6 giờ",
+    "Tiêm tĩnh mạch 10 mg, sau đó 6 mg uống hoặc tiêm tĩnh mạch mỗi 4 giờ",
+    "Tiêm tĩnh mạch 20 mg, sau đó 12 mg uống hoặc tiêm tĩnh mạch mỗi 4 giờ",
+    "Tiêm tĩnh mạch 20 mg, sau đó 12 mg uống hoặc tiêm tĩnh mạch mỗi 6 giờ"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — liều người lớn chưa dùng steroid",
+   "subtopic": "Liều dexamethasone người lớn chưa dùng steroid",
+   "text": "Người lớn bị u não kèm phù quanh u ở mức thông thường, chưa từng dùng steroid. Liều dexamethasone khởi đầu và duy trì nào đúng theo barem cho bệnh nhân này?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 0,
+   "difficulty": 3,
+   "explanation": "Ở người lớn chưa dùng steroid, liều thông thường là tiêm tĩnh mạch 10 mg rồi 6 mg mỗi 6 giờ; riêng phù vận mạch nặng, liều có thể lên tới 10 mg cách nhau 4 giờ.",
+   "id": "BY605-051",
+   "option_explanations": [
+    "Đúng: phù vận mạch nặng, liều có thể lên tới 10 mg cách nhau 4 giờ.",
+    "Sai: rút ngắn khoảng cách xuống 4 giờ nhưng vẫn giữ 6 mg thì chưa đạt liều tối đa theo barem.",
+    "Sai: tăng lên 10 mg nhưng giữ khoảng cách 6 giờ thì chưa đạt liều tối đa theo barem.",
+    "Sai: 6 mg mỗi 6 giờ là liều duy trì thông thường, chưa phải liều tối đa khi phù nặng."
+   ],
+   "options": [
+    "Uống hoặc tiêm tĩnh mạch 10 mg, cách nhau 4 giờ",
+    "Uống hoặc tiêm tĩnh mạch 6 mg, cách nhau 4 giờ",
+    "Uống hoặc tiêm tĩnh mạch 10 mg, cách nhau 6 giờ",
+    "Uống hoặc tiêm tĩnh mạch 6 mg, cách nhau 6 giờ"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — phù vận mạch nặng",
+   "subtopic": "Liều dexamethasone khi phù vận mạch nặng",
+   "text": "Người lớn bị u não có phù vận mạch nặng quanh u, chưa từng dùng steroid. Liều dexamethasone tối đa theo barem trong trường hợp này là bao nhiêu?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Trẻ em chưa dùng steroid: tiêm tĩnh mạch liều 0,5–1 mg/kg, sau đó dùng liều 0,25–0,5 mg/kg/ngày chia đều liều dùng cách nhau 6 giờ.",
+   "id": "BY605-052",
+   "option_explanations": [
+    "Sai: liều tiêm tĩnh mạch ban đầu là 0,5–1 mg/kg, không phải 1–2 mg/kg.",
+    "Sai: liều duy trì chia đều cách nhau 6 giờ, không phải 4 giờ.",
+    "Đúng: tiêm tĩnh mạch 0,5–1 mg/kg, sau đó 0,25–0,5 mg/kg/ngày chia mỗi 6 giờ.",
+    "Sai: cả liều ban đầu 1–2 mg/kg, liều ngày 0,5–1 mg/kg/ngày và khoảng cách 4 giờ đều cao hơn barem."
+   ],
+   "options": [
+    "Tiêm tĩnh mạch 1–2 mg/kg, sau đó 0,25–0,5 mg/kg/ngày chia mỗi 6 giờ",
+    "Tiêm tĩnh mạch 0,5–1 mg/kg, sau đó 0,25–0,5 mg/kg/ngày chia mỗi 4 giờ",
+    "Tiêm tĩnh mạch 0,5–1 mg/kg, sau đó 0,25–0,5 mg/kg/ngày chia mỗi 6 giờ",
+    "Tiêm tĩnh mạch 1–2 mg/kg, sau đó 0,5–1 mg/kg/ngày chia mỗi 4 giờ"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — liều trẻ em chưa dùng steroid",
+   "subtopic": "Liều dexamethasone trẻ em",
+   "text": "Trẻ em bị u não kèm phù quanh u, chưa từng dùng steroid. Liều dexamethasone tiêm tĩnh mạch ban đầu và liều duy trì nào đúng theo barem cho trẻ này?",
+   "topic": "Điều trị triệu chứng",
+   "type": "calc"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Barem lưu ý ở trẻ em cần tránh điều trị steroid kéo dài do ức chế tăng trưởng, nên khi triệu chứng ổn định cần rút ngắn thời gian dùng thay vì duy trì kéo dài, dù ở liều thấp hay đổi sang corticosteroid khác.",
+   "id": "BY605-053",
+   "option_explanations": [
+    "Sai: đổi sang corticosteroid khác rồi duy trì dài hạn vẫn là điều trị steroid kéo dài ở trẻ em.",
+    "Sai: giảm liều kéo dài vẫn kéo dài thời gian dùng steroid và nguy cơ ức chế tăng trưởng.",
+    "Đúng: tránh điều trị kéo dài ở trẻ em do steroid ức chế tăng trưởng.",
+    "Sai: duy trì liều thấp dài hạn vẫn là điều trị kéo dài, trái lưu ý tránh kéo dài ở trẻ em."
+   ],
+   "options": [
+    "Chuyển sang corticosteroid uống khác, duy trì dài hạn và theo dõi tăng trưởng",
+    "Giảm liều rất từ từ kéo dài, theo dõi tăng trưởng định kỳ trong lúc dùng",
+    "Rút ngắn thời gian dùng, tránh kéo dài do ức chế tăng trưởng",
+    "Duy trì liều thấp dài hạn, theo dõi tăng trưởng định kỳ trong lúc dùng"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — lưu ý steroid ở trẻ em",
+   "subtopic": "Tránh steroid kéo dài ở trẻ em",
+   "text": "Trẻ em bị u não đang dùng dexamethasone kiểm soát phù quanh u và triệu chứng đã ổn định. Kế hoạch dùng thuốc tiếp theo nào phù hợp với lưu ý của barem cho trẻ này?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Đối với bệnh nhân đã dùng steroid, barem yêu cầu dùng gấp đôi liều thông thường: 6 mg mỗi 6 giờ gấp đôi thành 12 mg mỗi 6 giờ.",
+   "id": "BY605-054",
+   "option_explanations": [
+    "Sai: 3 mg là một nửa liều thông thường, không phải gấp đôi.",
+    "Sai: 6 mg là liều thông thường, chưa gấp đôi cho bệnh nhân đã dùng steroid.",
+    "Đúng: đã dùng steroid thì dùng gấp đôi liều thông thường, tức 12 mg mỗi 6 giờ.",
+    "Sai: 24 mg là gấp bốn liều thông thường, vượt mức gấp đôi theo barem."
+   ],
+   "options": [
+    "3 mg mỗi 6 giờ",
+    "6 mg mỗi 6 giờ",
+    "12 mg mỗi 6 giờ",
+    "24 mg mỗi 6 giờ"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — bệnh nhân đã dùng steroid",
+   "subtopic": "Liều steroid ở bệnh nhân đã dùng steroid",
+   "text": "Người lớn bị u não kèm phù quanh u đã dùng steroid trước đó; liều duy trì thông thường tương ứng là 6 mg mỗi 6 giờ. Liều duy trì cần dùng cho bệnh nhân này là bao nhiêu?",
+   "topic": "Điều trị triệu chứng",
+   "type": "calc"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 3,
+   "difficulty": 2,
+   "explanation": "Có từ 20–40% bệnh nhân đã có cơn co giật trước khi được chẩn đoán u não và thuốc chống động kinh được chỉ định cho những bệnh nhân này.",
+   "id": "BY605-055",
+   "option_explanations": [
+    "Sai: không dùng dự phòng áp dụng cho bệnh nhân mới chẩn đoán chưa co giật, không phải bệnh nhân đã co giật.",
+    "Sai: barem gắn chỉ định với việc đã có cơn co giật, không gắn với tăng áp lực sọ.",
+    "Sai: chỉ định ở bệnh nhân đã co giật không phải chờ sau phẫu thuật mở sọ.",
+    "Đúng: bệnh nhân đã có co giật trước chẩn đoán thuộc nhóm được chỉ định thuốc chống động kinh."
+   ],
+   "options": [
+    "Không chỉ định thuốc chống động kinh cho bệnh nhân",
+    "Chỉ dùng thuốc chống động kinh khi u gây tăng áp lực sọ",
+    "Chỉ dùng thuốc chống động kinh sau phẫu thuật mở sọ",
+    "Chỉ định thuốc chống động kinh cho bệnh nhân này"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — dự phòng cơn động kinh",
+   "subtopic": "Thuốc chống động kinh khi đã có co giật",
+   "text": "Bệnh nhân được chẩn đoán u não sau khi đã xuất hiện cơn co giật trước đó. Quyết định dùng thuốc chống động kinh nào đúng theo barem?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 1,
+   "explanation": "Barem nêu không nên dùng thuốc dự phòng chống động kinh ở bệnh nhân mới chẩn đoán u não chưa co giật; thuốc chống động kinh được chỉ định cho bệnh nhân đã có cơn co giật trước khi chẩn đoán, nhóm chiếm 20–40% bệnh nhân.",
+   "id": "BY605-056",
+   "option_explanations": [
+    "Sai: cả hai quyết định đều ngược barem cho từng bệnh nhân.",
+    "Sai: bệnh nhân thứ nhất mới chẩn đoán, chưa co giật nên không dùng thuốc dự phòng.",
+    "Đúng: bệnh nhân thứ nhất không dùng dự phòng; bệnh nhân thứ hai đã co giật nên được chỉ định thuốc.",
+    "Sai: bệnh nhân thứ hai đã có cơn co giật trước chẩn đoán nên được chỉ định thuốc chống động kinh."
+   ],
+   "options": [
+    "Bệnh nhân thứ nhất dùng dự phòng ngay; bệnh nhân thứ hai không dùng thuốc chống động kinh",
+    "Bệnh nhân thứ nhất dùng dự phòng ngay; bệnh nhân thứ hai dùng thuốc chống động kinh",
+    "Bệnh nhân thứ nhất không dùng dự phòng; bệnh nhân thứ hai dùng thuốc chống động kinh",
+    "Bệnh nhân thứ nhất không dùng dự phòng; bệnh nhân thứ hai không dùng thuốc chống động kinh"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — dự phòng cơn động kinh",
+   "subtopic": "Không dự phòng động kinh khi mới chẩn đoán",
+   "text": "Bệnh nhân thứ nhất mới được chẩn đoán u não, chưa từng co giật và chưa phẫu thuật mở sọ; bệnh nhân thứ hai đã có cơn co giật trước khi được chẩn đoán u não. Cặp quyết định dùng thuốc chống động kinh nào đúng theo barem?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Ở bệnh nhân u não đã trải qua phẫu thuật mở sọ, thuốc chống động kinh có thể sử dụng để dự phòng, và nếu không có cơn động kinh thì nên giảm thuốc từ 1 tuần sau phẫu thuật.",
+   "id": "BY605-057",
+   "option_explanations": [
+    "Sai: 3 tháng muộn hơn mốc 1 tuần theo barem.",
+    "Sai: barem mốc giảm thuốc là từ 1 tuần sau phẫu thuật, không phải ngay ngày đầu.",
+    "Đúng: không có cơn động kinh sau mở sọ thì giảm thuốc từ 1 tuần sau phẫu thuật.",
+    "Sai: 1 tháng muộn hơn mốc 1 tuần theo barem."
+   ],
+   "options": [
+    "Từ 3 tháng sau phẫu thuật mở sọ của bệnh nhân",
+    "Ngay trong ngày đầu tiên sau phẫu thuật mở sọ",
+    "Từ 1 tuần sau phẫu thuật mở sọ của bệnh nhân",
+    "Từ 1 tháng sau phẫu thuật mở sọ của bệnh nhân"
+   ],
+   "source": "Barem §4.1 Điều trị triệu chứng — dự phòng sau phẫu thuật mở sọ",
+   "subtopic": "Giảm thuốc chống động kinh sau mở sọ",
+   "text": "Bệnh nhân u não đã phẫu thuật mở sọ và đang dùng thuốc chống động kinh dự phòng, hậu phẫu không xuất hiện cơn động kinh. Thời điểm bắt đầu giảm thuốc nào đúng theo barem?",
+   "topic": "Điều trị triệu chứng",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 2,
+   "difficulty": 3,
+   "explanation": "Chỉ định phẫu thuật phụ thuộc vị trí khối u phải dễ tiếp cận và loại bỏ; các yếu tố quan trọng khác là kích thước, sự phát triển của khối u, có hay không giãn não thất, tình trạng chức năng và chất lượng cuộc sống theo thang điểm Karnofsky, cùng tuổi bệnh nhân.",
+   "id": "BY605-058",
+   "option_explanations": [
+    "Sai: nhóm này thiếu yếu tố có hay không giãn não thất.",
+    "Sai: nhóm này thiếu tình trạng chức năng và chất lượng sống theo thang điểm Karnofsky.",
+    "Đúng: xét vị trí dễ tiếp cận, kích thước, sự phát triển u, giãn não thất, Karnofsky và tuổi.",
+    "Sai: nhóm này thiếu tuổi bệnh nhân, một yếu tố barem yêu cầu xem xét."
+   ],
+   "options": [
+    "Vị trí tiếp cận, kích thước, sự phát triển u, Karnofsky, tuổi, mô bệnh học",
+    "Vị trí tiếp cận, kích thước, sự phát triển u, giãn não thất, tuổi, mô bệnh học",
+    "Vị trí tiếp cận, kích thước, sự phát triển u, giãn não thất, Karnofsky, tuổi",
+    "Vị trí tiếp cận, kích thước, sự phát triển u, giãn não thất, Karnofsky, mô bệnh học"
+   ],
+   "source": "Barem §4.2 Phẫu thuật — chỉ định",
+   "subtopic": "Yếu tố quyết định chỉ định phẫu thuật",
+   "text": "Hai bệnh nhân u não có kích thước u tương tự, một người u ở vị trí dễ tiếp cận, chức năng và chất lượng sống còn tốt; người còn lại u khó tiếp cận, chức năng kém và tuổi cao. Nhóm yếu tố nào phải được xét khi đánh giá chỉ định phẫu thuật theo barem?",
+   "topic": "Phẫu thuật, xạ trị & hóa trị",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Understand",
+   "correct": 0,
+   "difficulty": 2,
+   "explanation": "Mục đích phẫu thuật là loại bỏ khối u càng nhiều càng tốt mà không làm giảm chức năng thần kinh, để giải phóng chèn ép, giảm áp lực nội sọ, xác định mô bệnh học khối u và nâng cao chất lượng cuộc sống. Kéo dài thời gian sống là vai trò barem nêu cho xạ trị phối hợp sau phẫu thuật u ác tính.",
+   "id": "BY605-059",
+   "option_explanations": [
+    "Đúng: lấy u tối đa giữ chức năng, giải phóng chèn ép, giảm áp lực sọ, mô bệnh học và chất lượng sống.",
+    "Sai: tổ hợp này thiếu nâng cao chất lượng cuộc sống, một mục đích phẫu thuật theo barem.",
+    "Sai: tổ hợp này thiếu xác định mô bệnh học khối u, một mục đích phẫu thuật theo barem.",
+    "Sai: tổ hợp này thiếu giảm áp lực nội sọ, một mục đích phẫu thuật theo barem."
+   ],
+   "options": [
+    "Lấy u tối đa giữ chức năng, giải phóng chèn ép, giảm áp lực sọ, mô bệnh học, chất lượng sống",
+    "Lấy u tối đa giữ chức năng, giải phóng chèn ép, giảm áp lực sọ, mô bệnh học, kéo dài thời gian sống",
+    "Lấy u tối đa giữ chức năng, giải phóng chèn ép, giảm áp lực sọ, chất lượng sống, kéo dài thời gian sống",
+    "Lấy u tối đa giữ chức năng, giải phóng chèn ép, mô bệnh học, chất lượng sống, kéo dài thời gian sống"
+   ],
+   "source": "Barem §4.2 Phẫu thuật — mục đích",
+   "subtopic": "Mục đích phẫu thuật u não",
+   "text": "Bệnh nhân u não có chèn ép tổ chức xung quanh và tăng áp lực nội sọ được cân nhắc phẫu thuật. Tổ hợp mục đích phẫu thuật nào đúng theo barem cho bệnh nhân này?",
+   "topic": "Phẫu thuật, xạ trị & hóa trị",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 0,
+   "difficulty": 3,
+   "explanation": "Sinh thiết định vị nhằm chẩn đoán mô bệnh học ở bệnh nhân mà mổ mở cắt bỏ u không phải lựa chọn đầu tiên, gồm tổn thương ở vùng não quan trọng như hạch nền, thân não, vỏ não vận động hoặc ngôn ngữ; kết quả giúp lựa chọn điều trị tiếp theo.",
+   "id": "BY605-060",
+   "option_explanations": [
+    "Đúng: sinh thiết định vị chẩn đoán mô bệnh học khi mổ mở cắt u không phải lựa chọn đầu tiên.",
+    "Sai: hóa trị hỗ trợ sau phẫu thuật và xạ trị là vai trò ở đa số u khác, chưa thay được chẩn đoán mô bệnh học.",
+    "Sai: tổn thương hạch nền thuộc vùng não quan trọng, mổ mở cắt u không phải lựa chọn đầu tiên.",
+    "Sai: xạ trị dành cho một số loại u, u nhỏ ở sâu không mổ được và u nhạy tia; bệnh nhân này cần mô bệnh học trước."
+   ],
+   "options": [
+    "Sinh thiết định vị để chẩn đoán mô bệnh học của khối u",
+    "Hóa trị hỗ trợ sau phẫu thuật và xạ trị cho khối u",
+    "Mổ mở lấy u tối đa, giữ chức năng thần kinh của bệnh nhân",
+    "Xạ trị cho khối u nhỏ ở sâu, nhạy cảm với tia xạ"
+   ],
+   "source": "Barem §4.2 Phẫu thuật — sinh thiết định vị",
+   "subtopic": "Sinh thiết định vị ở vùng não quan trọng",
+   "text": "Bệnh nhân có tổn thương ở hạch nền, mổ mở cắt bỏ u không phải lựa chọn đầu tiên, nhưng vẫn cần chẩn đoán mô bệnh học để chọn điều trị tiếp theo. Phương pháp nào phù hợp theo barem cho bệnh nhân này?",
+   "topic": "Phẫu thuật, xạ trị & hóa trị",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 2,
+   "difficulty": 2,
+   "explanation": "Xạ trị áp dụng cho một số loại u não, các u não nhỏ ở sâu không có khả năng phẫu thuật, và các loại u nhạy cảm với tia xạ. Xạ trị phối hợp sau phẫu thuật là tình huống u ác tính đã mổ; hóa trị đơn thuần là tình huống u lympho nguyên phát hệ thần kinh trung ương.",
+   "id": "BY605-061",
+   "option_explanations": [
+    "Sai: xạ trị phối hợp sau phẫu thuật dành cho u ác tính đã mổ, bệnh nhân này không mổ được.",
+    "Sai: hóa trị đơn thuần là trường hợp ít gặp như u lympho nguyên phát hệ thần kinh trung ương.",
+    "Đúng: xạ trị áp dụng cho u nhỏ ở sâu không mổ được và u nhạy cảm với tia xạ.",
+    "Sai: khối u ở sâu, không có khả năng phẫu thuật trong tình huống này."
+   ],
+   "options": [
+    "Xạ trị phối hợp sau phẫu thuật cắt bỏ khối u ác tính",
+    "Hóa trị đơn thuần bằng thuốc độc tế bào diệt tế bào chia nhanh",
+    "Xạ trị cho khối u không phẫu thuật được này",
+    "Phẫu thuật lấy u tối đa, giữ chức năng thần kinh của bệnh nhân"
+   ],
+   "source": "Barem §4.3 Xạ trị",
+   "subtopic": "Chỉ định xạ trị u nhỏ ở sâu",
+   "text": "Bệnh nhân có khối u não kích thước nhỏ nằm sâu trong nhu mô, không có khả năng phẫu thuật, và loại u thuộc nhóm nhạy cảm với tia xạ. Phương pháp điều trị nào phù hợp theo barem cho bệnh nhân này?",
+   "topic": "Phẫu thuật, xạ trị & hóa trị",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Barem nêu xạ trị điều trị phối hợp sau phẫu thuật u não ác tính giúp kéo dài thời gian sống. Giảm phù, đau, buồn nôn và cải thiện ngon miệng là vai trò của dexamethasone; giải phóng chèn ép, giảm áp lực sọ và mô bệnh học là mục đích phẫu thuật.",
+   "id": "BY605-062",
+   "option_explanations": [
+    "Sai: giảm phù quanh u, đau, buồn nôn và cải thiện ngon miệng là vai trò của dexamethasone.",
+    "Đúng: xạ trị phối hợp sau phẫu thuật u não ác tính giúp kéo dài thời gian sống.",
+    "Sai: giải phóng chèn ép, giảm áp lực sọ và xác định mô bệnh học là mục đích phẫu thuật.",
+    "Sai: dự phòng cơn động kinh sau mở sọ là vai trò của thuốc chống động kinh."
+   ],
+   "options": [
+    "Giảm phù quanh u, đau đầu, buồn nôn và cải thiện ngon miệng",
+    "Kéo dài thời gian sống cho bệnh nhân u não ác tính này",
+    "Giải phóng chèn ép, giảm áp lực sọ và xác định mô bệnh học",
+    "Dự phòng cơn động kinh trong giai đoạn sau phẫu thuật mở sọ"
+   ],
+   "source": "Barem §4.3 Xạ trị — phối hợp sau phẫu thuật",
+   "subtopic": "Xạ trị phối hợp sau phẫu thuật u ác tính",
+   "text": "Bệnh nhân u não ác tính đã được phẫu thuật cắt u và đang cân nhắc xạ trị phối hợp tiếp theo. Vai trò của xạ trị phối hợp sau phẫu thuật trong trường hợp này là gì?",
+   "topic": "Phẫu thuật, xạ trị & hóa trị",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Apply",
+   "correct": 1,
+   "difficulty": 1,
+   "explanation": "Hóa trị dùng thuốc gây độc tế bào, diệt các tế bào đang phân chia nhanh. Một số ít u hệ thần kinh trung ương đáp ứng với hóa trị đơn thuần, chẳng hạn u lympho nguyên phát hệ thần kinh trung ương; hóa trị hỗ trợ sau phẫu thuật và xạ trị là quy tắc cho đa số u khác.",
+   "id": "BY605-063",
+   "option_explanations": [
+    "Sai: sinh thiết định vị là thủ thuật chẩn đoán mô bệnh học khi mổ mở không phải lựa chọn đầu tiên, không phải bước bắt buộc trước hóa trị của u lympho nguyên phát theo barem.",
+    "Đúng: u lympho nguyên phát hệ thần kinh trung ương là ví dụ đáp ứng hóa trị đơn thuần.",
+    "Sai: barem xếp u lympho nguyên phát hệ thần kinh trung ương vào nhóm ít trường hợp đáp ứng hóa trị đơn thuần, không mô tả phác đồ hóa trị đồng thời xạ trị cho nhóm này.",
+    "Sai: hóa trị hỗ trợ sau phẫu thuật và xạ trị là vai trò ở đa số u thần kinh trung ương khác."
+   ],
+   "options": [
+    "Hóa trị sau sinh thiết định vị, trước phẫu thuật cắt u",
+    "Hóa trị đơn thuần bằng thuốc độc tế bào diệt tế bào chia nhanh",
+    "Hóa trị phối hợp đồng thời với xạ trị cho khối u này",
+    "Hóa trị hỗ trợ sau phẫu thuật và xạ trị cho khối u này"
+   ],
+   "source": "Barem §4.4 Hóa trị",
+   "subtopic": "Hóa trị đơn thuần u lympho nguyên phát",
+   "text": "Bệnh nhân được chẩn đoán u lympho nguyên phát hệ thần kinh trung ương. Kế hoạch hóa trị nào đúng theo barem cho bệnh nhân này?",
+   "topic": "Phẫu thuật, xạ trị & hóa trị",
+   "type": "vignette"
+  },
+  {
+   "bloom": "Analyze",
+   "correct": 1,
+   "difficulty": 2,
+   "explanation": "Ngoài một số ít trường hợp đáp ứng hóa trị đơn thuần như u lympho nguyên phát hệ thần kinh trung ương, đa số u thần kinh trung ương khác hóa trị chỉ là phương pháp hỗ trợ sau phẫu thuật và xạ trị.",
+   "id": "BY605-064",
+   "option_explanations": [
+    "Sai: barem không nêu hóa trị trước phẫu thuật để thu nhỏ u cho đa số u thần kinh trung ương; vai trò nêu là hỗ trợ sau phẫu thuật và xạ trị.",
+    "Đúng: đa số u thần kinh trung ương khác, hóa trị hỗ trợ sau phẫu thuật và xạ trị.",
+    "Sai: hóa trị đơn thuần chỉ đúng với một số ít trường hợp như u lympho nguyên phát.",
+    "Sai: barem chỉ nêu vai trò hỗ trợ sau phẫu thuật và xạ trị cho đa số u thần kinh trung ương, không mô tả hóa trị đồng thời xạ trị cho nhóm này."
+   ],
+   "options": [
+    "Hóa trị trước phẫu thuật để thu nhỏ khối u này",
+    "Hóa trị hỗ trợ sau phẫu thuật và xạ trị cho khối u này",
+    "Hóa trị đơn thuần bằng thuốc độc tế bào diệt tế bào chia nhanh",
+    "Hóa trị phối hợp đồng thời với xạ trị cho khối u này"
+   ],
+   "source": "Barem §4.4 Hóa trị",
+   "subtopic": "Hóa trị hỗ trợ ở đa số u thần kinh trung ương",
+   "text": "Bệnh nhân có u thần kinh trung ương không thuộc nhóm ít trường hợp đáp ứng hóa trị đơn thuần như u lympho nguyên phát. Vai trò của hóa trị trong kế hoạch điều trị của bệnh nhân này là gì?",
+   "topic": "Phẫu thuật, xạ trị & hóa trị",
+   "type": "vignette"
+  }
+ ]
+}

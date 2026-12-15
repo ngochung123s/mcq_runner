@@ -1,0 +1,1932 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_baremy6_04_gay_mam_chay",
+  "lesson": "CT-26",
+  "group": "Ngoại khoa",
+  "title": "Barem Y6 Chấn thương 04: Gãy mâm chày",
+  "description": "Bank MCQ SBA 4 lựa chọn từ barem gốc Y6 Chấn thương bài 04 Gãy mâm chày (80 câu, coverage 100% inventory). Key theo chữ barem; phân loại Schatzker/Hohl theo định nghĩa trong barem.",
+  "updated": "2026-12-15T10:24:53+07:00",
+  "questions": [
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.1, mâm chày là phần đầu trên của xương chày, hình khối vuông, rộng bề ngang, mặt trên tiếp xúc với hai lồi cầu đùi; nhìn từ trên xuống, hai mâm chày không cân xứng nhau cả về hình dáng và độ lõm.",
+      "id": "BY604-001",
+      "option_explanations": [
+        "Sai: lồi cầu đùi nằm ở đầu dưới xương đùi và tiếp xúc với mâm chày từ phía trên, không phải khối ở đầu trên xương chày.",
+        "Đúng: mô tả khối vuông rộng ngang ở đầu trên xương chày, mặt trên tiếp xúc hai lồi cầu đùi, đúng định nghĩa mâm chày ở §II.1.",
+        "Sai: lồi củ chày nằm ở mặt trước đầu trên xương chày, không phải diện khớp tiếp xúc với hai lồi cầu đùi.",
+        "Sai: chỏm xương mác là đầu trên xương mác, không tạo mặt khớp đỡ hai lồi cầu đùi."
+      ],
+      "options": [
+        "Lồi cầu đùi ở đầu dưới xương đùi",
+        "Mâm chày ở đầu trên xương chày",
+        "Lồi củ chày ở mặt trước xương chày",
+        "Chỏm xương mác ở đầu trên xương mác"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Định nghĩa và hình thái mâm chày",
+      "text": "Một bệnh nhân chấn thương gối có phim cho thấy tổn thương ở khối xương vuông, rộng bề ngang tại đầu trên xương chày; mặt trên của khối này tiếp xúc với hai lồi cầu đùi và hai diện khớp không cân xứng nhau về hình dáng lẫn độ lõm. Cấu trúc bị tổn thương là cấu trúc nào?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.1, ở giữa hai mâm chày có gai chày trước và gai chày sau; gai chày chia khoang giữa hai mâm chày thành diện trước gai chày và diện sau gai chày.",
+      "id": "BY604-002",
+      "option_explanations": [
+        "Sai: lồi cầu trong và lồi cầu ngoài thuộc xương đùi, không phải hai diện ở khoang giữa hai mâm chày.",
+        "Đúng: gai chày chia khoang giữa hai mâm thành diện trước gai chày và diện sau gai chày theo §II.1.",
+        "Sai: barem không chia khoang giữa hai mâm chày thành diện khớp trên và diện khớp dưới.",
+        "Sai: mâm trong và mâm ngoài là hai diện khớp hai bên, không phải hai diện do gai chày chia ra ở khoang giữa."
+      ],
+      "options": [
+        "Diện lồi cầu trong và diện lồi cầu ngoài",
+        "Diện trước gai chày và diện sau gai chày",
+        "Diện khớp trên và diện khớp dưới",
+        "Diện mâm trong và diện mâm ngoài"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Gai chày và diện trước/sau gai",
+      "text": "Nhìn mâm chày từ trên xuống, phần nhô lên ở giữa hai mâm chày chia khoang giữa hai mâm thành hai diện nào?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.1, diện trước gai chày có dây chằng chéo trước bám, còn diện sau gai chày có dây chằng chéo sau bám.",
+      "id": "BY604-003",
+      "option_explanations": [
+        "Sai: dây chằng bên trong không bám tại diện trước gai chày theo mô tả giải phẫu của barem.",
+        "Đúng: diện trước gai chày là nơi dây chằng chéo trước bám theo §II.1.",
+        "Sai: dây chằng chéo sau bám ở diện sau gai chày, là diện còn nguyên trong ca này.",
+        "Sai: dây chằng bên ngoài không bám tại diện trước gai chày theo mô tả giải phẫu của barem."
+      ],
+      "options": [
+        "Dây chằng bên trong",
+        "Dây chằng chéo trước",
+        "Dây chằng chéo sau",
+        "Dây chằng bên ngoài"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Điểm bám dây chằng chéo tại diện gai",
+      "text": "Một bệnh nhân chấn thương gối được ghi nhận bong mảnh xương tại diện trước gai chày, trong khi diện sau gai chày còn nguyên. Dây chằng nào có điểm bám tại diện bị bong này?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.1, diện gai chày hay bị tổn thương trong chấn thương khớp gối, thường gặp nhất là bong điểm bám dây chằng chéo.",
+      "id": "BY604-004",
+      "option_explanations": [
+        "Đúng: barem §II.1 nêu tổn thương diện gai chày thường gặp nhất là bong điểm bám dây chằng chéo.",
+        "Sai: đứt thân dây chằng bên là tổn thương dây chằng bên, không phải dạng thường gặp nhất tại diện gai chày.",
+        "Sai: gãy chỏm xương mác có thể kèm theo một số gãy mâm chày nhưng không phải tổn thương thường gặp nhất của diện gai.",
+        "Sai: rách sụn chêm không được barem nêu là dạng tổn thương thường gặp nhất tại diện gai chày."
+      ],
+      "options": [
+        "Bong điểm bám dây chằng chéo",
+        "Đứt thân dây chằng bên gối",
+        "Gãy chỏm xương mác kèm theo",
+        "Rách sụn chêm trong kèm theo"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Tổn thương diện gai chày",
+      "text": "Một bệnh nhân chấn thương khớp gối được xác định có tổn thương tại diện gai chày. Dạng tổn thương thường gặp nhất tại vị trí này là dạng nào?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.1, các bè xương ở phía ngoài xếp đứng dọc, đi dần vào trung tâm các bè xương xếp uốn theo hình vòm và phía trên có thêm các bè xương đan ngang; cách sắp xếp này tăng khả năng chịu lực tỳ nén.",
+      "id": "BY604-005",
+      "option_explanations": [
+        "Sai: bè trung tâm uốn theo hình vòm và bè phía trên đan ngang, không phải ngược lại.",
+        "Đúng: ngoài đứng dọc, trung tâm uốn vòm, trên đan ngang là đúng thứ tự sắp xếp bè xương ở §II.1.",
+        "Sai: bè ngoài không đan ngang và bè trên không uốn vòm; thứ tự này đảo ngược mô tả ở §II.1.",
+        "Sai: bè ngoài không uốn vòm, bè trung tâm không đan ngang và bè trên không đứng dọc theo barem."
+      ],
+      "options": [
+        "Ngoài đứng dọc, trung tâm đan ngang, trên uốn vòm",
+        "Ngoài đứng dọc, trung tâm uốn vòm, trên đan ngang",
+        "Ngoài đan ngang, trung tâm đứng dọc, trên uốn vòm",
+        "Ngoài uốn vòm, trung tâm đan ngang, trên đứng dọc"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Cấu trúc bè xương xốp đầu trên xương chày",
+      "text": "Đầu trên xương chày là tổ chức xương xốp gồm nhiều bè xương sắp xếp đặc biệt để tăng khả năng chịu lực tỳ nén. Cách sắp xếp bè xương nào đúng với mô tả này?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.1, gãy mâm chày do tai nạn giao thông chiếm 60–80%, và mâm chày ngoài thường bị tổn thương với tỉ lệ 55–70%.",
+      "id": "BY604-006",
+      "option_explanations": [
+        "Sai: 20–30% là tỉ lệ tổn thương dây chằng kèm theo và 30% là tỉ lệ đau hay lỏng lẻo khi di chuyển, không phải cặp tỉ lệ được hỏi.",
+        "Sai: 30% là tỉ lệ đau hay lỏng lẻo khi di chuyển; chỉ số thứ hai đúng cho mâm ngoài nhưng số thứ nhất không phải tỉ lệ do tai nạn giao thông.",
+        "Sai: hai khoảng này bị đảo vị trí, vì 55–70% là tỉ lệ mâm ngoài tổn thương còn 60–80% là tỉ lệ do tai nạn giao thông.",
+        "Đúng: tai nạn giao thông chiếm 60–80% và mâm chày ngoài tổn thương 55–70% theo §II.1."
+      ],
+      "options": [
+        "20–30% và 30%",
+        "30% và 55–70%",
+        "55–70% và 60–80%",
+        "60–80% và 55–70%"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Dịch tễ nguyên nhân và vị trí mâm tổn thương",
+      "text": "Theo barem, gãy mâm chày chủ yếu do tai nạn giao thông và mâm chày ngoài là mâm thường bị tổn thương nhất. Cặp tỉ lệ nào tương ứng lần lượt với hai nhận định trên?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.1, tổn thương thường gặp là mặt khớp tách ra hoặc xẹp xuống một phần (trước, sau, giữa) hay toàn phần mâm chày; hậu quả là khớp bị đau hay lỏng lẻo khi di chuyển với tỉ lệ 30%.",
+      "id": "BY604-007",
+      "option_explanations": [
+        "Sai: 60–80% là tỉ lệ gãy mâm chày do tai nạn giao thông.",
+        "Sai: 55–70% là tỉ lệ mâm chày ngoài thường bị tổn thương.",
+        "Đúng: barem §II.1 ghi hậu quả đau hay lỏng lẻo khi di chuyển là 30%.",
+        "Sai: 20–30% là tỉ lệ tổn thương dây chằng thường kèm theo, không phải tỉ lệ đau hay lỏng lẻo khi di chuyển."
+      ],
+      "options": [
+        "Chiếm khoảng 60–80% số ca",
+        "Chiếm khoảng 55–70% số ca",
+        "Chiếm khoảng 30% số ca",
+        "Chiếm khoảng 20–30% số ca"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Tổn thương mặt khớp và hậu quả lỏng lẻo",
+      "text": "Một bệnh nhân gãy mâm chày có mặt khớp xẹp xuống một phần ở phía sau. Theo barem, hậu quả khớp bị đau hay lỏng lẻo khi di chuyển gặp với tỉ lệ nào?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.1, tổn thương dây chằng thường kèm theo gãy mâm chày với tỉ lệ 20–30%.",
+      "id": "BY604-008",
+      "option_explanations": [
+        "Đúng: barem §II.1 ghi tổn thương dây chằng thường kèm theo chiếm 20–30%.",
+        "Sai: 55–70% là tỉ lệ mâm chày ngoài thường bị tổn thương.",
+        "Sai: 60–80% là tỉ lệ gãy mâm chày do tai nạn giao thông.",
+        "Sai: 30% là tỉ lệ khớp bị đau hay lỏng lẻo khi di chuyển."
+      ],
+      "options": [
+        "Chiếm khoảng 20–30% số ca",
+        "Chiếm khoảng 55–70% số ca",
+        "Chiếm khoảng 60–80% số ca",
+        "Chiếm khoảng 30% số ca"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Tổn thương dây chằng kèm theo",
+      "text": "Một bệnh nhân gãy mâm chày ngoài sau tai nạn giao thông được khám thêm các dấu hiệu tổn thương dây chằng kèm theo. Theo barem, tổn thương dây chằng kèm theo gặp với tỉ lệ nào?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.1, gãy mâm chày là gãy xương phạm khớp nên điều trị đòi hỏi phục hồi hoàn hảo về mặt giải phẫu nhằm tránh thoái hóa khớp gối ảnh hưởng lâu dài đến chức năng khớp gối; trục chi, cố định vững và vận động sớm đều cần thiết nhưng không thay thế yêu cầu này.",
+      "id": "BY604-009",
+      "option_explanations": [
+        "Sai: vận động sớm khớp gối là mục tiêu cần thiết nhưng không phải ưu tiên hàng đầu khi diện khớp còn lệch.",
+        "Đúng: gãy phạm khớp đòi hỏi phục hồi hoàn hảo giải phẫu diện khớp để tránh thoái hóa khớp gối lâu dài theo §II.1.",
+        "Sai: phục hồi trục chi là mục tiêu cần thiết nhưng chưa đủ, vì diện khớp còn lệch vẫn đe dọa thoái hóa khớp gối lâu dài.",
+        "Sai: cố định vững ổ gãy là mục tiêu cần thiết nhưng không thay thế yêu cầu phục hồi hoàn hảo giải phẫu diện khớp của gãy phạm khớp."
+      ],
+      "options": [
+        "Vận động sớm khớp gối sau cố định",
+        "Phục hồi hoàn hảo giải phẫu diện khớp",
+        "Phục hồi trục chi thẳng hàng sinh lý",
+        "Cố định ổ gãy vững chắc tại chỗ"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.1",
+      "subtopic": "Nguyên tắc phục hồi diện khớp phạm khớp",
+      "text": "Một bệnh nhân gãy mâm chày phạm khớp, diện khớp còn lệch sau nắn. Mục tiêu điều trị nào cần được ưu tiên hàng đầu ở bệnh nhân này?",
+      "topic": "Giải phẫu và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.2.1, nguyên nhân gãy mâm chày gồm chấn thương (tai nạn giao thông – lao động – sinh hoạt) và bệnh lý (u xương, lao xương, loãng xương); ổ phá hủy xương kèm áp xe lạnh phân định nguyên nhân lao xương trong nhóm bệnh lý.",
+      "id": "BY604-010",
+      "option_explanations": [
+        "Sai: tai nạn giao thông thuộc nhóm chấn thương ở §II.2.1, trong khi bệnh nhân gãy sau lực nhẹ và không có tai nạn đáng kể.",
+        "Sai: loãng xương cũng thuộc nhóm bệnh lý ở §II.2.1 nhưng là tình trạng thưa xương toàn thân, không giải thích ổ phá hủy xương kèm áp xe lạnh.",
+        "Sai: u xương cũng thuộc nhóm bệnh lý ở §II.2.1 nhưng không giải thích ổ phá hủy xương kèm áp xe lạnh.",
+        "Đúng: ổ phá hủy xương kèm áp xe lạnh hướng tới lao xương, thuộc nhóm nguyên nhân bệnh lý ở §II.2.1."
+      ],
+      "options": [
+        "Tai nạn giao thông trực tiếp",
+        "Loãng xương toàn thân nặng",
+        "U xương tại đầu xương chày",
+        "Lao xương quanh khớp gối"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.2.1",
+      "subtopic": "Nguyên nhân bệnh lý",
+      "text": "Một bệnh nhân gãy mâm chày sau lực tác động nhẹ; phim thấy ổ phá hủy xương quanh gối kèm áp xe lạnh và bệnh nhân không có tai nạn đáng kể. Nguyên nhân gãy ở bệnh nhân này là nguyên nhân nào?",
+      "topic": "Nguyên nhân và cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.2.2, chấn thương gián tiếp là lực ép dọc theo trục của xương khi chân ở tư thế dạng hoặc khép làm gãy mâm chày ngoài và mâm chày trong; chấn thương trực tiếp là lực tác động trực tiếp vào đầu trên xương chày.",
+      "id": "BY604-011",
+      "option_explanations": [
+        "Sai: cơ chế trực tiếp đòi hỏi lực tác động trực tiếp vào đầu trên xương chày, điều không có trong ca này.",
+        "Đúng: lực ép dọc trục khi chân dạng, không có đập trực tiếp, đúng cơ chế gián tiếp ở §II.2.2.",
+        "Sai: u xương là nguyên nhân bệnh lý ở §II.2.1, không phải cơ chế truyền lực được mô tả trong ca này.",
+        "Sai: loãng xương là nguyên nhân bệnh lý ở §II.2.1, không phải cơ chế ép dọc trục khi chân dạng."
+      ],
+      "options": [
+        "Trực tiếp vào đầu trên xương chày",
+        "Gián tiếp, ép dọc trục chân dạng",
+        "Bệnh lý do u xương làm yếu xương",
+        "Bệnh lý do loãng xương làm yếu xương"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.2.2",
+      "subtopic": "Cơ chế gián tiếp ép dọc trục",
+      "text": "Một bệnh nhân ngã với chân ở tư thế dạng, lực ép dọc theo trục xương truyền lên gối và gây gãy mâm chày, không có vật đập trực tiếp vào đầu trên xương chày. Cơ chế gãy ở bệnh nhân này là cơ chế nào?",
+      "topic": "Nguyên nhân và cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.3.1, đường gãy có thể đi từ ngoài vào trong trong gãy mâm chày ngoài, hoặc từ trong ra ngoài trong gãy mâm chày trong; đường gãy phần sau chếch từ sau ra trước và từ dưới lên trên là dạng khác.",
+      "id": "BY604-012",
+      "option_explanations": [
+        "Sai: đường qua cả hai mâm thuộc gãy hai mâm chày, trong khi ca này chỉ gãy mâm ngoài.",
+        "Sai: đường gãy từ trong ra ngoài là hướng của gãy mâm chày trong.",
+        "Đúng: gãy mâm chày ngoài có đường gãy đi từ ngoài vào trong theo §II.3.1.",
+        "Sai: đường chếch từ sau ra trước và từ dưới lên trên là đường gãy ở phần sau mâm chày, trong khi đường gãy chính của ca này không khu trú ở phần sau."
+      ],
+      "options": [
+        "Đi qua cả hai mâm chày",
+        "Đi từ trong ra ngoài",
+        "Đi từ ngoài vào trong",
+        "Chếch sau ra trước, dưới lên"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.3.1",
+      "subtopic": "Vị trí và hướng đường gãy",
+      "text": "Một bệnh nhân chỉ gãy mâm chày ngoài, mâm chày trong còn nguyên; đường gãy chính đi qua mâm chày ngoài và không khu trú ở phần sau mâm chày. Hướng đường gãy nào phù hợp với vị trí gãy này?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.3.1, gãy lún mâm chày do lực ép dọc theo trục của chi và có thể vừa gãy lún vừa toác mâm chày; vì vậy tổn thương phối hợp ngay tại cùng mâm chày ngoài đã lún là toác tách mảnh của chính mâm đó.",
+      "id": "BY604-013",
+      "option_explanations": [
+        "Sai: gãy bờ sau trong thuộc mâm chày trong, khác mâm chày ngoài đã lún trong ca này, và không phải phối hợp §II.3.1 nêu cho gãy lún cùng mâm.",
+        "Sai: gãy chỏm xương mác là tổn thương ở đầu trên xương mác cùng bên, không nằm tại mâm chày ngoài đã lún và không phải phối hợp §II.3.1 nêu cho gãy lún cùng mâm.",
+        "Đúng: barem §II.3.1 nêu có thể vừa gãy lún vừa toác mâm chày, tức toác tách mảnh phối hợp ngay tại mâm đã lún.",
+        "Sai: bong điểm bám dây chằng chéo xảy ra tại diện gai chày ở giữa hai mâm, không phải tổn thương phối hợp tại cùng mâm chày ngoài theo §II.3.1."
+      ],
+      "options": [
+        "Gãy bờ sau trong ở mâm chày trong",
+        "Gãy chỏm xương mác ở cùng bên đó",
+        "Toác tách mảnh ở cùng mâm chày đó",
+        "Bong điểm bám của dây chằng chéo"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.3.1",
+      "subtopic": "Gãy lún và gãy toác phối hợp",
+      "text": "Một bệnh nhân chịu lực ép dọc theo trục chi gây gãy lún mâm chày ngoài. Theo barem, tổn thương nào có thể phối hợp đồng thời ngay tại cùng mâm chày ngoài đó?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.3.2, tùy mức độ gãy mâm chày, phần mềm xung quanh có thể tổn thương kèm theo nhiều hay ít: dập nát mô mềm và các dây chằng, tổn thương mạch máu nuôi dưỡng và các dây thần kinh chi phối; ở gãy nặng phải đánh giá đủ các thành phần này.",
+      "id": "BY604-014",
+      "option_explanations": [
+        "Sai: sụn chêm không nằm trong danh sách phần mềm ở §II.3.2 và nhóm này thiếu thần kinh chi phối.",
+        "Đúng: §II.3.2 liệt kê đủ mô mềm, dây chằng, mạch máu nuôi dưỡng và dây thần kinh chi phối là các phần mềm có thể tổn thương kèm theo.",
+        "Sai: bao khớp không nằm trong danh sách phần mềm ở §II.3.2 và nhóm này thiếu mô mềm dập nát quanh ổ gãy.",
+        "Sai: bao khớp không nằm trong danh sách phần mềm ở §II.3.2 và nhóm này thiếu mạch máu nuôi dưỡng."
+      ],
+      "options": [
+        "Mô mềm, dây chằng, mạch nuôi, sụn chêm",
+        "Mô mềm, dây chằng, mạch nuôi, thần kinh",
+        "Bao khớp, dây chằng, mạch nuôi, thần kinh",
+        "Mô mềm, dây chằng, bao khớp, thần kinh"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.3.2",
+      "subtopic": "Tổn thương phần mềm quanh ổ gãy",
+      "text": "Một bệnh nhân gãy mâm chày mức độ nặng có vùng gối sưng nề nhiều, nghi tổn thương kèm theo quanh ổ gãy. Theo barem, nhóm cấu trúc phần mềm nào được nêu là có thể tổn thương kèm theo quanh ổ gãy?",
+      "topic": "Giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.1, phân loại AO loại A là gãy ngoài khớp, dưới mâm chày; loại B là gãy một mâm chày và loại C là gãy hai mâm chày.",
+      "id": "BY604-015",
+      "option_explanations": [
+        "Đúng: gãy ngoài khớp dưới mâm chày, mặt khớp còn nguyên, là loại A theo §II.4.1.",
+        "Sai: C1 là gãy hai mâm chày đơn thuần kèm gãy hành xương đơn giản, không phù hợp với mặt khớp còn nguyên.",
+        "Sai: B2 là gãy lún một mâm chày, không phải gãy ngoài khớp dưới mâm chày.",
+        "Sai: B1 là gãy toác một mâm chày, tức tổn thương phạm một mâm, không phải gãy ngoài khớp dưới mâm."
+      ],
+      "options": [
+        "Loại A",
+        "Loại C1",
+        "Loại B2",
+        "Loại B1"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.1",
+      "subtopic": "AO loại A ngoài khớp",
+      "text": "Một bệnh nhân gãy đầu trên xương chày ở vị trí dưới mâm chày, đường gãy ngoài khớp và mặt khớp mâm chày còn nguyên. Gãy này thuộc loại AO nào?",
+      "topic": "Phân loại AO",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.4.1, loại B là gãy một mâm chày, trong đó B1 là gãy toác một mâm chày, B2 là gãy lún một mâm chày và B3 là vừa toác vừa lún ở cùng một mâm chày.",
+      "id": "BY604-016",
+      "option_explanations": [
+        "Sai: loại A là gãy ngoài khớp dưới mâm chày, trong khi ca này gãy phạm một mâm chày.",
+        "Sai: B2 là gãy lún một mâm chày, nhưng mặt khớp ca này không bị lún.",
+        "Sai: B3 đòi hỏi vừa toác vừa lún ở cùng một mâm, trong khi ca này chỉ toác.",
+        "Đúng: toác một mâm chày, không lún, là B1 theo §II.4.1."
+      ],
+      "options": [
+        "Loại A",
+        "Loại B2",
+        "Loại B3",
+        "Loại B1"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.1",
+      "subtopic": "AO B1 toác một mâm",
+      "text": "Một bệnh nhân gãy một mâm chày với mảnh xương tách toác ra, mặt khớp không bị lún và mâm còn lại nguyên vẹn. Gãy này thuộc loại AO nào?",
+      "topic": "Phân loại AO",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.1, B2 là gãy lún một mâm chày; B1 là gãy toác một mâm chày và B3 là vừa toác vừa lún ở cùng một mâm chày.",
+      "id": "BY604-017",
+      "option_explanations": [
+        "Đúng: lún một mâm chày, không toác, là B2 theo §II.4.1.",
+        "Sai: B3 đòi hỏi vừa toác vừa lún ở cùng một mâm, trong khi ca này chỉ lún.",
+        "Sai: loại A là gãy ngoài khớp dưới mâm chày, trong khi ca này lún phạm một mâm chày.",
+        "Sai: B1 là gãy toác một mâm chày, nhưng ca này không có mảnh tách toác."
+      ],
+      "options": [
+        "Loại B2",
+        "Loại B3",
+        "Loại A",
+        "Loại B1"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.1",
+      "subtopic": "AO B2 lún một mâm",
+      "text": "Một bệnh nhân gãy một mâm chày với mặt khớp bị lún xuống, không có mảnh tách toác và mâm còn lại nguyên vẹn. Gãy này thuộc loại AO nào?",
+      "topic": "Phân loại AO",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.4.1, B3 là vừa toác vừa lún ở cùng một mâm chày; B1 chỉ toác một mâm và B2 chỉ lún một mâm.",
+      "id": "BY604-018",
+      "option_explanations": [
+        "Sai: loại A là gãy ngoài khớp dưới mâm chày, không phải gãy phạm một mâm chày.",
+        "Sai: B1 chỉ là gãy toác một mâm chày, bỏ sót thành phần lún cùng mâm trong ca này.",
+        "Đúng: vừa toác vừa lún ở cùng một mâm chày là B3 theo §II.4.1.",
+        "Sai: B2 chỉ là gãy lún một mâm chày, bỏ sót thành phần toác cùng mâm trong ca này."
+      ],
+      "options": [
+        "Loại A",
+        "Loại B1",
+        "Loại B3",
+        "Loại B2"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.1",
+      "subtopic": "AO B3 toác và lún cùng một mâm",
+      "text": "Một bệnh nhân gãy một mâm chày; cùng mâm đó vừa có mảnh tách toác vừa có vùng mặt khớp lún xuống, mâm còn lại nguyên vẹn. Gãy này thuộc loại AO nào?",
+      "topic": "Phân loại AO",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.1, loại C là gãy hai mâm chày; C1 là gãy hai mâm chày đơn thuần kèm theo gãy hành xương đơn giản, C2 kèm gãy hành xương nhiều mảnh và C3 là gãy hai mâm chày thành nhiều mảnh.",
+      "id": "BY604-019",
+      "option_explanations": [
+        "Sai: C2 đòi hỏi gãy hành xương nhiều mảnh, trong khi hành xương ca này gãy đơn giản.",
+        "Sai: C3 là gãy hai mâm chày thành nhiều mảnh, trong khi ca này không vỡ thành nhiều mảnh.",
+        "Sai: B3 là vừa toác vừa lún ở cùng một mâm chày, trong khi ca này gãy cả hai mâm.",
+        "Đúng: hai mâm đơn thuần kèm hành xương đơn giản là C1 theo §II.4.1."
+      ],
+      "options": [
+        "Loại C2",
+        "Loại C3",
+        "Loại B3",
+        "Loại C1"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.1",
+      "subtopic": "AO C1 hai mâm và hành xương đơn giản",
+      "text": "Một bệnh nhân gãy cả hai mâm chày theo kiểu đơn thuần, kèm theo gãy hành xương đơn giản, không vỡ thành nhiều mảnh. Gãy này thuộc loại AO nào?",
+      "topic": "Phân loại AO",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.4.1, C2 là gãy hai mâm chày kèm theo gãy hành xương nhiều mảnh; C1 kèm gãy hành xương đơn giản và C3 là gãy hai mâm chày thành nhiều mảnh.",
+      "id": "BY604-020",
+      "option_explanations": [
+        "Sai: C3 là gãy hai mâm chày thành nhiều mảnh, trong khi ca này nhiều mảnh ở hành xương chứ không phải ở hai mâm.",
+        "Sai: C1 kèm gãy hành xương đơn giản, trong khi hành xương ca này gãy nhiều mảnh.",
+        "Sai: B3 là vừa toác vừa lún ở cùng một mâm chày, trong khi ca này gãy cả hai mâm.",
+        "Đúng: hai mâm chày kèm hành xương nhiều mảnh là C2 theo §II.4.1."
+      ],
+      "options": [
+        "Loại C3",
+        "Loại C1",
+        "Loại B3",
+        "Loại C2"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.1",
+      "subtopic": "AO C2 hai mâm và hành xương nhiều mảnh",
+      "text": "Một bệnh nhân gãy cả hai mâm chày; hai mâm không vỡ thành nhiều mảnh nhưng phần hành xương kèm theo gãy thành nhiều mảnh. Gãy này thuộc loại AO nào?",
+      "topic": "Phân loại AO",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.4.1, AO loại C3 là gãy hai mâm chày thành nhiều mảnh; ở bệnh nhân này chính hai mâm vỡ nhiều mảnh, còn hành xương không vỡ nhiều mảnh.",
+      "id": "BY604-021",
+      "option_explanations": [
+        "Sai: AO loại C2 trong barem là gãy hai mâm kèm gãy hành xương nhiều mảnh, trong khi hành xương của bệnh nhân không vỡ nhiều mảnh.",
+        "Đúng: AO loại C3 trong barem là gãy hai mâm chày thành nhiều mảnh, đúng với hình ảnh CT của bệnh nhân.",
+        "Sai: AO loại C1 trong barem là gãy hai mâm đơn thuần kèm gãy hành xương đơn giản, không phải hai mâm vỡ nhiều mảnh.",
+        "Sai: AO loại B3 trong barem là vừa toác vừa lún ở cùng một mâm chày, không phải gãy cả hai mâm."
+      ],
+      "options": [
+        "AO loại C2",
+        "AO loại C3",
+        "AO loại C1",
+        "AO loại B3"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.1",
+      "subtopic": "AO loại C3",
+      "text": "Một bệnh nhân nam 42 tuổi bị tai nạn giao thông, đau và sưng gối phải. CT cho thấy cả hai mâm chày vỡ thành nhiều mảnh nhỏ, trong khi hành xương không vỡ thành nhiều mảnh. Theo phân loại AO trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại AO",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.2, Schatzker loại 1 là gãy một phần mâm chày ngoài, không thay đổi trục đùi–chày, đúng với tổn thương của bệnh nhân.",
+      "id": "BY604-022",
+      "option_explanations": [
+        "Đúng: Loại 1 trong barem là gãy một phần mâm chày ngoài và không thay đổi trục đùi–chày.",
+        "Sai: Loại 2 trong barem là gãy mâm chày ngoài có lệch trục đùi–chày, trong khi trục của bệnh nhân không thay đổi.",
+        "Sai: Loại 4 trong barem là gãy một mâm chày có di lệch hơn 2 mm, trong khi bệnh nhân chỉ di lệch 1 mm.",
+        "Sai: Loại 3 trong barem là gãy lún mâm chày, trong khi bệnh nhân không có lún mặt khớp."
+      ],
+      "options": [
+        "Schatzker loại 1",
+        "Schatzker loại 2",
+        "Schatzker loại 4",
+        "Schatzker loại 3"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.2",
+      "subtopic": "Schatzker loại 1 theo barem",
+      "text": "Một bệnh nhân nữ 35 tuổi ngã xe máy, đau gối trái. CT cho thấy gãy một phần mâm chày ngoài, di lệch 1 mm, không lún mặt khớp, trục đùi–chày không thay đổi và chỏm xương mác nguyên vẹn. Theo phân loại Schatzker trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Schatzker",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.2, Schatzker loại 2 là gãy mâm chày ngoài, lệch trục đùi–chày, có thể kèm gãy chỏm xương mác, đúng với bệnh nhân này.",
+      "id": "BY604-023",
+      "option_explanations": [
+        "Sai: Loại 1 trong barem không thay đổi trục đùi–chày, trong khi trục của bệnh nhân bị lệch.",
+        "Đúng: Loại 2 trong barem là gãy mâm chày ngoài, lệch trục đùi–chày và có thể kèm gãy chỏm xương mác.",
+        "Sai: Loại 4 trong barem là gãy một mâm chày có di lệch hơn 2 mm, trong khi bệnh nhân chỉ di lệch mặt khớp 1 mm.",
+        "Sai: Loại 3 trong barem là gãy lún mâm chày không thay đổi trục đùi–chày, trong khi bệnh nhân không lún và có lệch trục."
+      ],
+      "options": [
+        "Schatzker loại 1",
+        "Schatzker loại 2",
+        "Schatzker loại 4",
+        "Schatzker loại 3"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.2",
+      "subtopic": "Schatzker loại 2 theo barem",
+      "text": "Một bệnh nhân nam 48 tuổi bị tai nạn giao thông, gối phải sưng và biến dạng. CT cho thấy gãy mâm chày ngoài kèm gãy chỏm xương mác, trục đùi–chày bị lệch, di lệch mặt khớp 1 mm và không lún mặt khớp. Theo phân loại Schatzker trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Schatzker",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.2, Schatzker loại 3 là gãy lún mâm chày, không thay đổi trục đùi–chày, đúng với hình ảnh lún mặt khớp và trục không đổi của bệnh nhân.",
+      "id": "BY604-024",
+      "option_explanations": [
+        "Sai: Loại 4 trong barem là gãy một mâm chày có di lệch hơn 2 mm, trong khi mức lún của bệnh nhân là 1,5 mm.",
+        "Sai: Loại 2 trong barem là gãy mâm chày ngoài có lệch trục đùi–chày, trong khi trục của bệnh nhân không thay đổi.",
+        "Đúng: Loại 3 trong barem là gãy lún mâm chày và không thay đổi trục đùi–chày.",
+        "Sai: Loại 1 trong barem là gãy một phần mâm chày ngoài, trong khi tổn thương của bệnh nhân là lún mặt khớp."
+      ],
+      "options": [
+        "Schatzker loại 4",
+        "Schatzker loại 2",
+        "Schatzker loại 3",
+        "Schatzker loại 1"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.2",
+      "subtopic": "Schatzker loại 3 theo barem",
+      "text": "Một bệnh nhân nữ 56 tuổi ngã từ bậc thềm, đau gối phải. CT cho thấy mặt khớp một mâm chày bị lún 1,5 mm, không có mảnh tách một phần mâm ngoài và trục đùi–chày không thay đổi. Theo phân loại Schatzker trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Schatzker",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo định nghĩa trong barem §II.4.2, Schatzker loại 4 là gãy một mâm chày có di lệch hơn 2 mm; bệnh nhân gãy một mâm và di lệch 4 mm nên thuộc loại 4 theo barem.",
+      "id": "BY604-025",
+      "option_explanations": [
+        "Sai: Loại 5 trong barem là gãy hai mâm chày, trong khi mâm chày ngoài của bệnh nhân nguyên vẹn.",
+        "Sai: Loại 2 trong barem là gãy mâm chày ngoài có lệch trục đùi–chày, trong khi bệnh nhân gãy mâm trong và trục không thay đổi.",
+        "Đúng: Loại 4 trong barem là gãy một mâm chày có di lệch hơn 2 mm, đúng với mức di lệch 4 mm của bệnh nhân.",
+        "Sai: Loại 3 trong barem là gãy lún mâm chày, trong khi bệnh nhân không có lún mặt khớp."
+      ],
+      "options": [
+        "Schatzker loại 5",
+        "Schatzker loại 2",
+        "Schatzker loại 4",
+        "Schatzker loại 3"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.2",
+      "subtopic": "Schatzker loại 4 theo barem",
+      "text": "Một bệnh nhân nam 39 tuổi bị tai nạn lao động, đau gối trái. CT cho thấy gãy một mâm chày trong, di lệch 4 mm, không lún mặt khớp, trục đùi–chày không thay đổi, mâm chày ngoài nguyên vẹn và đường gãy không phạm thân xương chày. Theo phân loại Schatzker trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Schatzker",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.2, Schatzker loại 5 là gãy hai mâm chày, có hoặc không gãy chỏm xương mác, đúng với tổn thương của bệnh nhân.",
+      "id": "BY604-026",
+      "option_explanations": [
+        "Sai: Loại 4 trong barem là gãy một mâm chày có di lệch hơn 2 mm, trong khi bệnh nhân gãy cả hai mâm.",
+        "Sai: Loại 3 trong barem là gãy lún mâm chày không thay đổi trục đùi–chày, không mô tả gãy cả hai mâm kèm gãy chỏm xương mác.",
+        "Sai: Loại 2 trong barem là gãy mâm chày ngoài có lệch trục đùi–chày, không phải gãy cả hai mâm.",
+        "Đúng: Loại 5 trong barem là gãy hai mâm chày, có hoặc không gãy chỏm xương mác."
+      ],
+      "options": [
+        "Schatzker loại 4",
+        "Schatzker loại 3",
+        "Schatzker loại 2",
+        "Schatzker loại 5"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.2",
+      "subtopic": "Schatzker loại 5 theo barem",
+      "text": "Một bệnh nhân nữ 44 tuổi bị tai nạn giao thông, sưng đau gối phải. CT cho thấy gãy cả hai mâm chày kèm gãy chỏm xương mác, đường gãy không phạm thân xương chày và ổ gãy không vỡ thành nhiều mảnh. Theo phân loại Schatzker trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Schatzker",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.4.2, Schatzker loại 6 là gãy một hoặc hai mâm chày, có đường gãy phạm thân xương chày hoặc gãy nhiều mảnh; bệnh nhân gãy một mâm và đường gãy phạm thân nên thuộc loại 6.",
+      "id": "BY604-027",
+      "option_explanations": [
+        "Sai: Loại 4 trong barem là gãy một mâm chày có di lệch hơn 2 mm, trong khi bệnh nhân chỉ di lệch 1 mm.",
+        "Sai: Loại 5 trong barem là gãy hai mâm chày, trong khi mâm chày trong của bệnh nhân nguyên vẹn.",
+        "Sai: Loại 3 trong barem là gãy lún mâm chày, trong khi bệnh nhân không lún mặt khớp.",
+        "Đúng: Loại 6 trong barem gồm gãy một mâm chày có đường gãy phạm thân xương chày."
+      ],
+      "options": [
+        "Schatzker loại 4",
+        "Schatzker loại 5",
+        "Schatzker loại 3",
+        "Schatzker loại 6"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.2",
+      "subtopic": "Schatzker loại 6 theo barem",
+      "text": "Một bệnh nhân nam 51 tuổi bị tai nạn giao thông, đau gối trái. CT cho thấy gãy một mâm chày ngoài, di lệch mặt khớp 1 mm, không lún mặt khớp, mâm chày trong nguyên vẹn, nhưng đường gãy kéo dài phạm thân xương chày. Theo phân loại Schatzker trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Schatzker",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §II.4.2 ghi rõ Schatzker loại 5 và loại 6 thường kèm theo chèn ép khoang, nên đây là biến chứng cần theo dõi sát ở hai loại này.",
+      "id": "BY604-028",
+      "option_explanations": [
+        "Sai: Thoái hóa khớp gối là di chứng muộn được barem liệt kê riêng, không phải biến chứng thường kèm loại 5 và 6 theo §II.4.2.",
+        "Sai: Chậm liền xương là biến chứng được barem liệt kê riêng, không phải biến chứng thường kèm loại 5 và 6 theo §II.4.2.",
+        "Sai: Huyết tắc mỡ là biến chứng được barem liệt kê riêng, không phải biến chứng được nêu là thường kèm Schatzker loại 5 và 6.",
+        "Đúng: Barem §II.4.2 nêu loại 5 và loại 6 thường kèm theo chèn ép khoang."
+      ],
+      "options": [
+        "Thoái hóa khớp gối muộn",
+        "Chậm liền xương tại ổ gãy",
+        "Huyết tắc mỡ toàn thân",
+        "Chèn ép khoang cẳng chân"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.2",
+      "subtopic": "Schatzker loại 5 và 6 với chèn ép khoang",
+      "text": "Theo barem, bệnh nhân gãy mâm chày Schatzker loại 5 hoặc loại 6 cần được theo dõi sát biến chứng nào vì hai loại này thường kèm theo biến chứng đó?",
+      "topic": "Phân loại Schatzker",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.3, Hohl loại 1 là gãy mâm chày ngoài với mảnh gãy tách rời hình chêm, đúng với hình ảnh CT của bệnh nhân.",
+      "id": "BY604-029",
+      "option_explanations": [
+        "Đúng: Loại 1 trong barem là gãy mâm chày ngoài, mảnh gãy tách rời hình chêm.",
+        "Sai: Loại 2 trong barem là gãy lún mâm chày ngoài đơn thuần, trong khi bệnh nhân không lún mặt khớp.",
+        "Sai: Loại 4 trong barem là gãy mâm chày trong, trong khi mâm chày trong của bệnh nhân nguyên vẹn.",
+        "Sai: Loại 3 trong barem là gãy tách rời và lún mâm chày ngoài, trong khi bệnh nhân chỉ có mảnh tách rời hình chêm."
+      ],
+      "options": [
+        "Hohl loại 1",
+        "Hohl loại 2",
+        "Hohl loại 4",
+        "Hohl loại 3"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.3",
+      "subtopic": "Hohl loại 1 theo barem",
+      "text": "Một bệnh nhân nam 33 tuổi ngã xe máy, đau gối phải. CT cho thấy mâm chày ngoài có mảnh gãy tách rời hình chêm, không lún mặt khớp và mâm chày trong nguyên vẹn. Theo phân loại Hohl trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Hohl",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.4.3, Hohl loại 2 là gãy lún mâm chày ngoài đơn thuần, đúng với tổn thương của bệnh nhân.",
+      "id": "BY604-030",
+      "option_explanations": [
+        "Đúng: Loại 2 trong barem là gãy lún mâm chày ngoài đơn thuần.",
+        "Sai: Loại 4 trong barem là gãy mâm chày trong, trong khi mâm chày trong của bệnh nhân nguyên vẹn.",
+        "Sai: Loại 3 trong barem là gãy tách rời và lún mâm chày ngoài, trong khi bệnh nhân chỉ lún đơn thuần.",
+        "Sai: Loại 1 trong barem là mảnh gãy tách rời hình chêm ở mâm chày ngoài, trong khi bệnh nhân không có mảnh tách rời."
+      ],
+      "options": [
+        "Hohl loại 2",
+        "Hohl loại 4",
+        "Hohl loại 3",
+        "Hohl loại 1"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.3",
+      "subtopic": "Hohl loại 2 theo barem",
+      "text": "Một bệnh nhân nữ 47 tuổi ngã từ độ cao thấp, đau gối trái. CT cho thấy lún mâm chày ngoài đơn thuần, không có mảnh gãy tách rời hình chêm và mâm chày trong nguyên vẹn. Theo phân loại Hohl trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Hohl",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.3, Hohl loại 3 là gãy tách rời và lún mâm chày ngoài, đúng với tổn thương phối hợp của bệnh nhân.",
+      "id": "BY604-031",
+      "option_explanations": [
+        "Sai: Loại 2 trong barem là lún mâm chày ngoài đơn thuần, chưa gồm thành phần tách rời của bệnh nhân.",
+        "Sai: Loại 1 trong barem là mảnh gãy tách rời hình chêm ở mâm chày ngoài, chưa gồm thành phần lún của bệnh nhân.",
+        "Đúng: Loại 3 trong barem là gãy tách rời và lún mâm chày ngoài.",
+        "Sai: Loại 4 trong barem là gãy mâm chày trong, trong khi mâm chày trong của bệnh nhân nguyên vẹn."
+      ],
+      "options": [
+        "Hohl loại 2",
+        "Hohl loại 1",
+        "Hohl loại 3",
+        "Hohl loại 4"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.3",
+      "subtopic": "Hohl loại 3 theo barem",
+      "text": "Một bệnh nhân nam 40 tuổi bị tai nạn lao động, sưng đau gối phải. CT cho thấy mâm chày ngoài vừa có mảnh gãy tách rời vừa bị lún mặt khớp, còn mâm chày trong nguyên vẹn. Theo phân loại Hohl trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Hohl",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.3, Hohl loại 4 là gãy mâm chày trong; bệnh nhân gãy phần trung tâm mâm trong và bờ sau trong còn nguyên nên thuộc loại 4.",
+      "id": "BY604-032",
+      "option_explanations": [
+        "Sai: Loại 5 trong barem là gãy bờ sau trong mâm chày trong, trong khi bờ sau trong của bệnh nhân nguyên vẹn.",
+        "Sai: Loại 6 trong barem là gãy hai mâm chày, trong khi mâm chày ngoài của bệnh nhân nguyên vẹn.",
+        "Sai: Loại 3 trong barem là gãy tách rời và lún mâm chày ngoài, trong khi mâm chày ngoài của bệnh nhân nguyên vẹn.",
+        "Đúng: Loại 4 trong barem là gãy mâm chày trong, đúng với vị trí gãy của bệnh nhân."
+      ],
+      "options": [
+        "Hohl loại 5",
+        "Hohl loại 6",
+        "Hohl loại 3",
+        "Hohl loại 4"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.3",
+      "subtopic": "Hohl loại 4 theo barem",
+      "text": "Một bệnh nhân nữ 52 tuổi ngã xe đạp, đau gối trái. CT cho thấy gãy phần trung tâm mâm chày trong, bờ sau trong của mâm chày trong nguyên vẹn và mâm chày ngoài nguyên vẹn. Theo phân loại Hohl trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Hohl",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.4.3, Hohl loại 5 là gãy bờ sau trong mâm chày trong, đúng với vị trí gãy khu trú của bệnh nhân.",
+      "id": "BY604-033",
+      "option_explanations": [
+        "Đúng: Loại 5 trong barem là gãy bờ sau trong mâm chày trong.",
+        "Sai: Loại 6 trong barem là gãy hai mâm chày, trong khi bệnh nhân chỉ gãy một phần của mâm chày trong.",
+        "Sai: Loại 4 trong barem là gãy mâm chày trong nói chung, trong khi tổn thương khu trú ở bờ sau trong được barem xếp riêng vào loại 5.",
+        "Sai: Loại 3 trong barem là gãy tách rời và lún mâm chày ngoài, trong khi mâm chày ngoài của bệnh nhân nguyên vẹn."
+      ],
+      "options": [
+        "Hohl loại 5",
+        "Hohl loại 6",
+        "Hohl loại 4",
+        "Hohl loại 3"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.3",
+      "subtopic": "Hohl loại 5 theo barem",
+      "text": "Một bệnh nhân nam 45 tuổi bị chấn thương gối phải khi chơi thể thao. CT cho thấy chỉ gãy bờ sau trong của mâm chày trong, phần còn lại của mâm chày trong và toàn bộ mâm chày ngoài đều nguyên vẹn. Theo phân loại Hohl trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Hohl",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.4.3, Hohl loại 6 là gãy hai mâm chày, đúng với tổn thương của bệnh nhân.",
+      "id": "BY604-034",
+      "option_explanations": [
+        "Sai: Loại 5 trong barem là gãy bờ sau trong mâm chày trong, không phải gãy cả hai mâm.",
+        "Sai: Loại 3 trong barem là gãy tách rời và lún mâm chày ngoài, không phải gãy cả hai mâm.",
+        "Sai: Loại 4 trong barem là gãy mâm chày trong, không phải gãy cả hai mâm.",
+        "Đúng: Loại 6 trong barem là gãy hai mâm chày."
+      ],
+      "options": [
+        "Hohl loại 5",
+        "Hohl loại 3",
+        "Hohl loại 4",
+        "Hohl loại 6"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.4.3",
+      "subtopic": "Hohl loại 6 theo barem",
+      "text": "Một bệnh nhân nữ 60 tuổi bị tai nạn giao thông, sưng đau gối phải. CT cho thấy gãy cả mâm chày trong và mâm chày ngoài. Theo phân loại Hohl trong barem, tổn thương này thuộc loại nào?",
+      "topic": "Phân loại Hohl",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §II.5.1 nêu toàn thân bệnh nhân gãy mâm chày có thể có sốc; da lạnh, mạch nhanh nhỏ, huyết áp thấp và thở nhanh của bệnh nhân phù hợp với sốc chấn thương.",
+      "id": "BY604-035",
+      "option_explanations": [
+        "Đúng: Barem §II.5.1 nêu bệnh nhân gãy mâm chày có thể có sốc, phù hợp với các dấu hiệu toàn thân của bệnh nhân.",
+        "Sai: Nhiễm trùng là biến chứng được barem liệt kê riêng và không giải thích cụm dấu hiệu toàn thân cấp tính của bệnh nhân.",
+        "Sai: Huyết tắc mỡ trong barem có sốt, khó thở, ho ra máu, xuất huyết da niêm mạc và rối loạn tri giác, không phải cụm dấu hiệu của bệnh nhân.",
+        "Sai: Chèn ép khoang trong barem nổi bật với đau tăng dần, cẳng chân sưng căng cứng và rối loạn cảm giác vận động, không phải cụm dấu hiệu của bệnh nhân."
+      ],
+      "options": [
+        "Sốc chấn thương",
+        "Nhiễm trùng khớp",
+        "Huyết tắc mỡ",
+        "Chèn ép khoang"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.1",
+      "subtopic": "Sốc toàn thân",
+      "text": "Một bệnh nhân nam 38 tuổi bị tai nạn giao thông, được chẩn đoán gãy mâm chày phải. Bệnh nhân da lạnh, mạch nhanh nhỏ, huyết áp 90/60 mmHg và thở nhanh, chưa sốt, chưa ho ra máu, cẳng chân chưa căng cứng. Tình trạng toàn thân nào cần nghĩ tới trước hết?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Barem §II.5.1 mô tả triệu chứng cơ năng gồm đau chói ở đầu trên xương chày, bệnh nhân không thể đứng lên được và mất vận động khớp gối.",
+      "id": "BY604-036",
+      "option_explanations": [
+        "Sai: Barem mô tả đau chói, không đứng được và mất vận động khớp gối, trái với cả ba thành phần của lựa chọn này.",
+        "Sai: Barem mô tả bệnh nhân không thể đứng lên được và mất vận động khớp gối, không phải đứng được và vận động tốt.",
+        "Đúng: Cụm này gồm đau chói, không đứng được và mất vận động khớp gối như barem §II.5.1 mô tả.",
+        "Sai: Barem mô tả đau chói ở đầu trên xương chày, không phải đau nhẹ."
+      ],
+      "options": [
+        "Đau nhẹ, đứng được, vận động gối tốt",
+        "Đau chói, đứng được, vận động gối tốt",
+        "Đau chói, không đứng, mất vận động gối",
+        "Đau nhẹ, không đứng, mất vận động gối"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.1",
+      "subtopic": "Triệu chứng cơ năng",
+      "text": "Một bệnh nhân được chẩn đoán gãy mâm chày sau ngã. Cụm triệu chứng cơ năng nào phù hợp với mô tả trong barem?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §II.5.1 mô tả khớp gối tràn dịch và máu, khám thấy dấu hiệu bập bềnh xương bánh chè, cùng với sưng nề mất lõm tự nhiên, biến dạng vẹo và ấn mâm chày đau chói.",
+      "id": "BY604-037",
+      "option_explanations": [
+        "Sai: Ngăn kéo là dấu hiệu barem gắn với tổn thương dây chằng chéo, không phải dấu hiệu tràn dịch và máu trong khớp.",
+        "Sai: Há khớp là dấu hiệu barem gắn với tổn thương dây chằng bên, không phải dấu hiệu tràn dịch và máu trong khớp.",
+        "Đúng: Bập bềnh xương bánh chè là dấu hiệu barem §II.5.1 gắn với tràn dịch và máu trong khớp gối.",
+        "Sai: Pivot shift là dấu hiệu barem gắn với tổn thương dây chằng chéo, không phải dấu hiệu tràn dịch và máu trong khớp."
+      ],
+      "options": [
+        "Ngăn kéo trước dương tính",
+        "Há khớp khi khám bên",
+        "Bập bềnh xương bánh chè",
+        "Pivot shift dương tính"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.1",
+      "subtopic": "Tràn dịch và máu khớp gối",
+      "text": "Một bệnh nhân nữ 41 tuổi gãy mâm chày trái sau tai nạn giao thông. Khám thấy khớp gối sưng nề, mất các lõm tự nhiên, vẹo ngoài và ấn vào mâm chày đau chói. Dấu hiệu khám nào nữa phù hợp với tràn dịch và máu trong khớp gối theo barem?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Barem §II.5.1 nêu khớp gối tràn dịch và máu, khi chọc hút thấy máu lẫn váng mỡ.",
+      "id": "BY604-038",
+      "option_explanations": [
+        "Sai: Barem mô tả chọc hút thấy máu lẫn váng mỡ, không phải dịch trong không có máu.",
+        "Sai: Barem mô tả máu lẫn váng mỡ, không phải dịch vàng chanh ít máu.",
+        "Sai: Mủ đục không phải kết quả chọc hút được barem mô tả cho gãy mâm chày có tràn dịch và máu.",
+        "Đúng: Barem §II.5.1 nêu khi chọc hút khớp gối thấy máu lẫn váng mỡ."
+      ],
+      "options": [
+        "Dịch trong, không có máu",
+        "Dịch vàng chanh, ít máu",
+        "Mủ đục, nhiều bạch cầu",
+        "Máu lẫn váng mỡ trong khớp"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.1",
+      "subtopic": "Chọc hút khớp gối",
+      "text": "Một bệnh nhân nam 36 tuổi gãy mâm chày phải, khớp gối sưng nề và có dấu hiệu bập bềnh xương bánh chè. Khi chọc hút khớp gối, kết quả nào phù hợp với mô tả trong barem?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem §II.5.1 nêu dấu hiệu há khớp là của tổn thương dây chằng bên, phân biệt với ngăn kéo, Lachman và Pivot shift của tổn thương dây chằng chéo.",
+      "id": "BY604-039",
+      "option_explanations": [
+        "Sai: Tổn thương dây chằng chéo được barem gắn với ngăn kéo, Lachman và Pivot shift, không phải dấu hiệu há khớp.",
+        "Đúng: Barem §II.5.1 nêu dấu hiệu há khớp là của tổn thương dây chằng bên.",
+        "Sai: Tổn thương dây chằng chéo được barem gắn với ngăn kéo, Lachman và Pivot shift, các dấu hiệu này đều âm tính ở bệnh nhân.",
+        "Sai: Barem không gắn dấu hiệu há khớp với tổn thương dây chằng bánh chè."
+      ],
+      "options": [
+        "Tổn thương dây chằng chéo sau",
+        "Tổn thương dây chằng bên",
+        "Tổn thương dây chằng chéo trước",
+        "Tổn thương dây chằng bánh chè"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.1",
+      "subtopic": "Dấu hiệu há khớp",
+      "text": "Một bệnh nhân nữ 29 tuổi gãy mâm chày trái sau tai nạn thể thao. Khi khám khớp gối, bác sĩ thấy dấu hiệu há khớp rõ, trong khi ngăn kéo, Lachman và Pivot shift đều âm tính. Tổn thương kèm theo nào phù hợp nhất với dấu hiệu há khớp theo barem?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §II.5.1 nêu dấu hiệu ngăn kéo, Lachman và Pivot shift là của tổn thương dây chằng chéo khớp gối, phân biệt với dấu hiệu há khớp của tổn thương dây chằng bên khớp gối.",
+      "id": "BY604-040",
+      "option_explanations": [
+        "Đúng: Barem §II.5.1 gắn ngăn kéo, Lachman và Pivot shift với tổn thương dây chằng chéo khớp gối.",
+        "Sai: Barem không gắn ngăn kéo, Lachman và Pivot shift với tổn thương dây chằng bánh chè khớp gối.",
+        "Sai: Tổn thương dây chằng bên khớp gối được barem gắn với dấu hiệu há khớp, dấu hiệu này không có ở bệnh nhân.",
+        "Sai: Barem không gắn ngăn kéo, Lachman và Pivot shift với tổn thương dây chằng ngang khớp gối."
+      ],
+      "options": [
+        "Tổn thương dây chằng chéo khớp gối",
+        "Tổn thương dây chằng bánh chè khớp gối",
+        "Tổn thương dây chằng bên khớp gối",
+        "Tổn thương dây chằng ngang khớp gối"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.1",
+      "subtopic": "Ngăn kéo, Lachman và Pivot shift",
+      "text": "Một bệnh nhân nam 31 tuổi gãy mâm chày phải sau tai nạn giao thông. Khám khớp gối thấy dấu hiệu ngăn kéo, Lachman và Pivot shift đều dương tính, trong khi không có dấu hiệu há khớp. Tổn thương kèm theo nào phù hợp nhất với cụm dấu hiệu này theo barem?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.5.2, X-quang tư thế thẳng và nghiêng thấy được tổn thương mâm chày, là phim cơ bản đầu tiên. Siêu âm, CT và MRI dùng cho các mục đích bổ sung khác trong cùng mục.",
+      "id": "BY604-041",
+      "option_explanations": [
+        "Sai: Siêu âm khớp gối phát hiện tràn dịch khớp, không phải phim đầu tiên để thấy tổn thương xương mâm chày.",
+        "Sai: MRI đánh giá tổn thương dây chằng, cơ, mạch máu kèm theo, không phải bước đầu tiên thấy tổn thương xương.",
+        "Đúng: X-quang thẳng và nghiêng thấy được tổn thương mâm chày theo barem §II.5.2.",
+        "Sai: CT cho vị trí, mức di lệch xương rất rõ và dựng hình 3D, dùng khi cần đánh giá chi tiết hơn sau phim thường."
+      ],
+      "options": [
+        "Siêu âm khớp gối tìm tràn dịch trong khớp",
+        "Chụp MRI đánh giá dây chằng khớp gối kèm theo",
+        "Chụp X-quang khớp gối thẳng và nghiêng",
+        "Chụp CT scanner dựng hình ba chiều mâm chày"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.2",
+      "subtopic": "X-quang thẳng và nghiêng",
+      "text": "Bệnh nhân sau tai nạn giao thông đau chói đầu trên xương chày, khớp gối sưng nề, không đứng lên được và mất vận động khớp gối. Cận lâm sàng hình ảnh đầu tiên cần chỉ định để thấy tổn thương mâm chày là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.5.2, siêu âm khớp gối phát hiện tràn dịch khớp, còn siêu âm Doppler mạch máu vùng gối phát hiện tổn thương các mạch máu nuôi dưỡng. Hai nhu cầu trong stem khớp đúng cặp này.",
+      "id": "BY604-042",
+      "option_explanations": [
+        "Sai: Siêu âm khớp phát hiện tràn dịch, nhưng CT dựng hình 3D đánh giá xương, không phát hiện tổn thương mạch nuôi như Doppler.",
+        "Sai: CT dựng hình 3D và X-quang thẳng nghiêng đều đánh giá tổn thương xương, không phát hiện tràn dịch khớp hay tổn thương mạch nuôi.",
+        "Sai: Doppler phát hiện tổn thương mạch nuôi, nhưng X-quang thẳng nghiêng thấy tổn thương xương, không phát hiện tràn dịch khớp như siêu âm khớp.",
+        "Đúng: Siêu âm khớp phát hiện tràn dịch, Doppler mạch vùng gối phát hiện tổn thương mạch nuôi theo §II.5.2."
+      ],
+      "options": [
+        "Siêu âm khớp gối kèm chụp CT dựng hình 3D",
+        "Chụp CT dựng hình 3D kèm X-quang thẳng nghiêng",
+        "Doppler mạch vùng gối kèm X-quang thẳng nghiêng",
+        "Siêu âm khớp gối kèm Doppler mạch vùng gối"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.2",
+      "subtopic": "Siêu âm khớp và Doppler mạch vùng gối",
+      "text": "Bệnh nhân gãy mâm chày có khớp gối sưng nề, dấu hiệu bập bềnh xương bánh chè, đồng thời vùng gối đụng dập nhiều khiến thầy thuốc lo ngại tổn thương mạch máu nuôi dưỡng. Cặp cận lâm sàng nào vừa phát hiện tràn dịch khớp vừa phát hiện tổn thương mạch nuôi vùng gối?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.5.2, CT scanner quan sát vị trí, mức độ di lệch tổn thương của xương rất rõ ràng và có thể dựng hình 3D để quan sát tổn thương.",
+      "id": "BY604-043",
+      "option_explanations": [
+        "Sai: Doppler mạch vùng gối phát hiện tổn thương mạch máu nuôi dưỡng, không cho mức di lệch xương.",
+        "Sai: MRI đánh giá tổn thương dây chằng, cơ, mạch máu kèm theo, không dựng hình 3D xương như CT.",
+        "Đúng: CT cho vị trí, mức di lệch xương rất rõ và dựng hình 3D theo barem §II.5.2.",
+        "Sai: X-quang thẳng nghiêng đã làm và chưa rõ chi tiết, nên cần CT để đánh giá rõ hơn."
+      ],
+      "options": [
+        "Siêu âm Doppler mạch máu vùng khớp gối",
+        "Chụp MRI đánh giá dây chằng và cơ kèm theo",
+        "Chụp CT scanner và dựng hình 3D mâm chày",
+        "Chụp X-quang khớp gối thẳng và nghiêng"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.2",
+      "subtopic": "CT scanner và dựng hình 3D",
+      "text": "Bệnh nhân gãy mâm chày đã chụp X-quang thẳng và nghiêng thấy tổn thương, nhưng vị trí mảnh gãy và mức độ di lệch của xương chưa rõ để lập kế hoạch điều trị. Cận lâm sàng nào giúp quan sát các chi tiết này rất rõ và dựng được hình ba chiều của tổn thương?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.5.2, MRI đánh giá các tổn thương dây chằng, cơ, mạch máu kèm theo. Dấu hiệu ngăn kéo gợi tổn thương dây chằng chéo và há khớp gợi tổn thương dây chằng bên, nên nhu cầu còn lại là đánh giá phần mềm kèm theo.",
+      "id": "BY604-044",
+      "option_explanations": [
+        "Sai: Siêu âm khớp gối phát hiện tràn dịch khớp, không đánh giá đầy đủ dây chằng, cơ, mạch máu kèm theo.",
+        "Sai: CT đã cho rõ xương và dựng hình 3D, nhưng không phải phương tiện barem nêu để đánh giá dây chằng, cơ kèm theo.",
+        "Sai: X-quang thẳng nghiêng thấy tổn thương xương mâm chày, không đánh giá dây chằng, cơ kèm theo.",
+        "Đúng: MRI đánh giá tổn thương dây chằng, cơ, mạch máu kèm theo theo barem §II.5.2."
+      ],
+      "options": [
+        "Siêu âm khớp gối tìm tràn dịch trong khớp",
+        "Chụp CT scanner dựng hình ba chiều mâm chày",
+        "Chụp X-quang khớp gối thẳng và nghiêng",
+        "Chụp MRI khớp gối đánh giá tổn thương kèm"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.5.2",
+      "subtopic": "MRI tổn thương kèm theo",
+      "text": "Bệnh nhân gãy mâm chày, CT đã cho rõ vị trí và mức di lệch của xương, nhưng khám thấy dấu hiệu ngăn kéo và há khớp, phần mềm quanh gối dập nát nhiều. Cận lâm sàng nào đánh giá được các tổn thương dây chằng, cơ và mạch máu kèm theo trong trường hợp này?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.6.1, gãy mâm chày nếu điều trị sớm, đúng phương pháp, phục hồi diện khớp về vị trí giải phẫu kết hợp phục hồi chức năng tốt có thể đi lại bình thường sau 6 tháng.",
+      "id": "BY604-045",
+      "option_explanations": [
+        "Sai: 12 tháng dài hơn mốc tiên lượng barem nêu cho trường hợp điều trị sớm, đúng và phục hồi chức năng tốt.",
+        "Sai: 6 tuần gần mốc không chống chân 6–8 tuần trong điều trị bảo tồn, chưa phải mốc đi lại bình thường.",
+        "Sai: 3 tháng gần mốc mang bột 10–12 tuần, barem không nêu đây là mốc đi lại bình thường.",
+        "Đúng: Barem §II.6.1 nêu đi lại bình thường sau 6 tháng khi đủ các điều kiện trong stem."
+      ],
+      "options": [
+        "Đi lại bình thường sau 12 tháng điều trị",
+        "Đi lại bình thường sau 6 tuần điều trị",
+        "Đi lại bình thường sau 3 tháng điều trị",
+        "Đi lại bình thường sau 6 tháng điều trị"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.1",
+      "subtopic": "Tiến triển và tiên lượng đi lại",
+      "text": "Bệnh nhân gãy mâm chày được điều trị sớm, đúng phương pháp, diện khớp được phục hồi về vị trí giải phẫu và phục hồi chức năng tốt. Theo barem, bệnh nhân có thể đi lại bình thường sau khoảng thời gian nào?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.6.2, mâm chày là xương xốp khi gãy chảy máu nhiều, tổn thương mạch máu kèm theo làm chảy dịch và máu vào khoang cẳng chân, phần mềm quanh mâm chày nhiều dễ đụng dập, phù nề; tất cả gây tăng áp lực trong khoang dẫn đến thiếu máu cục bộ nuôi dưỡng chi.",
+      "id": "BY604-046",
+      "option_explanations": [
+        "Sai: Tổn thương bó mạch thần kinh là biến chứng riêng, thường biểu hiện ngay sau chấn thương chứ không phải khoang căng dần.",
+        "Sai: Huyết khối do đụng dập tổn thương mạch máu là biến chứng khác trong §II.6.2, không giải thích khoang căng do tăng áp lực.",
+        "Đúng: Đây là chuỗi cơ chế chèn ép khoang barem §II.6.2 mô tả, kết thúc bằng thiếu máu cục bộ chi.",
+        "Sai: Thoái hóa khớp gối là di chứng muộn, không giải thích cẳng chân căng và chi nhợt trong giai đoạn cấp."
+      ],
+      "options": [
+        "Tổn thương trực tiếp bó mạch thần kinh tại ổ gãy ngay khi chấn thương xảy ra tại chỗ",
+        "Đụng dập mạch máu gây huyết khối trong lòng mạch, làm tắc dòng máu nuôi dưỡng chi thể",
+        "Xương xốp chảy máu, dịch máu rỉ vào khoang, phần mềm phù nề làm tăng áp khoang",
+        "Mặt khớp xẹp lệch trục lâu ngày gây thoái hóa khớp gối tiến triển và hạn chế vận động"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Cơ chế chèn ép khoang",
+      "text": "Bệnh nhân gãy hai mâm chày, cẳng chân sưng nề ngày càng căng, đau tăng dần và chi bắt đầu nhợt nhạt. Cơ chế nào giải thích biến chứng đang diễn ra ở cẳng chân bệnh nhân này?",
+      "topic": "Biến chứng và di chứng",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.6.2, triệu chứng chèn ép khoang gồm đau liên tục tăng dần, ít đáp ứng thuốc giảm đau, kèm cẳng chân sưng nề. Đây là dấu hiệu cảnh báo sớm cần nhận diện trước khi xuất hiện các dấu hiệu muộn hơn.",
+      "id": "BY604-047",
+      "option_explanations": [
+        "Đúng: Đau liên tục tăng dần, ít đáp ứng giảm đau là triệu chứng chèn ép khoang theo barem §II.6.2.",
+        "Sai: Huyết tắc mỡ biểu hiện sốt, khó thở, ho ra máu, xuất huyết da niêm mạc, rối loạn tri giác, không có trong stem.",
+        "Sai: Nhiễm trùng, viêm xương thường gắn với gãy hở hoặc diễn tiến muộn hơn, stem là gãy kín vài giờ đầu, không sốt.",
+        "Sai: Huyết khối do đụng dập mạch máu có thể gây sưng đau, nhưng đau tăng dần ít đáp ứng giảm đau là dấu hiệu barem gắn với chèn ép khoang."
+      ],
+      "options": [
+        "Chèn ép khoang vùng cẳng chân bị gãy",
+        "Huyết tắc mỡ sau gãy xương mâm chày",
+        "Nhiễm trùng và viêm xương tại ổ gãy",
+        "Huyết khối do đụng dập mạch máu nuôi"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Chèn ép khoang: đau tăng dần",
+      "text": "Bệnh nhân gãy mâm chày kín, da còn nguyên, không sốt, không khó thở. Sau vài giờ, cẳng chân sưng nề tăng lên, bệnh nhân đau liên tục tăng dần và dùng thuốc giảm đau vẫn ít đáp ứng. Biến chứng nào cần nghĩ đến trước tiên ở bệnh nhân này?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.6.2, chèn ép khoang có giảm hoặc mất cảm giác (tê bì, dị cảm), vận động bắt đầu từ ngọn chi và chi thể nhợt nhạt, do tăng áp lực khoang gây thiếu máu cục bộ nuôi dưỡng chi.",
+      "id": "BY604-048",
+      "option_explanations": [
+        "Sai: Huyết khối do đụng dập mạch là biến chứng khác, không được barem mô tả bằng cụm tê bì, dị cảm, yếu từ ngọn chi này.",
+        "Đúng: Giảm cảm giác, tê bì, dị cảm, yếu vận động từ ngọn chi và chi nhợt là cụm triệu chứng chèn ép khoang §II.6.2.",
+        "Sai: Huyết tắc mỡ biểu hiện sốt, khó thở, ho ra máu, xuất huyết da niêm mạc, rối loạn tri giác, khác cụm dấu hiệu tại chi này.",
+        "Sai: Nhiễm trùng, viêm xương không giải thích tê bì, dị cảm và chi nhợt nhạt tiến triển cấp như trong stem."
+      ],
+      "options": [
+        "Huyết khối do đụng dập mạch máu nuôi",
+        "Chèn ép khoang vùng cẳng chân bị gãy",
+        "Huyết tắc mỡ sau gãy xương mâm chày",
+        "Nhiễm trùng và viêm xương tại ổ gãy"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Chèn ép khoang: cảm giác, vận động, màu sắc chi",
+      "text": "Bệnh nhân gãy mâm chày đang theo dõi, nay đau cẳng chân tăng dần, bàn chân tê bì, dị cảm, giảm cảm giác, vận động các ngón chân yếu đi bắt đầu từ ngọn chi và chi nhợt nhạt hơn bên lành. Biến chứng nào phù hợp nhất với cụm dấu hiệu này?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.6.2, triệu chứng chèn ép khoang gồm mạch mu chân, chày trước yếu hoặc mất và cẳng chân sưng nề, căng bóng, cứng chắc như mo cau, kèm đau liên tục tăng dần ít đáp ứng giảm đau.",
+      "id": "BY604-049",
+      "option_explanations": [
+        "Sai: Huyết khối do đụng dập mạch có thể làm mạch yếu, nhưng không giải thích cẳng chân căng cứng như mo cau.",
+        "Sai: Huyết tắc mỡ biểu hiện sốt, khó thở, ho ra máu, xuất huyết da niêm mạc, rối loạn tri giác, không có trong stem.",
+        "Sai: Tổn thương bó mạch thần kinh cũng làm mạch yếu, nhưng cẳng chân căng bóng cứng như mo cau là dấu hiệu khoang bị chèn ép.",
+        "Đúng: Mạch mu chân, chày trước yếu và cẳng chân căng bóng, cứng như mo cau là triệu chứng chèn ép khoang §II.6.2."
+      ],
+      "options": [
+        "Huyết khối do đụng dập mạch máu nuôi",
+        "Huyết tắc mỡ sau gãy xương mâm chày",
+        "Tổn thương bó mạch thần kinh tại ổ gãy",
+        "Chèn ép khoang vùng cẳng chân bị gãy"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Chèn ép khoang: mạch yếu, cẳng chân căng cứng",
+      "text": "Bệnh nhân gãy mâm chày, cẳng chân sưng nề, căng bóng, cứng chắc như mo cau, bắt mạch mu chân và mạch chày trước thấy yếu dần, đau vẫn tăng dù đã dùng giảm đau. Cụm dấu hiệu này thuộc biến chứng nào?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.6.2, tổn thương bó mạch thần kinh là một biến chứng của gãy mâm chày, và huyết khối có thể xảy ra do đụng dập tổn thương mạch máu. Mất mạch, yếu vận động, giảm cảm giác ngay sau chấn thương, khi khoang chưa căng cứng, hướng tới tổn thương trực tiếp bó mạch thần kinh hơn là chèn ép khoang tiến triển dần.",
+      "id": "BY604-050",
+      "option_explanations": [
+        "Đúng: Mất mạch, chi lạnh nhợt, yếu vận động và giảm cảm giác ngay sau chấn thương phù hợp tổn thương bó mạch thần kinh §II.6.2.",
+        "Sai: Nhiễm trùng, viêm xương là biến chứng muộn hoặc gắn gãy hở, không gây mất mạch và yếu vận động ngay sau tai nạn.",
+        "Sai: Chèn ép khoang tiến triển với đau tăng dần, cẳng chân căng bóng cứng như mo cau, không khớp diễn biến ngay từ đầu và khoang chưa căng.",
+        "Sai: Huyết tắc mỡ biểu hiện sốt, khó thở, ho ra máu, xuất huyết da niêm mạc, rối loạn tri giác, khác hẳn stem."
+      ],
+      "options": [
+        "Tổn thương bó mạch thần kinh ổ gãy",
+        "Nhiễm trùng và viêm xương tại ổ gãy",
+        "Chèn ép khoang vùng cẳng chân bị gãy",
+        "Huyết tắc mỡ sau gãy xương mâm chày"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Tổn thương bó mạch thần kinh và huyết khối",
+      "text": "Ngay sau tai nạn, bệnh nhân gãy mâm chày đã mất mạch mu chân, bàn chân lạnh nhợt, yếu gấp duỗi các ngón và giảm cảm giác, trong khi cẳng chân chưa căng cứng và đau chưa tăng dần theo thời gian. Tổn thương kèm theo nào phù hợp nhất với diễn biến ngay từ đầu này?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.6.2, huyết tắc mỡ biểu hiện sốt, khó thở, ho ra máu, xuất huyết da niêm mạc và rối loạn tri giác. Cụm dấu hiệu toàn thân này khác các biến chứng tại chi như chèn ép khoang.",
+      "id": "BY604-051",
+      "option_explanations": [
+        "Sai: Nhiễm trùng, viêm xương có thể gây sốt nhưng barem không gắn với ho ra máu, xuất huyết da niêm mạc và rối loạn tri giác như vậy.",
+        "Sai: Huyết khối do đụng dập mạch máu là biến chứng tại mạch nuôi chi, không giải thích đủ cụm sốt, xuất huyết da niêm, rối loạn tri giác.",
+        "Đúng: Sốt, khó thở, ho ra máu, xuất huyết da niêm mạc, rối loạn tri giác là cụm triệu chứng huyết tắc mỡ §II.6.2.",
+        "Sai: Chèn ép khoang biểu hiện tại chi: đau tăng dần, tê bì, chi nhợt, cẳng chân căng cứng, không phải cụm toàn thân này."
+      ],
+      "options": [
+        "Nhiễm trùng và viêm xương tại ổ gãy",
+        "Huyết khối do đụng dập mạch máu nuôi",
+        "Huyết tắc mỡ sau gãy xương mâm chày",
+        "Chèn ép khoang vùng cẳng chân bị gãy"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Huyết tắc mỡ: triệu chứng lâm sàng",
+      "text": "Bệnh nhân gãy mâm chày sau tai nạn giao thông, đang theo dõi thì xuất hiện sốt, khó thở, ho ra máu, xuất huyết da niêm mạc và rối loạn tri giác. Biến chứng nào phù hợp nhất với cụm dấu hiệu toàn thân này?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.6.2, huyết tắc mỡ có huyết áp giảm, SpO2 giảm, công thức máu HCT giảm, tiểu cầu giảm dưới 100 G/l và số lượng nước tiểu giảm. Tiểu cầu 82 G/l trong stem nằm dưới ngưỡng barem nêu.",
+      "id": "BY604-052",
+      "option_explanations": [
+        "Sai: Chèn ép khoang biểu hiện tại chi với đau tăng, tê bì, cẳng chân căng cứng, không phải cụm huyết động và xét nghiệm này.",
+        "Đúng: Huyết áp giảm, SpO2 giảm, HCT giảm, tiểu cầu dưới 100 G/l, nước tiểu giảm là dấu hiệu huyết tắc mỡ §II.6.2.",
+        "Sai: Nhiễm trùng, viêm xương không được barem mô tả bằng cụm SpO2 giảm, HCT giảm, tiểu cầu dưới 100 G/l này.",
+        "Sai: Sốc chấn thương có thể làm huyết áp và nước tiểu giảm, nhưng không giải thích SpO2 giảm kèm tiểu cầu dưới 100 G/l như cụm barem mô tả."
+      ],
+      "options": [
+        "Chèn ép khoang vùng cẳng chân bị gãy",
+        "Huyết tắc mỡ sau gãy xương mâm chày",
+        "Nhiễm trùng và viêm xương tại ổ gãy",
+        "Sốc chấn thương sau gãy xương mâm chày"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Huyết tắc mỡ: huyết động và xét nghiệm",
+      "text": "Bệnh nhân gãy mâm chày đang theo dõi, xuất hiện khó thở, huyết áp giảm, SpO2 giảm, xét nghiệm HCT giảm, tiểu cầu 82 G/l và lượng nước tiểu giảm. Biến chứng nào phù hợp nhất với các thay đổi này?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.6.2, biến chứng gồm tổn thương từ gãy kín thành gãy hở, nhiễm trùng, viêm xương, can lệch, lệch trục và chậm liền xương. Da vỡ lộ ổ gãy nghĩa là gãy kín đã thành gãy hở, mở đường cho nhiễm trùng.",
+      "id": "BY604-053",
+      "option_explanations": [
+        "Sai: Can lệch, lệch trục là biến chứng khi xương đã liền lệch, không phải da vỡ lộ ổ gãy trong giai đoạn này.",
+        "Đúng: Gãy kín thành gãy hở và nhiễm trùng, viêm xương là biến chứng barem §II.6.2 liệt kê.",
+        "Sai: Chậm liền xương đánh giá sau thời gian điều trị, không giải thích da vỡ lộ ổ gãy hiện tại.",
+        "Sai: Thoái hóa khớp gối là di chứng muộn, không phải biến chứng da vỡ lộ ổ gãy cấp tính này."
+      ],
+      "options": [
+        "Can lệch và lệch trục sau khi xương liền",
+        "Gãy kín thành gãy hở, nguy cơ nhiễm trùng",
+        "Chậm liền xương sau thời gian mang bột dài",
+        "Thoái hóa khớp gối sau tổn thương mặt khớp"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Kín thành hở, nhiễm trùng, can lệch, chậm liền",
+      "text": "Bệnh nhân gãy mâm chày kín đến muộn, phần mềm quanh gối dập nát, da căng phồng rồi vỡ ra lộ ổ gãy, tại chỗ đau và sưng nề tăng. Biến chứng nào đã xảy ra ở bệnh nhân này?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.6.2, di chứng của gãy mâm chày gồm hạn chế vận động khớp gối, thoái hóa khớp gối và teo cơ cứng khớp. Đây là hậu quả muộn, phân biệt với các biến chứng cấp, biến chứng tại ổ gãy và biến chứng liền xương.",
+      "id": "BY604-054",
+      "option_explanations": [
+        "Đúng: Thoái hóa khớp, teo cơ cứng khớp, kèm hạn chế vận động khớp gối, là di chứng muộn theo barem §II.6.2.",
+        "Sai: Nhiễm trùng, viêm xương là biến chứng tại ổ gãy, không mô tả tình trạng khớp gối muộn trong stem.",
+        "Sai: Chèn ép khoang và huyết tắc mỡ là biến chứng cấp, không phải vấn đề nhiều tháng sau khi xương đã liền như stem.",
+        "Sai: Can lệch, chậm liền xương là biến chứng liền xương, không phải nhóm vấn đề muộn của khớp gối trong stem."
+      ],
+      "options": [
+        "Di chứng muộn: thoái hóa khớp, teo cơ cứng khớp",
+        "Biến chứng tại ổ gãy: nhiễm trùng, viêm xương",
+        "Biến chứng cấp: chèn ép khoang, huyết tắc mỡ",
+        "Biến chứng liền xương: can lệch, chậm liền xương"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.6.2",
+      "subtopic": "Di chứng muộn khớp gối",
+      "text": "Nhiều tháng sau gãy mâm chày, xương đã liền nhưng bệnh nhân đi lại còn đau gối, gấp duỗi kém, cơ đùi nhỏ lại, khớp ngày càng cứng và mặt khớp thoái hóa dần. Nhóm vấn đề này thuộc loại nào theo barem?",
+      "topic": "Biến chứng và di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.7.1, giảm đau toàn thân có thể dùng Feldene 10 mg, Promedol 0,02 g x 1 ống hoặc Morphin 0,01 g x 1 ống tiêm dưới da. Hai lựa chọn Promedol và Morphin trong đề đã tráo liều cho nhau, còn Lidocain 1% là thuốc gây tê tại chỗ kết hợp, không phải giảm đau toàn thân.",
+      "id": "BY604-055",
+      "option_explanations": [
+        "Đúng: Feldene 10 mg là thuốc giảm đau toàn thân barem §II.7.1 nêu.",
+        "Sai: Barem nêu Morphin 0,01 g x 1 ống tiêm dưới da, không phải 0,02 g.",
+        "Sai: Lidocain 1% dùng gây tê tại chỗ kết hợp, không dùng giảm đau toàn thân.",
+        "Sai: Barem nêu Promedol 0,02 g x 1 ống, không phải 0,01 g."
+      ],
+      "options": [
+        "Feldene 10 mg dùng giảm đau toàn thân",
+        "Morphin 0,02 g một ống tiêm dưới da",
+        "Lidocain 1% dùng giảm đau toàn thân",
+        "Promedol 0,01 g một ống tiêm dưới da"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.1",
+      "subtopic": "Giảm đau toàn thân trong sơ cứu",
+      "text": "Bệnh nhân gãy mâm chày đau nhiều tại nơi sơ cứu, thầy thuốc chọn một thuốc giảm đau toàn thân theo barem trước khi cố định tạm thời. Lựa chọn nào đúng liều barem nêu?",
+      "topic": "Sơ cứu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.7.1, giảm đau toàn thân có thể kết hợp với gây tê tại chỗ bằng Lidocain 1%. Lidocain 2% sai nồng độ barem nêu; Morphin tiêm dưới da và Feldene là giảm đau toàn thân, không phải gây tê tại chỗ.",
+      "id": "BY604-056",
+      "option_explanations": [
+        "Đúng: Gây tê tại chỗ bằng Lidocain 1% kết hợp với giảm đau toàn thân theo barem §II.7.1.",
+        "Sai: Barem nêu Lidocain 1% cho gây tê tại chỗ, không phải Lidocain 2%.",
+        "Sai: Feldene là thuốc giảm đau toàn thân, không phải gây tê tại chỗ.",
+        "Sai: Morphin tiêm dưới da là giảm đau toàn thân, không phải thuốc gây tê tại chỗ."
+      ],
+      "options": [
+        "Gây tê tại chỗ bằng Lidocain 1% kết hợp thêm",
+        "Gây tê tại chỗ bằng Lidocain 2% kết hợp thêm",
+        "Giảm đau toàn thân bằng Feldene kết hợp thêm",
+        "Gây tê tại chỗ bằng Morphin dưới da kết hợp"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.1",
+      "subtopic": "Gây tê tại chỗ kết hợp",
+      "text": "Bệnh nhân gãy mâm chày đã được dùng thuốc giảm đau toàn thân trong sơ cứu, thầy thuốc muốn kết hợp thêm gây tê tại chỗ trước khi cố định tạm thời. Lựa chọn nào đúng với barem?",
+      "topic": "Sơ cứu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.7.1, cố định tạm thời ở tư thế cơ năng là gấp gối 10 độ, bằng nẹp tre hoặc nẹp gỗ đặt ở mặt trong, mặt ngoài và mặt sau.",
+      "id": "BY604-057",
+      "option_explanations": [
+        "Đúng: Tư thế cơ năng là gấp gối 10 độ theo barem §II.7.1.",
+        "Sai: Duỗi thẳng gối 0 độ không phải tư thế cơ năng barem nêu cho cố định tạm thời.",
+        "Sai: Gấp gối 30 độ vượt góc tư thế cơ năng 10 độ barem nêu.",
+        "Sai: Gấp gối 90 độ là gấp gối vuông góc, không phải tư thế cơ năng cố định tạm thời."
+      ],
+      "options": [
+        "Cố định gối gấp 10 độ trong nẹp tạm thời",
+        "Cố định gối gấp 0 độ trong nẹp tạm thời",
+        "Cố định gối gấp 30 độ trong nẹp tạm thời",
+        "Cố định gối gấp 90 độ trong nẹp tạm thời"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.1",
+      "subtopic": "Tư thế cơ năng cố định tạm thời",
+      "text": "Bệnh nhân gãy mâm chày được sơ cứu tại hiện trường, thầy thuốc chuẩn bị nẹp tre để cố định tạm thời chi bị thương ở tư thế cơ năng. Góc gấp khớp gối nào đúng với tư thế cơ năng barem nêu?",
+      "topic": "Sơ cứu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.1, nẹp tre hoặc nẹp gỗ đặt ở mặt trong, mặt ngoài và mặt sau, từ 1/3 trên đùi đến cổ chân, quấn băng tối thiểu tại 4 vị trí: khớp cổ chân, trên khớp gối, dưới khớp gối và giữa cẳng chân.",
+      "id": "BY604-058",
+      "option_explanations": [
+        "Sai: Băng phải quấn tối thiểu tại 4 vị trí, băng 2 vị trí là chưa đủ theo barem §II.7.1.",
+        "Sai: Mặt thứ ba của nẹp là mặt sau, không phải mặt trước, dù giới hạn nẹp và số vị trí băng đã đúng.",
+        "Sai: Nẹp phải kéo dài từ 1/3 trên đùi đến cổ chân, không phải từ giữa đùi.",
+        "Đúng: Nẹp mặt trong, ngoài, sau từ 1/3 trên đùi đến cổ chân, băng tối thiểu 4 vị trí theo §II.7.1."
+      ],
+      "options": [
+        "Nẹp mặt trong, ngoài và sau, từ 1/3 trên đùi đến cổ chân, băng đủ 2 vị trí",
+        "Nẹp mặt trong, ngoài và trước, từ 1/3 trên đùi đến cổ chân, băng đủ 4 vị trí",
+        "Nẹp mặt trong, ngoài và sau, từ giữa đùi đến cổ chân, băng đủ 4 vị trí",
+        "Nẹp mặt trong, ngoài và sau, từ 1/3 trên đùi đến cổ chân, băng tối thiểu 4 vị trí"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.1",
+      "subtopic": "Nẹp tạm thời và vị trí băng",
+      "text": "Bệnh nhân gãy mâm chày được sơ cứu bằng nẹp tre, chi đặt ở tư thế cơ năng. Cách đặt nẹp và quấn băng nào đúng với barem?",
+      "topic": "Sơ cứu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.7.1, sau cố định tạm thời, chuyển bệnh nhân về tuyến trên điều trị khi toàn thân cho phép; khi bệnh nhân ổn định mới chuyển tuyến trên. Bệnh nhân còn sốc thì chưa đủ điều kiện chuyển ngay.",
+      "id": "BY604-059",
+      "option_explanations": [
+        "Sai: Ổn định toàn thân là đúng hướng, nhưng bó bột tròn tại chỗ thay cho chuyển tuyến thì trái barem: khi toàn thân cho phép phải chuyển tuyến trên điều trị.",
+        "Sai: Bó bột đùi cẳng bàn chân là điều trị bảo tồn thực thụ sau chọc hút và đỡ sưng, không phải bước sơ cứu trước chuyển tuyến.",
+        "Đúng: Chuyển tuyến trên khi toàn thân cho phép, bệnh nhân ổn định, theo barem §II.7.1.",
+        "Sai: Barem yêu cầu chuyển khi toàn thân cho phép, bệnh nhân còn sốc chưa ổn định nên không chuyển ngay."
+      ],
+      "options": [
+        "Ổn định toàn thân rồi bó bột tròn tại chỗ, không chuyển",
+        "Giữ tại chỗ bó bột đùi cẳng bàn chân rồi mới chuyển",
+        "Ổn định toàn thân rồi chuyển tuyến trên điều trị",
+        "Chuyển tuyến trên ngay, không chờ toàn thân ổn định"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.1",
+      "subtopic": "Chuyển tuyến trên khi ổn định",
+      "text": "Bệnh nhân gãy mâm chày đã được giảm đau và cố định tạm thời bằng nẹp, nhưng toàn thân chưa ổn định, còn biểu hiện sốc sau chấn thương. Quyết định chuyển tuyến nào đúng với barem?",
+      "topic": "Sơ cứu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.1, trong điều trị bảo tồn trước hết phải chọc hút máu tụ trong khớp, mục đích để bệnh nhân đỡ căng tức và dự phòng thoái hóa khớp sau này; sau chọc hút mới cố định máng bột sâu, đợi đỡ sưng nề mới bó bột đùi cẳng bàn chân.",
+      "id": "BY604-060",
+      "option_explanations": [
+        "Sai: Xuyên đinh kéo liên tục dành cho trường hợp đến muộn sưng nề nhiều, nốt phỏng nước, không phải bước đầu cho bệnh nhân này.",
+        "Sai: Bó bột đùi cẳng bàn chân làm sau chọc hút và khi khớp gối đỡ sưng nề, không làm ngay lập tức.",
+        "Sai: Mổ kết hợp xương nẹp vít thuộc điều trị phẫu thuật, bệnh nhân này đã có chỉ định bảo tồn vì không di lệch.",
+        "Đúng: Chọc hút máu tụ khớp trước hết giúp đỡ căng tức và dự phòng thoái hóa khớp theo §II.7.2.1."
+      ],
+      "options": [
+        "Xuyên đinh kéo liên tục chờ đỡ sưng nề",
+        "Bó bột đùi cẳng bàn chân ngay lập tức",
+        "Mổ kết hợp xương bằng nẹp vít mâm chày",
+        "Chọc hút máu tụ trong khớp gối trước hết"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Chọc hút máu tụ khớp trước hết",
+      "text": "Bệnh nhân gãy mâm chày không di lệch được chỉ định điều trị bảo tồn, khớp gối căng tức do tràn dịch và máu, khám thấy dấu hiệu bập bềnh xương bánh chè. Bước nào cần làm trước hết trong điều trị bảo tồn cho bệnh nhân này?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.7.2.1, sau khi chọc hút máu tụ trong khớp nên cố định bằng máng bột sâu, đợi khớp gối đỡ sưng nề mới bó bột đùi–cẳng–bàn chân.",
+      "id": "BY604-061",
+      "option_explanations": [
+        "Sai: sửa kín xuyên vít qua da là kỹ thuật mổ phiên cho gãy lún tách một phần, không thuộc điều trị bảo tồn của ca không di lệch này.",
+        "Sai: bó bột tròn ngay khi gối còn sưng nề là bỏ qua bước máng bột sâu chờ đỡ sưng theo barem §II.7.2.1.",
+        "Sai: xuyên đinh kéo liên tục là phương án cho ca đến muộn sưng nề nhiều, không phải bước thường quy sau chọc hút ở ca này.",
+        "Đúng: máng bột sâu sau chọc hút, chờ đỡ sưng mới bó bột đùi–cẳng–bàn chân đúng trình tự barem §II.7.2.1."
+      ],
+      "options": [
+        "Sửa kín xuyên vít qua da, kiểm tra dưới màn hình",
+        "Bó bột tròn đùi–cẳng–bàn chân ngay lúc này luôn",
+        "Xuyên đinh kéo liên tục, chờ đỡ sưng mới bó bột",
+        "Đặt máng bột sâu, chờ đỡ sưng mới bó bột tròn"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Máng bột sâu sau chọc hút, chờ đỡ sưng mới bó bột",
+      "text": "Bệnh nhân nam 34 tuổi gãy mâm chày kín, không di lệch, mạch và thần kinh bình thường, được chỉ định điều trị bảo tồn và vừa chọc hút máu tụ trong khớp gối. Khớp gối còn sưng nề. Bước cố định tiếp theo theo barem là gì?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.1, gãy không di lệch hoặc di lệch ít, gãy lún di lệch dưới 4–5 mm thuộc chỉ định điều trị bảo tồn; ca này lún 3 mm nên bảo tồn và không chống chân trong thời gian quy định.",
+      "id": "BY604-062",
+      "option_explanations": [
+        "Sai: mổ cấp cứu chỉ định cho gãy hở, tổn thương bó mạch thần kinh hoặc chèn ép khoang, ca này không có các yếu tố đó.",
+        "Sai: bảo tồn đúng hướng nhưng chống chân ngay sớm trái quy định không chống chân 6–8 tuần của barem §II.7.2.1.",
+        "Đúng: lún 3 mm nằm dưới ngưỡng 4–5 mm của barem §II.7.2.1 nên bảo tồn, kèm không chống chân.",
+        "Sai: khoét cửa sổ nâng mâm ghép xương là mổ phiên cho gãy lún một phần cần phẫu thuật, không cần ở mức lún 3 mm này."
+      ],
+      "options": [
+        "Mổ cấp cứu sửa kín ổ gãy, xuyên vít qua da ngay",
+        "Bảo tồn chọc hút, bó bột, chống chân ngay sớm",
+        "Bảo tồn chọc hút, bó bột, không chống chân đau",
+        "Mổ phiên khoét cửa sổ nâng mâm, ghép xương xốp"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Chỉ định bảo tồn: gãy lún di lệch dưới 4–5 mm",
+      "text": "Bệnh nhân nữ 41 tuổi gãy lún mâm chày ngoài kín, mức di lệch lún đo được 3 mm, không có tổn thương bó mạch thần kinh và không có dấu hiệu chèn ép khoang. Phương án điều trị phù hợp theo barem là gì?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.1, trong điều trị bảo tồn cần theo dõi X-quang 2 tuần mỗi lần và không chống chân 6–8 tuần.",
+      "id": "BY604-063",
+      "option_explanations": [
+        "Sai: X-quang 2 tuần/lần đúng, nhưng chống chân sau 2 tuần là quá sớm so với mốc không chống chân 6–8 tuần.",
+        "Đúng: X-quang 2 tuần/lần và không chống chân 6–8 tuần đúng cả hai mốc của barem §II.7.2.1.",
+        "Sai: cả tần suất X-quang mỗi tuần và chống chân sau 2 tuần đều không đúng mốc barem §II.7.2.1.",
+        "Sai: không chống chân 6–8 tuần đúng, nhưng X-quang theo barem là 2 tuần/lần chứ không phải mỗi tuần."
+      ],
+      "options": [
+        "Chụp X-quang 2 tuần/lần, chống chân sau 2 tuần đầu",
+        "Chụp X-quang 2 tuần/lần, không chống chân 6–8 tuần",
+        "Chụp X-quang mỗi tuần, chống chân sau 2 tuần đầu",
+        "Chụp X-quang mỗi tuần, không chống chân 6–8 tuần"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Theo dõi X-quang 2 tuần/lần, không chống chân 6–8 tuần",
+      "text": "Bệnh nhân nam 29 tuổi gãy mâm chày di lệch ít đang điều trị bảo tồn bằng bột đùi–cẳng–bàn chân, toàn thân ổn định. Lịch theo dõi X-quang và chống chân trong giai đoạn bảo tồn theo barem là gì?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.1, trường hợp đến muộn, khớp gối và cẳng chân sưng nề nhiều, thậm chí có nốt phỏng nước thì không nên bó bột ngay.",
+      "id": "BY604-064",
+      "option_explanations": [
+        "Đúng: hoãn bó bột tròn, chờ đỡ sưng nề mới bó là quyết định đúng cho ca đến muộn có nốt phỏng nước theo barem §II.7.2.1.",
+        "Sai: khoét cửa sổ nâng mâm là mổ phiên cho gãy lún một phần cần phẫu thuật, không phải xử trí cho ca di lệch ít đến muộn này.",
+        "Sai: chọc hút dịch khớp là một bước trong xử trí ca đến muộn, nhưng bó bột tròn ngay sau đó vẫn là bó bột ngay khi phần mềm chưa đỡ sưng.",
+        "Sai: bó bột tròn ngay khi sưng nề nhiều và có nốt phỏng nước trái nguyên tắc của barem §II.7.2.1."
+      ],
+      "options": [
+        "Hoãn bó bột tròn, chờ gối và cẳng chân đỡ sưng",
+        "Mổ phiên khoét cửa sổ nâng mâm ngay trong hôm nay",
+        "Bó bột tròn ngay sau chọc hút dịch khớp gối xong",
+        "Bó bột tròn đùi–cẳng–bàn chân ngay trong hôm nay"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Đến muộn sưng nề nhiều, nốt phỏng nước: không bó bột ngay",
+      "text": "Bệnh nhân nữ 52 tuổi gãy mâm chày di lệch ít nhưng đến viện muộn, khớp gối và cẳng chân sưng nề nhiều, da xuất hiện các nốt phỏng nước. Quyết định về bó bột lúc này theo barem là gì?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.1, ca đến muộn sưng nề nhiều thì chọc hút dịch khớp gối, sau đó xuyên đinh kéo liên tục, chờ đỡ sưng nề mới tiến hành bó bột.",
+      "id": "BY604-065",
+      "option_explanations": [
+        "Sai: vừa thiếu chọc hút dịch khớp, vừa bó bột ngay khi phần mềm sưng nề nhiều và có nốt phỏng nước.",
+        "Sai: chọc hút đúng một bước nhưng bó bột tròn ngay hôm nay bỏ qua giai đoạn xuyên đinh kéo chờ đỡ sưng.",
+        "Đúng: chọc hút dịch khớp rồi xuyên đinh kéo liên tục, chờ đỡ sưng mới bó bột đúng trình tự barem §II.7.2.1.",
+        "Sai: xuyên đinh kéo chờ bó bột đúng một phần nhưng thiếu bước chọc hút dịch khớp gối trước đó."
+      ],
+      "options": [
+        "Không chọc hút khớp, bó bột tròn ngay hôm nay",
+        "Chọc hút dịch khớp rồi bó bột tròn ngay hôm nay",
+        "Chọc hút dịch khớp, xuyên đinh kéo chờ bó bột",
+        "Không chọc hút khớp, xuyên đinh kéo chờ bó bột"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Đến muộn: chọc hút dịch khớp và xuyên đinh kéo liên tục chờ bó bột",
+      "text": "Bệnh nhân nam 47 tuổi gãy mâm chày đến muộn, gối và cẳng chân sưng nề nhiều kèm nốt phỏng nước, được xác định chưa bó bột ngay được. Kế hoạch xử trí trong thời gian chờ theo barem là gì?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.7.2.1, thời gian mang bột của người lớn là 10–12 tuần; mốc 6–8 tuần là thời gian không chống chân, không phải tổng thời gian mang bột.",
+      "id": "BY604-066",
+      "option_explanations": [
+        "Sai: 8–10 tuần vẫn ngắn hơn khoảng 10–12 tuần mang bột ở người lớn theo barem.",
+        "Sai: 6–8 tuần là mốc không chống chân trong bảo tồn, không phải tổng thời gian mang bột.",
+        "Sai: 4–6 tuần ngắn hơn thời gian mang bột 10–12 tuần ở người lớn theo barem §II.7.2.1.",
+        "Đúng: người lớn mang bột 10–12 tuần theo barem §II.7.2.1."
+      ],
+      "options": [
+        "Mang bột trong thời gian từ 8 đến 10 tuần",
+        "Mang bột trong thời gian từ 6 đến 8 tuần",
+        "Mang bột trong thời gian từ 4 đến 6 tuần",
+        "Mang bột trong thời gian từ 10 đến 12 tuần"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Thời gian mang bột ở người lớn 10–12 tuần",
+      "text": "Bệnh nhân nam 38 tuổi gãy mâm chày không di lệch đang điều trị bảo tồn bằng bột đùi–cẳng–bàn chân và hỏi tổng thời gian phải mang bột. Thời gian mang bột ở người lớn theo barem là bao lâu?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.1, không cho bệnh nhân tỳ nén sớm trong tháng đầu tiên; sau đó mới cho đứng, đi lại có tỳ nén nhẹ nhàng và tăng dần.",
+      "id": "BY604-067",
+      "option_explanations": [
+        "Sai: cấm tỳ nén suốt thời gian mang bột là quá mức, barem cho tỳ nén nhẹ tăng dần sau tháng đầu.",
+        "Sai: tỳ nén hoàn toàn ngay tháng đầu trái nguyên tắc không tỳ nén sớm của barem §II.7.2.1.",
+        "Đúng: không tỳ nén tháng đầu, sau đó đứng đi tỳ nén nhẹ tăng dần đúng hướng dẫn barem §II.7.2.1.",
+        "Sai: tỳ nén nhẹ tăng dần là giai đoạn sau tháng đầu, không bắt đầu ngay trong tháng đầu."
+      ],
+      "options": [
+        "Không tỳ nén suốt cả thời gian mang bột dài",
+        "Tỳ nén hoàn toàn ngay trong tháng đầu tiên này",
+        "Không tỳ nén tháng đầu, sau đó tỳ nhẹ tăng dần",
+        "Tỳ nén nhẹ tăng dần ngay trong tháng đầu tiên"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.1",
+      "subtopic": "Không tỳ nén tháng đầu, sau đó tỳ nén nhẹ tăng dần",
+      "text": "Bệnh nhân nữ 35 tuổi gãy mâm chày đang điều trị bảo tồn bằng bột, mới ở tuần thứ hai và muốn tập đứng tỳ nén lên chân đau. Hướng dẫn tỳ nén trong quá trình mang bột theo barem là gì?",
+      "topic": "Điều trị bảo tồn",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.2, mổ cấp cứu chỉ định trong gãy hở mâm chày, gãy có tổn thương bó mạch thần kinh và các trường hợp có biến chứng chèn ép khoang; ca này là gãy hở nên mổ cấp cứu.",
+      "id": "BY604-068",
+      "option_explanations": [
+        "Sai: khoét cửa sổ nâng mâm ghép xương là mổ phiên cho gãy lún một phần, sai cả kỹ thuật lẫn thời điểm cho gãy hở.",
+        "Sai: xuyên đinh kéo chờ bó bột là xử trí ca bảo tồn đến muộn sưng nề nhiều, không thay thế mổ cấp cứu gãy hở.",
+        "Sai: bảo tồn bằng máng bột rồi bó bột dành cho gãy kín không hoặc ít di lệch, không áp dụng cho gãy hở.",
+        "Đúng: gãy hở mâm chày là chỉ định mổ cấp cứu theo barem §II.7.2.2."
+      ],
+      "options": [
+        "Mổ phiên khoét cửa sổ nâng mâm, ghép xương xốp",
+        "Bảo tồn xuyên đinh kéo, chờ đỡ sưng mới bó bột",
+        "Bảo tồn chọc hút khớp, máng bột rồi bó bột tròn",
+        "Mổ cấp cứu xử trí gãy hở mâm chày ngay lúc này"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Mổ cấp cứu: gãy hở, tổn thương bó mạch thần kinh",
+      "text": "Bệnh nhân nam 26 tuổi tai nạn giao thông, gãy mâm chày có vết thương hở thông với ổ gãy, mạch mu chân còn bắt được và chưa có dấu hiệu chèn ép khoang. Quyết định thời điểm phẫu thuật theo barem là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Cụm dấu hiệu đau tăng dần ít đáp ứng giảm đau, cẳng chân căng cứng và tê bì ngọn chi là chèn ép khoang; theo barem §II.7.2.2, biến chứng chèn ép khoang là chỉ định mổ cấp cứu.",
+      "id": "BY604-069",
+      "option_explanations": [
+        "Đúng: chèn ép khoang là một trong ba chỉ định mổ cấp cứu của barem §II.7.2.2, cùng gãy hở và tổn thương bó mạch thần kinh.",
+        "Sai: sửa kín xuyên vít qua da là mổ phiên cho gãy lún tách một phần, không xử trí được biến chứng chèn ép khoang đang tiến triển.",
+        "Sai: tiếp tục bảo tồn bó bột khi đã có chèn ép khoang sẽ bỏ lỡ chỉ định mổ cấp cứu của barem §II.7.2.2.",
+        "Sai: xuyên đinh kéo chờ bó bột dành cho ca bảo tồn đến muộn sưng nề, không phải khi đã xuất hiện chèn ép khoang."
+      ],
+      "options": [
+        "Mổ cấp cứu xử trí biến chứng chèn ép khoang ngay",
+        "Mổ phiên sửa kín xuyên vít qua da, soi màn hình",
+        "Bảo tồn chọc hút khớp, máng bột rồi bó bột tròn",
+        "Bảo tồn xuyên đinh kéo, chờ đỡ sưng mới bó bột"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Mổ cấp cứu: biến chứng chèn ép khoang",
+      "text": "Bệnh nhân nam 31 tuổi gãy hai mâm chày kín đang theo dõi, nay đau cẳng chân liên tục tăng dần ít đáp ứng thuốc giảm đau, cẳng chân sưng nề căng bóng cứng chắc, tê bì ngọn chi. Quyết định điều trị theo barem là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.2, gãy lún một phần càng ra sau độ lún xẹp càng sâu (trước 6 mm, sau 30 mm) và mảnh lún có thể bị hoại tử thiếu máu.",
+      "id": "BY604-070",
+      "option_explanations": [
+        "Sai: chiều sâu bị đảo ngược, barem ghi phía sau sâu tới 30 mm chứ không nông khoảng 6 mm.",
+        "Sai: độ lún không đồng đều trước–sau, barem mô tả càng ra sau càng sâu.",
+        "Đúng: càng ra sau lún càng sâu, trước 6 mm và sau 30 mm theo barem §II.7.2.2.",
+        "Sai: barem ghi phía trước lún khoảng 6 mm, không phải sâu nhất tới 30 mm."
+      ],
+      "options": [
+        "Càng ra sau lún càng nông, sau chỉ khoảng 6 mm",
+        "Độ lún đồng đều từ trước ra sau, khoảng 6 mm",
+        "Càng ra sau lún càng sâu, sau có thể tới 30 mm",
+        "Phần trước lún sâu nhất, có thể tới khoảng 30 mm"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Gãy lún một phần: càng ra sau lún càng sâu, mảnh lún hoại tử thiếu máu",
+      "text": "Trên CT, một bệnh nhân gãy lún một phần mâm chày có vùng lún kéo dài từ phía trước ra phía sau của mâm chày. Đặc điểm độ lún theo vị trí trước–sau được barem mô tả như thế nào?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.2, gãy lún một phần được khoét cửa sổ nâng mâm chày, ghép xương xốp hay đặc và kiểm tra dưới màn hình; kết hợp xương qua nội soi cũng ngày càng được áp dụng nhiều.",
+      "id": "BY604-071",
+      "option_explanations": [
+        "Đúng: khoét cửa sổ nâng mâm, ghép xương xốp hay đặc, kiểm tra dưới màn hình đúng kỹ thuật barem §II.7.2.2 cho gãy lún một phần.",
+        "Sai: đính lại nơi gãy kèm may bao khớp là kỹ thuật cho gãy viền mâm chày không vững.",
+        "Sai: sửa kín xuyên vít qua da dưới màn hình là kỹ thuật cho gãy lún tách một phần, không nâng được phần lún sâu của ca này.",
+        "Sai: sửa kín xuyên đinh vít qua da kèm bột chức năng là phương án tốt nhất cho gãy hai mâm theo nguyên tắc barem, không phải gãy lún một phần này."
+      ],
+      "options": [
+        "Khoét cửa sổ nâng mâm, ghép xương, soi màn hình",
+        "Mổ đính lại nơi gãy viền, may lại bao khớp gối",
+        "Sửa kín xuyên vít qua da, kiểm tra dưới màn hình",
+        "Sửa kín xuyên đinh vít qua da, thêm bột chức năng"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Gãy lún một phần: khoét cửa sổ nâng mâm, ghép xương, kiểm tra màn hình",
+      "text": "Bệnh nhân nữ 44 tuổi gãy lún một phần mâm chày kín, phần lún sâu ở phía sau, không gãy hở và không tổn thương bó mạch thần kinh, được chỉ định mổ phiên. Kỹ thuật phẫu thuật theo barem là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.7.2.2, chỉ định thay khớp được đặt ra ở người già, xương quá loãng và xẹp trên 15 mm; ca này hội đủ cả ba yếu tố với xẹp 18 mm.",
+      "id": "BY604-072",
+      "option_explanations": [
+        "Sai: khoét cửa sổ nâng mâm ghép xương là mổ phiên cho gãy lún một phần nói chung, nhưng barem đặt chỉ định thay khớp khi người già, xương quá loãng, xẹp trên 15 mm.",
+        "Đúng: người già, xương quá loãng, xẹp trên 15 mm là chỉ định thay khớp theo barem §II.7.2.2.",
+        "Sai: xuyên đinh kéo chờ bó bột là xử trí bảo tồn ca đến muộn sưng nề nhiều, không giải quyết mặt khớp xẹp sâu này.",
+        "Sai: bảo tồn bó bột dành cho gãy không hoặc ít di lệch, lún dưới 4–5 mm, không phù hợp mức xẹp 18 mm ở người già xương quá loãng."
+      ],
+      "options": [
+        "Mổ phiên khoét cửa sổ nâng mâm, ghép xương xốp",
+        "Đặt chỉ định thay khớp gối cho bệnh nhân này",
+        "Bảo tồn xuyên đinh kéo, chờ đỡ sưng mới bó bột",
+        "Bảo tồn chọc hút khớp, máng bột rồi bó bột tròn"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Thay khớp: người già, xương quá loãng, xẹp trên 15 mm",
+      "text": "Bệnh nhân nữ 79 tuổi, xương quá loãng, gãy mâm chày kín với mặt khớp xẹp 18 mm, không tổn thương bó mạch thần kinh và không chèn ép khoang. Phương án điều trị được barem đặt ra cho trường hợp này là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.7.2.2, nếu vỡ lún quá nát, khó phục hồi mặt khớp thì dùng xương mào chậu tự thân nâng phần xương lún rồi mới kết hợp xương mâm chày.",
+      "id": "BY604-073",
+      "option_explanations": [
+        "Sai: khoét cửa sổ nâng mâm ghép xương xốp hay đặc là kỹ thuật thường quy cho gãy lún một phần, chưa đủ cho ca vỡ lún quá nát này.",
+        "Sai: sửa kín xuyên vít qua da dưới màn hình dành cho gãy lún tách một phần, không nâng được phần vỡ lún quá nát.",
+        "Đúng: xương mào chậu tự thân nâng phần lún rồi kết hợp xương là kỹ thuật barem §II.7.2.2 cho vỡ lún quá nát khó phục hồi mặt khớp.",
+        "Sai: thay khớp theo barem dành cho người già, xương quá loãng, xẹp trên 15 mm, ca này không thuộc nhóm đó."
+      ],
+      "options": [
+        "Khoét cửa sổ nâng mâm, ghép xương xốp đơn thuần",
+        "Sửa kín xuyên vít qua da, kiểm tra dưới màn hình",
+        "Dùng xương mào chậu tự thân nâng lún, rồi KHX",
+        "Đặt chỉ định thay khớp gối cho bệnh nhân này"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Vỡ lún quá nát: xương mào chậu tự thân nâng phần lún rồi kết hợp xương",
+      "text": "Bệnh nhân nam 39 tuổi gãy mâm chày kín, tổn thương vỡ lún quá nát khiến mặt khớp khó phục hồi, chất lượng xương còn tốt và không thuộc nhóm người già xương quá loãng xẹp sâu. Kỹ thuật nâng phần lún theo barem là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.2, sau mổ dùng nẹp chức năng, đi nạng không chống chân đau 8 tuần, sau đó chịu sức nặng tăng dần đến 12 tuần sau mổ.",
+      "id": "BY604-074",
+      "option_explanations": [
+        "Sai: mốc không chống chân đúng nhưng barem dùng nẹp chức năng sau mổ, không phải bột tròn cố định.",
+        "Đúng: nẹp chức năng, đi nạng không chống chân đau 8 tuần rồi chịu nặng tăng dần đến 12 tuần đúng hướng dẫn sau mổ của barem §II.7.2.2.",
+        "Sai: chống chân ngay sau mổ trái mốc không chống chân đau 8 tuần của barem.",
+        "Sai: cả bột tròn cố định lẫn chống chân ngay đều không đúng hướng dẫn sau mổ của barem §II.7.2.2."
+      ],
+      "options": [
+        "Bột tròn cố định, nạng không chống 8 tuần, tăng dần",
+        "Nẹp chức năng, nạng không chống 8 tuần, tăng dần",
+        "Nẹp chức năng, chống chân ngay, tăng dần đến 8 tuần",
+        "Bột tròn cố định, chống chân ngay, tăng dần đến 8 tuần"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Sau mổ: nẹp chức năng, nạng không chống chân 8 tuần, chịu nặng tăng dần đến 12 tuần",
+      "text": "Bệnh nhân nam 36 tuổi vừa mổ nâng mâm chày và kết hợp xương, vết mổ ổn định, được hướng dẫn phục hồi sau mổ. Kế hoạch cố định và chịu nặng sau mổ theo barem là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Theo barem §II.7.2.2, biến chứng sau mổ gồm lún lại, nhiễm trùng vết thương và hoại tử mảnh xương lún.",
+      "id": "BY604-075",
+      "option_explanations": [
+        "Sai: huyết tắc mỡ là biến chứng chung của gãy mâm chày, không nằm trong nhóm biến chứng sau mổ barem liệt kê tại §II.7.2.2.",
+        "Đúng: lún lại, nhiễm trùng vết thương, hoại tử mảnh xương lún là ba biến chứng sau mổ barem §II.7.2.2 liệt kê.",
+        "Sai: can lệch và chậm liền xương là biến chứng chung, không thuộc nhóm biến chứng sau mổ được liệt kê riêng này.",
+        "Sai: thoái hóa khớp và teo cơ cứng khớp là di chứng lâu dài, không thuộc nhóm biến chứng sau mổ của barem §II.7.2.2."
+      ],
+      "options": [
+        "Lún lại, huyết tắc mỡ, hoại tử mảnh xương lún",
+        "Lún lại, nhiễm trùng vết mổ, hoại tử mảnh lún",
+        "Nhiễm trùng vết mổ, can lệch, chậm liền xương gãy",
+        "Hoại tử mảnh lún, thoái hóa khớp, teo cơ cứng khớp"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Biến chứng sau mổ: lún lại, nhiễm trùng vết thương, hoại tử mảnh xương lún",
+      "text": "Một bệnh nhân sau mổ nâng phần mâm chày lún được dặn theo dõi các biến chứng sau mổ mà barem liệt kê riêng cho phẫu thuật này. Nhóm biến chứng đó gồm những gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.2, gãy lún tách một phần mâm chày được sửa xương kín, xuyên vít (hay kim, đinh) qua da và kiểm tra dưới màn hình.",
+      "id": "BY604-076",
+      "option_explanations": [
+        "Sai: đính lại nơi gãy kèm may bao khớp là kỹ thuật cho gãy viền mâm chày không vững.",
+        "Sai: khoét cửa sổ nâng mâm ghép xương là kỹ thuật cho gãy lún một phần, không phải dạng lún tách một phần của ca này.",
+        "Đúng: sửa kín xuyên vít qua da kiểm tra dưới màn hình đúng kỹ thuật barem §II.7.2.2 cho gãy lún tách một phần.",
+        "Sai: khung vòng Hybrit là phương án kết hợp xương barem nêu cho gãy phức tạp mâm chày, không phải kỹ thuật cho lún tách một phần của ca này."
+      ],
+      "options": [
+        "Mổ đính lại nơi gãy viền, may lại bao khớp gối",
+        "Khoét cửa sổ nâng mâm, ghép xương xốp hoặc đặc",
+        "Sửa kín xuyên vít qua da, kiểm tra dưới màn hình",
+        "Kết hợp xương bằng khung vòng Hybrit bên ngoài"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Gãy lún tách một phần: sửa kín xuyên vít qua da dưới màn hình",
+      "text": "Bệnh nhân nữ 33 tuổi gãy lún tách một phần mâm chày kín, không tổn thương bó mạch thần kinh, không chèn ép khoang, được chỉ định mổ phiên. Kỹ thuật kết hợp xương theo barem là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.2, vỡ lún toàn phần được sửa kín xuyên đinh vít qua da hoặc mổ kết hợp xương bên trong bằng nẹp chữ T, và cần chú ý kiểm tra dây chằng.",
+      "id": "BY604-077",
+      "option_explanations": [
+        "Sai: bảo tồn máng bột rồi bó bột dành cho gãy không hoặc ít di lệch, không áp dụng cho vỡ lún toàn phần đã có chỉ định mổ.",
+        "Đúng: sửa kín xuyên đinh vít qua da kèm kiểm tra dây chằng đúng phương án và điểm chú ý của barem §II.7.2.2 cho vỡ lún toàn phần.",
+        "Sai: đính lại nơi gãy kèm may bao khớp là kỹ thuật cho gãy viền mâm chày không vững, không phải vỡ lún toàn phần.",
+        "Sai: xuyên đinh kéo chờ bó bột là xử trí bảo tồn ca đến muộn sưng nề nhiều, không thay thế phẫu thuật vỡ lún toàn phần."
+      ],
+      "options": [
+        "Bảo tồn chọc hút khớp, máng bột rồi bó bột tròn",
+        "Sửa kín xuyên đinh vít qua da, kiểm tra dây chằng",
+        "Mổ đính lại nơi gãy viền, may lại bao khớp gối",
+        "Bảo tồn xuyên đinh kéo, chờ đỡ sưng mới bó bột tròn"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Vỡ lún toàn phần: sửa kín xuyên đinh vít qua da, kiểm tra dây chằng",
+      "text": "Bệnh nhân nam 45 tuổi vỡ lún toàn phần mâm chày kín, không gãy hở và không chèn ép khoang, được chỉ định phẫu thuật mổ phiên. Phương án xử trí kèm điểm cần chú ý theo barem là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Theo barem §II.7.2.2, gãy viền mâm chày không vững được mổ đính lại nơi gãy, có thể kèm nâng xẹp và may lại bao khớp; barem cũng lưu ý 30% có tổn thương mạch máu thần kinh phối hợp nên cần kiểm tra kỹ dù hiện tại bình thường.",
+      "id": "BY604-078",
+      "option_explanations": [
+        "Sai: khoét cửa sổ nâng mâm, ghép xương xốp và soi màn hình là kỹ thuật cho gãy lún một phần, thiếu đính lại viền gãy và may bao khớp.",
+        "Đúng: mổ đính lại nơi gãy, nâng xẹp khi cần và may lại bao khớp đúng kỹ thuật barem §II.7.2.2 cho gãy viền không vững.",
+        "Sai: mổ nẹp chữ T kèm kiểm tra dây chằng là lựa chọn cho vỡ lún toàn phần, còn nẹp chức năng chỉ là cố định sau mổ nói chung, thiếu đính lại nơi gãy và may bao khớp.",
+        "Sai: sửa kín xuyên vít qua da dưới màn hình là kỹ thuật cho gãy lún tách một phần, không đính lại được viền gãy không vững kèm may bao khớp."
+      ],
+      "options": [
+        "Khoét cửa sổ nâng mâm, ghép xương xốp, soi màn hình",
+        "Mổ đính lại nơi gãy, nâng xẹp, may bao khớp",
+        "Mổ nẹp chữ T, kiểm tra dây chằng, nẹp chức năng",
+        "Sửa kín xuyên vít qua da, kiểm tra dưới màn hình"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Gãy viền không vững: mổ đính lại, nâng xẹp, may bao khớp",
+      "text": "Bệnh nhân nữ 28 tuổi gãy viền mâm chày kín, khớp gối không vững, có phần xẹp kèm theo, mạch và thần kinh hiện bình thường. Kỹ thuật phẫu thuật theo barem cho dạng gãy này là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Đây là nguyên tắc của barem §II.7.2.2 cho gãy hai mâm chày (thường kèm gãy dưới mâm chày): xương gãy càng phức tạp càng tránh phẫu thuật, tốt nhất là sửa kín, xuyên đinh vít qua da và bột chức năng.",
+      "id": "BY604-079",
+      "option_explanations": [
+        "Sai: máng bột sâu là bước cố định tạm chờ đỡ sưng trong điều trị bảo tồn, không phải cố định barem nêu kèm sửa kín xuyên đinh vít cho gãy hai mâm phức tạp.",
+        "Đúng: sửa kín xuyên đinh vít qua da kèm bột chức năng là phương án tốt nhất theo nguyên tắc barem §II.7.2.2 cho gãy hai mâm phức tạp.",
+        "Sai: đính lại nơi gãy kèm may bao khớp là kỹ thuật cho gãy viền mâm chày không vững, không phải gãy hai mâm kèm gãy dưới mâm.",
+        "Sai: mổ mở rộng rãi đặt nẹp vít kết hợp xương trong đi ngược nguyên tắc barem là gãy càng phức tạp càng tránh phẫu thuật."
+      ],
+      "options": [
+        "Sửa kín xuyên đinh vít qua da, thêm máng bột sâu",
+        "Sửa kín xuyên đinh vít qua da, thêm bột chức năng",
+        "Mổ đính lại nơi gãy viền, may lại bao khớp gối",
+        "Mổ mở rộng rãi, đặt nẹp vít kết hợp xương trong"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Gãy hai mâm: nguyên tắc barem càng phức tạp càng tránh phẫu thuật",
+      "text": "Bệnh nhân nam 50 tuổi gãy cả hai mâm chày phức tạp kèm gãy dưới mâm chày, gãy kín, không tổn thương bó mạch thần kinh và không chèn ép khoang. Theo nguyên tắc điều trị gãy hai mâm trong barem, phương án tốt nhất là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem §II.7.2.2, có thể kết hợp xương bằng khung vòng Hybrit trong trường hợp gãy phức tạp mâm chày.",
+      "id": "BY604-080",
+      "option_explanations": [
+        "Đúng: khung vòng Hybrit là phương án kết hợp xương barem §II.7.2.2 nêu cho gãy phức tạp mâm chày.",
+        "Sai: nẹp chữ T là lựa chọn mổ kết hợp xương bên trong cho vỡ lún toàn phần, không phải khung ngoài cho gãy phức tạp.",
+        "Sai: kết hợp xương qua nội soi được barem nêu trong gãy lún một phần, không phải phương án khung ngoài được hỏi.",
+        "Sai: vít xuyên qua da thuộc kỹ thuật sửa kín cho gãy lún tách một phần hoặc vỡ lún toàn phần, không phải khung vòng cho gãy phức tạp."
+      ],
+      "options": [
+        "Kết hợp xương bằng khung vòng Hybrit ngoài",
+        "Kết hợp xương bên trong bằng nẹp chữ T lớn",
+        "Kết hợp xương qua nội soi nâng mâm chày lên",
+        "Kết hợp xương bằng vít xốp xuyên qua da kín"
+      ],
+      "source": "Barem Y6 Chấn thương 04 §II.7.2.2",
+      "subtopic": "Khung vòng Hybrit cho gãy phức tạp mâm chày",
+      "text": "Bệnh nhân nam 43 tuổi gãy phức tạp mâm chày kín, ê-kíp cân nhắc một phương án kết hợp xương bằng khung ngoài được barem nêu cho gãy phức tạp. Phương án kết hợp xương đó là gì?",
+      "topic": "Điều trị phẫu thuật",
+      "type": "vignette"
+    }
+  ]
+}
