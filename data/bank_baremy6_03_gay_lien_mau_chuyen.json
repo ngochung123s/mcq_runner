@@ -1,0 +1,1452 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_baremy6_03_gay_lien_mau_chuyen",
+  "lesson": "CT-33",
+  "group": "Ngoại khoa",
+  "title": "Barem Y6 Chấn thương 03: Gãy liên mấu chuyển xương đùi",
+  "description": "Bank MCQ từ barem Y6 Chấn thương bài 03 (gãy liên mấu chuyển xương đùi), key theo barem gốc.",
+  "updated": "2026-12-15T10:20:00+07:00",
+  "questions": [
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Barem §1.1: vùng mấu chuyển tiếp nối cổ và thân xương đùi, góc thân–cổ bình thường ở người lớn khoảng 125–135°.",
+      "id": "BY603-001",
+      "option_explanations": [
+        "Sai: khoảng này cao hơn góc thân–cổ bình thường nêu trong barem §1.1.",
+        "Sai: khoảng này cao hơn hẳn góc thân–cổ bình thường nêu trong barem §1.1.",
+        "Sai: khoảng này thấp hơn góc thân–cổ bình thường nêu trong barem §1.1.",
+        "Đúng: 125–135° là khoảng bình thường của góc thân–cổ ở người lớn theo §1.1."
+      ],
+      "options": [
+        "Khoảng 135–145 độ ở người trưởng thành",
+        "Khoảng 145–155 độ ở người trưởng thành",
+        "Khoảng 115–125 độ ở người trưởng thành",
+        "Khoảng 125–135 độ ở người trưởng thành"
+      ],
+      "source": "Barem Y6 bài 03 §1.1 [I1]",
+      "subtopic": "Góc thân–cổ bình thường",
+      "text": "Phim thẳng khớp háng bên lành của một người trưởng thành cho thấy trục cổ xương đùi tạo với trục thân xương đùi một góc mở vào trong, vùng mấu chuyển nối tiếp cổ với thân xương. Góc thân–cổ bình thường ở người lớn nằm trong khoảng nào?",
+      "topic": "Giải phẫu và đại cương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §1.2 định nghĩa vùng mấu chuyển từ chân cổ đến sát bờ dưới mấu chuyển nhỏ; gãy trong vùng này là gãy liên mấu chuyển xương đùi.",
+      "id": "BY603-002",
+      "option_explanations": [
+        "Sai: gãy dưới mấu chuyển nằm thấp hơn bờ dưới mấu chuyển nhỏ, ngoài đoạn được mô tả.",
+        "Sai: tổn thương ở chỏm nằm trong khớp háng, không thuộc đoạn từ chân cổ tới mấu chuyển nhỏ.",
+        "Sai: gãy cổ xương đùi nằm ở cổ, phía trên chân cổ, không phải đoạn được mô tả.",
+        "Đúng: đoạn từ chân cổ đến sát bờ dưới mấu chuyển nhỏ là vùng mấu chuyển theo §1.2."
+      ],
+      "options": [
+        "Gãy dưới mấu chuyển của xương đùi",
+        "Gãy chỏm xương đùi trong ổ cối háng",
+        "Gãy cổ xương đùi sát chỏm xương đùi",
+        "Gãy liên mấu chuyển của xương đùi"
+      ],
+      "source": "Barem Y6 bài 03 §1.1–1.2 [I2,I9]",
+      "subtopic": "Định nghĩa vùng mấu chuyển và cấu trúc xương",
+      "text": "Một bệnh nhân gãy xương ở đoạn từ chân cổ đến sát bờ dưới mấu chuyển nhỏ sau một cú ngã đập hông. Tổn thương này được xếp vào nhóm gãy nào?",
+      "topic": "Giải phẫu và đại cương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §1.1: hệ thống gồm 5 bè — 2 bè ép (chính là hệ quạt và phụ), 2 bè căng (chính là hệ vòm và phụ) và 1 bè ở mấu chuyển lớn.",
+      "id": "BY603-003",
+      "option_explanations": [
+        "Sai: barem nêu 2 bè căng và 1 bè mấu chuyển lớn, không phải 1 bè căng và 2 bè mấu chuyển lớn.",
+        "Sai: barem nêu 2 bè ép và 2 bè căng, không phải 1 bè ép và 3 bè căng.",
+        "Sai: barem nêu 2 bè ép và 2 bè căng, không phải 3 bè ép và 1 bè căng.",
+        "Đúng: hệ gồm 2 bè ép, 2 bè căng và 1 bè ở mấu chuyển lớn theo §1.1."
+      ],
+      "options": [
+        "Hai bè ép, một bè căng và hai bè mấu chuyển lớn",
+        "Một bè ép, ba bè căng và một bè mấu chuyển lớn",
+        "Ba bè ép, một bè căng và một bè mấu chuyển lớn",
+        "Hai bè ép, hai bè căng và một bè mấu chuyển lớn"
+      ],
+      "source": "Barem Y6 bài 03 §1.1 [I3,I4]",
+      "subtopic": "Hệ năm bè xương và bè ép chính",
+      "text": "Khi đọc sơ đồ bè xương đầu trên xương đùi, sinh viên cần nhận diện các hệ bè chịu lực trong khối xương xốp vùng cổ–mấu chuyển. Hệ thống bè xương vùng này gồm những thành phần nào?",
+      "topic": "Giải phẫu và đại cương",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §1.1: bè căng chính là hệ vòm; sự đan chéo của các bè tạo 2 vùng chịu lực rất chắc và 2 điểm yếu ở đầu trên xương đùi.",
+      "id": "BY603-004",
+      "option_explanations": [
+        "Sai: barem nêu 2 vùng chắc và 2 điểm yếu, không phải 1 vùng chắc và 3 điểm yếu.",
+        "Sai: số vùng chắc khớp barem nhưng số điểm yếu là 2, không phải 3.",
+        "Sai: barem nêu 2 vùng chắc và 2 điểm yếu, không phải 3 vùng chắc và 1 điểm yếu.",
+        "Đúng: sự đan chéo của các bè xương tạo 2 vùng chịu lực rất chắc và 2 điểm yếu theo §1.1."
+      ],
+      "options": [
+        "Vùng chắc: 1, điểm yếu: 3 ở đầu trên xương đùi",
+        "Vùng chắc: 2, điểm yếu: 3 ở đầu trên xương đùi",
+        "Vùng chắc: 3, điểm yếu: 1 ở đầu trên xương đùi",
+        "Vùng chắc: 2, điểm yếu: 2 ở đầu trên xương đùi"
+      ],
+      "source": "Barem Y6 bài 03 §1.1 [I5,I6]",
+      "subtopic": "Bè căng chính hệ vòm và điểm yếu",
+      "text": "Các hệ bè xương ở đầu trên xương đùi đan chéo nhau trong khối xương xốp vùng cổ–mấu chuyển. Cấu trúc này tạo ra bao nhiêu vùng chịu lực chắc và bao nhiêu điểm yếu?",
+      "topic": "Giải phẫu và đại cương",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §1.1: vùng mấu chuyển được cấp máu tương đối dồi dào từ động mạch mũ đùi trong và ngoài của động mạch đùi sâu, còn cổ và chỏm nuôi dưỡng nghèo nàn hơn nên liền kém hơn.",
+      "id": "BY603-005",
+      "option_explanations": [
+        "Đúng: vùng mấu chuyển được cấp máu dồi dào từ động mạch mũ đùi trong và ngoài nên liền tốt hơn cổ–chỏm.",
+        "Sai: khớp giả hiếm gặp sau gãy liên mấu chuyển; vùng cổ–chỏm nghèo máu hơn nên liền kém hơn.",
+        "Sai: cổ và chỏm được nuôi dưỡng nghèo nàn hơn vùng mấu chuyển nên khả năng liền không tương đương.",
+        "Sai: hoại tử chỏm hiếm gặp sau gãy liên mấu chuyển theo §5, không gặp nhiều hơn gãy cổ–chỏm."
+      ],
+      "options": [
+        "Gãy vùng mấu chuyển liền tốt hơn nhờ cấp máu dồi dào hơn cổ–chỏm",
+        "Gãy cổ–chỏm ít nguy cơ khớp giả hơn gãy vùng mấu chuyển xương đùi",
+        "Hai vị trí liền tương đương vì cùng nhận máu từ động mạch đùi sâu",
+        "Gãy vùng mấu chuyển liền tốt hơn nhưng hoại tử chỏm gặp nhiều hơn"
+      ],
+      "source": "Barem Y6 bài 03 §1.1 [I7,I8]",
+      "subtopic": "Cấp máu và khả năng liền xương",
+      "text": "Hai bệnh nhân cùng tuổi: một người gãy vùng mấu chuyển, người kia gãy cổ xương đùi sát chỏm. Nhận định nào về khả năng liền xương và biến chứng liền xương là đúng?",
+      "topic": "Giải phẫu và đại cương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §1.2: người cao tuổi loãng xương, đầu trên xương đùi thưa xương nhiều nhất, bè xương yếu đi nên gãy vùng mấu chuyển dễ xảy ra với lực nhẹ; câu lượng giá 4 nhấn mạnh cột trong của hệ vòm.",
+      "id": "BY603-006",
+      "option_explanations": [
+        "Sai: barem không nêu giảm góc thân–cổ là yếu tố giải thích gãy sau chấn thương nhẹ ở người cao tuổi.",
+        "Đúng: ở người cao tuổi, loãng xương làm đầu trên xương đùi thưa xương, bè xương yếu đi nên dễ gãy với lực nhẹ; câu lượng giá 4 nhấn mạnh cột trong của hệ vòm.",
+        "Sai: barem quy gãy sau lực nhẹ ở người già cho thưa và yếu bè xương do loãng xương, không phải tăng độ cứng vỏ thân xương.",
+        "Sai: barem không nêu mỏng sụn khớp háng là cơ chế làm đầu trên xương đùi dễ gãy sau lực nhẹ."
+      ],
+      "options": [
+        "Giảm góc thân–cổ làm tăng lực cắt qua vùng cổ–mấu chuyển",
+        "Loãng xương làm thưa và yếu bè xương đầu trên xương đùi",
+        "Tăng độ cứng vỏ thân xương đùi dồn lực lên vùng mấu chuyển",
+        "Mỏng sụn khớp háng làm lực truyền thẳng xuống cổ xương đùi"
+      ],
+      "source": "Barem Y6 bài 03 §1.2 [I10,I11]",
+      "subtopic": "Loãng xương và cột trong hệ vòm",
+      "text": "Một cụ bà 82 tuổi chỉ trượt chân ngã nhẹ trong nhà đã gãy liên mấu chuyển xương đùi. Yếu tố nào giải thích gãy xương sau chấn thương nhẹ ở bệnh nhân này?",
+      "topic": "Cơ chế và giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem §1.2: không điều trị tích cực dẫn tới loét tì đè, tắc mạch, viêm phổi ứ đọng và tử vong; điều trị hiện đại giảm nhiều tử vong nhưng phục hồi chức năng vẫn hạn chế do bệnh lý cơ–xương–khớp người cao tuổi.",
+      "id": "BY603-007",
+      "option_explanations": [
+        "Sai: barem nêu nhờ tiến bộ trong điều trị, tỷ lệ tử vong sau gãy liên mấu chuyển đã giảm rất nhiều.",
+        "Đúng: điều trị hiện đại làm giảm nhiều tử vong, nhưng phục hồi chức năng vẫn hạn chế do bệnh lý cơ–xương–khớp của người cao tuổi.",
+        "Sai: tử vong giảm nhờ tiến bộ điều trị, nhưng khả năng phục hồi chức năng sau mổ vẫn còn rất hạn chế.",
+        "Sai: không điều trị tích cực có thể dẫn tới loét tì đè, tắc mạch, viêm phổi ứ đọng và tử vong theo §1.2."
+      ],
+      "options": [
+        "Điều trị tích cực chủ yếu giảm đau, ít ảnh hưởng nguy cơ tử vong",
+        "Điều trị tích cực giảm tử vong, phục hồi chức năng vẫn còn hạn chế",
+        "Điều trị tích cực giảm tử vong và thường khôi phục đi lại như trước",
+        "Nằm nhà bất động vẫn an toàn nếu chăm sóc da và hô hấp thật tốt"
+      ],
+      "source": "Barem Y6 bài 03 §1.2 [I12,I13]",
+      "subtopic": "Hậu quả không điều trị tích cực và tiên lượng chức năng",
+      "text": "Gia đình một cụ ông 85 tuổi gãy liên mấu chuyển hỏi có thể để bệnh nhân nằm bất động tại nhà không điều trị tích cực hay không, và nếu điều trị hiện đại thì chức năng có trở lại như trước không. Tư vấn nào phù hợp nhất với barem?",
+      "topic": "Giải phẫu và đại cương",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Barem §1.3: cơ chế chủ yếu là trực tiếp do ngã đập vùng mấu chuyển xuống nền cứng; ở người cao tuổi chấn thương nhẹ cũng gây gãy do loãng xương.",
+      "id": "BY603-008",
+      "option_explanations": [
+        "Sai: ca bệnh là ngã nghiêng đập hông, không có xoắn vặn thân xương đùi với bàn chân cố định.",
+        "Sai: barem không mô tả kéo giật cơ bám mấu chuyển nhỏ là cơ chế chủ yếu của gãy này.",
+        "Sai: lực theo trục dọc là cơ chế gián tiếp, chỉ gặp ở một số ít trường hợp theo §1.3.",
+        "Đúng: cơ chế chủ yếu là trực tiếp, do ngã đập vùng mấu chuyển xuống nền cứng theo §1.3."
+      ],
+      "options": [
+        "Lực xoắn vặn thân xương đùi khi bàn chân bị cố định",
+        "Lực kéo giật của các cơ bám quanh mấu chuyển nhỏ",
+        "Lực truyền dọc trục xương đùi từ gối lên vùng háng",
+        "Lực va đập trực tiếp vào vùng mấu chuyển của hông"
+      ],
+      "source": "Barem Y6 bài 03 §1.3 [I14,I16]",
+      "subtopic": "Cơ chế trực tiếp ở người già",
+      "text": "Một cụ bà 78 tuổi trượt chân, ngã nghiêng và vùng hông tiếp xúc mạnh với sàn nhà cứng, sau đó đau nhiều vùng mấu chuyển và mất cơ năng chân. Cơ chế chấn thương chủ yếu trong trường hợp này là gì?",
+      "topic": "Cơ chế và giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §1.3: người trẻ gãy liên mấu chuyển do chấn thương mạnh như tai nạn ô tô, xe máy, ngã cao; một số ít gãy do lực trục dọc năng lượng cao, tức cơ chế gián tiếp.",
+      "id": "BY603-009",
+      "option_explanations": [
+        "Đúng: ở người trẻ, gãy liên mấu chuyển xảy ra do chấn thương mạnh như tai nạn ô tô, xe máy, ngã cao theo §1.3.",
+        "Sai: gãy do lực theo trục dọc năng lượng cao chỉ chiếm một số ít trường hợp theo §1.3.",
+        "Sai: gãy sau chấn thương nhẹ là đặc điểm ở người cao tuổi do loãng xương, không phải người trẻ khỏe mạnh.",
+        "Sai: barem nêu cơ chế chủ yếu là trực tiếp do ngã đập vùng mấu chuyển, không phải cơ kéo giật mấu chuyển nhỏ."
+      ],
+      "options": [
+        "Người trẻ thường gãy sau chấn thương mạnh, như tai nạn xe máy",
+        "Lực trục dọc năng lượng cao là cơ chế gián tiếp thường gặp nhất",
+        "Người trẻ thường gãy sau ngã nhẹ nếu bè xương thưa từ sớm",
+        "Người trẻ gãy chủ yếu do cơ kéo giật mạnh mấu chuyển nhỏ"
+      ],
+      "source": "Barem Y6 bài 03 §1.3 [I15,I17]",
+      "subtopic": "Chấn thương mạnh ở người trẻ và cơ chế gián tiếp",
+      "text": "Một thanh niên 26 tuổi không loãng xương bị tai nạn xe máy tốc độ cao, đập mạnh vùng hông và gãy liên mấu chuyển. Một trường hợp khác hiếm gặp hơn là lực năng lượng cao truyền dọc trục xương đùi. Nhận định nào đúng về hai cơ chế này?",
+      "topic": "Cơ chế và giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §1.4: khối xương xốp vùng mấu chuyển tạo đường gãy đa dạng theo lực, cơ chế và mức loãng xương, gồm gãy xuyên mấu chuyển (vụn), gãy liên mấu chuyển (đơn giản) và gãy nền cổ (dạng đặc biệt).",
+      "id": "BY603-010",
+      "option_explanations": [
+        "Sai: gãy dưới mấu chuyển không thuộc ba dạng giải phẫu bệnh của vùng mấu chuyển ở §1.4.",
+        "Sai: gãy cổ xương đùi không phải một trong ba dạng giải phẫu bệnh nêu ở §1.4.",
+        "Đúng: ba dạng là gãy xuyên mấu chuyển (vụn), gãy liên mấu chuyển (đơn giản) và gãy nền cổ (dạng đặc biệt) theo §1.4.",
+        "Sai: gãy dưới mấu chuyển không thuộc ba dạng giải phẫu bệnh của vùng mấu chuyển ở §1.4."
+      ],
+      "options": [
+        "Xuyên mấu chuyển, nền cổ, dưới mấu chuyển",
+        "Xuyên mấu chuyển, liên mấu chuyển, cổ xương đùi",
+        "Xuyên mấu chuyển, liên mấu chuyển, nền cổ",
+        "Liên mấu chuyển, nền cổ, dưới mấu chuyển"
+      ],
+      "source": "Barem Y6 bài 03 §1.4 [I18,I19]",
+      "subtopic": "Đa dạng đường gãy và ba dạng giải phẫu bệnh",
+      "text": "Hai bệnh nhân gãy vùng mấu chuyển có hình ảnh rất khác nhau: một người gãy đơn giản, người kia gãy vụn nhiều mảnh, tùy lực chấn thương và mức loãng xương. Theo giải phẫu bệnh, các dạng gãy vùng này gồm những dạng nào?",
+      "topic": "Cơ chế và giải phẫu bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Barem §2.1: Boyd–Griffin dựa trên sự dễ nắn chỉnh, chia 4 loại; loại 1 là đường gãy đơn giản từ mấu chuyển lớn đến mấu chuyển nhỏ, không di lệch, vững.",
+      "id": "BY603-011",
+      "option_explanations": [
+        "Sai: loại 4 là gãy nhiều mảnh cả mấu chuyển lớn và nhỏ kết hợp gãy đầu trên xương đùi, di lệch nhiều, không vững.",
+        "Sai: loại 2 là đường gãy liên mấu chuyển có nhiều mảnh vỡ, di lệch nhiều hay ít, không phải đường gãy đơn giản không di lệch.",
+        "Sai: loại 3 có ít nhất một đường gãy ngang qua mấu chuyển nhỏ hay sát phần trên thân xương đùi, không vững.",
+        "Đúng: đường gãy đơn giản từ mấu chuyển lớn đến mấu chuyển nhỏ, không di lệch, vững là Boyd–Griffin loại 1."
+      ],
+      "options": [
+        "Boyd–Griffin loại 4",
+        "Boyd–Griffin loại 2",
+        "Boyd–Griffin loại 3",
+        "Boyd–Griffin loại 1"
+      ],
+      "source": "Barem Y6 bài 03 §2.1 [I20,I21]",
+      "subtopic": "Cơ sở phân loại và loại 1",
+      "text": "X-quang một bệnh nhân cho thấy đường gãy đơn giản chạy từ mấu chuyển lớn đến mấu chuyển nhỏ, không di lệch và ổ gãy vững. Phân loại Boyd–Griffin dựa trên mức dễ nắn chỉnh ổ gãy và chia làm 4 loại. Trường hợp này thuộc loại nào?",
+      "topic": "Phân loại Boyd–Griffin",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §2.1: Boyd–Griffin loại 2 là đường gãy liên mấu chuyển nhiều mảnh, di lệch nhiều hay ít, vững hoặc nắn dễ đạt vững nhưng có thể di lệch thứ phát.",
+      "id": "BY603-012",
+      "option_explanations": [
+        "Sai: loại 4 là gãy nhiều mảnh cả hai mấu chuyển kết hợp gãy đầu trên xương đùi, di lệch nhiều, không vững.",
+        "Sai: loại 1 là đường gãy đơn giản từ mấu chuyển lớn đến mấu chuyển nhỏ, không di lệch, vững.",
+        "Sai: loại 3 có ít nhất một đường gãy ngang qua mấu chuyển nhỏ hay sát phần trên thân xương đùi, nắn khó đạt vững.",
+        "Đúng: đường gãy nhiều mảnh, vững hoặc nắn dễ đạt vững nhưng có thể di lệch thứ phát là Boyd–Griffin loại 2."
+      ],
+      "options": [
+        "Boyd–Griffin loại 4",
+        "Boyd–Griffin loại 1",
+        "Boyd–Griffin loại 3",
+        "Boyd–Griffin loại 2"
+      ],
+      "source": "Barem Y6 bài 03 §2.1 [I22]",
+      "subtopic": "Loại 2 và di lệch thứ phát",
+      "text": "X-quang cho thấy đường gãy liên mấu chuyển có nhiều mảnh vỡ, di lệch vừa. Sau nắn, ổ gãy đạt vững khá dễ, nhưng bác sĩ vẫn dặn theo dõi sát vì ổ gãy có thể xô lệch lại sau đó. Kiểu gãy này thuộc Boyd–Griffin loại nào?",
+      "topic": "Phân loại Boyd–Griffin",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem §2.1: Boyd–Griffin loại 3 có ít nhất một đường gãy ngang qua mấu chuyển nhỏ hay sát phần trên thân xương đùi, có thể vỡ nhiều mảnh, không vững, nắn khó đạt vững.",
+      "id": "BY603-013",
+      "option_explanations": [
+        "Sai: loại 1 là đường gãy đơn giản, không di lệch và vững, trái với ca bệnh này.",
+        "Đúng: ít nhất một đường gãy ngang qua mấu chuyển nhỏ, có thể vỡ nhiều mảnh, không vững, nắn khó đạt vững là Boyd–Griffin loại 3.",
+        "Sai: loại 4 là gãy nhiều mảnh cả mấu chuyển lớn và nhỏ kết hợp gãy đầu trên xương đùi, di lệch nhiều, không vững.",
+        "Sai: loại 2 tuy nhiều mảnh nhưng vững hoặc nắn dễ đạt vững, dù có thể di lệch thứ phát."
+      ],
+      "options": [
+        "Boyd–Griffin loại 1",
+        "Boyd–Griffin loại 3",
+        "Boyd–Griffin loại 4",
+        "Boyd–Griffin loại 2"
+      ],
+      "source": "Barem Y6 bài 03 §2.1 [I23]",
+      "subtopic": "Loại 3 không vững khó nắn",
+      "text": "Một bệnh nhân gãy vùng mấu chuyển với ít nhất một đường gãy chạy ngang qua mấu chuyển nhỏ, vỡ thành nhiều mảnh. Khi thử nắn, ổ gãy không giữ được vững. Đặc điểm này phù hợp nhất với Boyd–Griffin loại nào?",
+      "topic": "Phân loại Boyd–Griffin",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §2.1: Boyd–Griffin loại 4 là gãy nhiều mảnh cả mấu chuyển lớn và nhỏ kết hợp gãy đầu trên xương đùi, di lệch nhiều, không vững.",
+      "id": "BY603-014",
+      "option_explanations": [
+        "Đúng: gãy nhiều mảnh cả mấu chuyển lớn và nhỏ kết hợp gãy đầu trên xương đùi, di lệch nhiều, không vững là Boyd–Griffin loại 4.",
+        "Sai: loại 2 tuy nhiều mảnh nhưng vững hoặc nắn dễ đạt vững, không kèm gãy đầu trên xương đùi như ca này.",
+        "Sai: loại 1 là đường gãy đơn giản từ mấu chuyển lớn đến mấu chuyển nhỏ, không di lệch, vững.",
+        "Sai: loại 3 nhấn mạnh ít nhất một đường gãy ngang qua mấu chuyển nhỏ hay sát phần trên thân xương đùi."
+      ],
+      "options": [
+        "Boyd–Griffin loại 4",
+        "Boyd–Griffin loại 2",
+        "Boyd–Griffin loại 1",
+        "Boyd–Griffin loại 3"
+      ],
+      "source": "Barem Y6 bài 03 §2.1 [I24]",
+      "subtopic": "Loại 4 nhiều mảnh không vững",
+      "text": "X-quang một ca chấn thương mạnh cho thấy gãy nhiều mảnh cả mấu chuyển lớn và mấu chuyển nhỏ, kết hợp gãy đầu trên xương đùi, các mảnh di lệch nhiều và ổ gãy không vững. Đây là Boyd–Griffin loại nào?",
+      "topic": "Phân loại Boyd–Griffin",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Barem §2.2: Evans dựa trên vững hay không vững và khả năng nắn thành vững; loại 1 đường gãy từ mấu chuyển nhỏ lên trên ra ngoài, nhóm 1 gãy 2 mảnh không di lệch, vững.",
+      "id": "BY603-015",
+      "option_explanations": [
+        "Sai: nhóm 2 là gãy 3 mảnh có di lệch, sau nắn chỉnh thành gãy vững.",
+        "Sai: nhóm 3 là gãy 3 mảnh có di lệch, sau nắn chỉnh không vững.",
+        "Đúng: đường gãy từ mấu chuyển nhỏ lên trên ra ngoài, gãy 2 mảnh không di lệch, vững là Evans loại 1 nhóm 1.",
+        "Sai: nhóm 4 là gãy 4 mảnh, di lệch cả mấu chuyển lớn và mấu chuyển nhỏ, không vững."
+      ],
+      "options": [
+        "Evans loại 1 nhóm 2",
+        "Evans loại 1 nhóm 3",
+        "Evans loại 1 nhóm 1",
+        "Evans loại 1 nhóm 4"
+      ],
+      "source": "Barem Y6 bài 03 §2.2 [I25,I26]",
+      "subtopic": "Cơ sở Evans và nhóm 1",
+      "text": "X-quang cho thấy đường gãy từ mấu chuyển nhỏ đi lên trên và ra ngoài, gồm 2 mảnh không di lệch và ổ gãy vững. Phân loại Evans dựa trên tính vững và khả năng nắn thành vững. Trường hợp này thuộc nhóm nào?",
+      "topic": "Phân loại Evans",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Barem §2.2: Evans loại 1 nhóm 2 là gãy 3 mảnh di lệch, sau nắn thành vững; nhóm 3 cũng 3 mảnh di lệch nhưng sau nắn không vững.",
+      "id": "BY603-016",
+      "option_explanations": [
+        "Đúng: sau nắn vững là nhóm 2, sau nắn không vững là nhóm 3.",
+        "Sai: thứ tự này đảo ngược tiêu chí vững sau nắn của nhóm 2 và 3.",
+        "Sai: nhóm 4 là 4 mảnh và nhóm 1 là 2 mảnh không di lệch.",
+        "Sai: nhóm 1 là gãy 2 mảnh không di lệch, không phải 3 mảnh di lệch."
+      ],
+      "options": [
+        "Nhóm 2 và nhóm 3 theo thứ tự hai bệnh nhân",
+        "Nhóm 3 và nhóm 2 theo thứ tự hai bệnh nhân",
+        "Nhóm 4 và nhóm 1 theo thứ tự hai bệnh nhân",
+        "Nhóm 1 và nhóm 2 theo thứ tự hai bệnh nhân nêu trên"
+      ],
+      "source": "Barem Y6 bài 03 §2.2 [I27]",
+      "subtopic": "Nhóm 2 và nhóm 3 sau nắn",
+      "text": "Hai bệnh nhân đều có đường gãy Evans loại 1 gồm 3 mảnh và có di lệch. Sau nắn chỉnh, bệnh nhân thứ nhất ổ gãy trở nên vững, bệnh nhân thứ hai ổ gãy vẫn không vững. Phân nhóm đúng của hai bệnh nhân lần lượt là gì?",
+      "topic": "Phân loại Evans",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §2.2: Evans loại 1 nhóm 4 là gãy 4 mảnh, di lệch cả mấu chuyển lớn và mấu chuyển nhỏ, gãy không vững.",
+      "id": "BY603-017",
+      "option_explanations": [
+        "Sai: nhóm 3 là gãy 3 mảnh có di lệch, sau nắn chỉnh không vững, không phải 4 mảnh.",
+        "Sai: nhóm 1 là gãy 2 mảnh không di lệch, vững.",
+        "Đúng: gãy 4 mảnh, di lệch cả mấu chuyển lớn và mấu chuyển nhỏ, không vững là Evans loại 1 nhóm 4.",
+        "Sai: nhóm 2 là gãy 3 mảnh có di lệch, sau nắn chỉnh thành gãy vững."
+      ],
+      "options": [
+        "Evans loại 1 nhóm 3",
+        "Evans loại 1 nhóm 1",
+        "Evans loại 1 nhóm 4",
+        "Evans loại 1 nhóm 2"
+      ],
+      "source": "Barem Y6 bài 03 §2.2 [I28]",
+      "subtopic": "Nhóm 4 bốn mảnh không vững",
+      "text": "X-quang cho thấy đường gãy từ mấu chuyển nhỏ lên trên ra ngoài, vỡ thành 4 mảnh, di lệch cả mấu chuyển lớn và mấu chuyển nhỏ, ổ gãy không vững. Đây là Evans loại 1 thuộc nhóm nào?",
+      "topic": "Phân loại Evans",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §2.2: Evans loại 2 là đường gãy từ mấu chuyển nhỏ xuống dưới và ra ngoài, di lệch do cơ kéo, không vững.",
+      "id": "BY603-018",
+      "option_explanations": [
+        "Sai: loại 1 nhóm 1 có đường gãy từ mấu chuyển nhỏ lên trên ra ngoài, 2 mảnh không di lệch, vững.",
+        "Đúng: đường gãy từ mấu chuyển nhỏ xuống dưới và ra ngoài, di lệch do cơ kéo, không vững là Evans loại 2.",
+        "Sai: loại 1 nhóm 2 có đường gãy lên trên ra ngoài, 3 mảnh di lệch và sau nắn thành vững.",
+        "Sai: loại 1 nhóm 4 có đường gãy lên trên ra ngoài, 4 mảnh di lệch cả hai mấu chuyển."
+      ],
+      "options": [
+        "Loại 1 nhóm 1 theo Evans",
+        "Loại 2 theo Evans",
+        "Loại 1 nhóm 2 theo Evans",
+        "Loại 1 nhóm 4 theo Evans"
+      ],
+      "source": "Barem Y6 bài 03 §2.2 [I29]",
+      "subtopic": "Loại 2 đường gãy xuống ngoài",
+      "text": "X-quang một bệnh nhân cho thấy đường gãy bắt đầu từ mấu chuyển nhỏ rồi đi xuống dưới và ra ngoài. Các mảnh bị cơ kéo làm di lệch và ổ gãy không vững. Kiểu gãy này thuộc Evans loại nào?",
+      "topic": "Phân loại Evans",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Barem §2.1: Boyd–Griffin dựa trên sự dễ nắn chỉnh ổ gãy; §2.2: Evans dựa trên vững hay không vững và khả năng nắn chuyển từ không vững thành vững.",
+      "id": "BY603-019",
+      "option_explanations": [
+        "Sai: hướng đường gãy và số mảnh vỡ là đặc điểm mô tả từng loại, không phải tiêu chí nền tảng nêu trong barem.",
+        "Sai: số mảnh vỡ và hướng đường gãy là đặc điểm mô tả từng loại, không phải tiêu chí nền tảng nêu trong barem.",
+        "Đúng: Boyd–Griffin dựa trên sự dễ nắn chỉnh ổ gãy; Evans dựa trên vững hay không vững và khả năng nắn thành vững.",
+        "Sai: cặp tiêu chí này đảo ngược hai hệ: dễ nắn chỉnh là của Boyd–Griffin, tính vững là của Evans."
+      ],
+      "options": [
+        "Boyd–Griffin theo hướng đường gãy chính, Evans theo số mảnh vỡ ổ gãy",
+        "Boyd–Griffin theo số mảnh vỡ ổ gãy, Evans theo hướng đường gãy chính",
+        "Boyd–Griffin theo dễ nắn chỉnh, Evans theo vững và nắn thành vững",
+        "Boyd–Griffin theo độ vững của ổ gãy, Evans theo mức dễ nắn chỉnh ổ gãy"
+      ],
+      "source": "Barem Y6 bài 03 §2.1–2.2 [I20,I25]",
+      "subtopic": "So sánh cơ sở Boyd–Griffin và Evans",
+      "text": "Khi trình bày hai hệ phân loại gãy liên mấu chuyển, sinh viên cần phân biệt tiêu chí nền tảng của Boyd–Griffin với tiêu chí nền tảng của Evans, thay vì chỉ thuộc số loại của từng hệ. Cặp tiêu chí nào đúng?",
+      "topic": "Phân loại Evans",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Barem §2.1: loại 2 nhiều mảnh, nắn dễ đạt vững nhưng có thể di lệch thứ phát; loại 3 có đường gãy ngang qua mấu chuyển nhỏ, không vững, nắn khó đạt vững.",
+      "id": "BY603-020",
+      "option_explanations": [
+        "Sai: cả hai bệnh nhân đều không khớp loại 4 hay loại 1 như mô tả.",
+        "Sai: thứ tự này đảo ngược đặc điểm nắn dễ vững của A và khó vững của B.",
+        "Đúng: A là loại 2, B là loại 3 theo tiêu chí đường gãy và khả năng nắn vững.",
+        "Sai: loại 1 đơn giản không di lệch, loại 4 kèm gãy đầu trên xương đùi di lệch nhiều."
+      ],
+      "options": [
+        "Loại 4 và loại 1 theo thứ tự hai bệnh nhân A, B",
+        "Loại 3 và loại 2 theo thứ tự hai bệnh nhân A, B",
+        "Loại 2 và loại 3 theo thứ tự hai bệnh nhân A, B",
+        "Loại 1 và loại 4 theo thứ tự hai bệnh nhân A và B nêu"
+      ],
+      "source": "Barem Y6 bài 03 §2.1 [I22,I23]",
+      "subtopic": "Phân biệt loại 2 và loại 3",
+      "text": "Bệnh nhân A gãy liên mấu chuyển nhiều mảnh, nắn dễ đạt vững nhưng nguy cơ di lệch thứ phát. Bệnh nhân B có đường gãy ngang qua mấu chuyển nhỏ, nhiều mảnh, không vững và nắn khó đạt vững. Phân loại Boyd–Griffin đúng cho A và B lần lượt là gì?",
+      "topic": "Phân loại Boyd–Griffin",
+      "type": "vignette"
+    },
+    {
+      "id": "BY603-021",
+      "type": "concept",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "Cấu trúc và ý nghĩa AO",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §2.3 [I30]",
+      "text": "Một bác sĩ dùng phân loại AO/ASIF cho gãy liên mấu chuyển để bàn tiên lượng và chọn phương tiện kết hợp xương.\nPhân loại này được tổ chức và có ý nghĩa như thế nào?",
+      "options": [
+        "Ba nhóm chính, mỗi nhóm hai loại nhỏ, cho biết mảnh rời, độ vững, tiên lượng, chọn phương tiện",
+        "Ba nhóm chính, mỗi nhóm ba loại nhỏ, cho biết mảnh rời, độ vững, tiên lượng, chọn phương tiện",
+        "Hai nhóm chính, mỗi nhóm bốn loại nhỏ, cho biết mảnh rời, độ vững, tiên lượng, chọn phương tiện",
+        "Bốn nhóm chính, mỗi nhóm ba loại nhỏ, cho biết mảnh rời, độ vững, tiên lượng, chọn phương tiện"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §2.3, AO/ASIF chia gãy liên mấu chuyển thành 3 nhóm chính, mỗi nhóm 3 loại nhỏ; phân loại cho thấy mức tổn thương, có mảnh rời hay không, vững hay không vững, giúp tiên lượng và lựa chọn phương tiện kết hợp xương phù hợp.",
+      "option_explanations": [
+        "Sai: mỗi nhóm có 3 loại nhỏ, không phải 2 loại nhỏ.",
+        "Đúng: đúng cấu trúc 3 nhóm × 3 loại nhỏ cùng ý nghĩa mảnh rời, độ vững, tiên lượng và chọn phương tiện theo §2.3.",
+        "Sai: số nhóm và số loại nhỏ đều không khớp cấu trúc AO trong barem.",
+        "Sai: chỉ có 3 nhóm chính, không phải 4 nhóm chính."
+      ]
+    },
+    {
+      "id": "BY603-022",
+      "type": "vignette",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "AO A1-2",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §2.3 [I31]",
+      "text": "Phim thẳng khớp háng của bệnh nhân gãy liên mấu chuyển cho thấy đường gãy đơn giản từ mấu chuyển lớn đến vỏ xương bên trong, không có mảnh rời, đường gãy nằm đúng vùng liên mấu chuyển.\nPhân loại AO/ASIF của ca này là gì?",
+      "options": [
+        "A1-2",
+        "A2-1",
+        "A1-1",
+        "A1-3"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §2.3, A1 là gãy đơn giản không mảnh rời; trong đó A1-2 là gãy liên mấu chuyển, phân biệt với A1-1 cổ mấu chuyển và A1-3 mấu chuyển–thân.",
+      "option_explanations": [
+        "Đúng: gãy đơn giản không mảnh rời ở vùng liên mấu chuyển là A1-2 theo §2.3.",
+        "Sai: A2-1 bắt buộc có một mảnh rời, trái với phim không mảnh rời.",
+        "Sai: A1-1 là gãy cổ mấu chuyển, không phải đường gãy vùng liên mấu chuyển.",
+        "Sai: A1-3 là gãy mấu chuyển–thân, vị trí thấp hơn mô tả trong stem."
+      ]
+    },
+    {
+      "id": "BY603-023",
+      "type": "vignette",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "AO A1 vững",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §2.3 [I31][I34]",
+      "text": "Bệnh nhân gãy liên mấu chuyển đơn giản, không mảnh rời, được xếp loại AO A1 sau khi đọc phim.\nNhận định nào về mức vững và khả năng nắn chỉnh của loại gãy này là đúng?",
+      "options": [
+        "Rất không vững, hay di lệch khép thứ phát",
+        "Không vững, đặc biệt khi có nhiều mảnh rời",
+        "Không vững, nắn chỉnh thường khó đạt vững",
+        "Vững, nắn chỉnh thường dễ đạt được vững"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §2.3, ý nghĩa lâm sàng của A1 là loại gãy vững, dễ nắn chỉnh; A2 mới là không vững và A3 rất không vững hay di lệch khép.",
+      "option_explanations": [
+        "Sai: rất không vững và hay di lệch khép là mô tả của A3 theo §2.3.",
+        "Sai: nhiều mảnh rời thuộc A2-3, không phải A1 không mảnh rời.",
+        "Sai: khó đạt vững là đặc điểm của các loại không vững, không phải A1.",
+        "Đúng: A1 là gãy vững, dễ nắn chỉnh theo ý nghĩa lâm sàng §2.3."
+      ]
+    },
+    {
+      "id": "BY603-024",
+      "type": "vignette",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "AO A2-2",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §2.3 [I32]",
+      "text": "Phim X-quang cho thấy đường gãy hướng như loại A1 nhưng vỏ thân xương bên trong vỡ kèm đúng 2 mảnh rời ở ổ gãy mấu chuyển.\nPhân loại AO/ASIF của ca này là gì?",
+      "options": [
+        "A1-2",
+        "A2-1",
+        "A2-3",
+        "A2-2"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §2.3, A2 là gãy mấu chuyển có mảnh rời với hướng đường gãy giống A1; A2-2 là trường hợp có 2 mảnh rời.",
+      "option_explanations": [
+        "Sai: A1 không có mảnh rời, trái với phim có mảnh rời.",
+        "Sai: A2-1 chỉ có một mảnh rời, ít hơn số mảnh trên phim.",
+        "Sai: A2-3 cần nhiều hơn 2 mảnh rời, nhiều hơn số mảnh trên phim.",
+        "Đúng: hướng như A1 kèm đúng 2 mảnh rời là A2-2 theo §2.3."
+      ]
+    },
+    {
+      "id": "BY603-025",
+      "type": "vignette",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "AO A2-3 không vững",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §2.3 [I32][I34]",
+      "text": "Hai bệnh nhân cùng gãy mấu chuyển hướng đường gãy như A1: một người có 1 mảnh rời, người còn lại có 4 mảnh rời ở vỏ thân xương bên trong.\nNhận định nào về người có 4 mảnh rời là đúng nhất?",
+      "options": [
+        "Thuộc A2-3 và là dạng không vững đáng lo nhất trong nhóm A2",
+        "Thuộc A3-3 và là dạng rất không vững, hay di lệch khép nhất",
+        "Thuộc A1-3 và là dạng vững, dễ nắn chỉnh như gãy đơn giản",
+        "Thuộc A2-1 và là dạng vững nhất trong toàn bộ nhóm gãy A2"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §2.3, nhiều hơn 2 mảnh rời là A2-3; A2 là gãy không vững, đặc biệt là A2-3, nên đây là dạng đáng lo nhất trong nhóm A2.",
+      "option_explanations": [
+        "Đúng: 4 mảnh rời là A2-3 và barem nhấn mạnh A2-3 đặc biệt không vững.",
+        "Sai: hướng đường gãy như A1 kèm mảnh rời thuộc A2, không phải A3.",
+        "Sai: có mảnh rời nên không thuộc A1 đơn giản không mảnh rời.",
+        "Sai: 4 mảnh rời không phải A2-1, và A2 không phải nhóm gãy vững."
+      ]
+    },
+    {
+      "id": "BY603-026",
+      "type": "vignette",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "AO A3-2",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §2.3 [I33]",
+      "text": "Phim X-quang cho thấy đường gãy từ vỏ thân xương đùi ngay dưới mấu chuyển lớn đi lên trên, vào trong tới mấu chuyển nhỏ, và đường gãy có dạng ngang.\nPhân loại AO/ASIF của ca này là gì?",
+      "options": [
+        "A1-3",
+        "A3-2",
+        "A3-1",
+        "A3-3"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §2.3, hướng đường gãy từ vỏ thân ngay dưới mấu chuyển lớn lên trên vào trong mấu chuyển nhỏ là A3; dạng đường gãy ngang là A3-2.",
+      "option_explanations": [
+        "Sai: A1-3 thuộc nhóm đơn giản không mảnh rời, khác hướng A3.",
+        "Đúng: đúng hướng A3 và dạng ngang nên là A3-2 theo §2.3.",
+        "Sai: A3-1 là đường gãy đơn giản, không phải dạng ngang mô tả.",
+        "Sai: A3-3 là A3-1 kèm vỡ mấu chuyển nhỏ, stem không nêu vỡ này."
+      ]
+    },
+    {
+      "id": "BY603-027",
+      "type": "vignette",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "AO A3-3",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §2.3 [I33]",
+      "text": "Một ổ gãy có đường gãy đơn giản kiểu A3-1, đồng thời mấu chuyển nhỏ cũng bị vỡ kèm theo.\nPhân loại AO/ASIF của ca này là gì?",
+      "options": [
+        "A3-3",
+        "A2-3",
+        "A1-1",
+        "A3-2"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §2.3, A3-3 được định nghĩa là gãy A3-1 kèm theo vỡ mấu chuyển nhỏ.",
+      "option_explanations": [
+        "Đúng: A3-1 kèm vỡ mấu chuyển nhỏ đúng định nghĩa A3-3 §2.3.",
+        "Sai: A2-3 dựa trên số mảnh rời hơn 2, không phải vỡ mấu chuyển nhỏ kèm A3-1.",
+        "Sai: A1-1 là gãy cổ mấu chuyển đơn giản, khác hẳn kiểu A3.",
+        "Sai: A3-2 là đường gãy ngang, stem nêu đường gãy đơn giản A3-1."
+      ]
+    },
+    {
+      "id": "BY603-028",
+      "type": "vignette",
+      "topic": "Phân loại AO/ASIF",
+      "subtopic": "AO A3 di lệch khép",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §2.3 [I34]",
+      "text": "Bệnh nhân gãy liên mấu chuyển loại AO A3, đường gãy từ dưới mấu chuyển lớn lên vào mấu chuyển nhỏ, đang chờ nắn chỉnh và cố định.\nNguy cơ di lệch nào cần được lường trước nhất ở loại gãy này?",
+      "options": [
+        "Rất không vững, khó nắn chỉnh, hay di lệch khép",
+        "Không vững vừa, khó nắn chỉnh, hay di lệch xoay ngoài rõ",
+        "Rất không vững, dễ nắn chỉnh, hay di lệch khép rõ rệt",
+        "Rất không vững, khó nắn chỉnh, hay di lệch dạng rõ rệt"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §2.3, A3 là loại gãy rất không vững, dễ di lệch, khó nắn chỉnh và hay di lệch khép; đây là mức không vững cao nhất trong ba nhóm AO.",
+      "option_explanations": [
+        "Đúng: rất không vững, khó nắn, hay di lệch khép là ý nghĩa lâm sàng của A3 §2.3.",
+        "Sai: A3 là rất không vững và hay di lệch khép, không phải không vững vừa với di lệch xoay ngoài.",
+        "Sai: hướng di lệch khép đúng, nhưng A3 khó nắn chỉnh chứ không dễ nắn như A1.",
+        "Sai: mức rất không vững và khó nắn đúng, nhưng A3 hay di lệch khép chứ không phải di lệch dạng."
+      ]
+    },
+    {
+      "id": "BY603-029",
+      "type": "vignette",
+      "topic": "Chẩn đoán lâm sàng",
+      "subtopic": "Sốc, đau, mất cơ năng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §3.1 [I35][I36]",
+      "text": "Người cao tuổi ngã đập hông xuống sàn, đau nhiều vùng háng, không cử động được chân bên tổn thương, ấn đau chói vùng mấu chuyển, mạch nhanh và huyết áp tụt nhẹ khi vào viện.\nĐánh giá ban đầu nào phù hợp nhất với bệnh cảnh này?",
+      "options": [
+        "Gãy thân xương đùi: ấn đau chói dọc thân đùi",
+        "Gãy cổ xương đùi: ấn đau chói vùng bẹn trước",
+        "Gãy liên mấu chuyển: ấn đau chói vùng mấu chuyển",
+        "Sai khớp háng: ấn đau chói vùng mấu chuyển lớn"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §3.1, gãy liên mấu chuyển toàn thân có thể có sốc; cơ năng gồm đau nhiều vùng háng tổn thương sau ngã và mất cơ năng chân bên tổn thương, thực thể ấn đau chói tại ổ gãy vùng mấu chuyển.",
+      "option_explanations": [
+        "Sai: đau và ấn đau chói ở vùng háng–mấu chuyển, không phải dọc thân xương đùi.",
+        "Sai: điểm ấn đau chói ở vùng mấu chuyển định vị ổ gãy vùng mấu chuyển, không phải vùng bẹn của cổ xương đùi.",
+        "Đúng: đau háng, mất cơ năng, có thể sốc và ấn đau chói tại ổ gãy vùng mấu chuyển khớp §3.1.",
+        "Sai: bệnh cảnh đau háng, mất cơ năng kèm ấn đau chói ổ gãy sau ngã đập hông hướng tới gãy vùng mấu chuyển theo §3.1."
+      ]
+    },
+    {
+      "id": "BY603-030",
+      "type": "vignette",
+      "topic": "Chẩn đoán lâm sàng",
+      "subtopic": "Xoay ngoài, ngắn chi, dạng nhẹ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §3.1 [I37][I38]",
+      "text": "Bệnh nhân gãy liên mấu chuyển thể thông thường, không phải thể khép cài nhau, được khám trong tư thế nằm ngửa trên giường.\nTư thế chi tổn thương nào phù hợp nhất với mô tả khám thực thể?",
+      "options": [
+        "Bàn chân xoay trong sát giường, đùi khép rõ, ngắn chi rõ rệt",
+        "Bàn chân xoay trong sát giường, đùi dạng nhẹ, ngắn chi rõ",
+        "Bàn chân xoay ngoài sát giường, đùi dạng nhẹ, ngắn chi",
+        "Bàn chân xoay ngoài sát giường, đùi khép rõ, ngắn chi rõ"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §3.1 ở thể thông thường, bàn chân xoay ngoài hoàn toàn nằm sát mặt giường, đùi dạng nhẹ và ngắn chi; thể khép cài nhau là bối cảnh khác nên stem đã loại trừ.",
+      "option_explanations": [
+        "Sai: cả xoay trong và đùi khép đều ngược dấu hiệu thực thể §3.1 của thể thông thường.",
+        "Sai: bàn chân xoay ngoài hoàn toàn, không phải xoay trong, theo §3.1.",
+        "Đúng: xoay ngoài sát giường, đùi dạng nhẹ, ngắn chi đúng §3.1.",
+        "Sai: đùi khép thuộc thể khép cài nhau mà stem đã loại trừ; thể thông thường đùi dạng nhẹ."
+      ]
+    },
+    {
+      "id": "BY603-031",
+      "type": "vignette",
+      "topic": "Chẩn đoán lâm sàng",
+      "subtopic": "Sưng nề, bầm tím, ấn đau",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §3.1 [I39][I40]",
+      "text": "Vài giờ sau ngã, bệnh nhân đau háng, vùng gốc chi sưng nề, ấn vào ổ gãy đau chói; sang hôm sau xuất hiện bầm tím vùng mấu chuyển.\nĐánh giá nào phù hợp nhất với chuỗi dấu hiệu thực thể này?",
+      "options": [
+        "Gãy cổ xương đùi, sưng nề gốc chi, bầm tím muộn vùng bẹn, ấn đau vùng bẹn",
+        "Gãy thân xương đùi, sưng nề vùng đùi, bầm tím muộn mặt đùi, ấn đau thân đùi",
+        "Gãy liên mấu chuyển, sưng nề gốc chi, bầm tím muộn mấu chuyển, ấn đau chói",
+        "Sai khớp háng, sưng nề vùng háng, bầm tím muộn vùng háng, ấn đau vùng ổ cối"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §3.1, gãy liên mấu chuyển có vùng gốc chi sưng nề, muộn hơn thấy bầm tím tại vùng mấu chuyển và ấn đau chói tại ổ gãy.",
+      "option_explanations": [
+        "Sai: bầm tím muộn và ấn đau chói nằm tại vùng mấu chuyển, định vị ổ gãy ở vùng mấu chuyển chứ không phải cổ xương đùi.",
+        "Sai: dấu hiệu tập trung ở gốc chi và vùng mấu chuyển, không phải dọc thân xương đùi.",
+        "Đúng: khớp sưng nề gốc chi, bầm tím muộn vùng mấu chuyển và ấn đau chói §3.1.",
+        "Sai: chuỗi sưng nề gốc chi, bầm tím muộn mấu chuyển, ấn đau chói ổ gãy là dấu hiệu thực thể của gãy liên mấu chuyển §3.1."
+      ]
+    },
+    {
+      "id": "BY603-032",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Hai phim thẳng nghiêng",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §3.2 [I41]",
+      "text": "Bệnh nhân nghi gãy liên mấu chuyển sau ngã, khám có đau háng, mất cơ năng và bàn chân xoay ngoài sát giường.\nChỉ định X-quang nào đúng để chẩn đoán ổ gãy này?",
+      "options": [
+        "Hai phim nghiêng và chếch khớp háng tổn thương để đọc rõ ổ gãy",
+        "Hai phim thẳng và chếch khớp háng tổn thương để đọc rõ ổ gãy",
+        "Phim thẳng khớp tổn thương và phim thẳng bên lành để so sánh",
+        "Hai phim thẳng và nghiêng khớp háng tổn thương để đọc ổ gãy"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §3.2, X-quang gãy liên mấu chuyển gồm 2 phim thẳng và nghiêng, mỗi phim cho thông tin riêng bổ sung cho nhau.",
+      "option_explanations": [
+        "Sai: thiếu phim thẳng cho tổng thể đường gãy và góc thân–cổ theo §3.2.",
+        "Sai: barem §3.2 yêu cầu phim thẳng và phim nghiêng; phim chếch không thay được phim nghiêng.",
+        "Sai: hai phim thẳng không cho thông tin của phim nghiêng về bờ sau trong và di lệch trước–sau.",
+        "Đúng: 2 phim thẳng và nghiêng đúng chỉ định §3.2."
+      ]
+    },
+    {
+      "id": "BY603-033",
+      "type": "concept",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Phim thẳng",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §3.2 [I42]",
+      "text": "Khi đọc bộ phim X-quang gãy liên mấu chuyển, bác sĩ cần đánh giá tổng thể đường gãy và góc thân–cổ xương đùi.\nPhim nào cho hai thông tin này rõ nhất?",
+      "options": [
+        "Phim chếch ngoài khớp háng bên tổn thương",
+        "Phim thẳng khớp háng bên tổn thương",
+        "Phim chếch trong khớp háng bên tổn thương",
+        "Phim nghiêng khớp háng bên tổn thương"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem §3.2, phim thẳng cho thấy tổng thể đường gãy và góc thân–cổ; mảnh bờ sau trong và di lệch trước–sau là thông tin của phim nghiêng.",
+      "option_explanations": [
+        "Sai: barem §3.2 chỉ định phim thẳng và nghiêng; tổng thể đường gãy và góc thân–cổ đọc trên phim thẳng.",
+        "Đúng: phim thẳng cho tổng thể đường gãy và góc thân–cổ theo §3.2.",
+        "Sai: barem §3.2 chỉ định phim thẳng và nghiêng; tổng thể đường gãy và góc thân–cổ đọc trên phim thẳng.",
+        "Sai: phim nghiêng cho đường gãy mấu chuyển lớn, mảnh bờ sau trong và di lệch trước–sau, không phải hai thông tin này."
+      ]
+    },
+    {
+      "id": "BY603-034",
+      "type": "vignette",
+      "topic": "Chẩn đoán hình ảnh",
+      "subtopic": "Phim nghiêng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §3.2 [I43]",
+      "text": "Phim thẳng đã cho tổng thể đường gãy, nhưng bác sĩ còn cần biết đường gãy mấu chuyển lớn, mảnh vỡ bờ sau trong gồm cả mấu chuyển nhỏ, và đoạn ngoại vi lệch ra trước hay sau so với đoạn trung tâm.\nPhim nào cần đọc để trả lời các điểm còn thiếu này?",
+      "options": [
+        "Phim nghiêng, đọc mấu chuyển lớn, bờ sau trong, lệch trước–sau",
+        "Phim thẳng, đọc lại tổng thể đường gãy và góc thân–cổ",
+        "Phim thẳng, đọc mấu chuyển lớn, bờ sau trong, lệch trước–sau",
+        "Phim nghiêng, đọc lại tổng thể đường gãy và góc thân–cổ"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem §3.2, phim nghiêng thấy đường gãy của mấu chuyển lớn, mảnh vỡ tại bờ sau trong cả mấu chuyển nhỏ, và mức di lệch ra trước hay sau của đoạn ngoại vi so với đoạn trung tâm.",
+      "option_explanations": [
+        "Đúng: cả ba thông tin còn thiếu đều thuộc phim nghiêng theo §3.2.",
+        "Sai: phim thẳng cho tổng thể và góc thân–cổ, không trả lời các điểm còn thiếu.",
+        "Sai: các thông tin này thuộc phim nghiêng, không phải phim thẳng.",
+        "Sai: tổng thể đường gãy và góc thân–cổ thuộc phim thẳng."
+      ]
+    },
+    {
+      "id": "BY603-035",
+      "type": "vignette",
+      "topic": "Chẩn đoán lâm sàng",
+      "subtopic": "Thể khép cài nhau",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 lượng giá câu 1–2 [I44]",
+      "text": "Bệnh nhân gãy liên mấu chuyển thể khép, cài nhau: đau nhiều vùng mấu chuyển lớn, vùng này sưng nề, ấn đau, cẳng bàn chân xoay ra ngoài.\nDấu hiệu khám nào nữa phù hợp với thể gãy này?",
+      "options": [
+        "Đùi dạng, mấu chuyển lớn bị kéo xuống dưới rõ rệt",
+        "Đùi khép, mấu chuyển lớn bị kéo lên trên rõ rệt",
+        "Đùi dạng, mấu chuyển lớn bị kéo lên trên rõ rệt",
+        "Đùi khép, mấu chuyển lớn bị kéo xuống dưới rõ rệt"
+      ],
+      "correct": 1,
+      "explanation": "Theo câu lượng giá 1–2 của barem, thể gãy khép cài nhau có đùi khép, đau và sưng nề vùng mấu chuyển lớn, ấn đau, mấu chuyển lớn bị kéo lên trên, cẳng bàn chân xoay ngoài; khác thể thông thường đùi dạng nhẹ §3.1.",
+      "option_explanations": [
+        "Sai: cả đùi dạng và mấu chuyển lớn kéo xuống đều ngược thể khép cài nhau.",
+        "Đúng: đùi khép kèm mấu chuyển lớn kéo lên trên đúng thể khép cài nhau theo lượng giá câu 1–2.",
+        "Sai: mấu chuyển lớn kéo lên trên đúng, nhưng thể cài nhau đùi khép chứ không dạng.",
+        "Sai: đùi khép đúng thể cài nhau, nhưng mấu chuyển lớn bị kéo lên trên chứ không xuống dưới."
+      ]
+    },
+    {
+      "id": "BY603-036",
+      "type": "vignette",
+      "topic": "Chẩn đoán lâm sàng",
+      "subtopic": "Cài nhau vẫn nhấc gót",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 lượng giá câu 1–2 [I45]",
+      "text": "Bệnh nhân gãy liên mấu chuyển thể khép, cài nhau, đau vùng mấu chuyển lớn và đùi khép, nhưng khi khám vẫn nhấc được gót chân lên khỏi mặt giường.\nNhận định nào về dấu hiệu nhấc gót này là đúng?",
+      "options": [
+        "Vẫn nhấc được gót, gợi ý đây là thể thông thường đùi dạng nhẹ",
+        "Vẫn nhấc được gót, gợi ý mấu chuyển lớn chưa bị kéo lên trên",
+        "Vẫn nhấc được gót, gợi ý ổ gãy còn vững và chưa di lệch khép",
+        "Vẫn nhấc được gót ở thể cài nhau, cơ năng chưa mất hoàn toàn"
+      ],
+      "correct": 3,
+      "explanation": "Theo đáp án câu lượng giá 1–2 của barem, 'không thể nhấc được gót chân lên khỏi mặt giường' là triệu chứng sai của thể khép cài nhau, tức bệnh nhân vẫn nhấc được gót và cơ năng chưa mất hoàn toàn.",
+      "option_explanations": [
+        "Sai: stem nêu đùi khép của thể cài nhau, không phải đùi dạng nhẹ của thể thông thường.",
+        "Sai: nhấc được gót không loại trừ mấu chuyển lớn kéo lên trên ở thể khép cài nhau.",
+        "Sai: nhấc được gót ở thể cài nhau không chứng tỏ ổ gãy vững hay chưa di lệch khép; stem đã nêu đùi khép.",
+        "Đúng: thể cài nhau vẫn nhấc được gót, cơ năng chưa mất hoàn toàn, theo đáp án lượng giá câu 1–2."
+      ]
+    },
+    {
+      "id": "BY603-037",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Giảm đau toàn thân",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.1 [I46]",
+      "text": "Tại hiện trường, bệnh nhân nghi gãy liên mấu chuyển đau nhiều vùng háng, chưa được bất động và chưa chuyển viện.\nBước giảm đau sơ cứu nào phù hợp nhất trước khi bất động?",
+      "options": [
+        "Bất động chi gãy tại hiện trường, giảm đau toàn thân khi tới tuyến trên",
+        "Bất động chi gãy tại hiện trường rồi mới cho thuốc giảm đau toàn thân",
+        "Cho thuốc giảm đau toàn thân rồi bất động chi gãy tại hiện trường",
+        "Cho thuốc giảm đau toàn thân rồi bất động chi gãy sau khi chuyển viện"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §4.1, sơ cứu giảm đau dùng các thuốc giảm đau toàn thân như paracetamol, diclofenac, feldel, dolacgan, trước và kèm bất động.",
+      "option_explanations": [
+        "Sai: bất động đúng nhưng giảm đau toàn thân là bước sơ cứu tại chỗ, không chờ tới tuyến trên.",
+        "Sai: sơ cứu §4.1 giảm đau toàn thân trước khi bất động, không để sau bất động mới giảm đau.",
+        "Đúng: thuốc giảm đau toàn thân như paracetamol, diclofenac rồi bất động tại hiện trường đúng §4.1.",
+        "Sai: giảm đau đúng nhưng bất động phải làm tại hiện trường trước khi chuyển viện."
+      ]
+    },
+    {
+      "id": "BY603-038",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Ba nẹp gỗ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.1 [I47]",
+      "text": "Đội sơ cứu bất động chân gãy liên mấu chuyển bằng 3 nẹp gỗ trước khi chuyển tuyến trên.\nCách đặt 3 nẹp nào đúng theo nguyên tắc sơ cứu?",
+      "options": [
+        "Nẹp hõm nách–mắt cá trong, nẹp bẹn–mắt cá trong, nẹp thắt lưng–gót chân",
+        "Nẹp hõm nách–mắt cá ngoài, nẹp bẹn–mắt cá ngoài, nẹp thắt lưng–gót chân",
+        "Nẹp hõm nách–mắt cá trong, nẹp bẹn–mắt cá ngoài, nẹp thắt lưng–gót chân bên gãy",
+        "Nẹp hõm nách–mắt cá ngoài, nẹp bẹn–mắt cá trong, nẹp thắt lưng–gót chân"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem §4.1, 3 nẹp gỗ gồm: 1 nẹp từ hõm nách đến qua mắt cá ngoài, 1 nẹp từ nếp bẹn đến qua mắt cá trong, 1 nẹp từ ngang thắt lưng đến qua gót chân.",
+      "option_explanations": [
+        "Sai: nẹp hõm nách qua mắt cá ngoài, không qua mắt cá trong như nẹp bẹn.",
+        "Sai: nẹp bẹn qua mắt cá trong, không qua mắt cá ngoài như nẹp hõm nách.",
+        "Sai: nẹp hõm nách qua mắt cá ngoài và nẹp bẹn qua mắt cá trong, không đảo ngược hai đầu xa.",
+        "Đúng: khớp cả ba vị trí nẹp hõm nách, nếp bẹn và thắt lưng §4.1."
+      ]
+    },
+    {
+      "id": "BY603-039",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Sáu vòng băng, chuyển tuyến",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.1 [I48][I49]",
+      "text": "Sau khi đặt 3 nẹp gỗ bất động gãy liên mấu chuyển, đội sơ cứu cố định nẹp bằng vòng băng và chuẩn bị chuyển bệnh nhân lên tuyến trên.\nCách cố định và thời điểm chuyển nào đúng theo bài giảng?",
+      "options": [
+        "Sáu vòng băng ở cổ chân, trên–dưới gối, bẹn, thắt lưng, ngực; chuyển ngay lập tức",
+        "Bốn vòng băng cố định chắc tại cổ chân, gối, nếp bẹn và ngang ngực; chuyển ngay lập tức",
+        "Sáu vòng băng ở cổ chân, trên–dưới gối, bẹn, thắt lưng, ngực; chuyển khi ổn định",
+        "Bốn vòng băng cố định chắc tại cổ chân, gối, nếp bẹn và ngang ngực; chuyển khi bệnh nhân ổn định"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §4.1, cố định 3 nẹp bằng 6 vòng băng tại cổ chân, trên gối, dưới gối, nếp bẹn, ngang thắt lưng và ngực; khi bệnh nhân ổn định thì chuyển tuyến trên điều trị.",
+      "option_explanations": [
+        "Sai: vòng băng đúng nhưng phải chờ bệnh nhân ổn định mới chuyển.",
+        "Sai: cần 6 vòng băng đúng vị trí và chỉ chuyển khi ổn định.",
+        "Đúng: đủ 6 vòng băng đúng vị trí và chuyển khi ổn định theo §4.1.",
+        "Sai: thời điểm chuyển đúng nhưng thiếu vòng băng so với 6 vòng §4.1."
+      ]
+    },
+    {
+      "id": "BY603-040",
+      "type": "vignette",
+      "topic": "Điều trị phẫu thuật",
+      "subtopic": "Chọn bảo tồn hay mổ sớm",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §4.2 [I50][I51]",
+      "text": "Bệnh nhân cao tuổi gãy liên mấu chuyển, thể trạng còn chịu được phẫu thuật, bệnh nội khoa kèm đã kiểm soát, ổ gãy không vững.\nQuyết định điều trị thực thụ nào phù hợp nhất?",
+      "options": [
+        "Kéo liên tục vài tuần để chờ ổ gãy vững hơn rồi mới mổ cố định xương",
+        "Bảo tồn kéo dài bằng kéo liên tục, chờ ổ gãy tự vững rồi tập đi lại",
+        "Mổ sớm sau khi cân nhắc thể trạng, bệnh kèm và tình trạng ổ gãy",
+        "Mổ sớm ngay khi vào viện, trước khi kiểm soát bệnh nội khoa kèm theo"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem §4.2, chọn bảo tồn hay phẫu thuật phụ thuộc thể trạng, bệnh nội khoa mạn tính phối hợp và tình trạng ổ gãy; tuy vậy đa số nên mổ sớm để dễ chăm sóc, ngồi dậy sớm, giảm nguy cơ tử vong.",
+      "option_explanations": [
+        "Sai: kéo liên tục chuẩn bị trước mổ không thay nguyên tắc đa số mổ sớm ở bệnh nhân đủ điều kiện.",
+        "Sai: bệnh nhân chịu được mổ và bệnh kèm đã kiểm soát nên đa số nên mổ sớm, không bảo tồn kéo dài.",
+        "Đúng: cân nhắc ba yếu tố §4.2 và đa số mổ sớm để dễ chăm sóc, ngồi dậy sớm, giảm tử vong.",
+        "Sai: mổ sớm vẫn phải cân nhắc thể trạng, bệnh nội khoa kèm và tình trạng ổ gãy theo §4.2."
+      ]
+    },
+    {
+      "id": "BY603-041",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Bột Whitman ở người trẻ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.1 [I52]",
+      "text": "Nam 28 tuổi gãy liên mấu chuyển xương đùi sau tai nạn giao thông, toàn thân ổn định. Cơ sở điều trị không có điều kiện phẫu thuật và bệnh nhân được chỉ định điều trị bảo tồn.\nTheo nội dung bài giảng, phương pháp bảo tồn nào phù hợp nhất cho bệnh nhân trẻ này?",
+      "options": [
+        "Bó bột chống xoay cẳng bàn chân đơn thuần",
+        "Kéo nắn, bó bột Whitman 8–10 tuần",
+        "Thay khớp háng bán phần ngay từ đầu",
+        "Kéo liên tục chuẩn bị trước phẫu thuật"
+      ],
+      "correct": 1,
+      "explanation": "Barem §4.2.1: kéo nắn bó bột Whitman áp dụng cho người trẻ, không có điều kiện mổ, để bột 8–10 tuần theo nội dung bài giảng; bột khô cho tập đứng và đi nạng.",
+      "option_explanations": [
+        "Sai: bột chống xoay chỉ giữ bàn chân không xoay ngoài, không thay thế kéo nắn bó bột Whitman cố định ổ gãy.",
+        "Đúng: đúng chỉ định người trẻ không có điều kiện mổ và đúng thời gian bột 8–10 tuần theo bài giảng §4.2.1.",
+        "Sai: thay khớp dành cho gãy quá vụn khó cố định, không phải lựa chọn bảo tồn ở người trẻ này.",
+        "Sai: kéo liên tục chuẩn bị trước mổ chỉ dùng khi có kế hoạch phẫu thuật, bệnh nhân này không có điều kiện mổ."
+      ]
+    },
+    {
+      "id": "BY603-042",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Bột chống xoay que ngang",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.1 [I53]",
+      "text": "Bệnh nhân gãy liên mấu chuyển điều trị bảo tồn, khi nằm bàn chân bên gãy luôn xoay ra ngoài áp sát mặt giường. Bác sĩ muốn dùng một loại bột chống xoay để giữ bàn chân vuông góc với mặt giường.\nTheo bài giảng, loại bột nào đúng cấu tạo của bột chống xoay?",
+      "options": [
+        "Bột đùi cẳng bàn chân, que ngang chống xoay",
+        "Bột cẳng bàn chân, que ngang chống xoay ngoài",
+        "Bột đùi cẳng bàn chân, que dọc chống xoay ngoài",
+        "Bột cẳng bàn chân, que dọc hỗ trợ chống xoay"
+      ],
+      "correct": 1,
+      "explanation": "Barem §4.2.1: bó bột chống xoay là bột cẳng bàn chân có que ngang, giúp bàn chân giữ vuông góc với mặt giường, không bị xoay ngoài.",
+      "option_explanations": [
+        "Sai: phạm vi bột đùi cẳng bàn chân không đúng bột cẳng bàn chân của §4.2.1.",
+        "Đúng: bột cẳng bàn chân có que ngang đúng cấu tạo bột chống xoay ở §4.2.1.",
+        "Sai: cả phạm vi bột và que dọc đều lệch cấu tạo bột chống xoay §4.2.1.",
+        "Sai: que dọc không phải que ngang của bột chống xoay trong bài giảng."
+      ]
+    },
+    {
+      "id": "BY603-043",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Kéo liên tục sửa di lệch",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.1 [I54]",
+      "text": "Cụ bà 86 tuổi gãy liên mấu chuyển, đùi khép, mấu chuyển lớn bị kéo lên trên trên phim X-quang. Bệnh nhân không có điều kiện phẫu thuật.\nPhương pháp bảo tồn nào nhằm sửa kiểu di lệch này?",
+      "options": [
+        "Thay khớp háng toàn phần ngay từ đầu",
+        "Kéo liên tục để sửa di lệch ổ gãy",
+        "Bó bột chống xoay cẳng bàn chân que ngang",
+        "Mổ kết hợp xương bằng nẹp DHS cố định"
+      ],
+      "correct": 1,
+      "explanation": "Barem §4.2.1: kéo liên tục áp dụng khi không có điều kiện mổ, mục đích sửa di lệch khép và mấu chuyển lớn bị di lệch kéo lên trên.",
+      "option_explanations": [
+        "Sai: thay khớp là phẫu thuật, trái với điều kiện không mổ được của bệnh nhân này.",
+        "Đúng: kéo liên tục đúng mục đích sửa di lệch khép và mấu chuyển lớn kéo lên theo §4.2.1.",
+        "Sai: bột chống xoay chỉ giữ bàn chân vuông góc, không sửa được di lệch khép và mấu chuyển lớn kéo lên.",
+        "Sai: bệnh nhân không có điều kiện phẫu thuật nên không mổ kết hợp xương bằng nẹp DHS được."
+      ]
+    },
+    {
+      "id": "BY603-044",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Theo dõi trong kéo liên tục",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.1 [I55]",
+      "text": "Bệnh nhân gãy liên mấu chuyển đang kéo liên tục được 2 tuần, khám thấy chi bên gãy có vẻ ngắn dần so với bên lành. Bác sĩ cần kiểm tra và điều chỉnh lực kéo.\nCách kiểm tra và điều chỉnh nào đúng theo bài giảng?",
+      "options": [
+        "Đo chiều dài tuyệt đối, X-quang tại phòng chụp, chỉnh tạ kéo",
+        "Đo chiều dài tương đối, X-quang tại phòng chụp, chỉnh tạ kéo",
+        "Đo chiều dài tương đối, X-quang tại giường, chỉnh tạ kéo",
+        "Đo chiều dài tuyệt đối, X-quang tại giường, chỉnh tạ kéo"
+      ],
+      "correct": 2,
+      "explanation": "Barem §4.2.1: trong thời gian kéo liên tục, kiểm tra bằng đo chiều dài tương đối của chi và X-quang tại giường để điều chỉnh tạ kéo phù hợp.",
+      "option_explanations": [
+        "Sai: cả chiều dài tuyệt đối và X-quang tại phòng chụp đều lệch quy trình §4.2.1.",
+        "Sai: X-quang kiểm tra được chụp tại giường, không chuyển bệnh nhân đang kéo tới phòng chụp.",
+        "Đúng: chiều dài tương đối, X-quang tại giường và chỉnh tạ đúng quy trình §4.2.1.",
+        "Sai: bài giảng dùng chiều dài tương đối, không phải chiều dài tuyệt đối, để theo dõi kéo."
+      ]
+    },
+    {
+      "id": "BY603-045",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Kéo một phần thời gian rồi bó bột",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §4.2.1 [I56]",
+      "text": "Bệnh nhân gãy liên mấu chuyển không mổ được, đang kéo liên tục trong kế hoạch tổng thời gian 8–10 tuần. Bệnh nhân không thể nằm kéo suốt cả thời gian này và bác sĩ muốn rút ngắn thời gian nằm kéo.\nPhương án nào được bài giảng cho phép trong tình huống này?",
+      "options": [
+        "Kéo suốt 8–10 tuần rồi tháo kéo, tập đi nạng luôn",
+        "Kéo suốt 8–10 tuần rồi chuyển sang bó bột cố định",
+        "Kéo 1/3–1/2 thời gian rồi tháo kéo tập đi nạng",
+        "Kéo 1/3–1/2 thời gian rồi chuyển bó bột cố định"
+      ],
+      "correct": 3,
+      "explanation": "Barem §4.2.1: có thể kéo suốt 8–10 tuần hoặc chỉ kéo 1/3–1/2 thời gian rồi chuyển sang bó bột; bệnh nhân không nằm kéo suốt được nên chọn phương án rút ngắn này.",
+      "option_explanations": [
+        "Sai: kéo suốt trái yêu cầu rút ngắn, và tháo kéo tập đi nạng bỏ qua giai đoạn bó bột.",
+        "Sai: kéo suốt 8–10 tuần trái yêu cầu rút ngắn thời gian nằm kéo của bệnh nhân này.",
+        "Sai: sau 1/3–1/2 thời gian kéo phải chuyển bó bột cố định, chưa tháo kéo tập đi nạng.",
+        "Đúng: kéo 1/3–1/2 thời gian rồi chuyển bó bột là phương án §4.2.1 cho phép."
+      ]
+    },
+    {
+      "id": "BY603-046",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Kéo chuẩn bị trước mổ",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.1 [I56]",
+      "text": "Bệnh nhân gãy liên mấu chuyển di lệch nhiều, đã có chỉ định phẫu thuật nhưng phải chờ vài ngày mới mổ được. Trong thời gian chờ, bác sĩ cho kéo liên tục.\nVai trò của kéo liên tục trong tình huống này là gì?",
+      "options": [
+        "Bó bột Whitman cho người trẻ không mổ",
+        "Chuẩn bị trước phẫu thuật kết hợp xương",
+        "Chống xoay bàn chân bằng que ngang bột",
+        "Thay thế hoàn toàn phẫu thuật cố định"
+      ],
+      "correct": 1,
+      "explanation": "Barem §4.2.1: ngoài điều trị bảo tồn khi không mổ được, kéo liên tục còn dùng để chuẩn bị trước phẫu thuật.",
+      "option_explanations": [
+        "Sai: bột Whitman là điều trị bảo tồn cho người trẻ không có điều kiện mổ, không phải vai trò ở đây.",
+        "Đúng: kéo liên tục chuẩn bị trước phẫu thuật là một chỉ định được nêu ở §4.2.1.",
+        "Sai: chống xoay bằng que ngang là chức năng của bột chống xoay, không phải của kéo liên tục.",
+        "Sai: bệnh nhân đã có chỉ định mổ, kéo lúc này không thay thế phẫu thuật cố định ổ gãy."
+      ]
+    },
+    {
+      "id": "BY603-047",
+      "type": "vignette",
+      "topic": "Điều trị phẫu thuật",
+      "subtopic": "Chỉ định mổ ở người cao tuổi",
+      "bloom": "Evaluate",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.2 [I57]",
+      "text": "Cụ bà 84 tuổi gãy liên mấu chuyển, thể trạng còn tốt, bệnh kèm đã kiểm soát ổn định, đồng ý điều trị. Gia đình ngại mổ chỉ vì tuổi cao và xin điều trị bảo tồn.\nQuyết định nào đúng theo bài giảng?",
+      "options": [
+        "Phẫu thuật cố định ổ gãy vững chắc",
+        "Kéo liên tục 8–10 tuần tại giường bệnh",
+        "Bó bột Whitman 8–10 tuần theo bài giảng",
+        "Bó bột chống xoay cẳng bàn chân que ngang"
+      ],
+      "correct": 0,
+      "explanation": "Barem §4.2.2: tất cả các trường hợp gãy vùng mấu chuyển nên phẫu thuật, trừ thể trạng quá yếu, bệnh nội khoa nặng hoặc không đồng ý mổ. Tuổi cao đơn thuần không thuộc ngoại lệ.",
+      "option_explanations": [
+        "Đúng: bệnh nhân không quá yếu, không bệnh nội khoa nặng và đồng ý mổ nên thuộc chỉ định phẫu thuật §4.2.2.",
+        "Sai: kéo liên tục dành cho trường hợp không mổ được, bệnh nhân này không thuộc ngoại lệ nào.",
+        "Sai: bột Whitman áp dụng cho người trẻ không có điều kiện mổ, không phù hợp cụ bà này.",
+        "Sai: bột chống xoay chỉ giữ bàn chân vuông góc, không cố định vững ổ gãy liên mấu chuyển."
+      ]
+    },
+    {
+      "id": "BY603-048",
+      "type": "vignette",
+      "topic": "Điều trị phẫu thuật",
+      "subtopic": "Ngoại lệ không phẫu thuật",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §4.2.2 [I57][I54]",
+      "text": "Cụ ông 92 tuổi gãy liên mấu chuyển di lệch khép, mấu chuyển lớn kéo lên. Thể trạng quá yếu, bệnh nội khoa nặng, gia đình và bệnh nhân không đồng ý phẫu thuật.\nPhương án điều trị nào phù hợp nhất?",
+      "options": [
+        "Mổ kết hợp xương bằng đinh Gamma nội tủy",
+        "Thay khớp háng bán phần tạo vững ngay",
+        "Bó bột chống xoay cẳng bàn chân que ngang",
+        "Kéo liên tục sửa di lệch, không phẫu thuật"
+      ],
+      "correct": 3,
+      "explanation": "Barem §4.2.2: ngoại lệ không mổ là thể trạng quá yếu, bệnh nội khoa nặng, không đồng ý mổ. Khi không mổ được, §4.2.1 dùng kéo liên tục sửa di lệch khép và mấu chuyển lớn kéo lên.",
+      "option_explanations": [
+        "Sai: đinh Gamma vẫn là phẫu thuật, trái với thể trạng quá yếu và việc không đồng ý mổ.",
+        "Sai: thay khớp bán phần cũng là phẫu thuật lớn, không thuộc phương án cho bệnh nhân này.",
+        "Sai: bột chống xoay không sửa được di lệch khép và mấu chuyển lớn bị kéo lên.",
+        "Đúng: bệnh nhân thuộc ngoại lệ không mổ của §4.2.2 và kéo liên tục sửa đúng kiểu di lệch theo §4.2.1."
+      ]
+    },
+    {
+      "id": "BY603-049",
+      "type": "vignette",
+      "topic": "Điều trị phẫu thuật",
+      "subtopic": "Vận động sớm sau cố định vững",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.2 [I58]",
+      "text": "Bệnh nhân gãy liên mấu chuyển vừa được phẫu thuật cố định ổ gãy vững chắc, toàn thân ổn định sau mổ.\nKế hoạch vận động nào đúng mục đích của cố định vững?",
+      "options": [
+        "Vận động sớm, ngồi dậy và tập đi lại dần sau mổ",
+        "Nằm tại giường, vận động khớp nhẹ đến khi liền xương",
+        "Nằm tại giường đến liền xương rồi ngồi dậy tập đi",
+        "Vận động sớm tại giường, chưa ngồi dậy tập đi lại"
+      ],
+      "correct": 0,
+      "explanation": "Barem §4.2.2: cố định ổ gãy vững chắc giúp bệnh nhân vận động sớm, máu đến ổ gãy nhiều, mau liền xương hơn và tránh biến chứng do nằm lâu; mổ sớm cũng nhằm ngồi dậy sớm.",
+      "option_explanations": [
+        "Đúng: vận động sớm, ngồi dậy và tập đi lại dần đúng mục đích cố định vững §4.2.2.",
+        "Sai: nằm tại giường đến khi liền xương gây biến chứng nằm lâu, ngược mục đích cố định vững.",
+        "Sai: chờ liền xương mới ngồi dậy tập đi bỏ lỡ lợi ích vận động sớm của cố định vững.",
+        "Sai: chỉ vận động tại giường, chưa ngồi dậy tập đi lại là trì hoãn mục tiêu ngồi dậy sớm."
+      ]
+    },
+    {
+      "id": "BY603-050",
+      "type": "concept",
+      "topic": "Điều trị phẫu thuật",
+      "subtopic": "Nhóm nẹp kết hợp xương",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §4.2.2 [I59]",
+      "text": "Bài giảng chia phẫu thuật gãy liên mấu chuyển thành nhóm kết hợp xương bằng nẹp, nhóm kết hợp xương bằng đinh và thay khớp háng.\nBộ ba nào gồm toàn dụng cụ thuộc nhóm nẹp?",
+      "options": [
+        "DHS, khóa và Gamma",
+        "DHS, Ender và Gamma",
+        "DHS, khóa và chữ T",
+        "Khóa, Gamma và bán phần"
+      ],
+      "correct": 2,
+      "explanation": "Barem §4.2.2: kết hợp xương bằng nẹp gồm nẹp DHS (Dynamic Hip Screw), nẹp khóa và nẹp chữ T; đinh Gamma, đinh Ender thuộc nhóm đinh, khớp bán phần thuộc thay khớp.",
+      "option_explanations": [
+        "Sai: Gamma thuộc nhóm đinh, nên bộ ba này không toàn dụng cụ nhóm nẹp.",
+        "Sai: Ender và Gamma thuộc nhóm đinh, chỉ DHS là dụng cụ nhóm nẹp.",
+        "Đúng: DHS, khóa và chữ T là ba dụng cụ nhóm nẹp ở §4.2.2.",
+        "Sai: Gamma thuộc nhóm đinh và bán phần là thay khớp, không phải nhóm nẹp."
+      ]
+    },
+    {
+      "id": "BY603-051",
+      "type": "concept",
+      "topic": "Điều trị phẫu thuật",
+      "subtopic": "Nhóm đinh kết hợp xương",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §4.2.2 [I60]",
+      "text": "Bài giảng chia phẫu thuật gãy liên mấu chuyển thành nhóm kết hợp xương bằng nẹp, nhóm kết hợp xương bằng đinh và thay khớp háng.\nBộ dụng cụ nào gồm toàn dụng cụ thuộc nhóm đinh, không kèm nẹp hay khớp?",
+      "options": [
+        "Gamma và khóa",
+        "Ender và DHS",
+        "Gamma và Ender",
+        "Gamma và chữ T"
+      ],
+      "correct": 2,
+      "explanation": "Barem §4.2.2: kết hợp xương bằng đinh gồm đinh Gamma và đinh Ender; nẹp DHS, nẹp khóa, nẹp chữ T thuộc nhóm nẹp, khớp toàn phần thuộc thay khớp.",
+      "option_explanations": [
+        "Sai: khóa thuộc nhóm nẹp, nên bộ này không toàn dụng cụ nhóm đinh.",
+        "Sai: DHS thuộc nhóm nẹp, nên bộ này không toàn dụng cụ nhóm đinh.",
+        "Đúng: Gamma và Ender là hai dụng cụ nhóm đinh ở §4.2.2.",
+        "Sai: chữ T thuộc nhóm nẹp, nên bộ này không toàn dụng cụ nhóm đinh."
+      ]
+    },
+    {
+      "id": "BY603-052",
+      "type": "vignette",
+      "topic": "Điều trị phẫu thuật",
+      "subtopic": "Thay khớp khi gãy quá vụn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §4.2.2 [I61]",
+      "text": "Cụ bà 85 tuổi gãy liên mấu chuyển quá vụn, nhiều mảnh rời, đánh giá khó có thể cố định bằng các phương pháp kết hợp xương thông dụng. Thể trạng cho phép phẫu thuật.\nPhương pháp phẫu thuật nào phù hợp nhất?",
+      "options": [
+        "Thay khớp háng bán phần hoặc toàn phần",
+        "Kéo liên tục 8–10 tuần tại giường",
+        "Bó bột Whitman 8–10 tuần theo bài giảng",
+        "Kết hợp xương bằng nẹp DHS cố định"
+      ],
+      "correct": 0,
+      "explanation": "Barem §4.2.2: thay khớp háng bán phần hoặc toàn phần tạo vững chắc cơ học ngay cho gãy liên mấu chuyển quá vụn, khó cố định bằng kết hợp xương thông dụng, giúp vận động sớm và tránh mổ lại nhiều lần.",
+      "option_explanations": [
+        "Đúng: thay khớp bán phần hoặc toàn phần đúng chỉ định gãy quá vụn khó cố định theo §4.2.2.",
+        "Sai: kéo liên tục là bảo tồn khi không mổ được, bệnh nhân này mổ được và cần vững ngay.",
+        "Sai: bột Whitman dành cho người trẻ không có điều kiện mổ, không phù hợp cụ bà này.",
+        "Sai: ổ gãy quá vụn khó cố định bằng kết hợp xương thông dụng như nẹp DHS."
+      ]
+    },
+    {
+      "id": "BY603-053",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Loét tì đè và viêm tiết niệu",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §5 [I62]",
+      "text": "Bệnh nhân gãy liên mấu chuyển điều trị bảo tồn nằm giường 3 tuần, xuất hiện loét vùng cùng cụt, tiểu buốt và sốt nhẹ. Bệnh nhân chưa từng phẫu thuật.\nNhận định nào đúng về các biểu hiện này?",
+      "options": [
+        "Di chứng không nắn chỉnh: ngắn chi, xoay ngoài",
+        "Biến chứng do nằm lâu: loét tì đè, viêm tiết niệu",
+        "Biến chứng kết hợp xương: bong nẹp vít, nhiễm trùng",
+        "Biến chứng mạch máu: nhồi máu phổi, huyết tắc mỡ"
+      ],
+      "correct": 1,
+      "explanation": "Barem §5: biến chứng do nằm lâu gồm viêm phổi, viêm đường tiết niệu và loét các điểm tì đè, có thể dẫn đến tử vong.",
+      "option_explanations": [
+        "Sai: ngắn chi và xoay ngoài là di chứng cơ học, không giải thích loét và tiểu buốt sốt.",
+        "Đúng: loét điểm tì đè và viêm đường tiết niệu là biến chứng do nằm lâu theo §5.",
+        "Sai: bệnh nhân chưa phẫu thuật nên không có nẹp vít để bong hay nhiễm trùng dụng cụ.",
+        "Sai: nhồi máu phổi và huyết tắc mỡ biểu hiện chủ yếu ở hô hấp, không phải loét và tiểu buốt."
+      ]
+    },
+    {
+      "id": "BY603-054",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Viêm phổi do ứ đọng",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §5 [I62]",
+      "text": "Bệnh nhân gãy liên mấu chuyển nằm bất động kéo dài, nay sốt, ho có đờm, khó thở tăng dần, khám phổi có ran ẩm hai đáy phổi.\nBiến chứng nào phù hợp nhất với diễn biến này?",
+      "options": [
+        "Viêm phổi do ứ đọng khi nằm lâu bất động",
+        "Nhồi máu phổi cấp do huyết khối tĩnh mạch",
+        "Huyết tắc mỡ sau gãy xương vùng mấu chuyển",
+        "Nhồi máu cơ tim cấp kèm suy tim trái cấp"
+      ],
+      "correct": 0,
+      "explanation": "Barem §5: viêm phổi là biến chứng do nằm lâu, cùng viêm đường tiết niệu và loét điểm tì đè. Sốt, ho đờm và ran ẩm sau nằm lâu hướng tới viêm phổi ứ đọng.",
+      "option_explanations": [
+        "Đúng: sốt, ho đờm, ran ẩm sau nằm bất động kéo dài là viêm phổi do ứ đọng theo §5.",
+        "Sai: nhồi máu phổi thường khởi phát đột ngột, không có sốt ho đờm và ran ẩm kéo dài như ca này.",
+        "Sai: huyết tắc mỡ không giải thích sốt, ho đờm và ran ẩm hai đáy phổi sau nằm lâu.",
+        "Sai: nhồi máu cơ tim biểu hiện đau ngực là chính, không giải thích sốt và ho đờm."
+      ]
+    },
+    {
+      "id": "BY603-055",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Di chứng không nắn chỉnh",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §5 [I63]",
+      "text": "Bệnh nhân gãy liên mấu chuyển không được nắn chỉnh, để xương tự liền trong tư thế di lệch. Khám lại sau vài tháng, bác sĩ đánh giá di chứng cơ học của chi gãy.\nBộ ba di chứng nào được bài giảng mô tả?",
+      "options": [
+        "Chân xoay ngoài, đùi khép, dài chi",
+        "Ngắn chi, chân xoay ngoài, đùi khép",
+        "Ngắn chi, chân xoay ngoài, đùi dạng",
+        "Ngắn chi, đùi khép, chân xoay trong"
+      ],
+      "correct": 1,
+      "explanation": "Barem §5: xương gãy không được nắn chỉnh có thể ngắn chi, chân xoay ngoài, đùi khép do góc thân–cổ bị gục; thoái hóa khớp háng là biến chứng riêng khi góc cổ–thân dưới 120°.",
+      "option_explanations": [
+        "Sai: chi ngắn lại, không dài ra, khi gãy không được nắn chỉnh theo §5.",
+        "Đúng: ngắn chi, xoay ngoài và đùi khép là bộ ba di chứng không nắn chỉnh ở §5.",
+        "Sai: di chứng là đùi khép do góc thân–cổ bị gục, không phải đùi dạng.",
+        "Sai: chân xoay ngoài, không phải xoay trong, trong bộ ba di chứng §5."
+      ]
+    },
+    {
+      "id": "BY603-056",
+      "type": "concept",
+      "topic": "Biến chứng",
+      "subtopic": "Khớp giả và hoại tử chỏm hiếm",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 bài 03 §5 [I64]",
+      "text": "Bài giảng liệt kê nhiều biến chứng của gãy liên mấu chuyển, trong đó một cặp biến chứng được ghi nhận là hiếm gặp.\nCặp biến chứng nào hiếm gặp theo bài giảng?",
+      "options": [
+        "Ngắn chi và chân xoay ngoài muộn",
+        "Thoái hóa khớp và can lệch ổ gãy",
+        "Viêm phổi và viêm đường tiết niệu",
+        "Khớp giả và hoại tử chỏm xương đùi"
+      ],
+      "correct": 3,
+      "explanation": "Barem §5: khớp giả và hoại tử chỏm hiếm gặp trong gãy liên mấu chuyển, khác với biến chứng nằm lâu và di chứng cơ học thường được nhắc.",
+      "option_explanations": [
+        "Sai: ngắn chi và xoay ngoài là di chứng khi không nắn chỉnh, không ghi hiếm gặp.",
+        "Sai: thoái hóa khớp và can lệch là di chứng muộn được mô tả riêng, không phải cặp hiếm gặp.",
+        "Sai: viêm phổi và viêm tiết niệu là biến chứng nằm lâu được nhấn mạnh, không ghi hiếm gặp.",
+        "Đúng: khớp giả và hoại tử chỏm được §5 ghi rõ là hiếm gặp."
+      ]
+    },
+    {
+      "id": "BY603-057",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Nhồi máu phổi",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §5 [I65]",
+      "text": "Bệnh nhân gãy liên mấu chuyển nằm bất động, đột ngột khó thở dữ dội kèm đau ngực, không sốt, không ho đờm. Tình trạng hô hấp xấu đi nhanh trong ít phút.\nBiến chứng nào cần nghĩ đến trước nhất?",
+      "options": [
+        "Viêm phổi do ứ đọng khi nằm lâu",
+        "Nhồi máu phổi do tắc mạch phổi",
+        "Viêm đường tiết niệu do nằm lâu",
+        "Loét các điểm tì đè do nằm lâu"
+      ],
+      "correct": 1,
+      "explanation": "Barem §5: nguy cơ nhồi máu cơ tim, nhồi máu phổi và huyết tắc mỡ có thể xảy ra sau gãy liên mấu chuyển. Khó thở đột ngột kèm đau ngực không sốt hướng tới nhồi máu phổi.",
+      "option_explanations": [
+        "Sai: viêm phổi ứ đọng tiến triển dần với sốt và ho đờm, không đột ngột trong ít phút.",
+        "Đúng: khó thở đột ngột kèm đau ngực là biểu hiện cần nghĩ nhồi máu phổi theo §5.",
+        "Sai: viêm đường tiết niệu biểu hiện ở đường tiểu, không gây khó thở đột ngột.",
+        "Sai: loét điểm tì đè là tổn thương da tại chỗ, không giải thích khó thở và đau ngực."
+      ]
+    },
+    {
+      "id": "BY603-058",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Thoái hóa khớp khi góc cổ–thân thấp",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §5 [I66]",
+      "text": "Bệnh nhân gãy liên mấu chuyển đã liền xương, phim X-quang đo góc cổ–thân còn 112°. Về sau bệnh nhân đau khớp háng tăng dần khi đi lại.\nBiến chứng muộn nào liên quan trực tiếp đến góc cổ–thân này?",
+      "options": [
+        "Thoái hóa khớp háng tiến triển dần",
+        "Khớp giả ổ gãy vùng mấu chuyển",
+        "Nhiễm trùng dụng cụ kết hợp xương",
+        "Hoại tử chỏm xương đùi sau gãy"
+      ],
+      "correct": 0,
+      "explanation": "Barem §5: thoái hóa khớp háng xảy ra nếu góc cổ–thân dưới 120° do lực không đều lên chỏm. Góc 112° trong ca này dưới ngưỡng đó.",
+      "option_explanations": [
+        "Đúng: góc cổ–thân 112° dưới 120° gây lực không đều lên chỏm và thoái hóa khớp háng theo §5.",
+        "Sai: xương đã liền nên không phải khớp giả, và khớp giả được ghi là hiếm gặp.",
+        "Sai: nhiễm trùng dụng cụ biểu hiện tại vết mổ và ổ gãy, không liên quan góc cổ–thân thấp.",
+        "Sai: hoại tử chỏm hiếm gặp và không gắn với ngưỡng góc cổ–thân dưới 120°."
+      ]
+    },
+    {
+      "id": "BY603-059",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Bong nẹp vít",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 bài 03 §5 [I67]",
+      "text": "Bệnh nhân gãy liên mấu chuyển đã mổ kết hợp xương bằng nẹp DHS, nay đau lại vùng háng. Phim X-quang cho thấy vít tụt ra và nẹp tách khỏi mặt xương đùi.\nBiến chứng nào được mô tả trong tình huống này?",
+      "options": [
+        "Can lệch ổ gãy, góc thân–cổ bị gục",
+        "Thoái hóa khớp háng, góc cổ–thân thấp",
+        "Bong nẹp vít, kết hợp xương thất bại",
+        "Khớp giả ổ gãy, hoại tử chỏm xương đùi"
+      ],
+      "correct": 2,
+      "explanation": "Barem §5: kết hợp xương thất bại có thể gãy dụng cụ, bong nẹp vít, nhiễm trùng. Vít tụt và nẹp tách khỏi xương là bong nẹp vít.",
+      "option_explanations": [
+        "Sai: can lệch là xương liền sai trục, không phải dụng cụ tách khỏi xương.",
+        "Sai: thoái hóa khớp liên quan góc cổ–thân dưới 120°, không mô tả vít tụt khỏi xương.",
+        "Đúng: vít tụt, nẹp tách khỏi xương là bong nẹp vít thuộc kết hợp xương thất bại ở §5.",
+        "Sai: khớp giả và hoại tử chỏm hiếm gặp và không phải hình ảnh dụng cụ bong khỏi xương."
+      ]
+    },
+    {
+      "id": "BY603-060",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Can lệch biến chứng muộn",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 bài 03 §5 [I67][I63] + lượng giá câu 5",
+      "text": "Nhiều tháng sau gãy liên mấu chuyển, bệnh nhân đi khập khiễng, chi gãy ngắn và xoay ngoài. Phim X-quang cho thấy xương đã liền nhưng liền lệch trục, góc thân–cổ bị gục.\nChẩn đoán di chứng muộn nào đúng nhất?",
+      "options": [
+        "Can lệch ổ gãy vùng mấu chuyển",
+        "Hoại tử chỏm xương đùi sau gãy",
+        "Khớp giả ổ gãy vùng mấu chuyển",
+        "Thoái hóa khớp háng sau liền xương"
+      ],
+      "correct": 0,
+      "explanation": "Barem §5 và lượng giá câu 5: can lệch là biến chứng muộn; xương đã liền nhưng lệch trục với ngắn chi, xoay ngoài và góc thân–cổ gục là can lệch.",
+      "option_explanations": [
+        "Đúng: xương đã liền nhưng lệch trục, ngắn chi xoay ngoài là can lệch theo §5 và lượng giá câu 5.",
+        "Sai: hoại tử chỏm hiếm gặp ở gãy liên mấu chuyển và không giải thích liền lệch trục, ngắn chi.",
+        "Sai: phim cho thấy xương đã liền nên không phải khớp giả chưa liền xương.",
+        "Sai: thoái hóa khớp háng gắn với góc cổ–thân dưới 120° và đau khớp tiến triển, không phải chẩn đoán chính của liền lệch trục này."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1452 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_baremy6_01_benh_an_chan_thuong",
+  "lesson": "CT-31",
+  "group": "Ngoại khoa",
+  "title": "Barem Y6 Chấn thương 01: Cách làm bệnh án chấn thương",
+  "description": "Bank MCQ SBA 4 lựa chọn từ barem gốc Y6 Chấn thương bài 01 (Cách làm bệnh án chấn thương), 60 câu phủ 60 ý testable.",
+  "updated": "2026-12-15T10:18:00+07:00",
+  "questions": [
+    {
+      "id": "BY601-001",
+      "type": "concept",
+      "topic": "Vai trò & cấu trúc bệnh án",
+      "subtopic": "Vai trò khoa học và pháp lý",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 mở đầu",
+      "text": "Một bệnh án chấn thương được dùng khi giám định yêu cầu xác định mức độ trách nhiệm của thầy thuốc và việc thực hiện các chế độ chuyên môn, đồng thời hồ sơ phải cho thấy toàn bộ quá trình từ diễn biến đến chẩn đoán, điều trị.\nCách mô tả nào khớp nhất với yêu cầu giám định nêu trên?",
+      "options": [
+        "Lưu trữ triệu chứng, cận lâm sàng, điều trị; cơ sở chuyển tuyến, bàn giao ca",
+        "Tổng hợp chẩn đoán, phẫu thuật, tiên lượng; căn cứ đào tạo, tổng kết chuyên môn",
+        "Phản ánh diễn biến, chẩn đoán, điều trị; cơ sở giám định pháp y, y khoa",
+        "Theo dõi quá trình bệnh đến điều trị; căn cứ xét trách nhiệm, chế độ chuyên môn"
+      ],
+      "correct": 3,
+      "explanation": "Barem nêu bệnh án chấn thương vừa là tài liệu khoa học tin cậy phản ánh diễn biến, chẩn đoán, điều trị, vừa là tài liệu pháp lý làm cơ sở giám định pháp y, giám định y khoa và xác định trách nhiệm, chế độ chuyên môn của thầy thuốc.",
+      "option_explanations": [
+        "Sai: chuyển tuyến, bàn giao ca không phải vai trò pháp lý barem nêu cho bệnh án này.",
+        "Sai: đào tạo, tổng kết chuyên môn không thay được vai trò giám định trách nhiệm của bệnh án.",
+        "Sai: đúng mặt khoa học và giám định nói chung nhưng thiếu xác định trách nhiệm, chế độ chuyên môn mà tình huống yêu cầu.",
+        "Đúng: đủ mặt khoa học theo dõi toàn bộ quá trình và mặt pháp lý xét trách nhiệm, chế độ chuyên môn."
+      ]
+    },
+    {
+      "id": "BY601-002",
+      "type": "concept",
+      "topic": "Vai trò & cấu trúc bệnh án",
+      "subtopic": "Trình tự 12 phần",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 mở đầu, §1–§4",
+      "text": "Sinh viên sắp xếp bốn phần đầu của bệnh án chấn thương theo trình tự logic chặt chẽ của barem, bắt đầu từ phần hành chính.\nThứ tự nào đúng?",
+      "options": [
+        "Hành chính → bệnh sử → tiền sử bệnh → lý do vào viện",
+        "Hành chính → tiền sử bệnh → bệnh sử → lý do vào viện",
+        "Hành chính → bệnh sử → lý do vào viện → tiền sử bệnh",
+        "Hành chính → lý do vào viện → bệnh sử → tiền sử bệnh"
+      ],
+      "correct": 3,
+      "explanation": "Barem sắp xếp 12 phần theo trình tự logic: §1 hành chính, §2 lý do vào viện, §3 bệnh sử, §4 tiền sử, rồi mới đến thăm khám và các phần sau.",
+      "option_explanations": [
+        "Sai: lý do vào viện bị đẩy xuống sau bệnh sử và tiền sử.",
+        "Sai: tiền sử đứng ngay sau hành chính, trước cả lý do vào viện và bệnh sử.",
+        "Sai: bệnh sử đứng trước lý do vào viện, đảo §2 và §3.",
+        "Đúng: hành chính, lý do vào viện, bệnh sử, tiền sử là thứ tự §1–§4."
+      ]
+    },
+    {
+      "id": "BY601-003",
+      "type": "vignette",
+      "topic": "Hành chính & lý do vào viện",
+      "subtopic": "Thông tin hành chính còn thiếu",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §1",
+      "text": "Phần hành chính đã ghi họ tên, tuổi, giới, nghề nghiệp, địa chỉ thôn/xã/huyện/tỉnh và thời điểm vào viện theo giờ, ngày, tháng, năm.\nCặp thông tin hành chính nào còn thiếu?",
+      "options": [
+        "Địa chỉ cư trú và giờ, ngày, tháng, năm vào viện",
+        "Họ tên bệnh nhân, tuổi, giới và nghề nghiệp hiện tại",
+        "Nghề nghiệp hiện tại và địa chỉ thôn, xã, huyện, tỉnh",
+        "Số điện thoại và địa chỉ liên lạc khi cần báo tin"
+      ],
+      "correct": 3,
+      "explanation": "§1 yêu cầu ghi chính xác, chi tiết cả số điện thoại và địa chỉ khi cần báo tin, bên cạnh họ tên, tuổi, giới, nghề nghiệp, địa chỉ và thời điểm vào viện; hai mục liên lạc này chưa có trong hồ sơ.",
+      "option_explanations": [
+        "Sai: địa chỉ cư trú và thời điểm vào viện đã được ghi.",
+        "Sai: họ tên, tuổi, giới và nghề nghiệp đã được ghi trong tình huống.",
+        "Sai: nghề nghiệp và địa chỉ cư trú đã được ghi trong tình huống.",
+        "Đúng: số điện thoại và địa chỉ khi cần báo tin là hai mục §1 còn thiếu."
+      ]
+    },
+    {
+      "id": "BY601-004",
+      "type": "vignette",
+      "topic": "Hành chính & lý do vào viện",
+      "subtopic": "Nguyên tắc chọn lý do vào viện",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 §2",
+      "text": "Bệnh nhân ngã đau nhiều vùng hông trái, không nhấc chân trái lên được ngay sau ngã, kèm sưng nề và bầm tím vùng hông khi khám; thầy thuốc phải viết lý do vào viện.\nCách chọn lý do vào viện nào đúng?",
+      "options": [
+        "Chọn mọi triệu chứng thực thể chính buộc nhập viện điều trị",
+        "Chọn 1 hoặc 2 triệu chứng thực thể chính buộc nhập viện",
+        "Chọn mọi triệu chứng cơ năng chính buộc nhập viện điều trị",
+        "Chọn 1 hoặc 2 triệu chứng cơ năng chính buộc nhập viện"
+      ],
+      "correct": 3,
+      "explanation": "§2 định nghĩa lý do vào viện là triệu chứng cơ năng chính buộc nhập viện, ở bệnh nhân chấn thương thường xuất hiện tức thì và rõ rệt; thầy thuốc hỏi và chọn 1 hoặc 2 triệu chứng cơ năng chính.",
+      "option_explanations": [
+        "Sai: triệu chứng thực thể thuộc thăm khám và liệt kê mọi triệu chứng mất tính chọn lọc của lý do vào viện.",
+        "Sai: đúng số lượng chọn lọc nhưng triệu chứng thực thể thuộc thăm khám, không phải lý do vào viện.",
+        "Sai: đúng loại cơ năng nhưng phải chọn 1 hoặc 2 triệu chứng chính, không liệt kê mọi triệu chứng.",
+        "Đúng: chọn 1–2 cơ năng chính buộc nhập viện đúng §2."
+      ]
+    },
+    {
+      "id": "BY601-005",
+      "type": "vignette",
+      "topic": "Hành chính & lý do vào viện",
+      "subtopic": "Viết lý do vào viện từ tình huống",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §2",
+      "text": "Bệnh nhân ngã chống bàn tay phải xuống nền cứng, đau nhiều cổ tay phải và không cử động được cổ tay ngay sau ngã; khi khám cổ tay sưng, biến dạng.\nCách viết lý do vào viện nào đúng?",
+      "options": [
+        "Đau nhiều cổ tay phải, không cử động được sau ngã",
+        "Không cử động cổ tay phải, biến dạng rõ sau ngã",
+        "Đau nhiều cổ tay phải, sưng nề biến dạng sau ngã",
+        "Đau cổ tay phải, không cử động, sưng nề sau ngã"
+      ],
+      "correct": 0,
+      "explanation": "Theo §2 và các ví dụ của barem, lý do vào viện viết bằng 1–2 triệu chứng cơ năng chính xuất hiện tức thì sau chấn thương, ở đây là đau nhiều và không cử động được cổ tay phải sau ngã.",
+      "option_explanations": [
+        "Đúng: hai cơ năng chính, tức thì sau ngã, đúng kiểu ví dụ trong barem.",
+        "Sai: biến dạng là dấu hiệu thực thể khi khám, trộn vào lý do vào viện là sai phần.",
+        "Sai: sưng nề, biến dạng là dấu hiệu thực thể khi khám, không phải cơ năng làm lý do vào viện.",
+        "Sai: trộn cơ năng với thực thể và liệt kê quá 2 triệu chứng chính."
+      ]
+    },
+    {
+      "id": "BY601-006",
+      "type": "vignette",
+      "topic": "Bệnh sử",
+      "subtopic": "Mốc thời gian của bệnh sử",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Bệnh nhân bị chấn thương hôm qua, được sơ cứu tại y tế cơ sở, hôm nay thầy thuốc khám và làm bệnh án; sinh viên hỏi bệnh sử phải bao quát khoảng thời gian nào.\nKhoảng thời gian nào đúng với định nghĩa bệnh sử?",
+      "options": [
+        "Từ lúc xảy ra chấn thương đến lúc xuất viện về nhà điều trị",
+        "Từ lúc xảy ra chấn thương đến lúc thầy thuốc khám bệnh nhân",
+        "Từ lúc vào viện cấp cứu đến lúc xuất viện về nhà điều trị",
+        "Từ lúc được sơ cứu tại cơ sở đến lúc xuất viện về nhà"
+      ],
+      "correct": 1,
+      "explanation": "§3 định nghĩa bệnh sử là diễn biến của bệnh từ lúc bị chấn thương cho đến lúc thầy thuốc khám bệnh nhân và làm bệnh án.",
+      "option_explanations": [
+        "Sai: đúng mốc bắt đầu nhưng kéo dài tới xuất viện, vượt thời điểm thầy thuốc khám, làm bệnh án.",
+        "Đúng: từ lúc bị chấn thương đến lúc thầy thuốc khám là mốc bệnh sử theo §3.",
+        "Sai: bắt đầu từ vào viện bỏ mất diễn biến từ lúc chấn thương và kéo dài tới xuất viện vượt mốc làm bệnh án.",
+        "Sai: bắt đầu từ sơ cứu bỏ mất thời gian, hoàn cảnh, cơ chế, triệu chứng ngay sau chấn thương và kéo dài tới xuất viện."
+      ]
+    },
+    {
+      "id": "BY601-007",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Giờ tai nạn và giờ vào viện",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §1, §3",
+      "text": "Bệnh nhân tai nạn lúc 8 giờ, đến bệnh viện lúc 11 giờ cùng ngày; sinh viên ghi phần hành chính vào viện lúc 8 giờ và bệnh sử bị tai nạn lúc 8 giờ.\nCách sửa hai mốc giờ này nào đúng?",
+      "options": [
+        "Ghi hành chính vào viện 8 giờ, bệnh sử tai nạn 8 giờ",
+        "Ghi hành chính vào viện 11 giờ, bệnh sử tai nạn 8 giờ",
+        "Ghi hành chính vào viện 11 giờ, bệnh sử tai nạn 11 giờ",
+        "Ghi hành chính vào viện 8 giờ, bệnh sử tai nạn 11 giờ"
+      ],
+      "correct": 1,
+      "explanation": "§1 ghi thời điểm vào viện, còn §3 hỏi rõ giờ, ngày bị tai nạn; vì vậy hành chính phải là giờ đến viện và bệnh sử giữ giờ tai nạn, hai mốc không được gộp thành một.",
+      "option_explanations": [
+        "Sai: gộp cả hai thành giờ tai nạn làm sai thời điểm vào viện ở hành chính.",
+        "Đúng: giờ vào viện thuộc hành chính, giờ tai nạn thuộc bệnh sử.",
+        "Sai: gộp cả hai thành giờ đến viện làm mất giờ tai nạn cần hỏi rõ trong bệnh sử.",
+        "Sai: đảo hai mốc, hành chính thành giờ tai nạn còn bệnh sử thành giờ đến viện."
+      ]
+    },
+    {
+      "id": "BY601-008",
+      "type": "vignette",
+      "topic": "Bệnh sử",
+      "subtopic": "Hoàn cảnh và cơ chế chấn thương",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Bệnh nhân bị bánh xe cán qua đùi khi đang lao động tiếp xúc với bùn, phân, rác, đau nhiều và không nhấc chân lên được; thầy thuốc khai thác bệnh sử và phải tách hoàn cảnh chấn thương khỏi cơ chế chấn thương.\nCách ghi hai mục này nào đúng?",
+      "options": [
+        "Hoàn cảnh: tiếp xúc bùn, phân, rác; cơ chế: đau, không nhấc chân",
+        "Hoàn cảnh: bánh xe cán qua đùi; cơ chế: đau, không nhấc được chân",
+        "Hoàn cảnh: bánh xe cán qua đùi; cơ chế: tiếp xúc bùn, phân, rác",
+        "Hoàn cảnh: tiếp xúc bùn, phân, rác; cơ chế: bánh xe cán qua đùi"
+      ],
+      "correct": 3,
+      "explanation": "§3 xếp đang lao động tiếp xúc bùn, phân, rác vào hoàn cảnh chấn thương; bánh xe cán qua đùi là cơ chế chấn thương, còn đau, không nhấc được chân là triệu chứng ngay sau chấn thương.",
+      "option_explanations": [
+        "Sai: đúng hoàn cảnh nhưng đau, không nhấc chân là triệu chứng, không phải cơ chế.",
+        "Sai: bánh xe cán qua đùi là cơ chế và đau, không nhấc chân là triệu chứng, cả hai đều đặt sai mục.",
+        "Sai: đảo hoàn cảnh với cơ chế, bánh xe cán qua đùi là cơ chế trong ví dụ barem.",
+        "Đúng: tiếp xúc bùn, phân, rác khi lao động là hoàn cảnh, bánh xe cán qua đùi là cơ chế theo §3."
+      ]
+    },
+    {
+      "id": "BY601-009",
+      "type": "vignette",
+      "topic": "Bệnh sử",
+      "subtopic": "Triệu chứng ngay sau chấn thương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Bệnh nhân tai nạn hôm qua, mê ngay sau tai nạn một lúc rồi tỉnh; hôm nay vào viện vì đau đầu, nôn, và thầy thuốc ghi lại diễn biến từ lúc chấn thương.\nChi tiết mê ngay sau tai nạn được ghi ở đâu?",
+      "options": [
+        "Bệnh sử, mục triệu chứng ngay sau khi bị chấn thương",
+        "Lý do vào viện, mục triệu chứng cơ năng chính của hôm nay",
+        "Bệnh sử, mục diễn biến sau sơ cứu qua các tuyến điều trị",
+        "Thăm khám, mục tri giác và thần kinh khu trú hiện tại"
+      ],
+      "correct": 0,
+      "explanation": "§3 yêu cầu hỏi kỹ triệu chứng ngay sau chấn thương như đau, chi cong, chảy máu, không nhấc được chân, mê; mê ngay sau tai nạn thuộc mục này của bệnh sử, còn lý do vào viện hôm nay là đau đầu, nôn.",
+      "option_explanations": [
+        "Đúng: mê ngay sau chấn thương là triệu chứng ngay sau chấn thương trong bệnh sử.",
+        "Sai: lý do vào viện lần này là đau đầu, nôn hôm nay, không phải mê ngay sau tai nạn hôm qua.",
+        "Sai: đúng phần bệnh sử nhưng mê ngay sau tai nạn thuộc mục triệu chứng ngay sau chấn thương, không phải diễn biến qua tuyến.",
+        "Sai: thăm khám ghi tri giác hiện tại, không ghi diễn biến mê ngay sau tai nạn hôm qua."
+      ]
+    },
+    {
+      "id": "BY601-010",
+      "type": "vignette",
+      "topic": "Bệnh sử",
+      "subtopic": "Sơ cứu và nội dung ghi cụ thể",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Tuyến dưới đã băng cầm máu, nẹp bất động tạm thời xương gãy, dùng thuốc cho bệnh nhân và chuyển bệnh nhân lên tuyến trên; sinh viên chỉ ghi chung chung đã được sơ cứu.\nBộ nội dung sơ cứu nào cần ghi cụ thể trong bệnh sử?",
+      "options": [
+        "Băng cầm máu, nẹp bất động, chẩn đoán tuyến dưới, tiền sử bệnh",
+        "Băng cầm máu, nẹp bất động, thuốc đã dùng, chẩn đoán tuyến dưới",
+        "Băng cầm máu, nẹp bất động, thuốc đã dùng, cách vận chuyển",
+        "Băng cầm máu, thuốc đã dùng, chẩn đoán tuyến dưới, cận lâm sàng"
+      ],
+      "correct": 2,
+      "explanation": "§3 yêu cầu hỏi bệnh nhân có được sơ cứu không và ghi cụ thể nội dung sơ cứu như băng cầm máu, nẹp bất động tạm thời xương gãy, thuốc được dùng và cách vận chuyển.",
+      "option_explanations": [
+        "Sai: thiếu thuốc đã dùng và cách vận chuyển, thêm chẩn đoán và tiền sử không thuộc nội dung sơ cứu.",
+        "Sai: thay cách vận chuyển bằng chẩn đoán tuyến dưới, thiếu một nội dung sơ cứu barem yêu cầu ghi.",
+        "Đúng: đủ băng cầm máu, nẹp bất động, thuốc đã dùng và cách vận chuyển theo §3.",
+        "Sai: thiếu nẹp bất động và cách vận chuyển, thêm chẩn đoán và cận lâm sàng."
+      ]
+    },
+    {
+      "id": "BY601-011",
+      "type": "vignette",
+      "topic": "Bệnh sử",
+      "subtopic": "Diễn biến qua tuyến và cơ năng hiện tại",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Bệnh sử mới ghi thời gian, hoàn cảnh, cơ chế, triệu chứng ngay sau chấn thương và sơ cứu tại y tế cơ sở; bệnh nhân sau đó được chuyển qua tuyến huyện rồi lên tuyến tỉnh trước khi làm bệnh án tại đây.\nHai nội dung nào cần ghi tiếp để hoàn chỉnh bệnh sử?",
+      "options": [
+        "Tiền sử trước chấn thương và cơ năng lúc làm bệnh án",
+        "Sơ cứu tại hiện trường và dấu hiệu thực thể hiện tại",
+        "Diễn biến qua các tuyến và dấu hiệu thực thể hiện tại",
+        "Diễn biến qua các tuyến và cơ năng lúc làm bệnh án"
+      ],
+      "correct": 3,
+      "explanation": "§3 còn yêu cầu tình trạng sau sơ cứu và diễn biến tiếp theo qua các tuyến, cùng các dấu hiệu cơ năng ở thời điểm làm bệnh án.",
+      "option_explanations": [
+        "Sai: tiền sử là phần riêng §4, không thay diễn biến qua các tuyến trong bệnh sử.",
+        "Sai: sơ cứu đã ghi và dấu thực thể thuộc thăm khám, không phải hai nội dung còn thiếu của bệnh sử.",
+        "Sai: đúng diễn biến qua tuyến nhưng bệnh sử ghi cơ năng, dấu thực thể thuộc thăm khám.",
+        "Đúng: diễn biến qua tuyến và cơ năng lúc làm bệnh án là hai nội dung cuối của bệnh sử."
+      ]
+    },
+    {
+      "id": "BY601-012",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Cơ năng trong bệnh sử và tư liệu tuyến dưới",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Sinh viên ghi vào bệnh sử dấu cẳng tay cong quan sát được khi khám, đồng thời bỏ qua giấy chuyển viện mô tả diễn biến đặc biệt của bệnh nhân ở tuyến dưới.\nCách sửa phần bệnh sử này nào đúng?",
+      "options": [
+        "Chuyển dấu cong sang thăm khám, xếp giấy chuyển viện vào tiền sử",
+        "Giữ dấu cong trong bệnh sử, trích giấy chuyển viện vào bệnh sử",
+        "Giữ dấu cong trong bệnh sử, xếp giấy chuyển viện vào tiền sử",
+        "Chuyển dấu cong sang thăm khám, trích giấy chuyển viện vào bệnh sử"
+      ],
+      "correct": 3,
+      "explanation": "Chú ý ở §3: triệu chứng trong bệnh sử đều là cơ năng bệnh nhân cảm nhận được, và có thể dùng tư liệu như giấy chuyển viện, hồ sơ tuyến dưới để phản ánh diễn biến đặc biệt.",
+      "option_explanations": [
+        "Sai: chuyển thực thể đúng nhưng giấy chuyển viện phản ánh diễn biến nên dùng cho bệnh sử, không xếp vào tiền sử.",
+        "Sai: dùng giấy chuyển viện đúng nhưng vẫn giữ dấu thực thể trong bệnh sử, trái chú ý của §3.",
+        "Sai: sai cả hai điểm, giữ thực thể trong bệnh sử và xếp giấy chuyển viện vào tiền sử.",
+        "Đúng: thực thể sang thăm khám, giấy chuyển viện được dùng cho bệnh sử."
+      ]
+    },
+    {
+      "id": "BY601-013",
+      "type": "vignette",
+      "topic": "Tiền sử",
+      "subtopic": "Tiền sử giúp chẩn đoán máu tụ mạn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §4",
+      "text": "Bệnh nhân có hội chứng tăng áp lực nội sọ và rối loạn thần kinh chức năng, không có chấn thương đầu mới, nhưng đã chấn thương vào đầu và điều trị tại bệnh viện huyện cách thời điểm làm bệnh án 3 tháng.\nTiền sử này gợi ý chẩn đoán nào?",
+      "options": [
+        "Máu tụ ngoài màng cứng cấp tính sau chấn thương mới",
+        "Máu tụ nội sọ mạn tính liên quan chấn thương đầu cũ",
+        "Chấn động não đơn thuần sau tai nạn giao thông gần đây",
+        "Lún xương sọ vùng thái dương đỉnh do bị đánh vào đầu"
+      ],
+      "correct": 1,
+      "explanation": "Ví dụ §4: tăng áp lực nội sọ, rối loạn thần kinh chức năng kèm tiền sử chấn thương đầu đã điều trị cách 3 tháng gợi ý chẩn đoán máu tụ nội sọ mạn tính, cho thấy tiền sử giúp chẩn đoán.",
+      "option_explanations": [
+        "Sai: máu tụ cấp tính cần chấn thương mới, tình huống nhấn mạnh chấn thương cũ 3 tháng.",
+        "Đúng: máu tụ nội sọ mạn tính là chẩn đoán barem gợi ý từ tiền sử này.",
+        "Sai: chấn động não đơn thuần không giải thích hội chứng tăng áp lực nội sọ sau chấn thương cũ.",
+        "Sai: lún sọ là chẩn đoán tổn thương do bị đánh, không phải gợi ý từ tiền sử 3 tháng này."
+      ]
+    },
+    {
+      "id": "BY601-014",
+      "type": "vignette",
+      "topic": "Tiền sử",
+      "subtopic": "Tiền sử giúp điều trị tiểu đường",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §4",
+      "text": "Bệnh nhân có tiền sử tiểu đường, nay hoại tử ngón chân trái cần cắt bỏ ngón hoại tử; thầy thuốc lập kế hoạch điều trị cho vết thương mới lành được.\nKế hoạch điều trị nào đúng?",
+      "options": [
+        "Cắt ngón chân hoại tử và điều trị bệnh tiểu đường đồng thời",
+        "Cắt ngón chân hoại tử và hoãn điều trị tiểu đường sau mổ",
+        "Hoãn cắt ngón hoại tử và điều trị bệnh tiểu đường trước",
+        "Thay băng ngón hoại tử và điều trị bệnh tiểu đường đồng thời"
+      ],
+      "correct": 0,
+      "explanation": "Ví dụ §4: cắt bỏ ngón chân hoại tử ở bệnh nhân tiền sử tiểu đường cần kết hợp điều trị ngoại khoa với điều trị bệnh tiểu đường thì vết thương mới lành, cho thấy tiền sử giúp điều trị.",
+      "option_explanations": [
+        "Đúng: kết hợp cắt ngón hoại tử với điều trị tiểu đường đúng ví dụ §4.",
+        "Sai: chỉ cắt ngón mà hoãn điều trị tiểu đường thì vết thương khó lành theo ví dụ barem.",
+        "Sai: chỉ điều trị tiểu đường, hoãn cắt ngón hoại tử bỏ mất điều trị ngoại khoa cần thiết.",
+        "Sai: thay băng và điều trị tiểu đường vẫn bỏ mất cắt bỏ ngón chân hoại tử."
+      ]
+    },
+    {
+      "id": "BY601-015",
+      "type": "vignette",
+      "topic": "Tiền sử",
+      "subtopic": "Tiền sử giúp tiên lượng bệnh xương",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §4",
+      "text": "Bệnh nhân gãy xương cẳng chân, tiền sử có bệnh về xương; gia đình hỏi thời gian liền xương và việc phối hợp điều trị trong quá trình theo dõi.\nNhận định tiên lượng nào đúng?",
+      "options": [
+        "Liền xương kéo dài, chỉ cần bất động tốt chi xương gãy",
+        "Liền xương như thường, phối hợp điều trị bệnh về xương",
+        "Liền xương kéo dài, phối hợp điều trị bệnh về xương",
+        "Liền xương như thường, chỉ cần bất động tốt chi xương gãy"
+      ],
+      "correct": 2,
+      "explanation": "Ví dụ §4: gãy xương ở bệnh nhân tiền sử bệnh về xương có thời gian liền xương kéo dài, cần phối hợp điều trị thì bệnh mới tiến triển tốt, cho thấy tiền sử giúp tiên lượng.",
+      "option_explanations": [
+        "Sai: đúng liền xương kéo dài nhưng thiếu phối hợp điều trị bệnh về xương.",
+        "Sai: phối hợp điều trị đúng nhưng bệnh về xương làm liền xương kéo dài, không như thường.",
+        "Đúng: liền xương kéo dài và cần phối hợp điều trị bệnh xương theo §4.",
+        "Sai: bệnh về xương làm liền xương kéo dài và cần phối hợp điều trị, không chỉ bất động."
+      ]
+    },
+    {
+      "id": "BY601-016",
+      "type": "vignette",
+      "topic": "Thăm khám",
+      "subtopic": "Khám toàn thân",
+      "bloom": "Remember",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §5.1",
+      "text": "Thầy thuốc khám toàn thân bệnh nhân chấn thương trước khi khám bộ phận tổn thương và cần ghi các tình trạng barem yêu cầu chú ý.\nBộ nội dung nào thuộc khám toàn thân?",
+      "options": [
+        "Tri giác, thể trạng, da–niêm, mạch–huyết áp, nhiệt–nhịp thở",
+        "Diện tích bỏng, độ sâu bỏng, vị trí bỏng, thể trạng, tri giác",
+        "Quan sát, sờ nắn, đo đạc, vận động, mạch máu, thần kinh",
+        "Tri giác, dấu thần kinh khu trú, da đầu, vòm sọ, nền sọ"
+      ],
+      "correct": 0,
+      "explanation": "§5.1 khám toàn thân chú ý tri giác, thể trạng, tình trạng da, niêm mạc, mạch, huyết áp, nhiệt độ, nhịp thở.",
+      "option_explanations": [
+        "Đúng: đủ tri giác, thể trạng, da–niêm mạc, mạch–huyết áp, nhiệt độ–nhịp thở của §5.1.",
+        "Sai: diện tích, độ sâu, vị trí là tiêu chí khám bỏng da, không phải khám toàn thân.",
+        "Sai: đây là trình tự khám cơ quan vận động trong khám bộ phận §5.2.",
+        "Sai: đây là bộ nội dung khám sọ não trong khám bộ phận §5.2."
+      ]
+    },
+    {
+      "id": "BY601-017",
+      "type": "vignette",
+      "topic": "Thăm khám",
+      "subtopic": "Thứ tự khám bộ phận và hệ cơ quan",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §5.2",
+      "text": "Bệnh nhân gãy cẳng chân phải, thầy thuốc khám bộ phận theo thứ tự barem rồi mới mô tả các hệ cơ quan khác như tuần hoàn, hô hấp, tiêu hoá, tiết niệu.\nThứ tự khám nào đúng?",
+      "options": [
+        "Bộ phận liên quan → chi gãy → tuần hoàn–hô hấp–tiêu hoá–tiết niệu",
+        "Bộ phận liên quan → tuần hoàn–hô hấp–tiêu hoá–tiết niệu → chi gãy",
+        "Chi gãy → bộ phận liên quan → tuần hoàn–hô hấp–tiêu hoá–tiết niệu",
+        "Tuần hoàn–hô hấp–tiêu hoá–tiết niệu → chi gãy → bộ phận liên quan"
+      ],
+      "correct": 2,
+      "explanation": "§5.2: khám bộ phận bị tổn thương trước, sau đó bộ phận liên quan, sau cùng cơ quan và bộ phận khác; rồi lần lượt mô tả tuần hoàn, hô hấp, tiêu hoá, tiết niệu.",
+      "option_explanations": [
+        "Sai: bộ phận liên quan không khám trước bộ phận bị tổn thương.",
+        "Sai: bộ phận liên quan và hệ cơ quan khác đều đứng trước chi gãy là bộ phận tổn thương.",
+        "Đúng: chi gãy, bộ phận liên quan, rồi các hệ cơ quan khác.",
+        "Sai: khám hệ cơ quan khác trước bộ phận tổn thương, ngược thứ tự §5.2."
+      ]
+    },
+    {
+      "id": "BY601-018",
+      "type": "vignette",
+      "topic": "Thăm khám",
+      "subtopic": "Khám vận động trình tự 6 bước",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §5.2",
+      "text": "Thầy thuốc khám cơ quan vận động ở chi gãy và mô tả các triệu chứng theo trình tự barem, từ quan sát đến khám mạch máu, thần kinh.\nTrình tự mô tả nào đúng?",
+      "options": [
+        "Quan sát, đo, sờ nắn, vận động, thần kinh, mạch máu",
+        "Quan sát, sờ nắn, đo, vận động, mạch máu, thần kinh",
+        "Sờ nắn, quan sát, vận động, đo, mạch máu, thần kinh",
+        "Quan sát, sờ nắn, vận động, đo, thần kinh, mạch máu"
+      ],
+      "correct": 1,
+      "explanation": "§5.2 mô tả triệu chứng cơ quan vận động theo trình tự quan sát, sờ nắn, đo, khám vận động, mạch máu, thần kinh.",
+      "option_explanations": [
+        "Sai: đo trước sờ nắn và thần kinh trước mạch máu, sai hai vị trí trong trình tự.",
+        "Đúng: quan sát, sờ nắn, đo, vận động, mạch máu, thần kinh đúng §5.2.",
+        "Sai: sờ nắn trước quan sát và vận động trước đo, đảo các bước đầu của trình tự.",
+        "Sai: vận động trước đo và thần kinh trước mạch máu, đảo hai cặp bước của trình tự."
+      ]
+    },
+    {
+      "id": "BY601-019",
+      "type": "vignette",
+      "topic": "Thăm khám",
+      "subtopic": "Khám sọ não",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §5.2",
+      "text": "Bệnh nhân chấn thương sọ não sau ngã đập đầu xuống nền cứng, thầy thuốc khám riêng phần sọ não trong mục khám bộ phận.\nBộ nội dung nào thuộc khám sọ não?",
+      "options": [
+        "Quan sát, sờ nắn, đo đạc, vận động, mạch máu, thần kinh",
+        "Tri giác, thể trạng, da–niêm, mạch–huyết áp, nhiệt–nhịp thở",
+        "Tri giác, dấu thần kinh khu trú, da đầu, vòm sọ, nền sọ",
+        "Diện tích bỏng, độ sâu bỏng, vị trí bỏng, thể trạng, tri giác"
+      ],
+      "correct": 2,
+      "explanation": "§5.2 khám sọ não gồm tình trạng tri giác, dấu hiệu thần kinh khu trú, thăm khám da đầu, vòm sọ, nền sọ.",
+      "option_explanations": [
+        "Sai: đây là trình tự khám cơ quan vận động trong khám bộ phận §5.2.",
+        "Sai: đây là bộ nội dung khám toàn thân §5.1.",
+        "Đúng: đủ tri giác, thần kinh khu trú, da đầu, vòm sọ, nền sọ của khám sọ não.",
+        "Sai: diện tích, độ sâu, vị trí là tiêu chí khám bỏng da trong khám bộ phận."
+      ]
+    },
+    {
+      "id": "BY601-020",
+      "type": "vignette",
+      "topic": "Thăm khám",
+      "subtopic": "Khám bỏng ba tiêu chí",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 §5.2",
+      "text": "Bệnh nhân bỏng đùi và cẳng chân phải do nước sôi đổ vào, thầy thuốc đánh giá bỏng da trong mục khám bộ phận.\nBộ tiêu chí nào dùng để đánh giá bỏng da?",
+      "options": [
+        "Thể trạng, da–niêm mạc, mạch, huyết áp, nhiệt độ",
+        "Quan sát, sờ nắn, đo đạc và vận động của chi",
+        "Diện tích bỏng, độ sâu bỏng và vị trí vùng bỏng",
+        "Tri giác, thần kinh khu trú và nền sọ vùng đầu"
+      ],
+      "correct": 2,
+      "explanation": "§5.2 khám bỏng da đánh giá diện tích, độ sâu, vị trí bỏng; tri giác và thần kinh khu trú thuộc khám sọ não, quan sát–vận động thuộc khám vận động, thể trạng–mạch–huyết áp thuộc khám toàn thân.",
+      "option_explanations": [
+        "Sai: thể trạng, da–niêm mạc, mạch, huyết áp, nhiệt độ thuộc khám toàn thân.",
+        "Sai: quan sát, sờ nắn, đo, vận động thuộc trình tự khám cơ quan vận động.",
+        "Đúng: đủ diện tích, độ sâu và vị trí bỏng theo §5.2.",
+        "Sai: tri giác, thần kinh khu trú, nền sọ thuộc khám sọ não."
+      ]
+    },
+    {
+      "id": "BY601-021",
+      "type": "vignette",
+      "topic": "Chẩn đoán sơ bộ & cận lâm sàng",
+      "subtopic": "Vị trí và thuật ngữ chẩn đoán sơ bộ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §6",
+      "text": "Sinh viên vừa hỏi bệnh và thăm khám xong một bệnh nhân đau, biến dạng cẳng chân phải sau tai nạn giao thông, chưa có kết quả cận lâm sàng.\nDòng nhận định ban đầu này cần được ghi ở phần nào, với thuật ngữ nào?",
+      "options": [
+        "Phần tóm tắt bệnh án, ghi là hội chứng chính ban đầu",
+        "Phần chẩn đoán sơ bộ, ghi là chẩn đoán tiềm năng ban đầu",
+        "Phần chẩn đoán, ghi là chẩn đoán xác định ban đầu",
+        "Phần bệnh sử, ghi là triệu chứng cơ năng ban đầu"
+      ],
+      "correct": 1,
+      "explanation": "Sau khi hỏi bệnh và thăm khám, barem §6 yêu cầu nêu chẩn đoán sơ bộ, còn gọi là chẩn đoán tiềm năng, trước khi có cận lâm sàng.",
+      "option_explanations": [
+        "Sai: tóm tắt bệnh án §8 gom hội chứng, triệu chứng chính làm cơ sở cho chẩn đoán, không phải nơi ghi nhận định tiềm năng ban đầu.",
+        "Đúng: đúng vị trí và đúng thuật ngữ của §6 — chẩn đoán sơ bộ (chẩn đoán tiềm năng) sau hỏi bệnh và thăm khám.",
+        "Sai: chẩn đoán xác định thuộc phần chẩn đoán §9, nêu trên cơ sở tóm tắt bệnh án, không phải ngay sau hỏi bệnh và thăm khám.",
+        "Sai: bệnh sử §3 ghi triệu chứng cơ năng bệnh nhân cảm nhận, không ghi nhận định của thầy thuốc."
+      ]
+    },
+    {
+      "id": "BY601-022",
+      "type": "vignette",
+      "topic": "Chẩn đoán sơ bộ & cận lâm sàng",
+      "subtopic": "Chẩn đoán sơ bộ định hướng cận lâm sàng và xử trí",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §6",
+      "text": "Bệnh nhân đau nhiều, biến dạng đùi trái sau ngã cao; sinh viên đã hỏi bệnh, thăm khám nhưng chưa quyết định chụp phim hay hướng xử trí tiếp theo.\nViệc nào cần làm trước để định hướng các bước tiếp theo đó?",
+      "options": [
+        "Nêu chẩn đoán sơ bộ để định hướng yêu cầu tiếp theo",
+        "Nêu chẩn đoán xác định của bệnh nhân ngay lúc này",
+        "Yêu cầu xét nghiệm máu và chụp X-quang ngay lúc này",
+        "Tóm tắt các hội chứng chính của bệnh nhân ngay lúc này"
+      ],
+      "correct": 0,
+      "explanation": "Barem §6: sau hỏi bệnh và thăm khám cần nêu chẩn đoán sơ bộ (chẩn đoán tiềm năng) để định hướng tiếp theo, yêu cầu các xét nghiệm, chụp X-quang hoặc hướng xử trí.",
+      "option_explanations": [
+        "Đúng: chẩn đoán sơ bộ là căn cứ định hướng yêu cầu xét nghiệm, chụp X-quang hoặc hướng xử trí theo §6.",
+        "Sai: chẩn đoán xác định thuộc phần chẩn đoán §9 trên cơ sở tóm tắt bệnh án, chưa nêu ngay sau hỏi bệnh và thăm khám.",
+        "Sai: yêu cầu xét nghiệm, chụp phim là bước được chẩn đoán sơ bộ định hướng, không làm trước khi nêu chẩn đoán sơ bộ.",
+        "Sai: tóm tắt bệnh án §8 gom hội chứng, triệu chứng chính trên cơ sở cả cận lâm sàng, không phải bước định hướng ban đầu này."
+      ]
+    },
+    {
+      "id": "BY601-023",
+      "type": "vignette",
+      "topic": "Chẩn đoán sơ bộ & cận lâm sàng",
+      "subtopic": "Nội dung yêu cầu cận lâm sàng",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 §7",
+      "text": "Sinh viên lập phần cận lâm sàng cho bệnh nhân chấn thương sọ não, muốn ghi đúng các yêu cầu được nêu đích danh trong barem.\nNhóm yêu cầu nào đúng với barem?",
+      "options": [
+        "Chụp X-quang thường, siêu âm ổ bụng, điện tâm đồ",
+        "Xét nghiệm máu, siêu âm ổ bụng, chụp cộng hưởng từ",
+        "Xét nghiệm máu, chụp X-quang thường, siêu âm ổ bụng",
+        "Xét nghiệm máu, chụp X-quang thường, chụp C.T Scan"
+      ],
+      "correct": 3,
+      "explanation": "Barem §7 nêu đích danh: xét nghiệm máu, chụp X-quang thường, chụp C.T Scan.",
+      "option_explanations": [
+        "Sai: siêu âm ổ bụng và điện tâm đồ đều không nằm trong các yêu cầu nêu đích danh ở §7.",
+        "Sai: siêu âm ổ bụng và chụp cộng hưởng từ không nằm trong các yêu cầu nêu đích danh ở §7.",
+        "Sai: siêu âm ổ bụng không nằm trong các yêu cầu nêu đích danh ở §7, thay cho chụp C.T Scan.",
+        "Đúng: đúng cả ba yêu cầu được nêu đích danh ở §7."
+      ]
+    },
+    {
+      "id": "BY601-024",
+      "type": "vignette",
+      "topic": "Chẩn đoán sơ bộ & cận lâm sàng",
+      "subtopic": "Bốn mục đích của cận lâm sàng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §7",
+      "text": "Thầy thuốc yêu cầu xét nghiệm máu và chụp X-quang cho bệnh nhân gãy xương, đồng thời muốn ghi rõ các yêu cầu này phục vụ những việc gì theo barem.\nNhóm mục đích nào đúng?",
+      "options": [
+        "Chẩn đoán xác định, tiên lượng, phòng bệnh, giám định pháp y khoa",
+        "Chẩn đoán xác định, điều trị, tiên lượng, phòng bệnh",
+        "Chẩn đoán xác định, điều trị, phòng bệnh, giám định pháp y",
+        "Chẩn đoán xác định, điều trị, tiên lượng, theo dõi diễn biến"
+      ],
+      "correct": 3,
+      "explanation": "Barem §7: cận lâm sàng phục vụ cho chẩn đoán xác định, điều trị, tiên lượng và theo dõi diễn biến của bệnh.",
+      "option_explanations": [
+        "Sai: phòng bệnh và giám định pháp y không thuộc bốn mục đích ở §7; còn thiếu điều trị và theo dõi diễn biến.",
+        "Sai: phòng bệnh là nội dung §12, không phải một trong bốn mục đích của cận lâm sàng ở §7; còn thiếu theo dõi diễn biến.",
+        "Sai: phòng bệnh và giám định pháp y không thuộc bốn mục đích ở §7; còn thiếu tiên lượng và theo dõi diễn biến.",
+        "Đúng: đủ bốn mục đích §7 — chẩn đoán xác định, điều trị, tiên lượng, theo dõi diễn biến."
+      ]
+    },
+    {
+      "id": "BY601-025",
+      "type": "vignette",
+      "topic": "Tóm tắt bệnh án",
+      "subtopic": "Bốn nguồn cơ sở của tóm tắt bệnh án",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §8",
+      "text": "Sinh viên đã ghi lý do vào viện, khai thác bệnh sử, tiền sử và thăm khám lâm sàng cho bệnh nhân gãy cẳng chân, chuẩn bị viết tóm tắt bệnh án theo barem.\nNguồn tư liệu nào còn cần có trước khi viết tóm tắt?",
+      "options": [
+        "Kết quả cận lâm sàng của bệnh nhân gãy cẳng chân này",
+        "Hướng điều trị dự kiến của thầy thuốc cho bệnh nhân này",
+        "Chẩn đoán sơ bộ của thầy thuốc sau thăm khám lâm sàng",
+        "Lý do vào viện của bệnh nhân khi nhập viện điều trị"
+      ],
+      "correct": 0,
+      "explanation": "Barem §8: tóm tắt bệnh án trên cơ sở khai thác bệnh sử, tiền sử, kết quả thăm khám lâm sàng và cận lâm sàng; ba nguồn đầu đã có, còn thiếu kết quả cận lâm sàng.",
+      "option_explanations": [
+        "Đúng: cận lâm sàng là nguồn thứ tư trong bốn nguồn cơ sở tóm tắt §8, cùng bệnh sử, tiền sử và thăm khám lâm sàng.",
+        "Sai: hướng điều trị §10 nêu sau khi đã có chẩn đoán, không phải nguồn cơ sở của tóm tắt ở §8.",
+        "Sai: chẩn đoán sơ bộ §6 định hướng yêu cầu cận lâm sàng, không phải nguồn cơ sở của tóm tắt ở §8.",
+        "Sai: lý do vào viện §2 không nằm trong bốn nguồn cơ sở của tóm tắt ở §8."
+      ]
+    },
+    {
+      "id": "BY601-026",
+      "type": "vignette",
+      "topic": "Tóm tắt bệnh án",
+      "subtopic": "Mở đầu tóm tắt và hội chứng chính",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §8",
+      "text": "Bệnh nhân nam vào viện lúc 9 giờ ngày 12 vì đau nhiều đùi trái sau ngã; qua hỏi bệnh và thăm khám thấy hội chứng thiếu máu cấp.\nDòng mở đầu tóm tắt bệnh án nào đúng theo barem?",
+      "options": [
+        "Bệnh nhân nam, vào viện 9 giờ ngày 12; hội chứng thiếu máu cấp, tiên lượng gần còn nặng",
+        "Bệnh nhân nam, vào viện 9 giờ ngày 12, lý do đau nhiều đùi trái; hội chứng thiếu máu cấp",
+        "Bệnh nhân nam, lý do đau nhiều đùi trái; hội chứng thiếu máu cấp, chẩn đoán gãy đùi trái",
+        "Bệnh nhân nam, vào viện 9 giờ ngày 12, lý do đau nhiều đùi trái; hướng chống sốc, giảm đau"
+      ],
+      "correct": 1,
+      "explanation": "Barem §8: mở đầu tóm tắt nêu bệnh nhân nam hay nữ, vào viện giờ, ngày, vì lý do gì, rồi các hội chứng và triệu chứng chính làm cơ sở cho chẩn đoán.",
+      "option_explanations": [
+        "Sai: thiếu lý do vào viện và chèn tiên lượng gần thuộc §11 vào tóm tắt.",
+        "Đúng: đủ giới, giờ ngày vào viện, lý do vào viện và hội chứng chính theo §8.",
+        "Sai: thiếu giờ, ngày vào viện và chèn chẩn đoán gãy đùi thuộc phần chẩn đoán §9 vào tóm tắt.",
+        "Sai: thiếu hội chứng chính và chèn hướng điều trị thuộc §10 vào tóm tắt."
+      ]
+    },
+    {
+      "id": "BY601-027",
+      "type": "vignette",
+      "topic": "Tóm tắt bệnh án",
+      "subtopic": "Nội dung ví dụ trong tóm tắt bệnh án",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §8",
+      "text": "Bệnh nhân hôn mê sau tai nạn, có vết thương vùng đầu, biến dạng cẳng tay phải; phim C.T Scan thấy hình ảnh máu tụ trong sọ.\nDòng nào thuộc nội dung tóm tắt bệnh án của bệnh nhân này?",
+      "options": [
+        "Hội chứng hôn mê, vết thương vùng đầu, hình ảnh máu tụ trong sọ",
+        "Chẩn đoán phân biệt với các tổn thương sọ não khác kèm theo",
+        "Hướng điều trị chống sốc, giảm đau và phẫu thuật cấp cứu",
+        "Tiên lượng gần có thể tử vong do khối máu tụ nội sọ lớn"
+      ],
+      "correct": 0,
+      "explanation": "Barem §8: nội dung tóm tắt là các hội chứng và triệu chứng chính, ví dụ hôn mê, vết thương, biến dạng chi, hình ảnh máu tụ trong sọ trên phim C.T Scan.",
+      "option_explanations": [
+        "Đúng: hội chứng hôn mê, vết thương và hình ảnh máu tụ trên C.T Scan đều là ví dụ nội dung tóm tắt ở §8.",
+        "Sai: chẩn đoán phân biệt thuộc phần chẩn đoán §9, không phải nội dung tóm tắt §8.",
+        "Sai: hướng điều trị thuộc §10, nêu sau khi đã có chẩn đoán, không thuộc tóm tắt.",
+        "Sai: tiên lượng gần thuộc §11, bàn khả năng tử vong và biến chứng cấp, không thuộc tóm tắt."
+      ]
+    },
+    {
+      "id": "BY601-028",
+      "type": "concept",
+      "topic": "Chẩn đoán",
+      "subtopic": "Năm loại chẩn đoán",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Theo barem, trên cơ sở tóm tắt bệnh án, phần chẩn đoán cần nêu những loại chẩn đoán nào?\nNhóm loại chẩn đoán nào đúng?",
+      "options": [
+        "Xác định, phân biệt, nguyên nhân, mức độ, giai đoạn bệnh",
+        "Xác định, phân biệt, mức độ, diễn biến, phòng bệnh cho bệnh nhân",
+        "Xác định, phân biệt, nguyên nhân, diễn biến, tiên lượng bệnh",
+        "Xác định, phân biệt, nguyên nhân, mức độ, diễn biến bệnh"
+      ],
+      "correct": 0,
+      "explanation": "Barem §9: các chẩn đoán gồm chẩn đoán xác định, chẩn đoán phân biệt, chẩn đoán nguyên nhân, chẩn đoán mức độ, chẩn đoán giai đoạn của bệnh.",
+      "option_explanations": [
+        "Đúng: đủ năm loại chẩn đoán §9 — xác định, phân biệt, nguyên nhân, mức độ, giai đoạn.",
+        "Sai: diễn biến và phòng bệnh không nằm trong năm loại §9; còn thiếu nguyên nhân và giai đoạn.",
+        "Sai: diễn biến và tiên lượng không nằm trong năm loại §9; còn thiếu mức độ và giai đoạn.",
+        "Sai: diễn biến là cách chẩn đoán cho bệnh nhân đã điều trị một thời gian, không nằm trong năm loại §9; còn thiếu giai đoạn."
+      ]
+    },
+    {
+      "id": "BY601-029",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Chẩn đoán nguyên nhân sốc do gãy đùi",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân sốc chấn thương sau tai nạn giao thông; thăm khám và phim chụp cho thấy gãy kín 1/3 trên xương đùi trái.\nCách viết nào là chẩn đoán nguyên nhân đầy đủ theo barem?",
+      "options": [
+        "Gãy kín 1/3 trên xương đùi trái sau tai nạn giao thông, đau nhiều đùi trái",
+        "Gãy kín 1/3 trên xương đùi trái sau tai nạn giao thông, kèm sốc chấn thương",
+        "Sốc chấn thương do gãy kín 1/3 trên xương đùi trái sau tai nạn giao thông",
+        "Sốc chấn thương do gãy kín 1/3 trên xương đùi trái, tiên lượng gần nặng"
+      ],
+      "correct": 2,
+      "explanation": "Ví dụ barem §9: sốc chấn thương do gãy kín 1/3 trên xương đùi phải sau tai nạn giao thông — chẩn đoán nguyên nhân nêu hậu quả, quan hệ nguyên nhân, tổn thương gây sốc kèm vị trí và hoàn cảnh.",
+      "option_explanations": [
+        "Sai: chỉ nêu tổn thương và triệu chứng đau, thiếu sốc chấn thương là hậu quả cần chẩn đoán nguyên nhân.",
+        "Sai: viết tổn thương kèm sốc là chẩn đoán xác định tổn thương, chưa nêu quan hệ nguyên nhân của sốc.",
+        "Đúng: đủ sốc chấn thương, quan hệ nguyên nhân, gãy kín đúng vị trí và hoàn cảnh tai nạn giao thông.",
+        "Sai: thiếu hoàn cảnh chấn thương và chèn tiên lượng gần thuộc §11 vào chẩn đoán nguyên nhân."
+      ]
+    },
+    {
+      "id": "BY601-030",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Chẩn đoán gãy xương đủ thành phần",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân gãy kín, đường gãy ngang, di lệch nhiều ở 1/3 giữa thân xương đùi phải sau tai nạn giao thông.\nCách viết chẩn đoán nào đủ thành phần theo barem?",
+      "options": [
+        "Gãy kín, gãy ngang, di lệch nhiều 1/3 giữa thân xương đùi phải, tiên lượng khớp giả",
+        "Gãy kín, gãy ngang 1/3 giữa thân xương đùi phải sau tai nạn giao thông, đau nhiều đùi phải",
+        "Gãy kín, gãy ngang, di lệch nhiều 1/3 giữa thân xương đùi phải sau tai nạn giao thông",
+        "Gãy kín, di lệch nhiều 1/3 giữa thân xương đùi phải sau tai nạn giao thông, kết hợp xương"
+      ],
+      "correct": 2,
+      "explanation": "Ví dụ barem §9 gồm đủ: kín hay hở, kiểu đường gãy, mức di lệch, vị trí gãy và hoàn cảnh chấn thương.",
+      "option_explanations": [
+        "Sai: thiếu hoàn cảnh chấn thương và chèn tiên lượng xa thuộc §11 vào chẩn đoán.",
+        "Sai: thiếu mức di lệch của ổ gãy và chèn triệu chứng đau thuộc bệnh sử, thăm khám vào chẩn đoán.",
+        "Đúng: đủ gãy kín, gãy ngang, di lệch nhiều, vị trí 1/3 giữa thân xương đùi phải và hoàn cảnh tai nạn giao thông.",
+        "Sai: thiếu kiểu đường gãy và chèn kết hợp xương thuộc điều trị §10 vào chẩn đoán."
+      ]
+    },
+    {
+      "id": "BY601-031",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Chẩn đoán lún xương sọ",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân bị đánh vào đầu; thăm khám và phim chụp cho thấy lún xương sọ vùng thái dương đỉnh bên trái.\nCách viết chẩn đoán nào đủ thành phần theo barem?",
+      "options": [
+        "Lún xương sọ vùng thái dương đỉnh bên trái, tiên lượng nặng",
+        "Lún xương sọ bên trái do bị đánh vào đầu, đau đầu nhiều vùng đầu",
+        "Lún xương sọ vùng thái dương đỉnh bên trái do bị đánh vào đầu",
+        "Lún xương sọ vùng thái dương đỉnh do bị đánh, phẫu thuật cấp cứu"
+      ],
+      "correct": 2,
+      "explanation": "Ví dụ barem §9: lún xương sọ vùng thái dương đỉnh bên phải do bị đánh — đủ tổn thương, vùng, bên và nguyên nhân.",
+      "option_explanations": [
+        "Sai: thiếu nguyên nhân bị đánh và chèn tiên lượng gần thuộc §11 vào chẩn đoán.",
+        "Sai: thiếu vùng thái dương đỉnh và chèn triệu chứng đau đầu vào chẩn đoán.",
+        "Đúng: đủ lún xương sọ, vùng thái dương đỉnh, bên trái và nguyên nhân bị đánh.",
+        "Sai: thiếu bên tổn thương và chèn phẫu thuật cấp cứu thuộc điều trị §10 vào chẩn đoán."
+      ]
+    },
+    {
+      "id": "BY601-032",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Chẩn đoán gãy hở do hỏa khí",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân gãy hở độ IIIA ở 1/3 trên hai xương cẳng chân trái, đến viện sớm, do hỏa khí.\nCách viết chẩn đoán nào đủ thành phần theo barem?",
+      "options": [
+        "Gãy hở độ IIIA, 1/3 trên hai xương cẳng chân trái do hỏa khí, tiên lượng nặng",
+        "Gãy hở, 1/3 trên hai xương cẳng chân trái đến sớm do hỏa khí, chống sốc",
+        "Gãy hở độ IIIA, 1/3 trên hai xương cẳng chân trái đến sớm, đau nhiều chân trái",
+        "Gãy hở độ IIIA vùng 1/3 trên hai xương cẳng chân trái đến sớm do hỏa khí"
+      ],
+      "correct": 3,
+      "explanation": "Ví dụ barem §9: gãy hở độ IIIA, 1/3 trên hai xương cẳng chân phải đến sớm do hỏa khí — đủ độ gãy hở, vị trí, thời điểm đến viện và nguyên nhân.",
+      "option_explanations": [
+        "Sai: thiếu thời điểm đến sớm và chèn tiên lượng thuộc §11 vào chẩn đoán.",
+        "Sai: thiếu độ gãy hở IIIA là thành phần mức độ và chèn chống sốc thuộc điều trị §10 vào chẩn đoán.",
+        "Sai: thiếu nguyên nhân hỏa khí và chèn triệu chứng đau vào chẩn đoán.",
+        "Đúng: đủ độ IIIA, vị trí 1/3 trên hai xương cẳng chân trái, đến sớm và nguyên nhân hỏa khí."
+      ]
+    },
+    {
+      "id": "BY601-033",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Chẩn đoán diễn biến thay chẩn đoán bệnh",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân gãy xương đùi đã được mổ kết hợp xương và điều trị nội khoa một tuần; sinh viên định viết lại nguyên chẩn đoán bệnh ban đầu vào phần chẩn đoán hôm nay.\nCách viết nào đúng theo barem?",
+      "options": [
+        "Viết chẩn đoán sơ bộ mới để định hướng cận lâm sàng tiếp",
+        "Viết chẩn đoán diễn biến của bệnh sau thời gian điều trị qua",
+        "Viết lại chẩn đoán bệnh ban đầu, kèm tiên lượng gần và xa",
+        "Viết lại chẩn đoán bệnh ban đầu, kèm chẩn đoán phân biệt mới"
+      ],
+      "correct": 1,
+      "explanation": "Barem §9 lưu ý: bệnh nhân đã được điều trị một thời gian thì chẩn đoán rõ diễn biến của bệnh chứ không phải là chẩn đoán bệnh.",
+      "option_explanations": [
+        "Sai: chẩn đoán sơ bộ thuộc giai đoạn mới hỏi bệnh, thăm khám ban đầu, không dùng cho bệnh nhân đã điều trị một tuần.",
+        "Đúng: đã điều trị một thời gian nên chẩn đoán diễn biến, không chẩn đoán lại bệnh.",
+        "Sai: viết lại chẩn đoán bệnh ban đầu trái lưu ý §9; tiên lượng thuộc phần riêng §11.",
+        "Sai: viết lại chẩn đoán bệnh ban đầu trái lưu ý §9, dù có kèm chẩn đoán phân biệt."
+      ]
+    },
+    {
+      "id": "BY601-034",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Diễn biến nhiễm trùng sau đóng đinh nội tủy",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân sau mổ đóng đinh nội tủy Kuntscher vì gãy kín 1/3 giữa xương đùi phải, nay ngày thứ 7, vết mổ có nhiễm trùng.\nDòng chẩn đoán diễn biến nào đúng?",
+      "options": [
+        "Sau mổ đóng đinh nội tủy Kuntscher gãy kín 1/3 giữa đùi phải ngày thứ 7 có nhiễm trùng vết mổ",
+        "Sau mổ đóng đinh nội tủy Kuntscher gãy kín 1/3 giữa đùi phải ngày thứ 7 diễn biến tốt",
+        "Sau mổ đóng đinh nội tủy Kuntscher gãy kín 1/3 giữa đùi phải ngày thứ 5 có nhiễm trùng vết mổ rõ",
+        "Sau mổ đóng đinh nội tủy Kuntscher gãy kín 1/3 giữa đùi phải ngày thứ 7 không nhiễm trùng"
+      ],
+      "correct": 0,
+      "explanation": "Ví dụ barem §9: sau mổ đóng đinh nội tủy Kuntscher sau gãy kín 1/3 giữa xương đùi trái ngày thứ 5 có nhiễm trùng vết mổ — biến thể bên và ngày giữ nguyên điểm quyết định.",
+      "option_explanations": [
+        "Đúng: đủ phẫu thuật đã làm, tổn thương gốc, ngày thứ 7 và biến chứng nhiễm trùng vết mổ.",
+        "Sai: vết mổ đang nhiễm trùng, ghi diễn biến tốt là sai mức diễn biến thực tế.",
+        "Sai: hôm nay là ngày thứ 7 sau mổ, ghi ngày thứ 5 là sai mốc thời gian diễn biến.",
+        "Sai: vết mổ có nhiễm trùng, ghi không nhiễm trùng là trái tình trạng bệnh nhân."
+      ]
+    },
+    {
+      "id": "BY601-035",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Diễn biến tốt sau lấy máu tụ ngoài màng cứng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân sau mổ lấy máu tụ ngoài màng cứng vùng thái dương trái, nay ngày thứ 8, tình trạng tiến triển tốt, không biến chứng.\nDòng chẩn đoán diễn biến nào đúng theo mẫu barem?",
+      "options": [
+        "Sau mổ lấy máu tụ ngoài màng cứng thái dương trái ngày thứ 8, chống nhiễm trùng",
+        "Sau mổ lấy máu tụ ngoài màng cứng vùng thái dương trái ngày thứ 8 diễn biến tốt",
+        "Sau mổ lấy máu tụ ngoài màng cứng thái dương trái diễn biến tốt, tiên lượng tốt",
+        "Máu tụ ngoài màng cứng thái dương trái, tăng áp lực nội sọ sau chấn thương đầu"
+      ],
+      "correct": 1,
+      "explanation": "Ví dụ barem §9: sau mổ lấy máu tụ ngoài màng cứng vùng thái dương phải ngày thứ 10 diễn biến tốt — chẩn đoán diễn biến nêu điều trị đã làm, tổn thương gốc, mốc ngày và mức diễn biến, không phải chẩn đoán bệnh.",
+      "option_explanations": [
+        "Sai: thiếu mức diễn biến tốt và chèn chống nhiễm trùng thuộc điều trị §10 vào chẩn đoán diễn biến.",
+        "Đúng: đủ phẫu thuật đã làm, vùng thái dương trái, ngày thứ 8 và diễn biến tốt.",
+        "Sai: thiếu mốc ngày thứ 8 và chèn tiên lượng thuộc §11 vào chẩn đoán diễn biến.",
+        "Sai: đây là chẩn đoán bệnh và hội chứng, thiếu điều trị đã làm, mốc ngày và mức diễn biến."
+      ]
+    },
+    {
+      "id": "BY601-036",
+      "type": "vignette",
+      "topic": "Chẩn đoán",
+      "subtopic": "Diễn biến bó bột không chèn ép",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân gãy trên lồi cầu cánh tay trái đã được kéo nắn, bó bột cánh cẳng bàn tay và rạch dọc bột; nay ngày thứ 3, kiểm tra không có chèn ép bột.\nDòng chẩn đoán diễn biến nào đúng theo mẫu barem?",
+      "options": [
+        "Sau kéo nắn bó bột cánh cẳng bàn tay rạch dọc gãy trên lồi cầu cánh tay trái ngày thứ 3, tiên lượng gần tốt",
+        "Sau kéo nắn bó bột cánh cẳng bàn tay rạch dọc gãy trên lồi cầu cánh tay trái, không chèn ép bột, vận động sớm",
+        "Gãy trên lồi cầu cánh tay trái, đau nhiều vùng khuỷu, hạn chế vận động cánh tay trái sau chấn thương",
+        "Sau kéo nắn bó bột cánh cẳng bàn tay rạch dọc gãy trên lồi cầu cánh tay trái ngày thứ 3 không có chèn ép bột"
+      ],
+      "correct": 3,
+      "explanation": "Ví dụ barem §9: sau kéo nắn bó bột cánh cẳng bàn tay rạch dọc gãy trên lồi cầu cánh tay phải ngày thứ 2 không có chèn ép bột — chẩn đoán diễn biến nêu điều trị đã làm, tổn thương gốc, mốc ngày và tình trạng chèn ép bột.",
+      "option_explanations": [
+        "Sai: thiếu tình trạng không có chèn ép bột và chèn tiên lượng gần thuộc §11 vào chẩn đoán diễn biến.",
+        "Sai: thiếu mốc ngày thứ 3 và chèn vận động sớm thuộc phòng bệnh §12 vào chẩn đoán diễn biến.",
+        "Sai: đây là chẩn đoán bệnh kèm triệu chứng, thiếu điều trị đã làm, mốc ngày và tình trạng chèn ép bột.",
+        "Đúng: đủ kéo nắn bó bột rạch dọc, tổn thương gốc bên trái, ngày thứ 3 và không có chèn ép bột."
+      ]
+    },
+    {
+      "id": "BY601-037",
+      "type": "vignette",
+      "topic": "Điều trị",
+      "subtopic": "Phân biệt hướng và điều trị cụ thể",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Sinh viên viết phần điều trị cho bệnh nhân gãy xương, cần ghi hướng điều trị trước khi ghi điều trị cụ thể.\nDòng nào thuộc hướng điều trị theo barem?",
+      "options": [
+        "Bất động chi gãy theo cách đã ghi rõ trong y lệnh điều trị",
+        "Truyền dịch theo loại, số lượng và tốc độ đã định sẵn",
+        "Chống sốc, giảm đau và chống nhiễm trùng cho bệnh nhân",
+        "Kháng sinh theo loại và liều lượng đã định sẵn mỗi ngày"
+      ],
+      "correct": 2,
+      "explanation": "Barem §10: hướng điều trị nêu những nội dung điều trị chính sẽ áp dụng, ví dụ chống sốc, giảm đau, phẫu thuật kết hợp xương, kéo nắn bó bột, chống nhiễm trùng; điều trị cụ thể nêu chi tiết nội dung sẽ áp dụng.",
+      "option_explanations": [
+        "Sai: cách bất động chi gãy đã ghi rõ là chi tiết của điều trị cụ thể chống sốc.",
+        "Sai: ghi rõ loại, số lượng và tốc độ truyền dịch là chi tiết của điều trị cụ thể chống sốc.",
+        "Đúng: chống sốc, giảm đau và chống nhiễm trùng đều là ví dụ hướng điều trị ở §10.",
+        "Sai: ghi rõ loại và liều lượng kháng sinh là chi tiết của điều trị cụ thể chống nhiễm trùng."
+      ]
+    },
+    {
+      "id": "BY601-038",
+      "type": "vignette",
+      "topic": "Điều trị",
+      "subtopic": "Ví dụ hướng điều trị",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Sinh viên liệt kê các nội dung điều trị chính sẽ áp dụng cho bệnh nhân gãy xương đùi có sốc, đúng các ví dụ hướng điều trị trong barem.\nNhóm nào đúng?",
+      "options": [
+        "Giảm đau, phẫu thuật kết hợp xương, truyền dịch ghi rõ loại, thay băng chăm sóc dẫn lưu",
+        "Chống sốc, phẫu thuật kết hợp xương, truyền dịch ghi rõ loại, thay băng chăm sóc dẫn lưu",
+        "Chống sốc, giảm đau, phẫu thuật kết hợp xương, truyền dịch ghi rõ loại và tốc độ",
+        "Chống sốc, giảm đau, phẫu thuật kết hợp xương, chống nhiễm trùng cho bệnh nhân"
+      ],
+      "correct": 3,
+      "explanation": "Barem §10 ví dụ hướng điều trị: chống sốc, giảm đau, phẫu thuật kết hợp xương, kéo nắn bó bột, chống nhiễm trùng.",
+      "option_explanations": [
+        "Sai: truyền dịch ghi rõ loại và thay băng chăm sóc dẫn lưu là chi tiết điều trị cụ thể; còn thiếu chống sốc, chống nhiễm trùng.",
+        "Sai: truyền dịch ghi rõ loại và thay băng chăm sóc dẫn lưu là chi tiết điều trị cụ thể.",
+        "Sai: truyền dịch ghi rõ loại và tốc độ là chi tiết điều trị cụ thể, không phải hướng điều trị.",
+        "Đúng: cả bốn đều là ví dụ hướng điều trị §10."
+      ]
+    },
+    {
+      "id": "BY601-039",
+      "type": "vignette",
+      "topic": "Điều trị",
+      "subtopic": "Chống sốc cụ thể còn thiếu chi tiết truyền dịch",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Phần chống sốc cụ thể đã ghi thuốc giảm đau sẽ dùng và cách bất động chi gãy, nhưng dòng truyền dịch mới ghi chung chung 'truyền dịch'.\nCần bổ sung chi tiết nào cho dòng truyền dịch?",
+      "options": [
+        "Cách bất động chi gãy của bệnh nhân gãy xương này",
+        "Thuốc giảm đau sẽ dùng cho bệnh nhân gãy xương này",
+        "Loại dịch truyền, số lượng và tốc độ truyền dịch",
+        "Hướng chống sốc chung cho bệnh nhân gãy xương"
+      ],
+      "correct": 2,
+      "explanation": "Barem §10 chống sốc cụ thể: giảm đau bằng thuốc gì, bất động chi gãy thế nào, truyền dịch loại gì, số lượng, tốc độ truyền.",
+      "option_explanations": [
+        "Sai: cách bất động chi gãy thuộc chống sốc cụ thể nhưng đã được ghi, không phải chi tiết còn thiếu của dòng truyền dịch.",
+        "Sai: thuốc giảm đau thuộc chống sốc cụ thể nhưng đã được ghi, không phải chi tiết còn thiếu của dòng truyền dịch.",
+        "Đúng: truyền dịch cụ thể phải ghi loại dịch, số lượng và tốc độ truyền theo §10.",
+        "Sai: hướng chống sốc chung là hướng điều trị, chưa phải chi tiết cụ thể của dòng truyền dịch."
+      ]
+    },
+    {
+      "id": "BY601-040",
+      "type": "vignette",
+      "topic": "Điều trị",
+      "subtopic": "Chống nhiễm trùng cụ thể còn thiếu chăm sóc vết thương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Phần chống nhiễm trùng cụ thể đã ghi loại kháng sinh và liều lượng sẽ dùng, nhưng chưa ghi gì về vết thương và dẫn lưu.\nCần bổ sung nội dung nào?",
+      "options": [
+        "Hướng chống nhiễm trùng chung cho bệnh nhân chấn thương",
+        "Liều lượng kháng sinh sẽ dùng mỗi ngày cho bệnh nhân",
+        "Cách thay băng chăm sóc vết thương và chăm sóc dẫn lưu",
+        "Loại kháng sinh sẽ dùng cho bệnh nhân chấn thương này"
+      ],
+      "correct": 2,
+      "explanation": "Barem §10 chống nhiễm trùng cụ thể: dùng kháng sinh loại gì, liều lượng bao nhiêu, thay băng chăm sóc vết thương, chăm sóc dẫn lưu thế nào.",
+      "option_explanations": [
+        "Sai: hướng chống nhiễm trùng chung là hướng điều trị, chưa phải nội dung cụ thể còn thiếu.",
+        "Sai: liều lượng kháng sinh thuộc chống nhiễm trùng cụ thể nhưng đã được ghi, không phải phần còn thiếu.",
+        "Đúng: còn thiếu thay băng chăm sóc vết thương và chăm sóc dẫn lưu theo §10.",
+        "Sai: loại kháng sinh thuộc chống nhiễm trùng cụ thể nhưng đã được ghi, không phải phần còn thiếu."
+      ]
+    },
+    {
+      "id": "BY601-041",
+      "type": "vignette",
+      "topic": "Điều trị",
+      "subtopic": "Phẫu thuật trong điều trị cụ thể",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Bệnh nhân gãy kín thân xương đùi trái đã có chẩn đoán, thầy thuốc đang viết mục phẫu thuật trong phần điều trị cụ thể.\nNội dung nào thuộc đúng mục này?",
+      "options": [
+        "Kháng sinh ghi loại, liều lượng, thay băng vết thương, chăm sóc dẫn lưu hằng ngày",
+        "Mổ cấp cứu hay theo kế hoạch, dự kiến ngày mổ, vô cảm, nẹp vis hay đinh nội tủy",
+        "Giảm đau bằng thuốc, bất động chi gãy, dịch truyền ghi loại, số lượng, tốc độ",
+        "Chống sốc, giảm đau, phẫu thuật kết hợp xương, kéo nắn bó bột, chống nhiễm trùng"
+      ],
+      "correct": 1,
+      "explanation": "Điều trị cụ thể về phẫu thuật nêu mổ cấp cứu hay theo kế hoạch, dự kiến ngày mổ, phương pháp vô cảm và kết hợp xương bằng nẹp vis hay đinh nội tủy (barem §10); đề không khẳng định trước tính chất cuộc mổ nên dòng ghi phải giữ cả hai khả năng cấp cứu/kế hoạch.",
+      "option_explanations": [
+        "Sai: đây là điều trị cụ thể chống nhiễm trùng, thuộc mục khác trong điều trị cụ thể.",
+        "Đúng: ghi đủ tính chất cuộc mổ cấp cứu hay theo kế hoạch, ngày mổ dự kiến, vô cảm và phương tiện kết hợp xương theo barem §10.",
+        "Sai: đây là điều trị cụ thể chống sốc, thuộc mục khác trong điều trị cụ thể.",
+        "Sai: đây là hướng điều trị, nêu các nội dung điều trị chính chứ chưa phải chi tiết phẫu thuật cụ thể."
+      ]
+    },
+    {
+      "id": "BY601-042",
+      "type": "vignette",
+      "topic": "Điều trị",
+      "subtopic": "Tiếp tục hay thay đổi điều trị",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Bệnh nhân gãy trên lồi cầu cánh tay đã được kéo nắn bó bột cánh cẳng bàn tay, ngày thứ ba bột không chèn ép và diễn biến bình thường. Thầy thuốc viết phần điều trị cho bệnh nhân đã được điều trị một thời gian.\nQuyết định nào được ghi trong phần này?",
+      "options": [
+        "Tiếp tục bó bột hiện tại, rạch dọc bột và bất động tăng cường chi",
+        "Tiếp tục bó bột hiện tại và theo dõi chèn ép bột, diễn biến chi gãy",
+        "Thay bột khác, nắn chỉnh lại xương gãy và gác cao chi gãy liên tục",
+        "Tiếp tục bó bột hiện tại, thay kháng sinh và đổi cách thay băng"
+      ],
+      "correct": 1,
+      "explanation": "Với bệnh nhân đã điều trị một thời gian, phần điều trị nêu có tiếp tục phương án đã và đang điều trị hay cần thay đổi cho phù hợp với chẩn đoán; diễn biến bình thường, không chèn ép bột thì tiếp tục phương án hiện tại và theo dõi (barem §10).",
+      "option_explanations": [
+        "Sai: rạch dọc bột và bất động tăng cường là thay đổi cách điều trị, không đặt ra khi bột không chèn ép và diễn biến bình thường.",
+        "Đúng: diễn biến bình thường và không chèn ép bột nên tiếp tục phương án đang điều trị, đúng câu hỏi barem §10 đặt ra.",
+        "Sai: thay bột và nắn chỉnh lại chỉ đặt ra khi cần thay đổi cách điều trị cho phù hợp với chẩn đoán, không phải khi diễn biến bình thường.",
+        "Sai: giữ bột nhưng thay kháng sinh, đổi cách thay băng là thay đổi điều trị, không có tình huống nào trong đề đòi hỏi thay đổi này."
+      ]
+    },
+    {
+      "id": "BY601-043",
+      "type": "vignette",
+      "topic": "Điều trị",
+      "subtopic": "Thay đổi điều trị khớp tình huống",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Bệnh nhân sau mổ kết hợp xương cẳng chân bằng nẹp vis ngày thứ sáu, vết mổ sưng đau, có mủ đọng dưới da. Thầy thuốc viết phần điều trị và xác định cần thay đổi cách điều trị cho phù hợp với chẩn đoán diễn biến.\nThay đổi nào khớp với tình huống này?",
+      "options": [
+        "Thay kháng sinh, tách rộng vết mổ và thay bột khác cho cẳng chân bị gãy",
+        "Thay kháng sinh, tách rộng vết mổ và thay đổi cách thay băng vết thương",
+        "Tiếp tục phương án cũ, giữ nguyên kháng sinh và cách thay băng vết thương",
+        "Thay kháng sinh, giữ nguyên vết mổ và thay đổi cách thay băng vết thương"
+      ],
+      "correct": 1,
+      "explanation": "Barem §10 liệt kê các biện pháp thay đổi điều trị như thay kháng sinh, thay đổi cách thay băng, tách rộng vết mổ; vết mổ nhiễm trùng có mủ đọng là tình huống khớp với cả ba biện pháp này.",
+      "option_explanations": [
+        "Sai: bệnh nhân kết hợp xương bằng nẹp vis, không điều trị bằng bó bột nên thay bột không khớp tình huống này.",
+        "Đúng: thay kháng sinh, tách rộng vết mổ và đổi cách thay băng đều nằm trong danh mục thay đổi điều trị của barem §10 và khớp vết mổ nhiễm trùng có mủ đọng.",
+        "Sai: giữ nguyên phương án cũ trái với xác định trong đề là cần thay đổi cách điều trị cho phù hợp với chẩn đoán diễn biến.",
+        "Sai: giữ nguyên vết mổ bỏ qua biện pháp tách rộng vết mổ mà tình huống mủ đọng dưới da đòi hỏi trong danh mục thay đổi của barem §10."
+      ]
+    },
+    {
+      "id": "BY601-044",
+      "type": "concept",
+      "topic": "Tiên lượng & phòng bệnh",
+      "subtopic": "Định nghĩa tiên lượng gần và xa",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 §11",
+      "text": "Trong phần tiên lượng, thầy thuốc cần tách tiên lượng gần khỏi tiên lượng xa trước khi viết cho từng bệnh nhân chấn thương.\nNội dung nào thuộc tiên lượng gần?",
+      "options": [
+        "Biện pháp vận động sớm để đề phòng teo cơ, cứng khớp",
+        "Khả năng cứng khớp và sẹo co kéo để lại di chứng",
+        "Nguy cơ tử vong hoặc biến chứng cấp tính sắp xảy ra",
+        "Khả năng khớp giả và viêm xương xuất hiện về sau"
+      ],
+      "correct": 2,
+      "explanation": "Tiên lượng gần là tiên lượng về tính mạng của bệnh nhân hoặc những biến chứng cấp tính có thể xảy ra; biến chứng muộn và di chứng thuộc tiên lượng xa (barem §11).",
+      "option_explanations": [
+        "Sai: vận động sớm là biện pháp phòng bệnh ở §12, không phải nội dung tiên lượng.",
+        "Sai: cứng khớp và sẹo co kéo là di chứng, thuộc tiên lượng xa.",
+        "Đúng: tính mạng và biến chứng cấp tính là đúng định nghĩa tiên lượng gần của barem §11.",
+        "Sai: khớp giả và viêm xương là biến chứng muộn, thuộc tiên lượng xa."
+      ]
+    },
+    {
+      "id": "BY601-045",
+      "type": "vignette",
+      "topic": "Tiên lượng & phòng bệnh",
+      "subtopic": "Ví dụ tiên lượng gần",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §11",
+      "text": "Bệnh nhân chấn thương sọ não nặng đang được theo dõi sát, thầy thuốc viết dòng tiên lượng gần trong bệnh án.\nNội dung nào được ghi ở dòng này?",
+      "options": [
+        "Có thể bị khớp giả hoặc viêm xương trong những tháng sau",
+        "Có thể hoại tử chi do chèn ép khoang trong những ngày đầu",
+        "Có thể bị chèn ép bột gây thiếu máu chi trong ngày đầu",
+        "Có thể tử vong do máu tụ nội sọ lớn trong giai đoạn cấp"
+      ],
+      "correct": 3,
+      "explanation": "Barem §11 cho ví dụ tiên lượng gần là bệnh nhân có thể tử vong do máu tụ nội sọ lớn, có thể hoại tử chi do chèn ép khoang, có thể bị chèn ép bột; ở bệnh nhân chấn thương sọ não nặng, ví dụ khớp tình huống là tử vong do máu tụ nội sọ lớn.",
+      "option_explanations": [
+        "Sai: khớp giả và viêm xương là ví dụ tiên lượng xa trong barem §11.",
+        "Sai: hoại tử chi do chèn ép khoang là ví dụ tiên lượng gần của barem §11 nhưng thuộc tổn thương chi, không khớp bệnh nhân chấn thương sọ não trong đề.",
+        "Sai: chèn ép bột là ví dụ tiên lượng gần của barem §11 nhưng thuộc bệnh nhân bó bột, không khớp tình huống trong đề.",
+        "Đúng: tử vong do máu tụ nội sọ lớn là ví dụ tiên lượng gần của barem §11 và khớp tình huống chấn thương sọ não nặng."
+      ]
+    },
+    {
+      "id": "BY601-046",
+      "type": "vignette",
+      "topic": "Tiên lượng & phòng bệnh",
+      "subtopic": "Ví dụ tiên lượng xa",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §11",
+      "text": "Bệnh nhân gãy hở cẳng chân đã được xử trí ban đầu và qua giai đoạn cấp, thầy thuốc viết dòng tiên lượng xa trong bệnh án.\nNội dung nào được ghi ở dòng này?",
+      "options": [
+        "Vận động chủ động sớm sau bó bột để chống cứng khớp",
+        "Có thể bị viêm xương hoặc khớp giả về sau",
+        "Chống nhiễm trùng, giảm đau và phẫu thuật kết hợp xương",
+        "Có thể hoại tử chi do chèn ép khoang cấp tính"
+      ],
+      "correct": 1,
+      "explanation": "Barem §11 cho ví dụ tiên lượng xa là có thể bị khớp giả, viêm xương, cứng khớp, sẹo co kéo; hoại tử chi do chèn ép khoang là tiên lượng gần.",
+      "option_explanations": [
+        "Sai: vận động chủ động sớm là biện pháp phòng bệnh ở §12, không phải tiên lượng xa.",
+        "Đúng: viêm xương và khớp giả là ví dụ tiên lượng xa nguyên văn của barem §11.",
+        "Sai: chống nhiễm trùng, giảm đau, kết hợp xương là hướng điều trị ở §10, không phải tiên lượng.",
+        "Sai: hoại tử chi do chèn ép khoang là biến chứng cấp tính, thuộc tiên lượng gần."
+      ]
+    },
+    {
+      "id": "BY601-047",
+      "type": "concept",
+      "topic": "Tiên lượng & phòng bệnh",
+      "subtopic": "Định nghĩa phòng bệnh",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 CT 01 §12",
+      "text": "Sau phần tiên lượng, thầy thuốc viết phần phòng bệnh, phần cuối cùng trong mười hai phần của bệnh án chấn thương.\nPhần này nêu nội dung nào?",
+      "options": [
+        "Biện pháp dự phòng các biến chứng và di chứng cho bệnh nhân",
+        "Nguy cơ tử vong hoặc biến chứng cấp tính có thể xảy ra",
+        "Hướng điều trị chính sẽ áp dụng sau khi đã có chẩn đoán bệnh",
+        "Biến chứng muộn và di chứng có thể xảy ra về sau cho bệnh nhân"
+      ],
+      "correct": 0,
+      "explanation": "Phòng bệnh là nêu các biện pháp dự phòng các biến chứng và di chứng đối với bệnh nhân (barem §12), khác với tiên lượng là dự báo điều có thể xảy ra.",
+      "option_explanations": [
+        "Đúng: biện pháp dự phòng biến chứng và di chứng là đúng định nghĩa phòng bệnh của barem §12.",
+        "Sai: nguy cơ tử vong và biến chứng cấp tính là tiên lượng gần ở §11.",
+        "Sai: hướng điều trị chính thuộc phần điều trị ở §10.",
+        "Sai: biến chứng muộn và di chứng có thể xảy ra là tiên lượng xa ở §11."
+      ]
+    },
+    {
+      "id": "BY601-048",
+      "type": "vignette",
+      "topic": "Tiên lượng & phòng bệnh",
+      "subtopic": "Vận động chủ động sớm",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §12",
+      "text": "Bệnh nhân gãy xương đã được phẫu thuật kết hợp xương, thầy thuốc viết phần phòng bệnh với mục tiêu đề phòng teo cơ, cứng khớp và khớp giả.\nBiện pháp nào được ghi cho mục tiêu này?",
+      "options": [
+        "Bất động ở tư thế thích hợp để đề phòng sẹo dính, sẹo co kéo",
+        "Gác cao chi và bất động tăng cường thêm trong thời gian sau mổ",
+        "Thay đổi cách thay băng và chăm sóc dẫn lưu sau phẫu thuật",
+        "Vận động chủ động sớm sau mổ hoặc sau bó bột cho bệnh nhân"
+      ],
+      "correct": 3,
+      "explanation": "Barem §12: đề phòng teo cơ, cứng khớp, khớp giả bằng vận động chủ động sớm sau mổ hoặc sau bó bột; bất động tư thế thích hợp là để đề phòng sẹo co kéo, sẹo dính.",
+      "option_explanations": [
+        "Sai: bất động ở tư thế thích hợp nhằm đề phòng sẹo co kéo, sẹo dính, không phải mục tiêu teo cơ, cứng khớp, khớp giả trong đề.",
+        "Sai: gác cao chi và bất động tăng cường là biện pháp thay đổi điều trị ở §10, không phải biện pháp phòng teo cơ, cứng khớp của §12.",
+        "Sai: thay băng và chăm sóc dẫn lưu thuộc điều trị cụ thể chống nhiễm trùng ở §10.",
+        "Đúng: vận động chủ động sớm sau mổ hoặc sau bó bột là biện pháp barem §12 gắn với đề phòng teo cơ, cứng khớp, khớp giả."
+      ]
+    },
+    {
+      "id": "BY601-049",
+      "type": "vignette",
+      "topic": "Tiên lượng & phòng bệnh",
+      "subtopic": "Bất động tư thế thích hợp",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §12",
+      "text": "Bệnh nhân bỏng và gãy xương đang trong giai đoạn bất động, thầy thuốc viết phần phòng bệnh với mục tiêu đề phòng sẹo co kéo và sẹo dính.\nBiện pháp nào được ghi cho mục tiêu này?",
+      "options": [
+        "Bất động ở tư thế thích hợp trong thời gian điều trị",
+        "Vận động chủ động sớm ngay sau mổ hoặc sau bó bột",
+        "Gác cao chi và bất động tăng cường thêm nẹp bên ngoài",
+        "Thay bột khác và nắn chỉnh lại xương gãy cho thẳng trục"
+      ],
+      "correct": 0,
+      "explanation": "Barem §12: đề phòng sẹo co kéo, sẹo dính bằng bất động ở tư thế thích hợp; vận động chủ động sớm là để đề phòng teo cơ, cứng khớp, khớp giả.",
+      "option_explanations": [
+        "Đúng: bất động ở tư thế thích hợp là biện pháp barem §12 gắn với đề phòng sẹo co kéo, sẹo dính.",
+        "Sai: vận động chủ động sớm nhằm đề phòng teo cơ, cứng khớp, khớp giả, không phải mục tiêu sẹo trong đề.",
+        "Sai: gác cao chi và bất động tăng cường là biện pháp thay đổi điều trị ở §10, không nêu tư thế thích hợp chống sẹo.",
+        "Sai: thay bột và nắn chỉnh lại xương gãy là biện pháp thay đổi điều trị ở §10."
+      ]
+    },
+    {
+      "id": "BY601-050",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Lý do vào viện và bệnh sử",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §2",
+      "text": "Bệnh nhân ngã từ cây cao đập đầu xuống nền cứng, đau đầu nhiều và nôn ngay sau ngã, được sơ cứu tại y tế cơ sở rồi chuyển qua tuyến huyện lên tuyến tỉnh. Thầy thuốc chọn nội dung ghi vào phần lý do vào viện.\nDòng nào thuộc đúng phần này?",
+      "options": [
+        "Đau đầu tăng dần, nôn nhiều hơn sau sơ cứu ở y tế cơ sở",
+        "Đau đầu, tri giác giảm và dấu hiệu thần kinh khu trú khi khám",
+        "Đau đầu nhiều và nôn ngay sau khi ngã đập đầu xuống đất",
+        "Đau đầu, nôn và tổn thương da đầu được ghi nhận khi khám"
+      ],
+      "correct": 2,
+      "explanation": "Lý do vào viện là một hoặc hai triệu chứng cơ năng chính buộc bệnh nhân nhập viện, xuất hiện tức thì và rõ rệt sau chấn thương, như đau đầu, nôn sau ngã; diễn biến sau sơ cứu thuộc bệnh sử, dấu hiệu khi khám thuộc thăm khám (barem §2, §3, §5).",
+      "option_explanations": [
+        "Sai: đau đầu tăng dần, nôn nhiều hơn sau sơ cứu là diễn biến tiếp theo thuộc bệnh sử ở §3, không phải triệu chứng cơ năng chính ban đầu buộc nhập viện.",
+        "Sai: tri giác giảm và dấu hiệu thần kinh khu trú là kết quả thăm khám sọ não ở §5.",
+        "Đúng: đau đầu nhiều và nôn ngay sau ngã là hai triệu chứng cơ năng chính xuất hiện tức thì, đúng ví dụ lý do vào viện của barem §2.",
+        "Sai: tổn thương da đầu ghi nhận khi khám là dấu hiệu thực thể thuộc thăm khám ở §5, không thuộc lý do vào viện."
+      ]
+    },
+    {
+      "id": "BY601-051",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Triệu chứng cơ năng và thực thể",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Bệnh nhân gãy xương đùi trái sau tai nạn giao thông, ngay sau tai nạn có triệu chứng cơ năng rõ rệt. Thầy thuốc tách nội dung bệnh sử khỏi nội dung thăm khám và tóm tắt bệnh án.\nNội dung nào thuộc phần bệnh sử?",
+      "options": [
+        "Hội chứng thiếu máu cấp, sốc chấn thương và biến dạng chi gãy",
+        "Mạch, huyết áp, nhiệt độ và nhịp thở ghi khi khám toàn thân",
+        "Đau dữ dội vùng đùi, không tự nhấc chân được ngay sau tai nạn",
+        "Biến dạng đùi và hình ảnh gãy xương trên phim X-quang khi khám"
+      ],
+      "correct": 2,
+      "explanation": "Các triệu chứng trong bệnh sử đều là triệu chứng cơ năng bệnh nhân cảm nhận được sau chấn thương, như đau, không nhấc được chân ngay sau tai nạn; biến dạng và hình ảnh X-quang, dấu hiệu sinh tồn khi khám, hội chứng khi tóm tắt thuộc các phần khác (barem §3 chú ý, §5, §8).",
+      "option_explanations": [
+        "Sai: hội chứng thiếu máu cấp và sốc chấn thương là nội dung tóm tắt bệnh án ở §8.",
+        "Sai: mạch, huyết áp, nhiệt độ, nhịp thở thuộc khám toàn thân ở §5.1.",
+        "Đúng: đau và không nhấc chân được ngay sau tai nạn là triệu chứng cơ năng bệnh nhân cảm nhận, thuộc bệnh sử theo chú ý của barem §3.",
+        "Sai: biến dạng chi là triệu chứng thực thể khi khám và hình ảnh gãy xương là cận lâm sàng, được nêu ở tóm tắt §8."
+      ]
+    },
+    {
+      "id": "BY601-052",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Chẩn đoán sơ bộ và chẩn đoán",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §6",
+      "text": "Bệnh nhân chấn thương vừa được hỏi bệnh và thăm khám xong, chưa có xét nghiệm hay phim chụp nào. Thầy thuốc cần ghi phần tiếp theo trong trình tự bệnh án trước khi yêu cầu cận lâm sàng.\nNội dung nào được ghi ở bước này?",
+      "options": [
+        "Chẩn đoán sơ bộ để định hướng xét nghiệm, X-quang hoặc xử trí",
+        "Chẩn đoán xác định, phân biệt, nguyên nhân, mức độ và giai đoạn bệnh",
+        "Hướng điều trị chính và điều trị cụ thể chi tiết cho bệnh nhân này",
+        "Tóm tắt thành hội chứng và triệu chứng chính làm cơ sở cho chẩn đoán"
+      ],
+      "correct": 0,
+      "explanation": "Sau khi hỏi bệnh và thăm khám cần nêu chẩn đoán sơ bộ để định hướng tiếp theo, yêu cầu xét nghiệm, chụp X-quang hoặc hướng xử trí; tóm tắt và chẩn đoán đầy đủ chỉ làm sau khi có cận lâm sàng (barem §6, §8, §9).",
+      "option_explanations": [
+        "Đúng: chẩn đoán sơ bộ sau hỏi bệnh, thăm khám để định hướng cận lâm sàng hoặc xử trí là đúng barem §6.",
+        "Sai: năm loại chẩn đoán ở §9 được nêu trên cơ sở tóm tắt bệnh án, sau khi đã có cận lâm sàng.",
+        "Sai: hướng và điều trị cụ thể ở §10 được nêu sau khi đã có chẩn đoán.",
+        "Sai: tóm tắt ở §8 dựa trên cả kết quả cận lâm sàng, chưa làm được khi chưa có xét nghiệm hay phim chụp."
+      ]
+    },
+    {
+      "id": "BY601-053",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Tóm tắt bệnh án và chẩn đoán",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §8",
+      "text": "Bệnh nhân nam vào viện lúc 9 giờ ngày 12 vì đau và không nhấc chân được sau tai nạn giao thông, qua hỏi bệnh, thăm khám và cận lâm sàng thấy hội chứng sốc chấn thương, biến dạng đùi phải và hình ảnh gãy kín, di lệch nhiều 1/3 trên xương đùi phải trên phim X-quang. Thầy thuốc viết phần tóm tắt bệnh án.\nNội dung nào thuộc đúng phần này?",
+      "options": [
+        "Chẩn đoán sơ bộ gãy xương đùi phải để định hướng chụp X-quang, xét nghiệm và xử trí",
+        "Nam, vào viện 9 giờ ngày 12, lý do đau, không nhấc chân được, hội chứng sốc chấn thương",
+        "Sốc chấn thương do gãy kín, di lệch nhiều 1/3 trên xương đùi phải sau tai nạn giao thông",
+        "Chống sốc, giảm đau, phẫu thuật kết hợp xương đùi và chống nhiễm trùng cho bệnh nhân"
+      ],
+      "correct": 1,
+      "explanation": "Tóm tắt bệnh án mở đầu bằng bệnh nhân nam hay nữ, vào viện giờ, ngày, vì lý do gì, rồi nêu các hội chứng và triệu chứng chính làm cơ sở cho chẩn đoán; câu chẩn đoán đầy đủ thuộc §9 (barem §8).",
+      "option_explanations": [
+        "Sai: chẩn đoán sơ bộ ở §6 làm trước cận lâm sàng để định hướng xét nghiệm, X-quang hoặc xử trí.",
+        "Đúng: mở đầu giới, giờ và ngày vào viện, lý do vào viện và hội chứng chính là đúng nội dung tóm tắt của barem §8.",
+        "Sai: đây là chẩn đoán nguyên nhân ở §9, được nêu trên cơ sở tóm tắt chứ không phải chính phần tóm tắt.",
+        "Sai: chống sốc, giảm đau, kết hợp xương, chống nhiễm trùng là hướng điều trị ở §10."
+      ]
+    },
+    {
+      "id": "BY601-054",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Phân loại hướng và cụ thể",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §10",
+      "text": "Thầy thuốc rà soát phần điều trị của một bệnh án gãy xương đùi và tách các nội dung thành hướng điều trị và điều trị cụ thể.\nNội dung nào thuộc hướng điều trị?",
+      "options": [
+        "Chống sốc, giảm đau, kết hợp xương và chống nhiễm trùng",
+        "Truyền dịch ghi rõ loại dịch, số lượng và tốc độ truyền",
+        "Kháng sinh ghi rõ loại thuốc, liều lượng và cách thay băng",
+        "Mổ theo kế hoạch, ghi ngày mổ, vô cảm và phương tiện kết hợp xương"
+      ],
+      "correct": 0,
+      "explanation": "Hướng điều trị nêu những nội dung điều trị chính sẽ áp dụng sau chẩn đoán như chống sốc, giảm đau, phẫu thuật kết hợp xương, chống nhiễm trùng; chi tiết loại dịch, liều kháng sinh, ngày mổ, vô cảm là điều trị cụ thể (barem §10).",
+      "option_explanations": [
+        "Đúng: chống sốc, giảm đau, kết hợp xương, chống nhiễm trùng là các nội dung chính của hướng điều trị theo barem §10.",
+        "Sai: loại dịch, số lượng, tốc độ truyền là chi tiết chống sốc trong điều trị cụ thể.",
+        "Sai: loại kháng sinh, liều lượng, cách thay băng là chi tiết chống nhiễm trùng trong điều trị cụ thể.",
+        "Sai: ngày mổ, vô cảm, phương tiện kết hợp xương là chi tiết phẫu thuật trong điều trị cụ thể."
+      ]
+    },
+    {
+      "id": "BY601-055",
+      "type": "concept",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Phân loại tiên lượng gần và xa",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §11",
+      "text": "Thầy thuốc phân loại bốn nguy cơ của bệnh nhân chấn thương vào tiên lượng gần và tiên lượng xa theo barem.\nCách phân loại nào đúng?",
+      "options": [
+        "Gần: hoại tử do chèn ép khoang, viêm xương; xa: cứng khớp, chèn ép bột",
+        "Gần: tử vong do máu tụ, hoại tử do chèn ép khoang; xa: khớp giả, cứng khớp",
+        "Gần: viêm xương, sẹo co kéo gây di chứng; xa: khớp giả, cứng khớp",
+        "Gần: hoại tử do chèn ép khoang, viêm xương; xa: khớp giả, cứng khớp"
+      ],
+      "correct": 1,
+      "explanation": "Tiên lượng gần gồm tử vong do máu tụ nội sọ lớn, hoại tử chi do chèn ép khoang, chèn ép bột; tiên lượng xa gồm khớp giả, viêm xương, cứng khớp, sẹo co kéo (barem §11).",
+      "option_explanations": [
+        "Sai: viêm xương bị xếp vào gần và chèn ép bột bị xếp vào xa, ngược với barem §11.",
+        "Đúng: tử vong và hoại tử do chèn ép khoang là biến chứng cấp tính thuộc gần; khớp giả, cứng khớp thuộc xa.",
+        "Sai: viêm xương và sẹo co kéo là biến chứng muộn, di chứng nên thuộc tiên lượng xa, không phải gần.",
+        "Sai: viêm xương bị xếp vào gần, trong khi barem §11 xếp viêm xương vào tiên lượng xa."
+      ]
+    },
+    {
+      "id": "BY601-056",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Bệnh mới và diễn biến bệnh",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 CT 01 §9",
+      "text": "Bệnh nhân gãy thân xương đùi trái đã được mổ kết hợp xương bằng nẹp vis, nay ngày thứ bảy vết mổ khô, không sốt và toàn trạng ổn định. Thầy thuốc viết lại phần chẩn đoán trong bệnh án điều trị tiếp theo.\nDòng nào thuộc đúng phần này?",
+      "options": [
+        "Sau mổ kết hợp xương bằng nẹp vis gãy thân xương đùi trái ngày thứ bảy, nhiễm trùng vết mổ",
+        "Hội chứng thiếu máu cấp, sốc chấn thương và biến dạng đùi trái khi vào viện điều trị",
+        "Gãy kín, gãy ngang, di lệch nhiều 1/3 giữa thân xương đùi trái sau tai nạn giao thông",
+        "Sau mổ kết hợp xương bằng nẹp vis gãy thân xương đùi trái ngày thứ bảy, diễn biến tốt"
+      ],
+      "correct": 3,
+      "explanation": "Đối với bệnh nhân đã được điều trị một thời gian, chẩn đoán rõ diễn biến của bệnh chứ không phải chẩn đoán bệnh, và vẫn nêu tổn thương gốc, vị trí như các mẫu chẩn đoán diễn biến của barem §9, ví dụ sau mổ lấy máu tụ ngoài màng cứng vùng thái dương phải ngày thứ mười diễn biến tốt.",
+      "option_explanations": [
+        "Sai: dòng này đúng kiểu chẩn đoán diễn biến nhưng khẳng định nhiễm trùng vết mổ, trái với vết mổ khô, không sốt và toàn trạng ổn định trong đề.",
+        "Sai: hội chứng và biến dạng chi khi vào viện là nội dung tóm tắt bệnh án ở §8.",
+        "Sai: đây là chẩn đoán bệnh ban đầu, trong khi bệnh nhân đã điều trị một thời gian thì chẩn đoán phải ghi diễn biến.",
+        "Đúng: nêu tổn thương gốc gãy thân xương đùi trái, mốc sau mổ ngày thứ bảy và diễn biến tốt là đúng kiểu chẩn đoán diễn biến của barem §9."
+      ]
+    },
+    {
+      "id": "BY601-057",
+      "type": "vignette",
+      "topic": "Bệnh sử",
+      "subtopic": "Hoàn cảnh và cơ chế chấn thương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §3",
+      "text": "Bệnh nhân bị bánh xe cán qua đùi trong lúc đang lao động và tiếp xúc với bùn, phân, rác, sau đó đau nhiều và không nhấc chân lên được, được băng cầm máu và nẹp bất động tạm thời. Thầy thuốc viết phần bệnh sử.\nNội dung nào ghi ở mục hoàn cảnh chấn thương?",
+      "options": [
+        "Bánh xe cán qua đùi gây tổn thương vùng đùi của bệnh nhân",
+        "Đang lao động và tiếp xúc với bùn, phân, rác khi bị chấn thương",
+        "Đau nhiều vùng đùi và không nhấc chân lên được sau chấn thương",
+        "Băng cầm máu, nẹp bất động tạm thời và vận chuyển đến bệnh viện"
+      ],
+      "correct": 1,
+      "explanation": "Hoàn cảnh là bệnh nhân bị chấn thương trong hoàn cảnh nào, ví dụ đang tiếp xúc với bùn, phân, rác; bánh xe cán qua đùi là cơ chế, đau và không nhấc chân là triệu chứng cơ năng, băng cầm máu và nẹp là sơ cứu (barem §3).",
+      "option_explanations": [
+        "Sai: bánh xe cán qua đùi là cơ chế chấn thương, mục kề bên trong bệnh sử.",
+        "Đúng: đang lao động tiếp xúc bùn, phân, rác là ví dụ hoàn cảnh chấn thương nguyên văn của barem §3.",
+        "Sai: đau và không nhấc chân được là triệu chứng cơ năng ngay sau chấn thương.",
+        "Sai: băng cầm máu và nẹp bất động tạm thời là nội dung sơ cứu trong bệnh sử."
+      ]
+    },
+    {
+      "id": "BY601-058",
+      "type": "vignette",
+      "topic": "Vai trò & cấu trúc bệnh án",
+      "subtopic": "Thứ tự các phần kề nhau",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §6",
+      "text": "Bệnh án chấn thương gồm mười hai phần sắp xếp theo trình tự logic chặt chẽ. Thầy thuốc vừa viết xong phần thăm khám toàn thân và bộ phận cho bệnh nhân gãy cẳng chân.\nPhần nào được viết ngay tiếp theo trong trình tự này?",
+      "options": [
+        "Chẩn đoán sơ bộ để định hướng xét nghiệm, X-quang hoặc xử trí",
+        "Cận lâm sàng: xét nghiệm máu, chụp X-quang thường, chụp CT Scan",
+        "Chẩn đoán xác định, phân biệt, nguyên nhân, mức độ và giai đoạn",
+        "Tóm tắt bệnh án thành hội chứng và triệu chứng chính để chẩn đoán"
+      ],
+      "correct": 0,
+      "explanation": "Trình tự barem: thăm khám là phần 5, chẩn đoán sơ bộ phần 6, cận lâm sàng phần 7, tóm tắt phần 8, chẩn đoán phần 9; chẩn đoán sơ bộ đứng ngay sau thăm khám để định hướng cận lâm sàng hoặc xử trí.",
+      "option_explanations": [
+        "Đúng: chẩn đoán sơ bộ là phần 6, ngay sau thăm khám phần 5 trong trình tự mười hai phần của barem.",
+        "Sai: cận lâm sàng là phần 7, đứng sau chẩn đoán sơ bộ vốn định hướng cho chính các xét nghiệm này.",
+        "Sai: chẩn đoán đầy đủ là phần 9, nêu trên cơ sở tóm tắt bệnh án phần 8.",
+        "Sai: tóm tắt bệnh án là phần 8, sau khi đã có kết quả cận lâm sàng phần 7."
+      ]
+    },
+    {
+      "id": "BY601-059",
+      "type": "vignette",
+      "topic": "Phân biệt các phần bệnh án",
+      "subtopic": "Đặt nội dung đúng phần tổng hợp",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 §2",
+      "text": "Thầy thuốc kiểm tra một bệnh án chấn thương sọ não và gãy chi, đối chiếu bốn nội dung với phần bệnh án chứa chúng.\nCách đặt nội dung nào đúng toàn bộ?",
+      "options": [
+        "Lý do: hội chứng sốc chấn thương; bệnh sử: băng cầm máu, nẹp bất động; khám: biến dạng chi; tiên lượng xa: cứng khớp",
+        "Lý do: hội chứng sốc chấn thương; bệnh sử: mạch, huyết áp, nhiệt độ; khám: biến dạng chi; tiên lượng xa: cứng khớp",
+        "Lý do: đau đầu, nôn sau ngã; bệnh sử: băng cầm máu, nẹp bất động; khám: biến dạng chi; tiên lượng xa: cứng khớp",
+        "Lý do: hội chứng sốc chấn thương; bệnh sử: băng cầm máu, nẹp bất động; khám: đau, không nhấc chân; tiên lượng xa: cứng khớp"
+      ],
+      "correct": 2,
+      "explanation": "Lý do vào viện là triệu chứng cơ năng chính như đau đầu, nôn sau ngã; sơ cứu thuộc bệnh sử; biến dạng chi là triệu chứng thực thể khi khám; cứng khớp là tiên lượng xa. Hội chứng sốc thuộc tóm tắt, mạch huyết áp thuộc khám toàn thân, đau không nhấc chân là cơ năng thuộc bệnh sử (barem §2, §3, §5, §8, §11).",
+      "option_explanations": [
+        "Sai: hội chứng sốc chấn thương thuộc tóm tắt bệnh án §8, không phải lý do vào viện vốn là triệu chứng cơ năng chính.",
+        "Sai: hội chứng sốc thuộc tóm tắt §8 và mạch, huyết áp, nhiệt độ thuộc khám toàn thân §5.1, không thuộc bệnh sử.",
+        "Đúng: đau đầu nôn là lý do vào viện, sơ cứu thuộc bệnh sử, biến dạng chi thuộc khám, cứng khớp thuộc tiên lượng xa.",
+        "Sai: hội chứng sốc thuộc tóm tắt §8 và đau, không nhấc chân là triệu chứng cơ năng thuộc bệnh sử, không thuộc khám."
+      ]
+    },
+    {
+      "id": "BY601-060",
+      "type": "vignette",
+      "topic": "Vai trò & cấu trúc bệnh án",
+      "subtopic": "Hệ quả pháp lý của ghi chép",
+      "bloom": "Evaluate",
+      "difficulty": 2,
+      "source": "Barem Y6 CT 01 mở đầu",
+      "text": "Một bệnh án chấn thương ghi thiếu giờ tai nạn, hoàn cảnh chấn thương và nội dung sơ cứu. Khi vụ việc được đưa ra giám định và xem xét trách nhiệm của thầy thuốc, người đánh giá hồ sơ nhận xét về vai trò pháp lý của bệnh án này.\nNhận xét nào đúng?",
+      "options": [
+        "Bệnh án là cơ sở giám định pháp y, giám định y khoa, trách nhiệm thầy thuốc, chế độ chuyên môn",
+        "Bệnh án là cơ sở trách nhiệm thầy thuốc, chế độ chuyên môn, thanh toán bảo hiểm, định hướng xử trí",
+        "Bệnh án là cơ sở giám định y khoa, trách nhiệm thầy thuốc, chế độ chuyên môn, thanh toán bảo hiểm",
+        "Bệnh án là cơ sở giám định y khoa, chế độ chuyên môn, thanh toán bảo hiểm, tóm tắt hội chứng"
+      ],
+      "correct": 0,
+      "explanation": "Bệnh án chấn thương không những là tài liệu khoa học tin cậy mà còn là tài liệu pháp lý quan trọng làm cơ sở giám định pháp y, giám định y khoa, xác định mức độ trách nhiệm và việc thực hiện chế độ chuyên môn của thầy thuốc (barem mở đầu); ghi thiếu làm yếu chính cơ sở pháp lý đó.",
+      "option_explanations": [
+        "Đúng: cơ sở giám định pháp y, giám định y khoa, xác định trách nhiệm và chế độ chuyên môn của thầy thuốc là vai trò pháp lý barem nêu ở mở đầu.",
+        "Sai: thiếu cả giám định pháp y và giám định y khoa; thanh toán bảo hiểm và định hướng xử trí không thuộc vai trò pháp lý barem nêu ở mở đầu.",
+        "Sai: thiếu giám định pháp y, lại thêm thanh toán bảo hiểm không thuộc vai trò pháp lý barem nêu ở mở đầu.",
+        "Sai: thiếu giám định pháp y và trách nhiệm thầy thuốc; thanh toán bảo hiểm và tóm tắt hội chứng không thuộc vai trò pháp lý barem nêu ở mở đầu."
+      ]
+    }
+  ]
+}

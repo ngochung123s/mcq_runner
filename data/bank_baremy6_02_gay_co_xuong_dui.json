@@ -1,0 +1,2412 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_baremy6_02_gay_co_xuong_dui",
+  "lesson": "CT-32",
+  "group": "Ngoại khoa",
+  "title": "Barem Y6 Chấn thương 02: Gãy cổ xương đùi",
+  "description": "Bank MCQ SBA 4 lựa chọn từ barem Bài 02 Gãy cổ xương đùi (Barem Y6 Chấn thương), 100 câu phủ 100 ý testable.",
+  "updated": "2026-12-15T10:25:00+07:00",
+  "questions": [
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §1 định nghĩa gãy cổ xương đùi là gãy cổ giải phẫu, giới hạn từ sát chỏm tới liên mấu chuyển và là gãy xương nội khớp.",
+      "id": "BY602-001",
+      "option_explanations": [
+        "Sai: gãy thân xương đùi nằm ở đoạn thân, không thuộc đoạn cổ từ sát chỏm tới liên mấu chuyển.",
+        "Sai: gãy liên mấu chuyển được barem xếp là gãy ngoài khớp, không phải đoạn cổ nội khớp trong ca này.",
+        "Sai: gãy dưới mấu chuyển nằm thấp hơn giới hạn cổ giải phẫu mô tả trong stem.",
+        "Đúng: đường gãy từ sát chỏm tới liên mấu chuyển trong bao khớp đúng định nghĩa gãy cổ giải phẫu nội khớp ở §1."
+      ],
+      "options": [
+        "Gãy thân xương đùi ngoài khớp",
+        "Gãy liên mấu chuyển ngoài khớp",
+        "Gãy dưới mấu chuyển ngoài khớp",
+        "Gãy cổ giải phẫu nội khớp"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §1",
+      "subtopic": "§1 định nghĩa và giới hạn gãy cổ giải phẫu nội khớp",
+      "text": "Bệnh nhân 68 tuổi đau háng sau ngã. Phim Xquang cho thấy đường gãy nằm trong bao khớp, ở đoạn cổ xương đùi kéo dài từ vùng sát chỏm đến vùng liên mấu chuyển.\nChẩn đoán nào phù hợp nhất với vị trí đường gãy này?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §1 ghi gãy cổ xương đùi hay gặp ở người lớn tuổi trên 60 tuổi, nữ gặp nhiều hơn nam theo tỉ lệ 3/1, dù vẫn gặp ở nhiều lứa tuổi.",
+      "id": "BY602-002",
+      "option_explanations": [
+        "Đúng: nữ 63 tuổi thuộc nhóm trên 60 tuổi và nữ gặp nhiều hơn nam 3/1 theo §1.",
+        "Sai: 84 tuổi thuộc nhóm trên 60 nhưng nam ít gặp hơn nữ theo tỉ lệ 3/1 của §1.",
+        "Sai: nam 57 tuổi vừa dưới mốc trên 60 vừa thuộc giới ít gặp hơn theo §1.",
+        "Sai: giới nữ phù hợp nhưng 58 tuổi chưa qua mốc trên 60 hay gặp nhất ở §1."
+      ],
+      "options": [
+        "Nữ 63 tuổi ngã trong nhà",
+        "Nam 84 tuổi ngã trong nhà",
+        "Nam 57 tuổi ngã trong nhà",
+        "Nữ 58 tuổi ngã trong nhà"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §1",
+      "subtopic": "§1 tuổi và giới hay gặp, nữ/nam 3/1",
+      "text": "Tại khoa chấn thương, bốn bệnh nhân cùng nhập viện vì đau háng sau ngã nhẹ và đều được chụp Xquang khớp háng. Barem ghi gãy cổ xương đùi gặp ở nhiều lứa tuổi nhưng hay gặp nhất ở một nhóm tuổi và một giới chiếm ưu thế rõ rệt.\nBệnh nhân nào thuộc nhóm hay gặp nhất theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §1 ghi nguyên nhân thường gặp là ngã nghiêng và va vào vùng mấu chuyển.",
+      "id": "BY602-003",
+      "option_explanations": [
+        "Sai: bàn chân/gối đập đất tư thế khép tạo cơ chế cắt là cơ chế gián tiếp §3.1.2, không phải nguyên nhân thường gặp §1 nêu.",
+        "Sai: đập trực tiếp mấu chuyển lớn khi ngã từ trên cao là cơ chế trực tiếp ít gặp ở §3.1.1, không phải nguyên nhân thường gặp §1.",
+        "Đúng: ngã nghiêng va vùng mấu chuyển là nguyên nhân thường gặp theo §1, khớp lời kể người đổ sang một bên trong stem.",
+        "Sai: ngồi ghế, trèo ô tô là ví dụ cơ chế gián tiếp §3.1.2, không phải nguyên nhân thường gặp §1 nêu."
+      ],
+      "options": [
+        "Ngã bàn chân và gối đập đất ở tư thế khép, tạo cơ chế cắt",
+        "Ngã từ trên cao, mấu chuyển lớn đập trực tiếp xuống nền cứng",
+        "Ngã nghiêng trong nhà, vùng mấu chuyển va đập xuống nền nhà",
+        "Ngồi lên ghế hoặc trèo lên ô tô, cổ đùi chịu cơ chế cắt"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §1",
+      "subtopic": "§1 nguyên nhân thường gặp ngã nghiêng va mấu chuyển",
+      "text": "Bệnh nhân 75 tuổi được đưa vào viện với đau háng và không nhấc được gót chân khỏi giường. Người nhà kể bệnh nhân trượt chân trong nhà tắm, người đổ sang một bên và vùng hông bên đau đập xuống nền.\nCơ chế chấn thương nào thường gặp nhất gây tổn thương này theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §1 ghi gãy cổ xương đùi nặng về toàn thân do các biến chứng loét, viêm phổi, viêm tiết niệu, có thể dẫn đến tử vong; khớp giả, tiêu chỏm và can lệch là biến chứng tại chỗ.",
+      "id": "BY602-004",
+      "option_explanations": [
+        "Đúng: viêm phổi và loét đều thuộc nhóm biến chứng toàn thân loét, viêm phổi, viêm tiết niệu có thể gây tử vong theo §1.",
+        "Sai: viêm tiết niệu thuộc nhóm toàn thân §1 nhưng nhiễm khuẩn huyết không nằm trong danh sách của §1.",
+        "Sai: loét thuộc nhóm toàn thân §1 nhưng suy thận cấp không nằm trong danh sách loét, viêm phổi, viêm tiết niệu của §1.",
+        "Sai: viêm phổi thuộc nhóm toàn thân §1 nhưng suy thận cấp không nằm trong danh sách loét, viêm phổi, viêm tiết niệu của §1."
+      ],
+      "options": [
+        "Viêm phổi và loét tỳ đè do nằm bất động kéo dài",
+        "Viêm tiết niệu và nhiễm khuẩn huyết do nằm bất động",
+        "Loét tỳ đè và suy thận cấp do nằm bất động kéo dài",
+        "Viêm phổi và suy thận cấp do nằm bất động kéo dài"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §1",
+      "subtopic": "§1 nặng toàn thân loét viêm phổi viêm tiết niệu",
+      "text": "Bệnh nhân 80 tuổi gãy cổ xương đùi, đau nhiều nên nằm bất động kéo dài, ăn uống kém và ho khạc đờm ngày càng nhiều. Bác sĩ lo ngại bệnh nhân tử vong không phải do ổ gãy tại chỗ mà do nhóm biến chứng toàn thân của loại gãy nặng này.\nBiến chứng nào thuộc nhóm toàn thân đó theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §1 ghi gãy làm hỏng mạch máu nuôi xương gây tiêu cổ xương đùi, ổ gãy không liền hoặc tiêu chỏm làm chỏm méo mó, bị chết.",
+      "id": "BY602-005",
+      "option_explanations": [
+        "Sai: loét, viêm phổi và viêm tiết niệu là biến chứng toàn thân, không phải hậu quả tại chỗ của hỏng mạch nuôi.",
+        "Sai: ngắn chi, khép và xoay ngoài là biến dạng chi, không phải hậu quả hỏng mạch nuôi barem nêu.",
+        "Đúng: tiêu cổ, không liền và tiêu chỏm méo chết là hậu quả tại chỗ do hỏng mạch nuôi theo §1.",
+        "Sai: tràn dịch gối, sưng Scarpa và đau khi lay động là triệu chứng lâm sàng, không phải hậu quả hỏng mạch nuôi."
+      ],
+      "options": [
+        "Loét tỳ đè, viêm phổi và viêm đường tiết niệu",
+        "Ngắn chi, đùi khép và cẳng bàn chân xoay ngoài",
+        "Tiêu cổ, ổ gãy không liền, chỏm méo và chết",
+        "Tràn dịch gối, sưng Scarpa và đau khi lay động"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §1",
+      "subtopic": "§1 hỏng mạch nuôi gây tiêu cổ không liền tiêu chỏm",
+      "text": "Bệnh nhân 70 tuổi gãy cổ xương đùi di lệch nhiều. Bác sĩ giải thích ổ gãy này nguy hiểm tại chỗ vì đường gãy làm hỏng các mạch máu nuôi xương, khác với gãy ở vùng giàu mạch nuôi và dễ tạo can.\nHậu quả tại chỗ nào được barem nêu cho cơ chế hỏng mạch nuôi này?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §2.1 ghi trên bình diện thẳng cổ xương đùi hợp với thân xương đùi một góc 125-130 độ, gọi là góc thẳng; 90-100 độ là góc cổ thân thay đổi trong gãy khép ở §4.1.2.",
+      "id": "BY602-006",
+      "option_explanations": [
+        "Sai: 115-120 độ thấp hơn khoảng góc thẳng bình thường barem ghi ở §2.1.",
+        "Sai: 120-125 độ vẫn thấp hơn khoảng góc thẳng bình thường barem ghi ở §2.1.",
+        "Đúng: góc cổ thân trên bình diện thẳng bình thường là 125-130 độ theo §2.1.",
+        "Sai: 130-135 độ cao hơn khoảng góc thẳng bình thường barem ghi ở §2.1."
+      ],
+      "options": [
+        "115-120 độ",
+        "120-125 độ",
+        "125-130 độ",
+        "130-135 độ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.1",
+      "subtopic": "§2.1 góc cổ thân bình diện thẳng 125-130 độ",
+      "text": "Sinh viên đo góc cổ thân xương đùi trên phim Xquang khớp háng thẳng của bên lành để làm mốc so sánh với bên gãy khép. Góc cần đo là góc giữa cổ xương đùi và thân xương đùi trên bình diện thẳng.\nGiá trị bình thường của góc này theo barem là bao nhiêu?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §2.1 ghi trên bình diện nghiêng cổ xương đùi hơi chếch ra trước, tạo với mặt phẳng nghiêng đi qua lồi cầu đùi góc 15-20 độ.",
+      "id": "BY602-007",
+      "option_explanations": [
+        "Sai: 0-5 độ nhỏ hơn góc chếch trước barem ghi ở §2.1.",
+        "Sai: 5-10 độ nhỏ hơn góc chếch trước barem ghi ở §2.1.",
+        "Sai: 10-15 độ vẫn dưới khoảng 15-20 độ barem ghi ở §2.1.",
+        "Đúng: cổ xương đùi chếch trước 15-20 độ so với mặt phẳng nghiêng qua lồi cầu đùi theo §2.1."
+      ],
+      "options": [
+        "0-5 độ",
+        "5-10 độ",
+        "10-15 độ",
+        "15-20 độ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.1",
+      "subtopic": "§2.1 cổ chếch trước bình diện nghiêng 15-20 độ",
+      "text": "Khi đọc phim nghiêng khớp háng, bác sĩ lưu ý cổ xương đùi không nằm hoàn toàn trong mặt phẳng nghiêng qua hai lồi cầu đùi mà hơi chếch ra trước. Độ chếch trước này cần được tính đến khi đánh giá hướng cổ xương đùi.\nGóc chếch trước của cổ xương đùi theo barem là bao nhiêu?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §2.2 ghi thông thường sụn tiếp hợp đầu trên xương đùi đóng ở tuổi 16, nên ở bệnh nhân 14 tuổi đường sụn còn thấy là phù hợp.",
+      "id": "BY602-008",
+      "option_explanations": [
+        "Sai: 15 tuổi sớm hơn tuổi đóng sụn tiếp hợp barem ghi ở §2.2.",
+        "Đúng: sụn tiếp hợp đầu trên xương đùi thường đóng ở tuổi 16 theo §2.2.",
+        "Sai: 17 tuổi muộn hơn tuổi đóng sụn tiếp hợp barem ghi ở §2.2.",
+        "Sai: 18 tuổi muộn hơn tuổi đóng sụn tiếp hợp barem ghi ở §2.2."
+      ],
+      "options": [
+        "15 tuổi",
+        "16 tuổi",
+        "17 tuổi",
+        "18 tuổi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 sụn tiếp hợp đầu trên đóng tuổi 16",
+      "text": "Bệnh nhân 14 tuổi đau háng sau chấn thương, phim Xquang còn thấy đường sụn tiếp hợp đầu trên xương đùi chưa đóng. Bác sĩ giải thích đây là cấu trúc tăng trưởng bình thường ở lứa tuổi này và sẽ đóng khi trưởng thành hơn.\nTheo barem, sụn tiếp hợp đầu trên xương đùi thường đóng ở tuổi nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §2.2 ghi cổ xương đùi tạo bởi các bè hình vòm ở phía ngoài giữa hai mấu chuyển và các bè hình quạt ở phía trong từ cổ đến chỏm.",
+      "id": "BY602-009",
+      "option_explanations": [
+        "Sai: hệ ngoài giữa hai mấu chuyển là hình vòm, không phải hình quạt, theo §2.2.",
+        "Sai: cặp này đảo ngược vị trí hai hệ bè so với mô tả ở §2.2.",
+        "Sai: hệ trong là hình quạt từ cổ đến chỏm, không phải hình vòm, theo §2.2.",
+        "Đúng: ngoài hình vòm giữa hai mấu chuyển, trong hình quạt từ cổ đến chỏm, theo §2.2."
+      ],
+      "options": [
+        "Ngoài hình quạt, trong hình cung",
+        "Ngoài hình quạt, trong hình vòm",
+        "Ngoài hình cung, trong hình vòm",
+        "Ngoài hình vòm, trong hình quạt"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 bè hình vòm ngoài và bè hình quạt trong",
+      "text": "Trên sơ đồ cấu trúc cổ xương đùi, một hệ bè nằm phía ngoài giữa hai mấu chuyển, hệ còn lại nằm phía trong chạy từ cổ đến chỏm. Hai hệ này có hình dạng đặc trưng khác nhau và cùng tạo nên cấu trúc cổ xương đùi.\nCặp mô tả nào đúng với hai hệ bè này theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §2.2 ghi đường kính chỏm trung bình 40-60mm, lớp sụn bao phủ dày 4mm nơi đỉnh chịu nặng và mỏng dần còn 3mm tại nơi tiếp giáp cổ.",
+      "id": "BY602-010",
+      "option_explanations": [
+        "Sai: đường kính 65-80mm lớn hơn khoảng 40-60mm barem ghi ở §2.2.",
+        "Đúng: chỏm 40-60mm, sụn 4mm ở đỉnh chịu nặng và 3mm ở nơi tiếp giáp cổ, theo §2.2.",
+        "Sai: đường kính 25-35mm nhỏ hơn khoảng barem ghi và độ dày sụn bị đảo ngược.",
+        "Sai: độ dày sụn bị đảo ngược, đỉnh chịu nặng dày 4mm chứ không phải 3mm."
+      ],
+      "options": [
+        "Chỏm 65-80mm, sụn đỉnh 4mm, giáp cổ 3mm",
+        "Chỏm 40-60mm, sụn đỉnh 4mm, giáp cổ 3mm",
+        "Chỏm 25-35mm, sụn đỉnh 3mm, giáp cổ 4mm",
+        "Chỏm 40-60mm, sụn đỉnh 3mm, giáp cổ 4mm"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 đường kính chỏm và độ dày sụn bao phủ",
+      "text": "Khi mô tả chỏm xương đùi trên tiêu bản, giảng viên nhấn mạnh lớp sụn bao phủ không dày đều: nơi đỉnh chịu nặng dày hơn nơi tiếp giáp cổ. Đường kính chỏm cũng nằm trong một khoảng xác định ở người trưởng thành.\nMô tả nào đúng với chỏm và lớp sụn của nó theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem §2.2 mô tả canca là mảng xương đặc xuất phát từ phía trong sau của thân xương đùi, từ dưới mấu chuyển nhỏ đi lên và hòa vào vỏ sau dưới của cổ xương đùi.",
+      "id": "BY602-011",
+      "option_explanations": [
+        "Sai: kéo dài theo mấu chuyển lớn từ chỗ bám cơ mông là nhóm bè 3 vùng mấu chuyển ở §2.2, không phải canca.",
+        "Đúng: canca xuất phát phía trong sau thân, từ dưới mấu chuyển nhỏ, hòa vào vỏ sau dưới cổ theo §2.2.",
+        "Sai: bè mảnh thưa từ vỏ trong tỏa về mấu chuyển lớn là nhóm bè phụ 2 chịu lực ép ở §2.2, không phải mảng xương đặc canca.",
+        "Sai: từ vỏ ngoài tận hết bờ trên cổ là nhóm bè 4 chính chịu lực căng ở §2.2, không phải canca."
+      ],
+      "options": [
+        "Từ chỗ bám cơ mông kéo dài theo mấu chuyển lớn xuống dưới",
+        "Từ trong sau thân dưới mấu nhỏ, hòa vào vỏ sau dưới cổ",
+        "Từ vỏ trong thân tỏa về mấu chuyển lớn, bè mảnh và thưa",
+        "Từ vỏ ngoài thân đi lên trên, tận hết ở bờ trên của cổ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 canca vị trí xuất phát và hòa vào vỏ sau dưới cổ",
+      "text": "Trên phim cắt lớp đầu trên xương đùi, một mảng xương đặc chạy từ thân xương đùi đi lên vào cổ xương đùi. Giảng viên yêu cầu xác định đúng điểm xuất phát và nơi mảng xương này hòa vào vỏ cổ xương đùi.\nMô tả nào đúng với mảng xương đặc này theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §2.2 ghi canca là thành phần cứng nhất của cổ xương đùi và nhận gần như toàn bộ ứng lực tác dụng vào đây trong quá trình vận động.",
+      "id": "BY602-012",
+      "option_explanations": [
+        "Đúng: canca cứng nhất của cổ xương đùi và nhận gần như toàn bộ ứng lực khi vận động theo §2.2.",
+        "Sai: bè mảnh thưa tỏa về mấu chuyển lớn là nhóm bè phụ 2 chịu lực ép ở §2.2, không phải vai trò của canca.",
+        "Sai: bè dày nhất của bè căng tận bờ trên cổ là nhóm bè 4 chính chịu lực căng ở §2.2, không phải vai trò của canca.",
+        "Sai: canca là thành phần cứng nhất của cổ xương đùi theo §2.2, không phải mềm dẻo nhất hấp thu lực xoắn."
+      ],
+      "options": [
+        "Cứng nhất, nhận gần như toàn bộ ứng lực khi vận động",
+        "Mảnh thưa nhất, tỏa lực ép về phía mấu chuyển lớn",
+        "Dày nhất của bè căng, tận hết ở dọc bờ trên cổ đùi",
+        "Mềm dẻo nhất, hấp thu lực xoắn khi xoay khớp háng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 canca cứng nhất nhận gần hết ứng lực",
+      "text": "Bệnh nhân gãy cổ xương đùi có đường gãy đi qua canca. Bác sĩ lo ngại khả năng chịu lực của cổ xương đùi giảm nhiều vì cấu trúc bị gãy này giữ vai trò cơ học đặc biệt trong vận động.\nVai trò cơ học của canca theo barem là gì?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Barem §2.2 chia bè xương thành 5 nhóm và ghi nhóm bè chính chịu lực ép, tức nhóm 1, là nhóm bè quan trọng nhất.",
+      "id": "BY602-013",
+      "option_explanations": [
+        "Đúng: nhóm 1 chính chịu lực ép, bè dày khít tới vùng tỳ nén chỏm, là nhóm bè quan trọng nhất theo §2.2.",
+        "Sai: đây là nhóm 5 phụ chịu lực căng, không phải nhóm quan trọng nhất theo §2.2.",
+        "Sai: đây là nhóm 2 phụ chịu lực ép, không phải nhóm quan trọng nhất theo §2.2.",
+        "Sai: đây là nhóm 4 chính chịu lực căng, gồm bè dày nhất của bè căng, nhưng không phải nhóm quan trọng nhất theo §2.2."
+      ],
+      "options": [
+        "Nhóm chính chịu ép, bè dày khít kết thúc vùng tỳ nén chỏm",
+        "Nhóm phụ chịu căng, tiếp nối bờ trên cổ vòng xuống dưới chỏm",
+        "Nhóm phụ chịu ép, bè mảnh thưa tỏa về phía mấu chuyển lớn",
+        "Nhóm chính chịu căng, gồm những bè dày nhất của bè căng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 năm nhóm bè nhóm 1 chính chịu ép quan trọng nhất",
+      "text": "Hệ thống bè xương đầu trên xương đùi được chia thành 5 nhóm. Trong các nhóm này, một nhóm được barem nhấn mạnh là quan trọng nhất đối với chịu lực của cổ và chỏm xương đùi.\nNhóm bè nào quan trọng nhất theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §2.2 mô tả nhóm bè chính 1 chịu lực ép dày khít, từ vỏ xương cứng phía dưới kết thúc ở vùng tỳ nén của chỏm, là hệ quạt kinh điển, phần sau dưới rất dày tạo thành mỏm.",
+      "id": "BY602-014",
+      "option_explanations": [
+        "Sai: nhóm 3 kéo dài theo mấu chuyển lớn từ chỗ bám cơ mông, không phải hệ quạt tới chỏm.",
+        "Sai: nhóm 4 là hệ hình cung chịu căng tận hết ở bờ trên cổ, không kết thúc ở vùng tỳ nén chỏm.",
+        "Sai: nhóm 2 mảnh thưa tỏa về mấu chuyển lớn, không dày khít tới vùng tỳ nén chỏm.",
+        "Đúng: mô tả dày khít từ vỏ dưới tới vùng tỳ nén chỏm, hệ quạt, là nhóm 1 chính chịu ép theo §2.2."
+      ],
+      "options": [
+        "Nhóm 3 vùng mấu chuyển",
+        "Nhóm 4 chính chịu lực căng",
+        "Nhóm 2 phụ chịu lực ép",
+        "Nhóm 1 chính chịu lực ép"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 nhóm 1 dày khít vỏ dưới tới vùng tỳ nén chỏm hệ quạt",
+      "text": "Trên sơ đồ bè xương, một nhóm bè dày và khít xuất phát từ vỏ xương cứng phía dưới, tỏa vòng lên cao ra trước hố dây chằng tròn và kết thúc ở vùng tỳ nén của chỏm. Phần sau dưới của nhóm này rất dày chắc tạo thành mỏm.\nNhóm bè được mô tả là nhóm nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §2.2 ghi nhóm phụ 2 chịu lực ép mảnh thưa, từ vỏ trong tỏa về mấu chuyển lớn; nhóm 3 vùng mấu chuyển kéo dài theo mấu chuyển lớn từ chỗ bám cơ mông.",
+      "id": "BY602-015",
+      "option_explanations": [
+        "Sai: nhóm 1 dày khít tới vùng tỳ nén chỏm, không phải bè mảnh thưa về mấu chuyển lớn.",
+        "Sai: nhóm thứ hai trong stem là nhóm 3 vùng mấu chuyển, không phải nhóm 4 chính chịu căng.",
+        "Sai: nhóm thứ nhất trong stem là nhóm 2 phụ chịu ép, không phải nhóm 5 phụ chịu căng.",
+        "Đúng: bè mảnh thưa về mấu lớn là nhóm 2 phụ ép, bè theo mấu lớn từ cơ mông là nhóm 3, theo §2.2."
+      ],
+      "options": [
+        "Nhóm 1 chính chịu ép và nhóm 3 mấu chuyển",
+        "Nhóm 2 phụ chịu ép và nhóm 4 chính căng",
+        "Nhóm 5 phụ chịu căng và nhóm 3 mấu chuyển",
+        "Nhóm 2 phụ chịu ép và nhóm 3 mấu chuyển"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 nhóm 2 phụ ép tới mấu lớn và nhóm 3 vùng mấu chuyển",
+      "text": "Giảng viên chỉ hai nhóm bè trên sơ đồ: nhóm thứ nhất gồm các bè mảnh và thưa xuất phát từ vỏ xương cứng phía trong tỏa ra về phía mấu chuyển lớn; nhóm thứ hai kéo dài theo mấu chuyển lớn từ chỗ bám của các cơ mông.\nHai nhóm bè này lần lượt là nhóm nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §2.2 ghi nhóm 4 chính chịu lực căng hay hệ hình cung, gồm bè dày nhất của bè căng, tận hết ở bờ trên cổ; nhóm 5 phụ lực căng chạy vòng xuống dưới tận hết ở phần dưới chỏm.",
+      "id": "BY602-016",
+      "option_explanations": [
+        "Sai: nhóm vòng xuống phần dưới chỏm là nhóm 5 phụ căng, không phải nhóm 2 phụ ép.",
+        "Sai: hệ hình cung là nhóm 4, không phải nhóm 3 vùng mấu chuyển.",
+        "Sai: hệ hình cung tận bờ trên cổ là nhóm 4 chính chịu căng, không phải nhóm 1 chính chịu ép.",
+        "Đúng: hệ hình cung là nhóm 4 chính căng và nhóm vòng xuống dưới chỏm là nhóm 5 phụ căng theo §2.2."
+      ],
+      "options": [
+        "Nhóm 4 chính chịu căng và nhóm 2 phụ ép",
+        "Nhóm 3 vùng mấu chuyển và nhóm 5 phụ căng",
+        "Nhóm 1 chính chịu ép và nhóm 5 phụ căng",
+        "Nhóm 4 chính chịu căng và nhóm 5 phụ căng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.2",
+      "subtopic": "§2.2 nhóm 4 chính căng hình cung và nhóm 5 phụ căng",
+      "text": "Trên sơ đồ bè xương, một hệ hình cung gồm những bè dày nhất của bè căng, xuất phát từ vỏ xương cứng phía ngoài và tận hết ở bờ trên cổ. Một nhóm khác tiếp nối từ bờ trên cổ chạy vòng xuống dưới, tận hết ở phần dưới chỏm.\nHai nhóm bè này lần lượt là nhóm nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §2.3 ghi nuôi dưỡng vùng cổ và chỏm xương đùi được đảm bảo bởi 3 cuống mạch: cuống phía trên, cuống phía dưới và cuống trong là cuống dây chằng tròn.",
+      "id": "BY602-017",
+      "option_explanations": [
+        "Sai: dây chằng tròn là cuống trong, nhưng barem §2.3 không nêu cuống trước và cuống sau bao khớp trong 3 cuống nuôi cổ chỏm.",
+        "Sai: sau trên cổ là cuống trên, nhưng barem §2.3 không nêu cuống ngoài và cuống trước bao khớp trong 3 cuống nuôi cổ chỏm.",
+        "Đúng: sau trên cổ là cuống trên, dưới bao khớp là cuống dưới và dây chằng tròn là cuống trong, đủ 3 cuống theo §2.3.",
+        "Sai: dưới bao khớp là cuống dưới, nhưng barem §2.3 không nêu cuống ngoài và cuống sau bao khớp trong 3 cuống nuôi cổ chỏm."
+      ],
+      "options": [
+        "Dây chằng tròn, trước bao khớp và sau bao khớp",
+        "Sau trên cổ, ngoài bao khớp và trước bao khớp",
+        "Sau trên cổ, dưới bao khớp và dây chằng tròn",
+        "Dưới bao khớp, ngoài bao khớp và sau bao khớp"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.3",
+      "subtopic": "§2.3 ba cuống mạch nuôi cổ chỏm trên dưới trong",
+      "text": "Khi giải thích vì sao gãy cổ xương đùi dễ tiêu chỏm, giảng viên nhấn mạnh vùng cổ và chỏm chỉ được nuôi bởi một số cuống mạch nhất định, trong đó một cuống đi theo dây chằng tròn.\nHệ cuống mạch nuôi cổ và chỏm xương đùi theo barem gồm những cuống nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §2.3 ghi cuống mạch phía trên là nhánh trên của động mạch mũ sau ở hố tháp, gồm 3-4 nhánh nằm sát phía sau trên cổ, chạy dọc bờ sau trên theo hướng cổ xương đùi.",
+      "id": "BY602-018",
+      "option_explanations": [
+        "Sai: cuống trên là nhánh của động mạch mũ sau nằm sau trên cổ, không phải động mạch mũ trước ở trước trên cổ, theo §2.3.",
+        "Đúng: cuống trên từ động mạch mũ sau, gồm 3-4 nhánh nằm sát phía sau trên cổ, theo §2.3.",
+        "Sai: từ động mạch bịt theo dây chằng tròn là cuống trong rất nhỏ ở §2.3, không phải cuống sau trên cổ gồm 3-4 nhánh.",
+        "Sai: 2-3 động mạch dưới bao khớp từ động mạch mũ sau là cuống dưới ở §2.3, không phải cuống trên."
+      ],
+      "options": [
+        "Từ động mạch mũ trước, gồm 3-4 nhánh sát trước trên cổ",
+        "Từ động mạch mũ sau, gồm 3-4 nhánh sát sau trên cổ",
+        "Từ động mạch bịt, gồm một động mạch nhỏ theo dây chằng tròn",
+        "Từ động mạch mũ sau, gồm 2-3 động mạch dưới bao khớp"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.3",
+      "subtopic": "§2.3 cuống trên nhánh động mạch mũ sau 3-4 nhánh sau trên cổ",
+      "text": "Trong phẫu thuật vùng háng, bác sĩ lưu ý một cuống mạch nằm sát phía sau trên cổ xương đùi, chạy dọc bờ sau trên theo hướng cổ xương đùi và gồm nhiều nhánh nhỏ.\nCuống mạch được mô tả có nguồn gốc và số nhánh nào theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §2.3 ghi cuống mạch phía dưới phát sinh từ động mạch mũ sau, gồm 2-3 động mạch chạy ở phần dưới bao khớp nên thường không bị thương tổn khi gãy cổ xương đùi.",
+      "id": "BY602-019",
+      "option_explanations": [
+        "Đúng: cuống dưới từ động mạch mũ sau, 2-3 động mạch dưới bao khớp, thường không tổn thương khi gãy theo §2.3.",
+        "Sai: cuống dây chằng tròn phát sinh từ động mạch bịt và rất nhỏ, không phải từ động mạch mũ sau.",
+        "Sai: cuống trên gồm 3-4 nhánh sau trên cổ, không phải 2-3 động mạch dưới bao khớp.",
+        "Sai: barem không nêu cuống ngoài trong 3 cuống nuôi cổ và chỏm xương đùi."
+      ],
+      "options": [
+        "Cuống mạch phía dưới",
+        "Cuống mạch dây chằng tròn",
+        "Cuống mạch phía trên",
+        "Cuống mạch phía ngoài"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.3",
+      "subtopic": "§2.3 cuống dưới động mạch mũ sau dưới bao khớp thường không tổn thương",
+      "text": "Bệnh nhân gãy cổ xương đùi di lệch, bác sĩ nhận định một cuống mạch nuôi chỏm thường vẫn còn nguyên vẹn sau gãy nhờ vị trí chạy của nó ở phần dưới bao khớp. Cuống này phát sinh từ động mạch mũ sau và gồm 2-3 động mạch.\nCuống mạch được nhắc tới là cuống nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §2.3 ghi cuống mạch phía dưới cung cấp máu nuôi dưỡng 1/4 dưới ngoài của chỏm.",
+      "id": "BY602-020",
+      "option_explanations": [
+        "Sai: cuống dưới nuôi phần dưới ngoài chỏm, không phải phần trên ngoài.",
+        "Đúng: cuống dưới nuôi 1/4 dưới ngoài của chỏm theo §2.3.",
+        "Sai: cuống dưới nuôi phần dưới ngoài chỏm, không phải phần dưới trong.",
+        "Sai: cuống dưới nuôi phần dưới ngoài chỏm, không phải phần trên trong."
+      ],
+      "options": [
+        "Một phần tư trên ngoài của chỏm",
+        "Một phần tư dưới ngoài của chỏm",
+        "Một phần tư dưới trong của chỏm",
+        "Một phần tư trên trong của chỏm"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.3",
+      "subtopic": "§2.3 cuống dưới nuôi một phần tư dưới ngoài chỏm",
+      "text": "Bệnh nhân gãy cổ xương đùi, cuống mạch phía dưới còn nguyên vẹn trong khi các cuống khác bị tổn thương. Bác sĩ dự đoán vẫn còn một vùng của chỏm được cuống dưới cấp máu nuôi dưỡng.\nVùng chỏm nào được cuống mạch phía dưới nuôi theo barem?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Cuống trong là cuống dây chằng tròn, phát sinh từ động mạch bịt, động mạch dây chằng tròn rất nhỏ và nuôi 1/4 chỏm xương đùi.",
+      "id": "BY602-021",
+      "option_explanations": [
+        "Sai: nguồn động mạch mũ sau và vùng 1/4 dưới ngoài chỏm thuộc cuống phía dưới, không phải cuống dây chằng tròn.",
+        "Sai: vùng nuôi khoảng 1/4 chỏm là đúng, nhưng cuống trong phát sinh từ động mạch bịt, không phải động mạch mũ sau.",
+        "Đúng: cuống trong (cuống dây chằng tròn) phát sinh từ động mạch bịt và nuôi 1/4 chỏm.",
+        "Sai: nguồn động mạch bịt là đúng, nhưng vùng 1/4 dưới ngoài chỏm thuộc cuống phía dưới; cuống trong nuôi 1/4 chỏm."
+      ],
+      "options": [
+        "Động mạch mũ sau, nuôi 1/4 dưới ngoài chỏm đùi",
+        "Động mạch mũ sau, nuôi khoảng 1/4 chỏm xương đùi",
+        "Động mạch bịt, nuôi khoảng 1/4 chỏm xương đùi",
+        "Động mạch bịt, nuôi 1/4 dưới ngoài chỏm xương đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.3",
+      "subtopic": "Cuống mạch trong (dây chằng tròn): nguồn gốc và vùng nuôi (§2.3)",
+      "text": "Trong lúc phẫu thuật khớp háng, phẫu thuật viên thấy một cuống mạch rất nhỏ đi trong dây chằng tròn tới chỏm xương đùi. Cuống mạch trong này có nguồn gốc và vùng nuôi nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Động mạch dây chằng tròn rất nhỏ, một số người không có hoặc bị tắc, có tài liệu nói trên 8 tuổi bị tắc, nên ở người trưởng thành không thể trông cậy cuống này bù máu cho chỏm.",
+      "id": "BY602-022",
+      "option_explanations": [
+        "Đúng: mạch dây chằng tròn rất nhỏ, có thể không có hoặc bị tắc, có tài liệu nói tắc sau 8 tuổi.",
+        "Sai: khả năng không có hoặc đã tắc là đúng, nhưng mạch dây chằng tròn rất nhỏ, không phải mạch khá lớn.",
+        "Sai: mạch này rất nhỏ và có thể không có hoặc đã tắc, nên không thể trông cậy nó thường còn thông để bù máu cho chỏm.",
+        "Sai: mạch dây chằng tròn rất nhỏ, có thể không có hoặc bị tắc, không phải mạch khá lớn thường còn thông."
+      ],
+      "options": [
+        "Mạch rất nhỏ, có thể không có hoặc đã tắc sau 8 tuổi",
+        "Mạch khá lớn, có thể không có hoặc đã tắc sau 8 tuổi",
+        "Mạch rất nhỏ, thường còn thông, nuôi đủ 1/4 chỏm đùi",
+        "Mạch khá lớn, thường còn thông, nuôi đủ 1/4 chỏm đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.3",
+      "subtopic": "Động mạch dây chằng tròn có thể không có hoặc bị tắc sau 8 tuổi (§2.3)",
+      "text": "Bệnh nhân 45 tuổi gãy dưới chỏm xương đùi. Khi bàn tiên lượng nuôi dưỡng chỏm, vì sao không thể trông cậy vào cuống mạch dây chằng tròn để bù máu cho chỏm ở bệnh nhân này?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Bao khớp bao bọc hết chỏm và gần hết cổ; ở phía trước bao khớp bám vào đường liên mấu chuyển.",
+      "id": "BY602-023",
+      "option_explanations": [
+        "Sai: bờ sau trên cổ là đường chạy của cuống mạch phía trên, không phải điểm bám phía trước của bao khớp.",
+        "Đúng: ở phía trước, bao khớp bám vào đường liên mấu chuyển.",
+        "Sai: bờ trên cổ là nơi tận hết của nhóm bè chính chịu lực căng, không phải điểm bám phía trước của bao khớp.",
+        "Sai: vỏ sau dưới cổ là nơi canca hòa vào, không phải điểm bám phía trước của bao khớp."
+      ],
+      "options": [
+        "Bờ sau trên của cổ xương đùi, dọc theo hướng cổ đùi",
+        "Đường liên mấu chuyển ở phía trước của cổ xương đùi",
+        "Bờ trên của cổ xương đùi, ở phía sau trên khớp háng",
+        "Vỏ sau dưới của cổ xương đùi, ở phía trong sau khớp"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.4",
+      "subtopic": "Bao khớp bám phía trước vào đường liên mấu chuyển (§2.4)",
+      "text": "Khi bộc lộ mặt trước khớp háng, phẫu thuật viên thấy bao khớp xơ khỏe bao bọc hết chỏm và gần hết cổ xương đùi. Ở phía trước, bao khớp bám vào vị trí nào?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Khác với phía trước bám tới đường liên mấu chuyển, ở phía sau 1/3 ngoài cổ xương đùi nằm ngoài bao khớp.",
+      "id": "BY602-024",
+      "option_explanations": [
+        "Sai: phần trong của cổ phía sau vẫn nằm trong bao khớp; phần nằm ngoài là 1/3 ngoài.",
+        "Đúng: phía sau, 1/3 ngoài cổ xương đùi nằm ngoài bao khớp.",
+        "Sai: tỉ lệ nằm ngoài bao khớp phía sau là 1/3 ngoài cổ, không phải 2/3 ngoài.",
+        "Sai: barem xác định phần ngoài bao khớp phía sau là 1/3 ngoài, không phải 1/3 giữa."
+      ],
+      "options": [
+        "Một phần ba trong của cổ ở phía sau khớp",
+        "Một phần ba ngoài của cổ ở phía sau khớp",
+        "Hai phần ba ngoài của cổ ở phía sau khớp",
+        "Một phần ba giữa của cổ ở phía sau khớp"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.4",
+      "subtopic": "Phía sau 1/3 ngoài cổ nằm ngoài bao khớp (§2.4)",
+      "text": "Một đường gãy cổ xương đùi được quan sát từ phía sau khớp háng. Phần nào của cổ xương đùi ở phía sau nằm ngoài bao khớp?",
+      "topic": "Đại cương và giải phẫu",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Khi gãy, phần cổ xương đùi nằm nội khớp không tạo được can ngoại vi trong khi liền xương, góp phần làm gãy cổ nội khớp khó liền.",
+      "id": "BY602-025",
+      "option_explanations": [
+        "Đúng: phần cổ xương đùi nằm nội khớp không tạo được can ngoại vi trong khi liền xương.",
+        "Sai: can ngoại vi là đúng loại can, nhưng phần không tạo được can này là phần cổ nội khớp, không phải phần ngoài khớp.",
+        "Sai: cả loại can và vị trí đều không khớp; barem nêu can ngoại vi ở phần cổ nội khớp.",
+        "Sai: phần cổ nội khớp là đúng vị trí, nhưng loại can không tạo được theo barem là can ngoại vi."
+      ],
+      "options": [
+        "Không tạo được can ngoại vi ở phần cổ nội khớp",
+        "Không tạo được can ngoại vi ở phần cổ ngoài khớp",
+        "Không tạo được can nội vi ở phần cổ ngoài khớp",
+        "Không tạo được can nội vi ở phần cổ nội khớp"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.4",
+      "subtopic": "Phần cổ nội khớp không tạo được can ngoại vi (§2.4)",
+      "text": "Bệnh nhân gãy cổ xương đùi ở phần nằm trong bao khớp. So với gãy xương ngoài khớp, quá trình liền xương tại ổ gãy này thiếu loại can nào?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Nước hoạt dịch làm tiêu máu tụ và phá huỷ các quá trình liền xương thứ phát vì không cho các tế bào hình thành và không cho mạch máu xâm nhập vào chỏm.",
+      "id": "BY602-026",
+      "option_explanations": [
+        "Sai: bao khớp bao bọc chỏm và cổ là cấu trúc giải phẫu; tác nhân phá liền xương thứ phát là nước hoạt dịch.",
+        "Đúng: hoạt dịch tiêu máu tụ, ngăn tế bào hình thành và mạch máu xâm nhập, phá huỷ liền xương thứ phát.",
+        "Sai: canca nhận ứng lực là đặc điểm cấu trúc xương, không phải cơ chế phá liền xương thứ phát tại ổ gãy nội khớp.",
+        "Sai: cuống dưới thường không tổn thương là yếu tố thuận lợi cho nuôi dưỡng, không phá quá trình liền xương."
+      ],
+      "options": [
+        "Bao khớp xơ khỏe bao bọc hết chỏm và gần hết cổ",
+        "Hoạt dịch tiêu máu tụ, ngăn tế bào và mạch xâm nhập",
+        "Canca cứng nhất nhận gần hết ứng lực qua cổ đùi",
+        "Cuống mạch phía dưới thường không tổn thương khi gãy"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §2.4",
+      "subtopic": "Hoạt dịch tiêu máu tụ, ngăn tế bào và mạch xâm nhập (§2.4)",
+      "text": "Ổ gãy cổ xương đùi nội khớp liền kém dù hai đầu gãy đã được đưa về gần nhau. Cơ chế nào tại ổ gãy phá huỷ quá trình liền xương thứ phát?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Cơ chế trực tiếp là ngã đập mạnh vào vùng mấu chuyển lớn xuống đất, lực truyền qua cổ xương đùi gây gãy; ví dụ điển hình là ngã từ trên cao, mấu chuyển lớn đập xuống nền cứng.",
+      "id": "BY602-027",
+      "option_explanations": [
+        "Sai: đầu gối đập đất ở tư thế khép tạo cơ chế cắt là cơ chế gián tiếp, không phải cú đập trực tiếp vào mấu chuyển lớn.",
+        "Sai: nang xương thuộc nguyên nhân bệnh lý; bệnh nhân này gãy do lực đập mạnh trực tiếp vào mấu chuyển lớn.",
+        "Sai: bàn chân đập đất ở tư thế khép tạo cơ chế cắt là cơ chế gián tiếp, không khớp với cú đập vào mấu chuyển lớn.",
+        "Đúng: đập trực tiếp vào mấu chuyển lớn, lực truyền qua cổ xương đùi gây gãy là cơ chế trực tiếp."
+      ],
+      "options": [
+        "Đầu gối đập xuống đất khi đùi khép, lực cắt qua cổ",
+        "Bước hụt nhẹ trên nền nang xương, cổ đùi yếu sẵn gãy",
+        "Bàn chân đập xuống đất khi đùi khép, lực cắt qua cổ",
+        "Đập mạnh vùng mấu chuyển lớn, lực truyền qua cổ đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.1.1",
+      "subtopic": "Cơ chế trực tiếp: đập mấu chuyển lớn, lực truyền qua cổ (§3.1.1)",
+      "text": "Công nhân ngã từ trên cao xuống nền cứng, vùng mấu chuyển lớn đập trực tiếp xuống đất và bị gãy cổ xương đùi. Cơ chế gây gãy ở bệnh nhân này là gì?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Nguyên nhân trực tiếp ít gặp và cơ chế này thường tạo nên thể gãy dạng gãy cắm gắn.",
+      "id": "BY602-028",
+      "option_explanations": [
+        "Sai: cơ chế trực tiếp ít gặp và thường tạo gãy dạng cắm gắn, không phải gãy khép không cài.",
+        "Đúng: cơ chế trực tiếp ít gặp, thường tạo nên thể gãy dạng cắm gắn.",
+        "Sai: thể gãy dạng cắm gắn thì đúng, nhưng cơ chế trực tiếp ít gặp chứ không hay gặp.",
+        "Sai: cơ chế trực tiếp ít gặp là đúng, nhưng thể gãy thường tạo là dạng cắm gắn, không phải khép không cài."
+      ],
+      "options": [
+        "Cơ chế hay gặp, thường tạo gãy khép không cài nhau",
+        "Cơ chế ít gặp, thường tạo gãy dạng cắm gắn nhau",
+        "Cơ chế hay gặp, thường tạo gãy dạng cắm gắn nhau",
+        "Cơ chế ít gặp, thường tạo gãy khép không cài nhau"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.1.1",
+      "subtopic": "Cơ chế trực tiếp ít gặp, thường tạo gãy dạng cắm gắn (§3.1.1)",
+      "text": "Bệnh nhân gãy cổ xương đùi sau khi ngã từ trên cao, đập mạnh vùng mấu chuyển lớn xuống nền cứng. Nhận định nào đúng về cơ chế này và thể gãy nó thường tạo nên?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Cơ chế gián tiếp: khi ngã bàn chân, đầu gối đập xuống đất ở tư thế khép, trọng lượng cơ thể dồn từ trên xuống, phản lực dưới ngược lại tạo nên cơ chế cắt làm gãy cổ xương đùi.",
+      "id": "BY602-029",
+      "option_explanations": [
+        "Sai: ngã nghiêng va vùng mấu chuyển là va đập trực tiếp, không phải cơ chế cắt của ca đầu gối đập đất tư thế khép.",
+        "Sai: đập trực tiếp vào mấu chuyển lớn là cơ chế trực tiếp; bệnh nhân này mấu chuyển lớn không va đập.",
+        "Đúng: trọng lượng cơ thể dồn từ trên xuống, phản lực dưới ngược lại tạo cơ chế cắt làm gãy cổ xương đùi.",
+        "Sai: u xương thuộc nguyên nhân bệnh lý; ca này gãy do lực cắt khi đầu gối đập đất ở tư thế khép."
+      ],
+      "options": [
+        "Ngã nghiêng va vùng mấu chuyển, lực truyền qua cổ đùi",
+        "Đập mạnh vùng mấu chuyển lớn, lực truyền qua cổ đùi",
+        "Trọng lượng dồn xuống, phản lực ngược lên cắt cổ đùi",
+        "Bước hụt nhẹ trên nền u xương, cổ đùi yếu sẵn bị gãy"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.1.2",
+      "subtopic": "Cơ chế gián tiếp: bàn chân/gối đập đất tư thế khép, cơ chế cắt (§3.1.2)",
+      "text": "Bệnh nhân ngã, đầu gối đập xuống đất khi đùi đang ở tư thế khép và bị gãy cổ xương đùi, vùng mấu chuyển lớn không va đập. Lực nào đã làm gãy cổ xương đùi?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem nêu ví dụ cơ chế gián tiếp là ngồi lên ghế, trèo lên ô tô, tàu lửa, với bàn chân hoặc đầu gối chịu lực ở tư thế khép tạo cơ chế cắt.",
+      "id": "BY602-030",
+      "option_explanations": [
+        "Sai: ngã từ trên cao đập mấu chuyển lớn xuống nền cứng là ví dụ cơ chế trực tiếp.",
+        "Đúng: trèo lên tàu lửa là ví dụ barem nêu cho cơ chế gián tiếp tạo lực cắt qua cổ đùi.",
+        "Sai: va đập trực tiếp vào vùng mấu chuyển là cơ chế trực tiếp, không phải gián tiếp.",
+        "Sai: gãy trên nền nang xương thuộc nguyên nhân bệnh lý, không phải cơ chế gián tiếp do lực cắt."
+      ],
+      "options": [
+        "Ngã từ trên cao, mấu chuyển lớn đập nền cứng",
+        "Trèo lên tàu lửa, chân khép chịu lực cắt qua cổ",
+        "Ngã nghiêng, vùng mấu chuyển va đập xuống đất",
+        "Bước hụt nhẹ trên nền xương có nang ở cổ đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.1.2",
+      "subtopic": "Ví dụ cơ chế gián tiếp: ngồi ghế, trèo ô tô, tàu lửa (§3.1.2)",
+      "text": "Một bệnh nhân bị gãy cổ xương đùi theo cơ chế gián tiếp với lực cắt qua cổ đùi. Tình huống nào sau đây thuộc cùng cơ chế gián tiếp đó?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Nguyên nhân bệnh lý gồm nang xương, u xương, thưa xương; ổ tiêu xương dạng nang tại cổ đùi khớp với nang xương làm yếu xương nên chỉ chấn thương nhẹ đã gãy.",
+      "id": "BY602-031",
+      "option_explanations": [
+        "Đúng: nang xương tại cổ đùi là nguyên nhân bệnh lý làm yếu xương, chỉ bước hụt nhẹ đã gãy.",
+        "Sai: thưa xương cũng thuộc nguyên nhân bệnh lý, nhưng phim cho thấy ổ tiêu xương khu trú tại cổ đùi chứ không phải thưa xương lan tỏa đầu trên đùi.",
+        "Sai: u xương cũng thuộc nguyên nhân bệnh lý, nhưng ổ tiêu xương khu trú nằm tại cổ đùi, không phải vùng mấu chuyển lớn.",
+        "Sai: ổ tiêu xương nằm tại cổ đùi và là tổn thương khu trú, không phải loãng xương ở vùng liên mấu chuyển."
+      ],
+      "options": [
+        "Nang xương ở cổ xương đùi, làm yếu xương ngay tại chỗ",
+        "Thưa xương ở đầu trên xương đùi, làm yếu xương tại chỗ",
+        "U xương ở vùng mấu chuyển lớn, làm yếu xương tại chỗ",
+        "Loãng xương ở liên mấu chuyển, làm yếu xương tại chỗ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.1.3",
+      "subtopic": "Nguyên nhân bệnh lý: nang xương, u xương, thưa xương (§3.1.3)",
+      "text": "Bệnh nhân đau âm ỉ vùng háng nhiều tháng, chỉ bước hụt nhẹ đã gãy cổ xương đùi; phim chụp thấy ổ tiêu xương tại cổ đùi. Yếu tố bệnh lý nền gây gãy là gì?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Delbet chia gãy cổ xương đùi theo vị trí thành 3 loại: gãy nền cổ, gãy ngang cổ và gãy dưới chỏm.",
+      "id": "BY602-032",
+      "option_explanations": [
+        "Sai: gãy liên mấu chuyển không thuộc phân loại Delbet; bộ ba đúng phải có gãy ngang cổ thay cho liên mấu chuyển.",
+        "Đúng: Delbet chia theo vị trí thành gãy nền cổ, gãy ngang cổ và gãy dưới chỏm.",
+        "Sai: gãy liên mấu chuyển không thuộc phân loại Delbet; bộ ba đúng phải có gãy nền cổ thay cho liên mấu chuyển.",
+        "Sai: gãy liên mấu chuyển là gãy ngoài khớp, không thuộc 3 loại Delbet; loại còn thiếu là gãy dưới chỏm."
+      ],
+      "options": [
+        "Gãy nền cổ, gãy dưới chỏm, gãy liên mấu chuyển",
+        "Gãy nền cổ, gãy ngang cổ và gãy dưới chỏm đùi",
+        "Gãy ngang cổ, gãy dưới chỏm, gãy liên mấu chuyển",
+        "Gãy nền cổ, gãy ngang cổ, gãy liên mấu chuyển"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.1",
+      "subtopic": "Phân loại Delbet theo vị trí: nền cổ, ngang cổ, dưới chỏm (§3.2.1.1)",
+      "text": "Theo phân loại Delbet về vị trí đường gãy cổ xương đùi nội khớp, bộ ba loại gãy nào là đúng?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Đường gãy càng phía trong thì tiên lượng liền xương càng khó; gãy dưới chỏm nằm trong hơn gãy nền cổ nên khó liền hơn.",
+      "id": "BY602-033",
+      "option_explanations": [
+        "Sai: gãy nền cổ nằm phía ngoài hơn gãy ngang cổ nên tiên lượng liền tốt hơn, không phải khó hơn.",
+        "Sai: quan hệ ngược lại; gãy nền cổ nằm phía ngoài hơn nên tiên lượng liền tốt hơn gãy dưới chỏm.",
+        "Sai: gãy ngang cổ nằm phía ngoài hơn gãy dưới chỏm nên tiên lượng liền tốt hơn, không phải khó hơn.",
+        "Đúng: đường gãy càng phía trong tiên lượng liền xương càng khó, nên gãy dưới chỏm khó liền hơn gãy nền cổ."
+      ],
+      "options": [
+        "Gãy nền cổ khó liền xương hơn gãy ngang cổ",
+        "Gãy nền cổ khó liền xương hơn gãy dưới chỏm",
+        "Gãy ngang cổ khó liền xương hơn gãy dưới chỏm",
+        "Gãy dưới chỏm khó liền xương hơn gãy nền cổ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.1",
+      "subtopic": "Đường gãy càng phía trong tiên lượng liền càng khó (§3.2.1.1)",
+      "text": "Hai bệnh nhân cùng tuổi, một người gãy dưới chỏm và một người gãy nền cổ xương đùi. So sánh tiên lượng liền xương giữa hai người, nhận định nào đúng?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Gãy dưới chỏm có đường gãy sát chỏm, mạch máu nuôi dưỡng bị phá huỷ nhiều, dễ gây biến chứng khớp giả và hoại tử chỏm.",
+      "id": "BY602-034",
+      "option_explanations": [
+        "Đúng: gãy dưới chỏm có mạch nuôi bị phá huỷ nhiều, dễ gây khớp giả và hoại tử chỏm.",
+        "Sai: thoái hoá khớp háng là biến chứng tại chỗ muộn nói chung (§6.2), không phải cặp biến chứng barem gắn riêng cho gãy dưới chỏm do mạch nuôi phá huỷ nhiều (§3.2.1.1).",
+        "Sai: tiêu chỏm và can lệch là biến chứng tại chỗ nói chung; barem gắn gãy sát chỏm với khớp giả và hoại tử chỏm.",
+        "Sai: hoại tử chỏm là đúng một biến chứng, nhưng cặp barem gắn với gãy sát chỏm là khớp giả và hoại tử chỏm, không phải can lệch."
+      ],
+      "options": [
+        "Khớp giả cổ đùi và hoại tử chỏm xương đùi",
+        "Khớp giả cổ xương đùi và thoái hoá khớp háng",
+        "Tiêu chỏm xương đùi và can lệch cổ xương đùi",
+        "Hoại tử chỏm xương đùi và can lệch cổ đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.1",
+      "subtopic": "Anschutz gãy dưới chỏm: mạch phá nhiều, khớp giả và hoại tử chỏm (§3.2.1.1)",
+      "text": "Bệnh nhân gãy cổ xương đùi với đường gãy sát chỏm theo phân loại Anschutz. Cặp biến chứng nào bệnh nhân này có nguy cơ cao nhất?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo Anschutz, gãy cổ chính danh là gãy ở điểm yếu của cổ xương đùi và hay xảy ra ở người già.",
+      "id": "BY602-035",
+      "option_explanations": [
+        "Sai: gãy liên mấu chuyển là gãy ngoài khớp ở vùng mấu chuyển, không phải gãy ở điểm yếu của cổ.",
+        "Sai: đường gãy sát chỏm với mạch phá huỷ nhiều là gãy dưới chỏm, và bệnh nhân này gãy ở điểm yếu của cổ.",
+        "Đúng: gãy cổ chính danh xảy ra ở điểm yếu của cổ xương đùi, hay gặp ở người già.",
+        "Sai: gãy dưới chỏm có đường gãy sát chỏm; bệnh nhân này đường gãy ở điểm yếu của cổ."
+      ],
+      "options": [
+        "Gãy liên mấu chuyển, đường gãy sát mấu chuyển lớn",
+        "Gãy nền cổ, đường gãy sát chỏm, mạch phá huỷ nhiều",
+        "Gãy cổ chính danh, ở điểm yếu cổ, hay ở người già",
+        "Gãy dưới chỏm, ở điểm yếu của cổ, hay ở người già"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.1",
+      "subtopic": "Anschutz gãy cổ chính danh ở điểm yếu cổ, hay ở người già (§3.2.1.1)",
+      "text": "Bệnh nhân nữ 78 tuổi gãy cổ xương đùi tại điểm yếu của cổ, đường gãy không sát chỏm và không sát mấu chuyển. Theo Anschutz, đây là thể gãy nào?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Gãy nền cổ có đường gãy sát mấu chuyển, mạch máu nuôi dưỡng ít bị thương tổn nên tiên lượng tốt.",
+      "id": "BY602-036",
+      "option_explanations": [
+        "Sai: mạch phá huỷ nhiều và tiên lượng xấu là đặc điểm gãy dưới chỏm sát chỏm, không phải nền cổ.",
+        "Sai: tiên lượng tốt là đúng, nhưng mạch nuôi ở gãy nền cổ ít bị thương tổn chứ không phá huỷ nhiều.",
+        "Sai: mạch ít tổn thương là đúng, nhưng tiên lượng của gãy nền cổ là tốt, không phải xấu.",
+        "Đúng: gãy nền cổ sát mấu chuyển, mạch nuôi ít tổn thương và tiên lượng tốt."
+      ],
+      "options": [
+        "Mạch nuôi phá huỷ nhiều, tiên lượng liền xấu",
+        "Mạch nuôi phá huỷ nhiều, tiên lượng liền tốt",
+        "Mạch nuôi ít tổn thương, tiên lượng liền xấu",
+        "Mạch nuôi ít tổn thương, tiên lượng liền tốt"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.1",
+      "subtopic": "Anschutz gãy nền cổ: mạch ít tổn thương, tiên lượng tốt (§3.2.1.1)",
+      "text": "Bệnh nhân gãy nền cổ xương đùi với đường gãy sát mấu chuyển theo phân loại Anschutz. Nhận định nào đúng về mạch nuôi và tiên lượng của thể gãy này?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Theo Anschutz, gãy liên mấu chuyển là gãy ngoài khớp, phân biệt với các thể gãy cổ xương đùi nội khớp như dưới chỏm, cổ chính danh và nền cổ.",
+      "id": "BY602-037",
+      "option_explanations": [
+        "Sai: gãy nội khớp với mạch phá huỷ nhiều là đặc điểm gãy dưới chỏm sát chỏm, không phải gãy liên mấu chuyển.",
+        "Sai: mạch nuôi ít tổn thương gần với tiên lượng tốt hơn của gãy ngoài khớp, nhưng gãy liên mấu chuyển là gãy ngoài khớp, không phải nội khớp.",
+        "Sai: gãy ngoài khớp là đúng, nhưng mạch nuôi bị phá huỷ nhiều là đặc điểm gãy dưới chỏm nội khớp, không phải gãy liên mấu chuyển.",
+        "Đúng: gãy liên mấu chuyển là gãy ngoài khớp, mạch nuôi ít bị tổn thương hơn và tiên lượng tốt hơn gãy cổ nội khớp."
+      ],
+      "options": [
+        "Gãy nội khớp, mạch nuôi bị phá huỷ nhiều khi gãy",
+        "Gãy nội khớp, mạch nuôi ít bị tổn thương khi gãy",
+        "Gãy ngoài khớp, mạch nuôi bị phá huỷ nhiều khi gãy",
+        "Gãy ngoài khớp, mạch nuôi ít bị tổn thương khi gãy"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.1",
+      "subtopic": "Gãy liên mấu chuyển là gãy ngoài khớp (§3.2.1.1)",
+      "text": "Phim chụp cho thấy đường gãy đi qua vùng giữa hai mấu chuyển của xương đùi. Điểm phân biệt cơ bản của thể gãy này với gãy cổ xương đùi nội khớp là gì?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Pauwels phân loại dựa trên góc tạo bởi đường gãy và mặt phẳng vuông góc với trục xương đùi, chia thành 3 loại.",
+      "id": "BY602-038",
+      "option_explanations": [
+        "Sai: góc chếch trước của cổ trên bình diện nghiêng là đặc điểm giải phẫu 15-20 độ, không phải góc Pauwels.",
+        "Sai: góc cổ-thân trên bình diện thẳng là góc giải phẫu 125-130 độ, không phải góc Pauwels.",
+        "Sai: góc giữa trục đoạn trung tâm và đoạn ngoại vi là cơ sở phân loại Boehler thành gãy dạng và gãy khép.",
+        "Đúng: Pauwels dựa trên góc tạo bởi đường gãy và mặt phẳng vuông góc với trục xương đùi."
+      ],
+      "options": [
+        "Góc giữa cổ xương đùi và mặt phẳng nghiêng qua lồi cầu đùi",
+        "Góc giữa cổ xương đùi và thân xương đùi ở bình diện thẳng",
+        "Góc giữa trục đoạn gãy trung tâm và đoạn gãy ngoại vi",
+        "Góc giữa đường gãy và mặt phẳng vuông góc với trục đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.2",
+      "subtopic": "Pauwels: góc đường gãy với mặt phẳng vuông góc trục đùi (§3.2.1.2)",
+      "text": "Khi phân loại một ca gãy cổ xương đùi theo Pauwels như barem mô tả, góc được đo để xếp loại là góc nào?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Pauwels I có góc dưới 30 độ, ít gặp và tiên lượng tốt; góc 20 độ thuộc loại này.",
+      "id": "BY602-039",
+      "option_explanations": [
+        "Đúng: góc 20 độ dưới 30 độ là Pauwels I, ít gặp, tiên lượng tốt.",
+        "Sai: Pauwels III có góc trên 50 độ với tiên lượng nặng, không khớp góc 20 độ.",
+        "Sai: Pauwels II có góc 30-50 độ và tiên lượng dè dặt; góc 20 độ chưa tới ngưỡng này.",
+        "Sai: xếp Pauwels I là đúng, nhưng loại này ít gặp với tiên lượng tốt, không phải hay gặp với tiên lượng dè dặt."
+      ],
+      "options": [
+        "Pauwels I, ít gặp, tiên lượng liền xương rất tốt",
+        "Pauwels III, hay gặp, tiên lượng liền xương nặng",
+        "Pauwels II, ít gặp, tiên lượng liền xương dè dặt",
+        "Pauwels I, hay gặp, tiên lượng liền xương dè dặt"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.2",
+      "subtopic": "Pauwels I dưới 30 độ, ít gặp, tiên lượng tốt (§3.2.1.2)",
+      "text": "Bệnh nhân gãy cổ xương đùi, góc Pauwels đo được 20 độ. Phân loại và tiên lượng của ca này theo Pauwels là gì?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Pauwels II có góc 30-50 độ và tiên lượng dè dặt; góc 40 độ thuộc loại này.",
+      "id": "BY602-040",
+      "option_explanations": [
+        "Sai: Pauwels I có góc dưới 30 độ; góc 40 độ đã vượt ngưỡng này.",
+        "Sai: Pauwels III có góc trên 50 độ; góc 40 độ chưa tới ngưỡng này.",
+        "Đúng: góc 40 độ thuộc Pauwels II (30-50 độ), tiên lượng dè dặt.",
+        "Sai: xếp Pauwels II là đúng, nhưng tiên lượng của loại này dè dặt chứ không rất tốt."
+      ],
+      "options": [
+        "Pauwels I, ít gặp và tiên lượng liền tốt",
+        "Pauwels III, tiên lượng nặng, rất khó liền",
+        "Pauwels II, tiên lượng liền xương dè dặt",
+        "Pauwels II, tiên lượng liền xương rất tốt"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.2",
+      "subtopic": "Pauwels II 30-50 độ, tiên lượng dè dặt (§3.2.1.2)",
+      "text": "Bệnh nhân gãy cổ xương đùi, góc Pauwels đo được 40 độ. Khi tư vấn khả năng liền xương, nhận định nào đúng với ca này?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Góc 65 độ lớn hơn 50 độ nên thuộc Pauwels III, barem ghi tiên lượng nặng, rất khó liền; barem cũng nhấn mạnh loại trên 70 độ rất khó liền.",
+      "id": "BY602-041",
+      "option_explanations": [
+        "Sai: tiên lượng tốt là của Pauwels I với góc dưới 30 độ.",
+        "Sai: tiên lượng dè dặt là của Pauwels II với góc 30–50 độ.",
+        "Sai: đầu gãy cắm gắn dễ liền là đặc điểm thể gãy dạng, không phải Pauwels III.",
+        "Đúng: góc trên 50 độ là Pauwels III, tiên lượng nặng, rất khó liền."
+      ],
+      "options": [
+        "Tiên lượng tốt, ổ gãy dễ liền xương",
+        "Tiên lượng dè dặt, ổ gãy liền chậm",
+        "Tiên lượng tốt, đầu gãy cắm gắn nhau",
+        "Tiên lượng nặng, ổ gãy rất khó liền xương"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.2",
+      "subtopic": "Pauwels III trên 50 độ, tiên lượng nặng rất khó liền (§3.2.1.2)",
+      "text": "Bệnh nhân nữ 72 tuổi ngã nghiêng va vào vùng mấu chuyển, đau nhiều khớp háng phải và không nhấc được gót chân khỏi giường. Xquang cho thấy gãy cổ xương đùi, góc tạo bởi đường gãy và mặt phẳng vuông góc với trục xương đùi đo được 65 độ.\nTheo phân loại Pauwels, tiên lượng liền xương của trường hợp này là gì?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Boehler dựa trên góc tạo bởi trục của đoạn gãy trung tâm và đoạn gãy ngoại vi để chia gãy dạng và gãy khép.",
+      "id": "BY602-042",
+      "option_explanations": [
+        "Sai: vị trí đường gãy là cơ sở phân loại theo vị trí của Delbet và Anschutz.",
+        "Sai: góc đường gãy với mặt phẳng vuông góc trục đùi là cơ sở phân loại Pauwels.",
+        "Sai: đường gãy và mức di lệch là cơ sở phân loại Garden.",
+        "Đúng: Boehler xét góc giữa trục đoạn trung tâm và trục đoạn ngoại vi."
+      ],
+      "options": [
+        "Vị trí đường gãy từ sát chỏm đến nền cổ xương",
+        "Góc đường gãy với mặt phẳng vuông góc trục đùi",
+        "Mức di lệch và độ dính của diện gãy hai đoạn",
+        "Góc trục đoạn gãy trung tâm với đoạn ngoại vi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.3",
+      "subtopic": "Boehler dựa trên góc trục đoạn trung tâm và đoạn ngoại vi (§3.2.1.3)",
+      "text": "Trên phim Xquang gãy cổ xương đùi, bác sĩ muốn xếp trường hợp này vào thể gãy dạng hay gãy khép theo phân loại Boehler.\nYếu tố nào trên phim quyết định cách xếp loại đó?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Góc mở lên trên, đầu gãy cắm gắn vào nhau là gãy dạng (coxa valga), chiếm 20% và dễ liền xương.",
+      "id": "BY602-043",
+      "option_explanations": [
+        "Sai: góc mở lên trên là gãy dạng; gãy khép có góc mở xuống dưới.",
+        "Đúng: gãy dạng coxa valga chiếm 20%, góc mở lên trên, cắm gắn dễ liền.",
+        "Sai: gãy khép chiếm 80% nhưng góc mở xuống dưới và không vững, khó liền.",
+        "Sai: 80% là tỉ lệ của gãy khép, không phải gãy dạng."
+      ],
+      "options": [
+        "Gãy khép (coxa vara), chiếm khoảng 20%",
+        "Gãy dạng (coxa valga), chiếm khoảng 20%",
+        "Gãy khép (coxa vara), chiếm khoảng 80%",
+        "Gãy dạng (coxa valga), chiếm khoảng 80%"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.3",
+      "subtopic": "Gãy dạng coxa valga 20%, góc mở lên trên, cắm gắn dễ liền (§3.2.1.3)",
+      "text": "Bệnh nhân nam 68 tuổi ngã đập vùng mấu chuyển lớn xuống nền cứng. Xquang gãy cổ xương đùi cho thấy trục hai đoạn gãy tạo thành góc mở lên trên, các đầu gãy cắm gắn vào nhau.\nNhận định nào đúng về thể gãy này theo phân loại Boehler?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Góc mở xuống dưới là gãy khép (coxa vara), chiếm 80%, là loại gãy không vững, đầu xương dễ tách rời khi tì nén nên khó liền xương.",
+      "id": "BY602-044",
+      "option_explanations": [
+        "Sai: đúng với Pauwels III, nhưng stem hỏi thể gãy theo Boehler và không cho góc Pauwels.",
+        "Sai: đúng với gãy dạng Boehler, nhưng ca này góc mở xuống dưới, không phải mở lên trên.",
+        "Đúng: gãy khép Boehler chiếm 80%, góc mở xuống dưới, không vững và khó liền.",
+        "Sai: đúng với thể dạng cài nhau mục 4.2, khác hình ảnh góc mở xuống dưới của ca này."
+      ],
+      "options": [
+        "Pauwels III góc trên 50 độ, tiên lượng nặng, ổ gãy rất khó liền",
+        "Gãy dạng chiếm 20%, góc mở lên trên, đầu gãy cắm gắn dễ liền",
+        "Gãy khép chiếm 80%, góc mở xuống dưới, không vững và khó liền",
+        "Gãy dạng cài nhau chiếm 30%, lâm sàng nghèo nàn, vẫn nhấc được gót"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.3",
+      "subtopic": "Gãy khép coxa vara 80%, góc mở xuống dưới, không vững khó liền (§3.2.1.3)",
+      "text": "Bệnh nhân nữ 75 tuổi ngã nghiêng, chân phải ngắn và khép, cẳng bàn chân xoay ngoài. Xquang gãy cổ xương đùi cho thấy trục hai đoạn gãy tạo góc mở xuống dưới, hai đầu xương dễ tách rời khi tì nén.\nNhận định nào đúng về thể gãy này theo phân loại Boehler?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Garden căn cứ vào đường gãy và sự di lệch, chia 4 độ, được công nhận phản ánh khá đúng tiên lượng và hướng dẫn điều trị tốt.",
+      "id": "BY602-045",
+      "option_explanations": [
+        "Sai: góc trục hai đoạn gãy là cơ sở phân loại Boehler thành dạng và khép.",
+        "Sai: góc của đường gãy là cơ sở phân loại Pauwels, không phải Garden.",
+        "Đúng: Garden dựa vào đường gãy và di lệch, phản ánh tiên lượng và hướng điều trị.",
+        "Sai: vị trí đường gãy là cơ sở phân loại Delbet và Anschutz, không phải Garden."
+      ],
+      "options": [
+        "Góc trục hai đoạn gãy, thể dạng dễ liền hơn thể gãy khép",
+        "Góc của đường gãy, góc càng lớn tiên lượng liền càng nặng",
+        "Đường gãy và di lệch, phản ánh tiên lượng và hướng điều trị",
+        "Vị trí đường gãy, càng vào trong tiên lượng liền càng khó"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.4",
+      "subtopic": "Garden 4 độ theo đường gãy và di lệch, phản ánh tiên lượng và hướng điều trị (§3.2.1.4)",
+      "text": "Bác sĩ dùng phân loại Garden để đánh giá một trường hợp gãy cổ xương đùi trước khi quyết định hướng xử trí.\nPhân loại này dựa trên yếu tố nào và có giá trị gì?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Garden I là gãy không hoàn toàn, đường gãy không đi qua hết cổ đùi hoặc gãy cài nhau.",
+      "id": "BY602-046",
+      "option_explanations": [
+        "Đúng: đường gãy không qua hết cổ và cài nhau là Garden I.",
+        "Sai: Garden II là gãy hoàn toàn qua hết cổ nhưng không di lệch.",
+        "Sai: Garden III đã di lệch nhiều, dù diện gãy còn dính vào nhau.",
+        "Sai: Garden IV di lệch toàn phần, chỏm quay tự do."
+      ],
+      "options": [
+        "Garden I",
+        "Garden II",
+        "Garden III",
+        "Garden IV"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.4",
+      "subtopic": "Garden I gãy không hoàn toàn hoặc cài nhau (§3.2.1.4)",
+      "text": "Bệnh nhân nữ 66 tuổi đau háng mơ hồ sau ngã, vẫn nhấc được gót chân khỏi giường. Xquang cho thấy đường gãy chưa đi qua hết cổ xương đùi, hai đoạn gãy cài vào nhau.\nTrường hợp này thuộc độ nào theo phân loại Garden?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Garden II là gãy hoàn toàn, đường gãy đi qua hết cổ đùi, gãy canca, nhưng không di lệch.",
+      "id": "BY602-047",
+      "option_explanations": [
+        "Sai: Garden I là gãy không hoàn toàn hoặc gãy cài nhau.",
+        "Đúng: gãy hoàn toàn qua hết cổ, gãy canca, không di lệch là Garden II.",
+        "Sai: Garden III đã di lệch nhiều, dù diện gãy còn dính.",
+        "Sai: Garden IV di lệch toàn phần, chỏm không còn dính vào cổ."
+      ],
+      "options": [
+        "Garden I",
+        "Garden II",
+        "Garden III",
+        "Garden IV"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.4",
+      "subtopic": "Garden II gãy hoàn toàn không di lệch, gãy canca (§3.2.1.4)",
+      "text": "Bệnh nhân nam 70 tuổi đau khớp háng sau ngã nghiêng. Xquang cho thấy đường gãy đi qua hết cổ xương đùi, gồm cả vùng canca, nhưng hai đoạn gãy vẫn giữ nguyên vị trí, không lệch nhau.\nTrường hợp này thuộc độ nào theo phân loại Garden?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Garden III là gãy di lệch nhiều nhưng diện gãy còn dính vào nhau, chưa di lệch toàn phần.",
+      "id": "BY602-048",
+      "option_explanations": [
+        "Sai: Garden I là gãy không hoàn toàn hoặc cài nhau, chưa di lệch nhiều.",
+        "Sai: Garden II gãy hoàn toàn nhưng không di lệch.",
+        "Đúng: di lệch nhiều mà diện gãy còn dính là Garden III.",
+        "Sai: Garden IV di lệch toàn phần, chỏm tách hẳn và quay tự do."
+      ],
+      "options": [
+        "Garden I",
+        "Garden II",
+        "Garden III",
+        "Garden IV"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.4",
+      "subtopic": "Garden III di lệch nhiều nhưng diện gãy còn dính (§3.2.1.4)",
+      "text": "Bệnh nhân nữ 78 tuổi ngã va vùng mấu chuyển, chân trái ngắn, khép và xoay ngoài. Xquang gãy cổ xương đùi cho thấy hai đoạn gãy lệch nhau rõ, nhưng một phần diện gãy vẫn còn tiếp xúc và dính với nhau, chỏm chưa tách hẳn khỏi cổ.\nTrường hợp này thuộc độ nào theo phân loại Garden?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Garden IV là gãy và di lệch toàn phần, chỏm không còn dính vào cổ và chỏm quay tự do.",
+      "id": "BY602-049",
+      "option_explanations": [
+        "Sai: Garden I là gãy không hoàn toàn hoặc gãy cài nhau.",
+        "Sai: Garden II là gãy hoàn toàn nhưng không di lệch.",
+        "Sai: Garden III di lệch nhiều nhưng diện gãy còn dính vào nhau.",
+        "Đúng: di lệch toàn phần, chỏm quay tự do là Garden IV."
+      ],
+      "options": [
+        "Garden I",
+        "Garden II",
+        "Garden III",
+        "Garden IV"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §3.2.1.4",
+      "subtopic": "Garden IV di lệch toàn phần, chỏm quay tự do (§3.2.1.4)",
+      "text": "Bệnh nhân nữ 80 tuổi ngã nghiêng, mất cơ năng khớp háng hoàn toàn. Xquang gãy cổ xương đùi cho thấy chỏm tách hẳn khỏi cổ, không còn điểm dính nào và xoay tự do trong ổ cối.\nTrường hợp này thuộc độ nào theo phân loại Garden?",
+      "topic": "Nguyên nhân và phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Mục 4.1 ghi thể gãy cổ chính danh, gãy khép, hai đoạn không cài nhau hay gặp, chiếm 70%.",
+      "id": "BY602-050",
+      "option_explanations": [
+        "Sai: 30% là tỉ lệ thể gãy dạng cài nhau ở mục 4.2.",
+        "Sai: 80% là tỉ lệ gãy khép theo Boehler ở mục 3.2.1.3, khác mốc mục 4.1.",
+        "Đúng: mục 4.1 ghi thể khép không cài hay gặp, chiếm 70%.",
+        "Sai: 10% là tỉ lệ thể dạng cài tách ra thành gãy khép ở mục 4.2.1."
+      ],
+      "options": [
+        "Chiếm khoảng 30% các trường hợp gãy cổ đùi",
+        "Chiếm khoảng 80% các trường hợp gãy cổ đùi",
+        "Chiếm khoảng 70% các trường hợp gãy cổ đùi",
+        "Chiếm khoảng 10% các trường hợp gãy cổ đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1",
+      "subtopic": "Gãy cổ chính danh khép không cài hay gặp 70% theo mục 4.1 (§4.1)",
+      "text": "Theo mục 4.1 của barem, thể gãy cổ chính danh, gãy khép, hai đoạn gãy không cài nhau là loại gãy hay gặp.\nTỉ lệ của thể gãy này theo mục 4.1 là bao nhiêu?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Thể khép không cài có đau nhiều khớp háng sau chấn thương, đau chói khi gắng cử động khớp háng.",
+      "id": "BY602-051",
+      "option_explanations": [
+        "Sai: đau mơ hồ và vẫn nhấc được gót là của thể gãy dạng cài nhau.",
+        "Đúng: đau nhiều khớp háng, đau chói khi gắng cử động khớp háng.",
+        "Sai: ấn Scarpa đau nhẹ, gõ dồn đau chói là của thể gãy dạng cài nhau.",
+        "Sai: sưng to và bầm tím lan rộng là mô tả thể khép ở mục 4.3, không phải mục 4.1.1."
+      ],
+      "options": [
+        "Đau háng mơ hồ khó xác định vị trí, vẫn nhấc được gót chân",
+        "Đau nhiều khớp háng, đau chói khi gắng cử động khớp háng",
+        "Ấn Scarpa đau nhẹ, gõ dồn gót chân đau chói ở khớp háng",
+        "Gốc đùi sưng to, bầm tím lan rộng, ấn cổ đùi đau nhiều"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Đau nhiều khớp háng, đau chói khi cử động ở thể khép không cài (§4.1.1)",
+      "text": "Bệnh nhân nữ 73 tuổi ngã nghiêng va vùng mấu chuyển, được chẩn đoán gãy cổ chính danh thể khép, hai đoạn gãy không cài nhau.\nTriệu chứng cơ năng nào phù hợp với thể gãy này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Ở thể khép không cài, va chạm, lay động đến chậu hông, đùi, mấu chuyển lớn, cẳng, gót chân đều gây đau khớp háng.",
+      "id": "BY602-052",
+      "option_explanations": [
+        "Đúng: lay động chậu, đùi, mấu lớn, cẳng hay gót đều gây đau khớp háng.",
+        "Sai: gõ dồn gối hoặc gót đau chói háng là dấu hiệu của thể gãy dạng cài nhau.",
+        "Sai: sưng to và bầm tím lan rộng là mô tả thể khép ở mục 4.3, không phải mục 4.1.1.",
+        "Sai: không biến dạng và ấn Scarpa đau nhẹ là của thể gãy dạng cài nhau."
+      ],
+      "options": [
+        "Lay chậu, đùi, mấu lớn, cẳng, gót đều gây đau khớp háng",
+        "Gõ dồn vào gối, gõ dồn vào gót đều gây đau chói khớp háng",
+        "Gốc đùi sưng to, bầm tím lan rộng, ấn cổ đùi đau nhiều",
+        "Không ngắn, không khép, không xoay ngoài, ấn Scarpa đau nhẹ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Lay động chậu, đùi, mấu lớn, cẳng, gót đều gây đau háng (§4.1.1)",
+      "text": "Bệnh nhân nam 71 tuổi gãy cổ chính danh thể khép, hai đoạn gãy không cài nhau, đang nằm bất động trên giường bệnh.\nKhi thăm khám nhẹ nhàng, nhận định nào đúng về đáp ứng đau của bệnh nhân?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Thể khép không cài mất cơ năng khớp háng hoàn toàn, bệnh nhân không nhấc gót chân lên khỏi mặt giường được.",
+      "id": "BY602-053",
+      "option_explanations": [
+        "Đúng: mất cơ năng hoàn toàn, không nhấc gót khỏi giường được.",
+        "Sai: vẫn nhấc được gót là dấu hiệu của thể gãy dạng cài nhau.",
+        "Sai: vẫn đứng và gắng đi được gặp ở một số ca gãy dạng cài nhau.",
+        "Sai: ở thể khép không cài, bệnh nhân không nhấc được gót khỏi giường."
+      ],
+      "options": [
+        "Không nhấc được gót chân lên khỏi mặt giường",
+        "Vẫn nhấc được gót chân lên khỏi mặt giường",
+        "Vẫn đứng dậy và gắng đi lại được dù đau háng",
+        "Không đứng được nhưng vẫn nhấc gót khỏi giường"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Mất cơ năng hoàn toàn, không nhấc gót khỏi giường (§4.1.1)",
+      "text": "Bệnh nhân nữ 76 tuổi ngã nghiêng, chân phải ngắn, khép, xoay ngoài, đau nhiều khớp háng. Bác sĩ yêu cầu bệnh nhân tự nhấc chân phải lên khỏi mặt giường.\nKết quả nào dự kiến ở thể gãy cổ chính danh khép, không cài nhau?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Thể khép không cài có sưng nề vùng tam giác Scarpa, ấn tam giác Scarpa có điểm đau chói.",
+      "id": "BY602-054",
+      "option_explanations": [
+        "Đúng: sưng nề tam giác Scarpa, ấn có điểm đau chói theo mục 4.1.1.",
+        "Sai: đau mơ hồ, vẫn nhấc gót và ấn Scarpa đau nhẹ là thể gãy dạng cài nhau.",
+        "Sai: không biến dạng và ấn Scarpa đau nhẹ là của thể gãy dạng cài nhau.",
+        "Sai: sưng to kèm bầm tím lan rộng là mô tả thể khép ở mục 4.3, không phải mục 4.1.1."
+      ],
+      "options": [
+        "Sưng nề tam giác Scarpa, ấn vào có điểm đau chói rõ rệt",
+        "Đau háng mơ hồ, vẫn nhấc được gót, ấn Scarpa chỉ đau nhẹ",
+        "Không ngắn, không khép, không xoay ngoài, ấn Scarpa đau nhẹ",
+        "Gốc đùi sưng to, bầm tím lan rộng ra quanh tam giác Scarpa"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Sưng nề và ấn đau chói tam giác Scarpa (§4.1.1)",
+      "text": "Theo mục 4.1.1 của barem, bệnh nhân nam 69 tuổi gãy cổ chính danh thể khép, hai đoạn gãy không cài nhau. Bác sĩ khám vùng bẹn và gốc đùi bên tổn thương.\nDấu hiệu thực thể nào phù hợp với thể gãy này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Biến dạng điển hình của thể khép không cài là chân ngắn, đùi khép, cẳng bàn chân xoay ngoài nhưng không đổ sát mặt giường.",
+      "id": "BY602-055",
+      "option_explanations": [
+        "Sai: barem nhấn mạnh xoay ngoài nhưng không đổ sát mặt giường.",
+        "Sai: cẳng bàn chân xoay ngoài, không phải xoay trong.",
+        "Đúng: cẳng bàn chân xoay ngoài nhưng không đổ sát mặt giường.",
+        "Sai: cả hướng xoay trong và đổ sát giường đều không khớp biến dạng điển hình."
+      ],
+      "options": [
+        "Xoay ngoài và đổ sát hẳn xuống mặt giường",
+        "Xoay trong nhưng không đổ sát mặt giường",
+        "Xoay ngoài nhưng không đổ sát mặt giường",
+        "Xoay trong và đổ sát hẳn xuống mặt giường"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Biến dạng ngắn, khép, xoay ngoài không đổ sát giường (§4.1.1)",
+      "text": "Bệnh nhân nữ 74 tuổi nằm trên giường sau ngã nghiêng, chân trái ngắn hơn bên lành và đùi khép, được chẩn đoán gãy cổ chính danh thể khép không cài nhau.\nTư thế cẳng bàn chân nào phù hợp với biến dạng điển hình của thể gãy này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Mấu chuyển lớn bị kéo lên trên làm tam giác Bryant thay đổi so với bên lành, mấu lớn lên cao so với đường Nélaton-Roser và đỉnh mấu lớn nằm trên đường Peter.",
+      "id": "BY602-056",
+      "option_explanations": [
+        "Đúng: Bryant thay đổi, mấu lớn trên Nélaton-Roser, đỉnh trên Peter, không bầm tím.",
+        "Sai: đỉnh mấu lớn nằm trên đường Peter và mục 4.1.1 ghi không có bầm tím.",
+        "Sai: mấu lớn lên cao trên đường Nélaton-Roser và mục 4.1.1 ghi không có bầm tím.",
+        "Sai: tam giác Bryant thay đổi so với bên lành và mục 4.1.1 ghi không có bầm tím."
+      ],
+      "options": [
+        "Bryant thay đổi, mấu lớn trên Nélaton-Roser, đỉnh trên Peter, không có bầm tím",
+        "Bryant thay đổi, mấu lớn trên Nélaton-Roser, đỉnh dưới Peter, bầm tím lan rộng",
+        "Bryant thay đổi, mấu lớn dưới Nélaton-Roser, đỉnh trên Peter, bầm tím lan rộng",
+        "Bryant không đổi, mấu lớn trên Nélaton-Roser, đỉnh trên Peter, bầm tím lan rộng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Mấu lớn kéo lên: Bryant thay đổi, trên Nélaton-Roser, đỉnh trên đường Peter (§4.1.1)",
+      "text": "Bệnh nhân nữ 77 tuổi gãy cổ chính danh thể khép không cài nhau, chân ngắn và khép, mấu chuyển lớn bị kéo lên trên so với bên lành.\nTổ hợp dấu hiệu nào đúng khi khám mốc mấu chuyển lớn ở bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Tràn dịch khớp gối là triệu chứng phụ nhưng thường có ở thể khép không cài và gặp sau 1–2 ngày.",
+      "id": "BY602-057",
+      "option_explanations": [
+        "Sai: tràn dịch khớp gối được ghi trong lâm sàng thể khép không cài, không phải dấu hiệu đặc hiệu thể dạng cài.",
+        "Sai: biến chứng muộn tại chỗ gồm tiêu chỏm, khớp giả, thoái hoá, can lệch, vôi quanh khớp.",
+        "Sai: đây chỉ là triệu chứng phụ, không phải triệu chứng chính để chẩn đoán.",
+        "Đúng: tràn dịch khớp gối là triệu chứng phụ, thường gặp sau 1–2 ngày."
+      ],
+      "options": [
+        "Dấu hiệu đặc hiệu của thể gãy dạng cài nhau",
+        "Biến chứng muộn tại chỗ của gãy cổ xương đùi",
+        "Triệu chứng chính để chẩn đoán gãy cổ đùi",
+        "Triệu chứng phụ, thường gặp sau 1–2 ngày"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Tràn dịch khớp gối là triệu chứng phụ, sau 1–2 ngày (§4.1.1)",
+      "text": "Bệnh nhân nam 72 tuổi gãy cổ chính danh thể khép không cài nhau. Sau chấn thương 2 ngày, khám thấy khớp gối cùng bên có tràn dịch, gối không bị chấn thương trực tiếp.\nNhận định nào đúng về dấu hiệu tràn dịch khớp gối này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Mục 4.1.1 ghi thể gãy cổ chính danh khép không cài không có dấu hiệu bầm tím; lưu ý mục 4.3 của barem lại ghi bầm tím lan rộng, nên câu này gắn mốc mục 4.1.1.",
+      "id": "BY602-058",
+      "option_explanations": [
+        "Sai: bầm tím lan rộng là mô tả ở mục 4.3, trái với mốc mục 4.1.1 của câu hỏi.",
+        "Sai: mục 4.1.1 ghi không có bầm tím, không ghi bầm tím khu trú ở Scarpa.",
+        "Đúng: mục 4.1.1 ghi không có dấu hiệu bầm tím, sưng nề Scarpa, ấn đau chói.",
+        "Sai: ấn Scarpa đau nhẹ và gõ dồn đau chói là của thể gãy dạng cài nhau."
+      ],
+      "options": [
+        "Bầm tím lan rộng, gốc đùi sưng to, ấn cổ đùi đau nhiều",
+        "Không bầm tím lan rộng, chỉ khu trú Scarpa, ấn đau nhẹ",
+        "Không có bầm tím, sưng nề Scarpa, ấn vào đau chói rõ",
+        "Không sưng nề Scarpa, ấn đau nhẹ, gõ dồn gót đau chói"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.1",
+      "subtopic": "Không bầm tím ở thể khép không cài theo mục 4.1.1 (§4.1.1)",
+      "text": "Theo mục 4.1.1 của barem, bệnh nhân nữ 75 tuổi gãy cổ chính danh thể khép, hai đoạn gãy không cài nhau, có sưng nề tam giác Scarpa và biến dạng ngắn, khép, xoay ngoài.\nDấu hiệu nào trên da vùng háng phù hợp với mô tả của mục 4.1.1?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Ở thể khép không cài, Xquang cho thấy góc cổ thân thay đổi, thường từ 90–100 độ, giảm so với góc bình thường 125–130 độ.",
+      "id": "BY602-059",
+      "option_explanations": [
+        "Sai: barem ghi góc cổ thân thường 90–100 độ, không phải 70–80 độ.",
+        "Đúng: góc cổ thân thay đổi, thường từ 90–100 độ.",
+        "Sai: 110–120 độ không phải khoảng barem ghi cho thể khép không cài.",
+        "Sai: 125–130 độ là góc cổ thân bình thường trên bình diện thẳng."
+      ],
+      "options": [
+        "70–80 độ",
+        "90–100 độ",
+        "110–120 độ",
+        "125–130 độ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.2",
+      "subtopic": "Xquang thể khép không cài: góc cổ thân 90–100 độ (§4.1.2)",
+      "text": "Bệnh nhân nữ 79 tuổi gãy cổ chính danh thể khép, hai đoạn gãy không cài nhau. Trên phim Xquang, góc cổ thân xương đùi bên gãy thay đổi rõ so với góc bình thường 125–130 độ.\nGóc cổ thân trên phim thường nằm trong khoảng nào?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Xquang thể khép không cài có vòng cung cổ bịt bị gián đoạn, kèm góc cổ thân 90–100 độ, mấu lớn kéo lên và xoay ngoài bị che lấp, hai đoạn gãy không cài nhau.",
+      "id": "BY602-060",
+      "option_explanations": [
+        "Sai: vết đậm vùng cài nhau là dấu hiệu Xquang của thể gãy dạng cài nhau.",
+        "Đúng: vòng cung cổ bịt bị gián đoạn ở thể khép không cài.",
+        "Sai: vòng cung cổ bịt bị gián đoạn, không còn liên tục nguyên vẹn.",
+        "Sai: thay đổi cấu trúc bè hệ quạt là dấu hiệu Xquang của thể gãy dạng cài nhau."
+      ],
+      "options": [
+        "Vết đậm ở vùng cổ xương đùi cài vào nhau",
+        "Vòng cung cổ bịt bị gián đoạn, mất liên tục rõ",
+        "Vòng cung cổ bịt còn liên tục và nguyên vẹn",
+        "Cấu trúc bè xương hệ quạt thay đổi rõ rệt"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.2",
+      "subtopic": "Xquang thể khép không cài: vòng cung cổ bịt gián đoạn (§4.1.2)",
+      "text": "Bệnh nhân nam 74 tuổi gãy cổ chính danh thể khép, hai đoạn gãy không cài nhau. Xquang cho thấy góc cổ thân giảm còn khoảng 95 độ, mấu chuyển lớn bị kéo lên trên và xoay ngoài nên bị che lấp.\nDấu hiệu Xquang nào nữa phù hợp với thể gãy này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Thể cổ chính danh gãy khép, hai đoạn không cài nhau có Xquang: góc cổ thân 90-100 độ, vòng cung cổ bịt gián đoạn, mấu chuyển lớn bị kéo lên trên và xoay ngoài nên bị che lấp, hai đoạn gãy không cài nhau (mục 4.1.2).",
+      "id": "BY602-061",
+      "option_explanations": [
+        "Đúng: mấu chuyển lớn kéo lên, xoay ngoài bị che lấp và hai đoạn không cài là dấu hiệu Xquang của thể khép không cài ở mục 4.1.2.",
+        "Sai: thay đổi cấu trúc bè hệ quạt là dấu hiệu Xquang của thể gãy dạng cài nhau ở mục 4.2.2.",
+        "Sai: hai đoạn cài chặt là thể gãy dạng cài nhau, trái với mất cơ năng hoàn toàn và biến dạng khép của bệnh nhân này.",
+        "Sai: góc mở lên trên ra ngoài kèm vết đậm vùng cài là Xquang của thể gãy dạng cài nhau ở mục 4.2.2."
+      ],
+      "options": [
+        "Mấu chuyển lớn kéo lên bị che lấp, hai đoạn không cài",
+        "Cấu trúc bè hệ quạt thay đổi, góc gãy mở ra phía ngoài",
+        "Mấu chuyển lớn hạ thấp rõ nét, hai đoạn gãy cài chặt",
+        "Góc gãy mở lên trên ra ngoài, vết đậm ở vùng cài nhau"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.2",
+      "subtopic": "Xquang gãy khép không cài: mấu lớn kéo lên bị che lấp, hai đoạn không cài (mục 4.1.2)",
+      "text": "Bệnh nhân nữ 72 tuổi ngã nghiêng va vùng mấu chuyển, đau nhiều khớp háng, không nhấc được gót khỏi giường, chân ngắn, đùi khép, cẳng bàn chân xoay ngoài. Xquang khớp háng thấy góc cổ thân khoảng 95 độ và vòng cung cổ bịt gián đoạn.\nDấu hiệu Xquang nào còn lại phù hợp với thể gãy này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem mục 4.1.2 ghi rõ: CT scanner để đánh giá mức độ loãng xương. Các dấu hiệu di lệch, đường gãy và tình trạng cài nhau được mô tả trên Xquang thường quy.",
+      "id": "BY602-062",
+      "option_explanations": [
+        "Sai: mức độ di lệch hai đoạn gãy được đọc trên Xquang khớp háng, không phải mục đích CT scanner nêu trong barem.",
+        "Sai: hướng đường gãy qua cổ xương đùi là thông tin của Xquang và phân loại theo hướng đường gãy.",
+        "Đúng: barem mục 4.1.2 nêu CT scanner để đánh giá mức độ loãng xương.",
+        "Sai: tình trạng cài nhau của hai đoạn gãy là dấu hiệu Xquang phân biệt thể cài và thể không cài."
+      ],
+      "options": [
+        "Mức độ di lệch của hai đoạn gãy xương",
+        "Hướng của đường gãy qua cổ xương đùi",
+        "Mức độ loãng xương của bệnh nhân này",
+        "Tình trạng cài nhau của hai đoạn gãy"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.1.2",
+      "subtopic": "CT scanner đánh giá mức độ loãng xương (mục 4.1.2)",
+      "text": "Trong phần Xquang của thể gãy khép không cài ở mục 4.1.2, barem nêu thêm CT scanner bên cạnh các dấu hiệu trên phim chụp khớp háng.\nTheo barem, CT scanner ở đây được dùng để đánh giá điều gì?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem mục 4.2 ghi thể gãy dạng, hai đoạn cài nhau ít gặp, chiếm 30%, lâm sàng nghèo nàn. Đây là mốc của mục 4.2, cần phân biệt với các tỉ lệ ở các mục phân loại khác.",
+      "id": "BY602-063",
+      "option_explanations": [
+        "Sai: 20% là tỉ lệ gãy dạng theo phân loại di lệch ở mục 3.2.1.3, không phải mốc mục 4.2 được hỏi.",
+        "Đúng: mục 4.2 ghi thể gãy dạng cài nhau ít gặp, chiếm 30%.",
+        "Sai: 70% là tỉ lệ thể gãy khép không cài hay gặp ở mục 4.1.",
+        "Sai: 10% là tỉ lệ thể dạng cài tiến triển thành gãy khép khi hai đoạn cài tách ra ở mục 4.2.1."
+      ],
+      "options": [
+        "Chiếm khoảng 20% các trường hợp gãy",
+        "Chiếm khoảng 30% các trường hợp gãy",
+        "Chiếm khoảng 70% các trường hợp gãy",
+        "Chiếm khoảng 10% các trường hợp gãy"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2",
+      "subtopic": "Gãy dạng cài ít gặp 30% theo mốc mục 4.2, lâm sàng nghèo nàn (mục 4.2)",
+      "text": "Theo mốc phân loại ở mục 4.2 của barem, thể gãy cổ chính danh gãy dạng, hai đoạn gãy cài nhau là thể ít gặp và triệu chứng lâm sàng nói chung nghèo nàn.\nThể gãy này chiếm khoảng bao nhiêu phần trăm các trường hợp?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Đau khớp háng mơ hồ, khó xác định vị trí và vẫn làm được các động tác khớp háng là cơ năng của thể gãy dạng, hai đoạn cài nhau ở mục 4.2.1, trái với đau nhiều, đau chói và mất cơ năng hoàn toàn của thể khép không cài.",
+      "id": "BY602-064",
+      "option_explanations": [
+        "Sai: barem ghép thể khép với hai đoạn không cài ở mục 4.1; tổ hợp khép cài nhau không giải thích cơ năng còn giữ được này.",
+        "Sai: thể khép không cài đau nhiều, đau chói khi cử động và mất cơ năng hoàn toàn, không nhấc được gót ở mục 4.1.1.",
+        "Đúng: đau mơ hồ khó xác định vị trí, còn cử động khớp háng và nhấc gót được là cơ năng của thể dạng cài nhau ở mục 4.2.1.",
+        "Sai: barem ghép thể dạng với hai đoạn cài nhau ở mục 4.2; tổ hợp dạng không cài không giải thích đau mơ hồ còn cử động được này."
+      ],
+      "options": [
+        "Thể khép, hai đoạn gãy cài vào nhau",
+        "Thể khép, hai đoạn gãy không cài nhau",
+        "Thể dạng, hai đoạn gãy cài vào nhau",
+        "Thể dạng, hai đoạn gãy không cài nhau"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2.1",
+      "subtopic": "Đau háng mơ hồ khó xác định vị trí ở gãy dạng cài (mục 4.2.1)",
+      "text": "Bệnh nhân nam 68 tuổi sau tai nạn đau vùng khớp háng nhưng đau rất mơ hồ, khó xác định vị trí cụ thể. Các động tác khớp háng vẫn làm được, bệnh nhân vẫn nhấc được gót chân lên khỏi mặt giường.\nThể gãy nào phù hợp nhất với biểu hiện này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Ở thể gãy dạng cài nhau, bệnh nhân vẫn nhấc được gót khỏi giường, có trường hợp vẫn đứng và gắng đi được tuy đau khớp háng (mục 4.2.1), nên không được loại trừ gãy cổ xương đùi mà phải chụp Xquang khớp háng.",
+      "id": "BY602-065",
+      "option_explanations": [
+        "Sai: nghi dạng cài nhau là đúng hướng, nhưng CT scanner trong barem mục 4.1.2 để đánh giá mức độ loãng xương, không thay Xquang thẳng nghiêng xác định cài nhau ở mục 4.2.2.",
+        "Sai: thể khép không cài mất cơ năng hoàn toàn ở mục 4.1.1 và CT scanner chỉ được nêu để đánh giá loãng xương ở mục 4.1.2.",
+        "Sai: còn nhấc gót, đứng gắng đi được trái với mất cơ năng hoàn toàn của thể khép không cài ở mục 4.1.1, dù chụp Xquang là hướng kiểm tra đúng.",
+        "Đúng: còn nhấc gót, đứng gắng đi được kèm đau khớp háng gợi ý thể dạng cài nhau ở mục 4.2.1 và cần chụp Xquang khớp háng thẳng nghiêng ở mục 4.2.2."
+      ],
+      "options": [
+        "Nghi gãy dạng cài nhau, chụp CT scanner đánh giá loãng xương",
+        "Nghi gãy khép không cài, chụp CT scanner đánh giá loãng xương",
+        "Nghi gãy khép không cài, chụp Xquang khớp háng thẳng nghiêng",
+        "Nghi gãy dạng cài nhau, chụp Xquang khớp háng thẳng nghiêng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2.1",
+      "subtopic": "Vẫn nhấc gót, có khi đứng và gắng đi được ở gãy dạng cài (mục 4.2.1)",
+      "text": "Bệnh nhân nữ 65 tuổi ngã đập vùng háng, đau khớp háng mơ hồ. Khám thấy bệnh nhân vẫn nhấc được gót chân lên khỏi mặt giường, thậm chí đứng và gắng đi được tuy còn đau ở khớp háng.\nNhận định và xử trí nào đúng nhất ở bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Thực thể của thể gãy dạng cài nhau ở mục 4.2.1: gõ dồn vào gối hoặc gót chân đau chói ở khớp háng và ấn đau nhẹ tam giác Scarpa, trong khi cơ năng còn giữ được.",
+      "id": "BY602-066",
+      "option_explanations": [
+        "Đúng: gõ dồn vào gối hoặc gót chân đau chói ở khớp háng kèm ấn tam giác Scarpa đau nhẹ là thực thể của thể dạng cài nhau ở mục 4.2.1.",
+        "Sai: ấn Scarpa đau chói kèm sưng nề là thực thể của thể khép không cài ở mục 4.1.1, nhưng bệnh nhân còn nhấc gót được và ấn Scarpa chỉ đau nhẹ.",
+        "Sai: thể dạng cài nhau ấn tam giác Scarpa đau nhẹ, không đau chói, theo mục 4.2.1.",
+        "Sai: thể khép không cài ấn tam giác Scarpa đau chói và mất cơ năng hoàn toàn ở mục 4.1.1, không đau nhẹ còn nhấc gót được."
+      ],
+      "options": [
+        "Thể dạng cài nhau, ấn tam giác Scarpa đau nhẹ",
+        "Thể khép không cài, ấn tam giác Scarpa đau chói",
+        "Thể dạng cài nhau, ấn tam giác Scarpa đau chói",
+        "Thể khép không cài, ấn tam giác Scarpa đau nhẹ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2.1",
+      "subtopic": "Gõ dồn gối hoặc gót đau chói háng, ấn Scarpa đau nhẹ ở gãy dạng cài (mục 4.2.1)",
+      "text": "Bệnh nhân nam 70 tuổi đau khớp háng mơ hồ sau ngã, vẫn nhấc được gót khỏi giường. Gõ dồn vào gối hoặc gót chân thì bệnh nhân đau chói ở khớp háng, ấn tam giác Scarpa chỉ đau nhẹ.\nTổ hợp dấu hiệu thực thể này gợi ý điều gì?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Thể gãy dạng cài nhau ở mục 4.2.1 không bị ngắn chi, đùi không khép, cẳng bàn chân không xoay ngoài, khác hẳn biến dạng điển hình của thể khép không cài.",
+      "id": "BY602-067",
+      "option_explanations": [
+        "Sai: ngắn chi không thuộc thể dạng cài nhau, và xoay trong không phải biến dạng barem mô tả cho thể này.",
+        "Sai: đùi khép và bàn chân xoay ngoài thuộc biến dạng của thể khép, không có ở thể dạng cài nhau.",
+        "Sai: ngắn chi, đùi khép, cẳng bàn chân xoay ngoài là biến dạng điển hình của thể khép không cài ở mục 4.1.1.",
+        "Đúng: mục 4.2.1 ghi thể dạng cài nhau không ngắn chi, đùi không khép, cẳng bàn chân không xoay ngoài."
+      ],
+      "options": [
+        "Chân ngắn lại, đùi dạng ra, bàn chân xoay vào trong",
+        "Chân không ngắn, đùi khép vào, bàn chân xoay ngoài",
+        "Chân ngắn lại, đùi khép vào, bàn chân xoay ngoài",
+        "Chân không ngắn, đùi không khép, bàn chân không xoay"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2.1",
+      "subtopic": "Không ngắn chi, không khép, không xoay ngoài ở gãy dạng cài (mục 4.2.1)",
+      "text": "Bệnh nhân nữ 66 tuổi đau khớp háng mơ hồ sau ngã, vẫn nhấc được gót khỏi giường, gõ dồn gót chân đau chói ở khớp háng. Bác sĩ khám biến dạng chi để phân biệt thể gãy.\nKhám biến dạng chi nào phù hợp với thể gãy của bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Barem mục 4.2.1 ghi thể gãy dạng cài nhau có thể tiến triển thành gãy khép với tỉ lệ 10% do hai đoạn gãy cài nhau tách ra, lúc đó lâm sàng có đầy đủ triệu chứng điển hình của gãy khép.",
+      "id": "BY602-068",
+      "option_explanations": [
+        "Đúng: mục 4.2.1 ghi tỉ lệ tiến triển thành gãy khép là 10% khi hai đoạn cài tách ra.",
+        "Sai: 20% là tỉ lệ gãy dạng theo phân loại di lệch ở mục 3.2.1.3.",
+        "Sai: 30% là tỉ lệ thể gãy dạng cài nhau ít gặp theo mốc mục 4.2.",
+        "Sai: 70% là tỉ lệ thể gãy khép không cài hay gặp ở mục 4.1."
+      ],
+      "options": [
+        "Xảy ra ở khoảng 10% trường hợp thể này",
+        "Xảy ra ở khoảng 20% trường hợp thể này",
+        "Xảy ra ở khoảng 30% trường hợp thể này",
+        "Xảy ra ở khoảng 70% trường hợp thể này"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2.1",
+      "subtopic": "Gãy dạng cài tiến triển thành gãy khép 10% khi hai đoạn cài tách ra (mục 4.2.1)",
+      "text": "Bệnh nhân nam 71 tuổi gãy cổ xương đùi thể dạng cài nhau, lâm sàng nghèo nàn, vẫn nhấc được gót khỏi giường. Bác sĩ cảnh báo bệnh nhân về nguy cơ hai đoạn gãy cài nhau tách ra làm bệnh cảnh chuyển thành gãy khép với đầy đủ triệu chứng điển hình.\nTheo barem, biến cố này xảy ra ở khoảng bao nhiêu phần trăm trường hợp?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Xquang thể gãy dạng cài nhau ở mục 4.2.2: hai đoạn gãy cài nhau tạo thành góc mở lên trên và ra ngoài, có một vết đậm ở vùng cổ xương đùi cài nhau.",
+      "id": "BY602-069",
+      "option_explanations": [
+        "Sai: mấu lớn kéo lên bị che lấp và hai đoạn không cài là Xquang thể khép không cài ở mục 4.1.2.",
+        "Đúng: góc mở lên trên ra ngoài kèm vết đậm vùng cài là Xquang thể dạng cài nhau ở mục 4.2.2.",
+        "Sai: đường gãy từ mấu chuyển lớn đến mấu chuyển nhỏ là mô tả Xquang ở mục 4.3, không phải thể dạng cài nhau.",
+        "Sai: góc cổ thân 90-100 độ và vòng cung cổ bịt gián đoạn là Xquang thể khép không cài ở mục 4.1.2."
+      ],
+      "options": [
+        "Mấu lớn kéo lên bị che lấp, hai đoạn gãy không cài",
+        "Góc gãy mở lên trên ra ngoài, vết đậm ở vùng cài",
+        "Đường gãy mấu lớn tới mấu nhỏ, đoạn ngoài kéo lên",
+        "Góc cổ thân 90-100 độ, vòng cung cổ bịt gián đoạn"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2.2",
+      "subtopic": "Xquang gãy dạng cài: góc mở lên trên ra ngoài, vết đậm vùng cài (mục 4.2.2)",
+      "text": "Bệnh nhân nữ 64 tuổi đau khớp háng mơ hồ sau ngã, vẫn nhấc được gót khỏi giường, không ngắn chi, gõ dồn gót chân đau chói ở khớp háng. Bác sĩ chụp Xquang khớp háng thẳng và nghiêng.\nHình ảnh Xquang nào phù hợp với thể gãy của bệnh nhân này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem mục 4.2.2 nêu Xquang thể gãy dạng cài nhau có thay đổi cấu trúc bình thường của bè xương ở hệ quạt, tức hệ bè phía trong từ cổ đến chỏm.",
+      "id": "BY602-070",
+      "option_explanations": [
+        "Sai: nhóm chính chịu lực căng tận hết ở bờ trên của cổ ở mục 2.2, không được barem nêu thay đổi trên Xquang thể dạng cài nhau ở mục 4.2.2.",
+        "Sai: bè hình vòm ở phía ngoài giữa hai mấu chuyển ở mục 2.2, không phải hệ bè barem nêu thay đổi ở mục 4.2.2.",
+        "Sai: nhóm bè vùng mấu chuyển kéo dài từ chỗ bám các cơ mông ở mục 2.2, không được barem nêu thay đổi trên Xquang thể dạng cài nhau ở mục 4.2.2.",
+        "Đúng: mục 4.2.2 ghi thay đổi cấu trúc bình thường của bè xương ở hệ quạt, hệ phía trong từ cổ đến chỏm ở mục 2.2."
+      ],
+      "options": [
+        "Bè nhóm căng phía ngoài, tận bờ trên cổ, cấu trúc thay đổi",
+        "Bè hình vòm phía ngoài, giữa hai mấu chuyển, cấu trúc thay đổi",
+        "Bè vùng mấu chuyển, từ chỗ bám cơ mông, cấu trúc thay đổi",
+        "Bè hệ quạt phía trong, từ cổ đến chỏm, cấu trúc thay đổi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.2.2",
+      "subtopic": "Xquang gãy dạng cài: thay đổi cấu trúc bè xương hệ quạt (mục 4.2.2)",
+      "text": "Bệnh nhân nam 69 tuổi gãy cổ xương đùi thể dạng cài nhau. Trên phim Xquang thẳng và nghiêng, ngoài góc gãy mở lên trên ra ngoài và vết đậm ở vùng cài, bác sĩ còn đánh giá cấu trúc bè xương của cổ xương đùi.\nThay đổi cấu trúc bè xương nào được barem nêu cho thể gãy này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Barem mục 4.3 ghi ở thể gãy khép: đo chiều dài tương đối chi gãy ngắn hơn bên lành, chiều dài tuyệt đối không thay đổi.",
+      "id": "BY602-071",
+      "option_explanations": [
+        "Đúng: mục 4.3 ghi chiều dài tương đối chi gãy ngắn hơn bên lành, chiều dài tuyệt đối không thay đổi.",
+        "Sai: chiều dài tuyệt đối không thay đổi ở thể gãy khép theo mục 4.3, không ngắn hơn bên lành.",
+        "Sai: barem ghi chiều dài tương đối ngắn hơn và tuyệt đối không thay đổi, không phải ngược lại ở mục 4.3.",
+        "Sai: chiều dài tương đối chi gãy ngắn hơn bên lành ở thể gãy khép theo mục 4.3, không giữ nguyên như bên lành."
+      ],
+      "options": [
+        "Tương đối ngắn hơn, tuyệt đối không đổi bên lành",
+        "Tương đối ngắn hơn, tuyệt đối ngắn hơn bên lành",
+        "Tương đối không đổi, tuyệt đối ngắn hơn bên lành",
+        "Tương đối không đổi, tuyệt đối không đổi bên lành"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.3",
+      "subtopic": "Chiều dài tương đối ngắn hơn, tuyệt đối không thay đổi ở thể gãy khép (mục 4.3)",
+      "text": "Bệnh nhân nữ 75 tuổi gãy cổ xương đùi thể gãy khép theo mục 4.3: mất cơ năng hoàn toàn, chân ngắn, đùi khép, cẳng bàn chân xoay ngoài, đỉnh mấu chuyển lớn đẩy lên cao so với bên lành. Bác sĩ đo chiều dài chi gãy so với bên lành.\nKết quả đo chiều dài nào đúng với mô tả của barem?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Theo mốc mục 4.3, thể gãy khép có vùng gốc đùi sưng to và bầm tím lan rộng ra xung quanh. Lưu ý barem mâu thuẫn nội bộ: mục 4.1.1 lại ghi không có dấu hiệu bầm tím cho thể khép không cài, nên câu này gắn rõ mốc mục 4.3.",
+      "id": "BY602-072",
+      "option_explanations": [
+        "Sai: tràn dịch khớp gối là triệu chứng phụ thường gặp sau 1-2 ngày ở thể khép không cài mục 4.1.1, không ở vùng gốc đùi.",
+        "Sai: không bầm tím là mô tả của mục 4.1.1 cho thể khép không cài, trái với mốc mục 4.3 mà stem đã nêu rõ.",
+        "Đúng: mục 4.3 ghi vùng gốc đùi sưng to và bầm tím lan rộng ra xung quanh ở thể gãy khép.",
+        "Sai: ấn Scarpa đau nhẹ là thực thể của thể dạng cài nhau ở mục 4.2.1."
+      ],
+      "options": [
+        "Tràn dịch khớp gối sau một hai ngày",
+        "Không có dấu hiệu bầm tím ở gốc đùi",
+        "Bầm tím gốc đùi lan rộng ra xung quanh",
+        "Ấn tam giác Scarpa chỉ đau nhẹ mơ hồ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §4.3",
+      "subtopic": "Bầm tím gốc đùi lan rộng ở thể gãy khép theo mốc mục 4.3 (mục 4.3)",
+      "text": "Bệnh nhân nam 73 tuổi gãy cổ xương đùi thể gãy khép được mô tả ở mục 4.3 của barem: mất cơ năng hoàn toàn, đau nhiều trong khớp háng khi cử động, chân ngắn, đùi khép, cẳng bàn chân xoay ngoài, vùng gốc đùi sưng to.\nDấu hiệu thực thể nào ở vùng gốc đùi phù hợp với mô tả mục 4.3 này?",
+      "topic": "Triệu chứng lâm sàng và Xquang",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Sơ cứu ở tuyến y tế cơ sở theo mục 5.1 gồm giảm đau, bất động tạm thời bằng nẹp và vận chuyển bệnh nhân lên tuyến trên kịp thời, đúng kỹ thuật.",
+      "id": "BY602-073",
+      "option_explanations": [
+        "Đúng: mục 5.1 yêu cầu giảm đau, bất động tạm thời và vận chuyển bệnh nhân lên tuyến trên kịp thời, đúng kỹ thuật.",
+        "Sai: cả vận động sớm và kéo liên tục đều là phương pháp điều trị thực thụ ở mục 5.2.1, không thuộc sơ cứu và chuyển tuyến ở mục 5.1.",
+        "Sai: vận động sớm, cho ngồi dậy sớm là phương pháp bảo tồn cho bệnh nhân quá già yếu không chịu được phẫu thuật ở mục 5.2.1, không phải sơ cứu tại tuyến cơ sở.",
+        "Sai: kéo liên tục trên khung Braune là phương pháp điều trị bảo tồn thực thụ ở mục 5.2.1, không phải bất động tạm thời trong sơ cứu ở mục 5.1."
+      ],
+      "options": [
+        "Giảm đau, bất động tạm thời, chuyển tuyến kịp thời",
+        "Vận động sớm, kéo liên tục, chuyển tuyến kịp thời",
+        "Vận động sớm, bất động tạm thời, chuyển tuyến kịp thời",
+        "Giảm đau, kéo liên tục, chuyển tuyến kịp thời"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.1",
+      "subtopic": "Sơ cứu tuyến cơ sở: giảm đau, bất động tạm thời, chuyển tuyến kịp thời đúng kỹ thuật (mục 5.1)",
+      "text": "Tại trạm y tế cơ sở, bệnh nhân nữ 70 tuổi được chẩn đoán gãy cổ xương đùi với dấu hiệu lâm sàng điển hình: đau nhiều khớp háng, mất cơ năng hoàn toàn, chân ngắn, đùi khép, xoay ngoài.\nCông tác sơ cứu và vận chuyển nào đúng theo barem?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem mục 5.1 ghi giảm đau bằng thuốc uống hoặc tiêm: diclofenac, Feldene, trước bất động tạm thời và chuyển tuyến.",
+      "id": "BY602-074",
+      "option_explanations": [
+        "Đúng: mục 5.1 ghi cho thuốc giảm đau uống hoặc tiêm diclofenac, Feldene.",
+        "Sai: barem không giới hạn diclofenac chỉ đường uống và Feldene chỉ đường tiêm; mục 5.1 ghi thuốc giảm đau uống hoặc tiêm.",
+        "Sai: đường bôi ngoài da không được barem nêu trong sơ cứu gãy cổ xương đùi ở mục 5.1.",
+        "Sai: barem không giới hạn diclofenac chỉ đường tiêm và Feldene chỉ đường uống; mục 5.1 ghi thuốc giảm đau uống hoặc tiêm."
+      ],
+      "options": [
+        "Diclofenac uống hoặc tiêm, Feldene uống hoặc tiêm",
+        "Diclofenac chỉ đường uống, Feldene chỉ đường tiêm",
+        "Diclofenac bôi ngoài da, Feldene bôi ngoài da háng",
+        "Diclofenac chỉ đường tiêm, Feldene chỉ đường uống"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.1",
+      "subtopic": "Giảm đau sơ cứu uống hoặc tiêm diclofenac, Feldene (mục 5.1)",
+      "text": "Bệnh nhân nam 74 tuổi gãy cổ xương đùi đang được sơ cứu tại tuyến y tế cơ sở trước khi bất động nẹp và chuyển tuyến. Bác sĩ chuẩn bị cho thuốc giảm đau diclofenac, Feldene theo barem mục 5.1.\nCác thuốc giảm đau này được dùng theo đường nào?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem mục 5.1: một nẹp từ nách đến mắt cá ngoài, một nẹp từ nếp bẹn đến mắt cá trong, cùng nẹp phía sau tạo thành ba nẹp bất động tạm thời.",
+      "id": "BY602-075",
+      "option_explanations": [
+        "Sai: mốc trên của hai nẹp bị đảo ngược; nẹp ngoài từ nách và nẹp trong từ nếp bẹn ở mục 5.1.",
+        "Sai: ngang đốt thắt lưng L3-L4 là mốc trên của nẹp phía sau ở mục 5.1; nẹp trong phải từ nếp bẹn đến mắt cá trong.",
+        "Sai: ngang đốt thắt lưng L3-L4 là mốc trên của nẹp phía sau đến qua gót chân ở mục 5.1; nẹp ngoài phải từ nách đến mắt cá ngoài.",
+        "Đúng: mục 5.1 ghi một nẹp từ nách đến mắt cá ngoài và một nẹp từ nếp bẹn đến mắt cá trong."
+      ],
+      "options": [
+        "Nẹp ngoài từ nếp bẹn tới mắt cá ngoài, nẹp trong từ nách tới mắt cá trong",
+        "Nẹp ngoài từ nách tới mắt cá ngoài, nẹp trong từ ngang L3-L4 tới mắt cá trong",
+        "Nẹp ngoài từ ngang L3-L4 tới mắt cá ngoài, nẹp trong từ nếp bẹn tới mắt cá trong",
+        "Nẹp ngoài từ nách tới mắt cá ngoài, nẹp trong từ nếp bẹn tới mắt cá trong"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.1",
+      "subtopic": "Nẹp một từ nách đến mắt cá ngoài, nẹp hai từ nếp bẹn đến mắt cá trong (mục 5.1)",
+      "text": "Bệnh nhân nữ 71 tuổi gãy cổ xương đùi được bất động tạm thời tại tuyến cơ sở bằng ba nẹp cố định chậu hông và chi dưới bên tổn thương trước khi chuyển tuyến. Bác sĩ đặt hai nẹp dọc ở phía ngoài và phía trong chi.\nCách đặt hai nẹp dọc này nào đúng theo barem?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem mục 5.1: nẹp phía sau từ ngang đốt thắt lưng L3-L4 đến qua gót chân, cố định ba nẹp bằng 6 vòng đai qua nách, thắt lưng, gốc đùi, trên và dưới gối, cổ chân.",
+      "id": "BY602-076",
+      "option_explanations": [
+        "Sai: từ nếp bẹn là mốc trên của nẹp trong tới mắt cá trong, không phải mốc của nẹp phía sau.",
+        "Sai: mốc nẹp sau đúng nhưng barem ghi cố định ba nẹp bằng 6 vòng đai, không phải 3 vòng đai.",
+        "Đúng: mục 5.1 ghi nẹp sau từ ngang L3-L4 đến qua gót và cố định bằng 6 vòng đai.",
+        "Sai: từ nách là mốc trên của nẹp ngoài tới mắt cá ngoài, và số vòng đai cố định là 6, không phải 3."
+      ],
+      "options": [
+        "Nẹp sau từ nếp bẹn đến qua gót, cố định bằng 6 vòng đai",
+        "Nẹp sau từ ngang L3-L4 đến qua gót, cố định bằng 3 vòng đai",
+        "Nẹp sau từ ngang L3-L4 đến qua gót, cố định bằng 6 vòng đai",
+        "Nẹp sau từ nách đến qua gót, cố định bằng 3 vòng đai"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.1",
+      "subtopic": "Nẹp sau từ ngang L3-L4 đến qua gót, cố định bằng 6 vòng đai (mục 5.1)",
+      "text": "Bệnh nhân nam 76 tuổi gãy cổ xương đùi được bất động tạm thời bằng ba nẹp tại tuyến cơ sở. Sau khi đặt nẹp ngoài và nẹp trong, bác sĩ đặt nẹp thứ ba ở phía sau rồi dùng các vòng đai băng cố định cả ba nẹp.\nCách đặt nẹp sau và số vòng đai nào đúng theo barem?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Chỉ định điều trị bảo tồn mang bột ở mục 5.2.1 theo tiêu chí người bệnh là người trẻ khỏe có khả năng mang được bột; người già trên 60 tuổi gãy sát chỏm thuộc chỉ định thay chỏm ở mục 5.2.2.",
+      "id": "BY602-077",
+      "option_explanations": [
+        "Đúng: mục 5.2.1 ghi chỉ định bảo tồn với người trẻ khỏe có khả năng mang được bột.",
+        "Sai: không mang được bột thì không thuộc chỉ định bảo tồn mang bột; còn chịu được phẫu thuật hướng tới điều trị phẫu thuật ở mục 5.2.2.",
+        "Sai: người trẻ khỏe nhưng không mang được bột không đáp ứng tiêu chí mang bột của chỉ định bảo tồn ở mục 5.2.1.",
+        "Sai: không mang được bột thì không thuộc chỉ định bảo tồn mang bột (§5.2.1); người già trên 60 tuổi gãy sát chỏm thuộc nhóm thay chỏm (§5.2.2)."
+      ],
+      "options": [
+        "Người trẻ, thể trạng khỏe, có khả năng mang được bột Whitmann",
+        "Người già yếu, không mang được bột, còn chịu được phẫu thuật",
+        "Người trẻ khỏe, không mang được bột, còn chịu được phẫu thuật",
+        "Người già trên 60 tuổi, gãy sát chỏm, không mang được bột Whitmann"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Chỉ định bảo tồn: người trẻ khỏe có khả năng mang được bột (mục 5.2.1)",
+      "text": "Bác sĩ xét chỉ định điều trị bảo tồn mang bột gãy cổ xương đùi theo tiêu chí thể trạng và khả năng mang bột của người bệnh ở mục 5.2.1.\nBệnh nhân nào thuộc chỉ định bảo tồn mang bột theo tiêu chí này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Chỉ định điều trị bảo tồn ở mục 5.2.1 gồm loại Pauwels I hoặc gãy cài, cùng người trẻ khỏe mang được bột và gãy nền cổ. Pauwels III và gãy di lệch thuộc hướng phẫu thuật.",
+      "id": "BY602-078",
+      "option_explanations": [
+        "Sai: gãy hoàn toàn không di lệch, đường gãy qua hết cổ là Garden II ở mục 3.2.1.4, không phải tiêu chí Pauwels I hoặc gãy cài nêu ở mục 5.2.1.",
+        "Đúng: mục 5.2.1 ghi chỉ định bảo tồn với loại Pauwels I hoặc gãy cài.",
+        "Sai: Pauwels II tiên lượng dè dặt và di lệch nhiều diện gãy còn dính là Garden III, không thuộc chỉ định Pauwels I hoặc gãy cài ở mục 5.2.1.",
+        "Sai: Pauwels III tiên lượng nặng, rất khó liền và di lệch toàn phần chỏm quay tự do là Garden IV; gãy di lệch thuộc chỉ định phẫu thuật ở mục 5.2.2."
+      ],
+      "options": [
+        "Gãy hoàn toàn không di lệch, đường gãy qua hết cổ đùi",
+        "Gãy Pauwels I hoặc gãy cài, hai đoạn gãy cài vào nhau",
+        "Gãy Pauwels II, di lệch nhiều, diện gãy còn dính",
+        "Gãy Pauwels III, di lệch toàn phần, chỏm quay tự do"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Chỉ định bảo tồn: Pauwels I hoặc gãy cài (mục 5.2.1)",
+      "text": "Bác sĩ xét chỉ định điều trị bảo tồn gãy cổ xương đùi theo hướng đường gãy và tình trạng cài nhau của hai đoạn gãy ở mục 5.2.1.\nLoại gãy nào thuộc chỉ định bảo tồn theo tiêu chí này?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Chỉ định điều trị bảo tồn ở mục 5.2.1 gồm loại gãy cổ mấu chuyển, tức gãy nền cổ, vị trí đường gãy sát mấu chuyển nên mạch nuôi ít bị thương tổn và tiên lượng tốt hơn.",
+      "id": "BY602-079",
+      "option_explanations": [
+        "Sai: gãy cổ chính danh là gãy ở điểm yếu của cổ, không phải vị trí nền cổ được nêu trong chỉ định bảo tồn.",
+        "Sai: gãy dưới chỏm sát chỏm phá hủy nhiều mạch nuôi, dễ khớp giả và hoại tử chỏm.",
+        "Sai: gãy di lệch thuộc chỉ định phẫu thuật ở mục 5.2.2, dù diện gãy còn dính vào nhau.",
+        "Đúng: mục 5.2.1 ghi chỉ định bảo tồn với loại gãy cổ mấu chuyển, tức nền cổ."
+      ],
+      "options": [
+        "Gãy ngang cổ, gãy cổ chính danh đùi",
+        "Gãy dưới chỏm, đường gãy sát chỏm đùi",
+        "Gãy di lệch nhiều, diện gãy còn dính",
+        "Gãy nền cổ, gãy cổ mấu chuyển đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Chỉ định bảo tồn: gãy cổ mấu chuyển, nền cổ (mục 5.2.1)",
+      "text": "Bác sĩ xét chỉ định điều trị bảo tồn gãy cổ xương đùi theo vị trí đường gãy ở mục 5.2.1, bên cạnh tiêu chí người trẻ khỏe mang được bột và loại Pauwels I hoặc gãy cài.\nVị trí gãy nào thuộc chỉ định bảo tồn theo tiêu chí này?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Phương pháp vận động sớm ở mục 5.2.1: cho thuốc giảm đau, cho bệnh nhân ngồi dậy sớm để tránh các biến chứng toàn thân do nằm lâu như viêm phổi, viêm tiết niệu, loét.",
+      "id": "BY602-080",
+      "option_explanations": [
+        "Sai: tiêu chỏm là biến chứng tại chỗ do hỏng mạch nuôi, không phải mục đích trực tiếp của ngồi dậy sớm.",
+        "Sai: phần cổ nội khớp không tạo được can ngoại vi khi liền xương, ngồi dậy sớm không nhằm tạo can này.",
+        "Đúng: mục 5.2.1 ghi cho ngồi dậy sớm để tránh các biến chứng toàn thân.",
+        "Sai: ổ gãy không áp chặt vào nhau là nhược điểm khiến kéo liên tục dễ tiêu chỏm hoặc không liền, không phải mục đích ngồi dậy sớm."
+      ],
+      "options": [
+        "Giúp chỏm xương đùi không bị tiêu đi",
+        "Giúp tạo can ngoại vi ở phần nội khớp",
+        "Tránh các biến chứng toàn thân do nằm lâu",
+        "Giúp hai đoạn gãy áp chặt vào với nhau"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Vận động sớm: giảm đau, ngồi dậy sớm tránh biến chứng toàn thân (mục 5.2.1)",
+      "text": "Bệnh nhân nữ 82 tuổi gãy cổ xương đùi được điều trị bằng phương pháp vận động sớm: bác sĩ cho thuốc giảm đau và cho bệnh nhân ngồi dậy sớm thay vì nằm bất động dài ngày trên giường.\nViệc cho ngồi dậy sớm trong phương pháp này nhằm mục đích gì?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.1: phương pháp vận động sớm Lucas-Championiere cho thuốc giảm đau, cho bệnh nhân ngồi dậy sớm để tránh biến chứng toàn thân, áp dụng cho bệnh nhân quá già yếu không chịu được phẫu thuật, nhằm cứu sống là chính.",
+      "id": "BY602-081",
+      "option_explanations": [
+        "Sai: chùm đinh Kirschner là phương pháp bảo tồn nhưng barem không gắn với người quá già yếu không mổ được, cứu sống là chính.",
+        "Sai: kéo liên tục ở người già yếu gây nằm lâu, dễ loét, viêm phổi, viêm tiết niệu, huyết khối và suy kiệt.",
+        "Sai: bó bột Whitmann dành cho người trẻ hoặc cao tuổi còn đủ sức mang bột, không hợp với người quá già yếu này.",
+        "Đúng: vận động sớm Lucas-Championiere đúng chỉ định quá già yếu không mổ được, cứu sống là chính."
+      ],
+      "options": [
+        "Xuyên chùm đinh Kirschner dưới màn tăng sáng",
+        "Kéo liên tục khung Braune xuyên kim lồi cầu",
+        "Bó bột Whitmann chậu lưng chân cố định",
+        "Vận động sớm Lucas-Championiere ngồi dậy"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Vận động sớm cho người quá già yếu không mổ được (§5.2.1)",
+      "text": "Bệnh nhân nữ 92 tuổi gãy cổ xương đùi, thể trạng quá già yếu, không thể chịu đựng được cuộc phẫu thuật. Mục tiêu điều trị đặt ra là cứu sống bệnh nhân và tránh biến chứng toàn thân do nằm lâu. Phương pháp bảo tồn nào phù hợp nhất với bệnh nhân này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.1: bó bột Whitmann áp dụng cho người trẻ tuổi hoặc người cao tuổi nhưng còn đủ sức mang bột.",
+      "id": "BY602-082",
+      "option_explanations": [
+        "Sai: kéo liên tục là phương pháp khác, nay ít dùng do ổ gãy không áp chặt và nguy cơ nằm lâu.",
+        "Sai: vận động sớm dành cho người quá già yếu không chịu được phẫu thuật, không phải người trẻ khoẻ còn mang được bột.",
+        "Đúng: bó bột Whitmann đúng chỉ định người trẻ tuổi còn đủ sức mang bột.",
+        "Sai: chùm đinh Kirschner là phương pháp bảo tồn xuyên đinh dưới màn tăng sáng, không phải bó bột cho người trẻ còn đủ sức mang bột."
+      ],
+      "options": [
+        "Kéo liên tục khung Braune xuyên kim lồi cầu",
+        "Vận động sớm Lucas-Championiere ngồi dậy",
+        "Bó bột Whitmann chậu lưng chân cố định",
+        "Xuyên chùm đinh Kirschner dưới màn tăng sáng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Chỉ định bó bột Whitmann (§5.2.1)",
+      "text": "Bệnh nhân nam 30 tuổi, khoẻ mạnh, gãy cổ xương đùi thể cài nhau, còn đủ sức mang bột và được chỉ định điều trị bảo tồn. Phương pháp bảo tồn nào được barem nêu cho bệnh nhân trẻ tuổi còn đủ sức mang bột như trường hợp này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Barem §5.2.1: bó bột chậu lưng chân dày vừa phải, đủ vững và nhẹ có thể mang lại kết quả khả quan nhất là các gãy ngoại khớp.",
+      "id": "BY602-083",
+      "option_explanations": [
+        "Sai: gãy dưới chỏm kèm tiêu chỏm thuộc nhóm thay chỏm, không phải khả quan nhất với bó bột.",
+        "Sai: gãy di lệch thuộc chỉ định phẫu thuật, không phải loại khả quan nhất với bó bột.",
+        "Đúng: gãy ngoại khớp là loại gãy bó bột chậu lưng chân cho kết quả khả quan nhất theo barem.",
+        "Sai: gãy sát chỏm nội khớp mạch nuôi bị phá huỷ nhiều, dễ khớp giả và hoại tử chỏm, không phải khả quan nhất với bột."
+      ],
+      "options": [
+        "Gãy dưới chỏm kèm tiêu chỏm",
+        "Gãy ngang cổ di lệch nhiều",
+        "Gãy ngoại khớp vùng mấu chuyển",
+        "Gãy sát chỏm trong bao khớp háng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Bột chậu lưng chân dày vừa, nhẹ; khả quan nhất với gãy ngoại khớp (§5.2.1)",
+      "text": "Một bệnh nhân cao tuổi còn đủ sức mang bột được bó bột chậu lưng chân, cố gắng bó dày vừa phải, đủ vững chắc và nhẹ để bệnh nhân chịu đựng được và thuận tiện chăm sóc. Theo barem, cách bó bột này mang lại kết quả khả quan nhất đối với loại gãy nào?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.1: xuyên kim qua lồi cầu xương đùi kéo liên tục trên khung Braune, đùi bệnh nhân dạng và bàn chân xoay vào trong.",
+      "id": "BY602-084",
+      "option_explanations": [
+        "Sai: tư thế đùi dạng, bàn chân xoay trong đúng nhưng xuyên kim qua cổ xương đùi là chùm đinh Kirschner, không phải kim kéo liên tục.",
+        "Sai: tư thế đùi dạng, bàn chân xoay trong đúng nhưng barem không xuyên kim qua đầu trên xương chày cho kéo liên tục trên khung Braune này.",
+        "Sai: tư thế đùi dạng, bàn chân xoay trong đúng nhưng kim không xuyên qua mấu chuyển lớn trong mô tả kéo liên tục của barem.",
+        "Đúng: kim qua lồi cầu xương đùi, đùi dạng, bàn chân xoay trong đúng mô tả kéo liên tục trên khung Braune của barem."
+      ],
+      "options": [
+        "Xuyên kim qua cổ xương đùi bên gãy, đùi dạng, bàn chân xoay trong",
+        "Xuyên kim qua đầu trên xương chày, đùi dạng, bàn chân xoay trong",
+        "Xuyên kim qua mấu chuyển lớn, đùi dạng, bàn chân xoay trong",
+        "Xuyên kim qua lồi cầu xương đùi, đùi dạng, bàn chân xoay trong"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Kỹ thuật kéo liên tục: kim lồi cầu đùi, khung Braune, tư thế chi (§5.2.1)",
+      "text": "Bệnh nhân gãy cổ xương đùi được điều trị bảo tồn bằng kéo liên tục trên khung Braune. Cách xuyên kim và đặt tư thế chi nào đúng với mô tả của barem cho phương pháp này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.1: lực kéo 1/6 đến 1/8 trọng lượng cơ thể, kéo liên tục trong 10 đến 12 tuần. Với 60 kg, 1/8 là 7,5 kg và 1/6 là 10 kg.",
+      "id": "BY602-085",
+      "option_explanations": [
+        "Đúng: 7,5 đến 10 kg tương ứng 1/8 đến 1/6 của 60 kg, kéo 10 đến 12 tuần đúng barem.",
+        "Sai: thời gian đúng nhưng 12 đến 15 kg vượt quá 1/6 thể trọng của bệnh nhân 60 kg.",
+        "Sai: 3,0 đến 5,0 kg thấp hơn khoảng 1/8 đến 1/6 của 60 kg và 4 đến 6 tuần ngắn hơn quy định.",
+        "Sai: cả lực kéo 20 đến 24 kg và thời gian 16 đến 20 tuần đều vượt quy định của barem."
+      ],
+      "options": [
+        "Kéo 7,5 đến 10 kg trong 10 đến 12 tuần",
+        "Kéo 12 đến 15 kg trong 10 đến 12 tuần",
+        "Kéo 3,0 đến 5,0 kg trong 4 đến 6 tuần",
+        "Kéo 20 đến 24 kg trong 16 đến 20 tuần liền"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Lực kéo liên tục 1/6 đến 1/8 thể trọng, 10 đến 12 tuần (§5.2.1)",
+      "text": "Bệnh nhân nặng 60 kg gãy cổ xương đùi được kéo liên tục trên khung Braune theo đúng quy định của barem về lực kéo theo thể trọng và thời gian kéo. Lực kéo và thời gian kéo nào đúng cho bệnh nhân này?",
+      "topic": "Điều trị",
+      "type": "calc"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §5.2.1: ở người già yếu kéo liên tục bộc lộ nhiều nhược điểm, do nằm lâu nên dễ bị loét, viêm phổi, viêm tiết niệu, huyết khối phổi, thể trạng suy kiệt và dẫn đến tử vong.",
+      "id": "BY602-086",
+      "option_explanations": [
+        "Sai: tràn dịch gối, sưng tam giác Scarpa và ngắn chi là dấu hiệu của thể gãy, không phải biến chứng nằm lâu.",
+        "Sai: thoái hoá khớp háng và vôi quanh khớp là biến chứng tại chỗ muộn, không phải hệ quả nằm lâu được nêu ở đây.",
+        "Sai: tiêu chỏm, khớp giả, can lệch là biến chứng tại chỗ, không phải nhóm nhược điểm do nằm lâu ở người già yếu.",
+        "Đúng: loét, viêm phổi, huyết khối và suy kiệt đúng nhóm biến chứng do nằm lâu khi kéo liên tục ở người già yếu."
+      ],
+      "options": [
+        "Tràn dịch gối, sưng Scarpa và ngắn chi",
+        "Thoái hoá khớp háng và vôi quanh khớp",
+        "Tiêu chỏm, khớp giả và can lệch cổ đùi",
+        "Loét, viêm phổi, huyết khối và suy kiệt"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Nhược điểm kéo liên tục ở người già yếu do nằm lâu (§5.2.1)",
+      "text": "Bệnh nhân nữ 85 tuổi già yếu gãy cổ xương đùi được kéo liên tục nhiều tuần, phải nằm bất động lâu tại giường và thể trạng ngày càng suy sụp. Nhóm biến chứng nào thể hiện đúng nhược điểm của kéo liên tục ở người già yếu theo barem?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.1: vì ổ gãy không có khả năng áp chặt vào nhau nên dễ tiêu chỏm hoặc không liền ổ gãy, do đó ngày nay phương pháp kéo liên tục ít được dùng.",
+      "id": "BY602-087",
+      "option_explanations": [
+        "Sai: phần cổ nội khớp không tạo can ngoại vi là đặc điểm ở §2.4, không phải lý do barem nêu cho việc kéo liên tục nay ít dùng.",
+        "Sai: mạch nuôi bị phá huỷ là cơ chế tiêu chỏm của gãy sát chỏm, không phải lý do barem nêu cho việc kéo liên tục nay ít dùng.",
+        "Đúng: ổ gãy không có khả năng áp chặt vào nhau nên dễ tiêu chỏm hoặc không liền là lý do barem nêu khiến kéo liên tục nay ít dùng.",
+        "Sai: hoạt dịch tiêu máu tụ, ngăn tế bào và mạch xâm nhập là đặc điểm bao khớp ở §2.4, không phải lý do barem nêu cho kéo liên tục nay ít dùng."
+      ],
+      "options": [
+        "Cổ nội khớp không tạo can ngoại vi nên dễ tiêu chỏm, không liền",
+        "Mạch máu nuôi chỏm bị phá huỷ nhiều nên dễ tiêu chỏm, không liền",
+        "Hai diện gãy không áp chặt vào nhau nên dễ tiêu chỏm, không liền",
+        "Hoạt dịch ngăn mạch xâm nhập vào chỏm nên dễ tiêu chỏm, không liền"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Kéo liên tục nay ít dùng do ổ gãy không áp chặt (§5.2.1)",
+      "text": "Một bệnh nhân gãy cổ xương đùi kéo liên tục đủ thời gian nhưng ổ gãy vẫn không liền và chỏm xương đùi bị tiêu dần. Nhận định nào giải thích đúng lý do phương pháp kéo liên tục ngày nay ít được dùng theo barem?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.1 liệt kê trong điều trị bảo tồn: xuyên 1 chùm đinh Kirschner vào cổ xương đùi dưới màn tăng sáng.",
+      "id": "BY602-088",
+      "option_explanations": [
+        "Sai: nẹp gấp góc liền khối là phương pháp phẫu thuật với góc 135 độ, 150 độ, không phải chùm đinh xuyên dưới màn tăng sáng.",
+        "Đúng: xuyên 1 chùm đinh Kirschner vào cổ xương đùi dưới màn tăng sáng đúng mô tả điều trị bảo tồn của barem.",
+        "Sai: nẹp vít có ép DHS là phương pháp phẫu thuật, tốt nhất cho gãy nền cổ, không phải chùm đinh xuyên dưới màn tăng sáng.",
+        "Sai: đinh ba cánh Smith-Petersen là phương pháp phẫu thuật, không phải chùm đinh xuyên dưới màn tăng sáng trong điều trị bảo tồn."
+      ],
+      "options": [
+        "Nẹp gấp góc liền khối ở cổ xương đùi",
+        "Đinh Kirschner xuyên vào cổ xương đùi",
+        "Nẹp vít có ép DHS ở nền cổ xương đùi",
+        "Đinh ba cánh Smith-Petersen ở cổ đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.1",
+      "subtopic": "Xuyên chùm đinh Kirschner vào cổ xương đùi dưới màn tăng sáng (§5.2.1)",
+      "text": "Trong các phương pháp điều trị bảo tồn gãy cổ xương đùi, có một phương pháp xuyên một chùm đinh nhỏ vào cổ xương đùi dưới màn tăng sáng. Phương pháp được mô tả đó là phương pháp nào?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2: chỉ định phẫu thuật gồm các loại gãy cổ xương đùi di lệch và có biến chứng ở cổ xương đùi. Ngược lại Pauwels I, gãy cài, gãy nền cổ thuộc chỉ định bảo tồn ở §5.2.1.",
+      "id": "BY602-089",
+      "option_explanations": [
+        "Sai: Pauwels I hoặc gãy cài thuộc chỉ định điều trị bảo tồn theo §5.2.1.",
+        "Đúng: gãy cổ xương đùi di lệch là chỉ định phẫu thuật theo §5.2.2.",
+        "Sai: gãy nền cổ thuộc chỉ định điều trị bảo tồn theo §5.2.1.",
+        "Sai: gãy dạng cài nhau thuộc nhóm gãy cài của chỉ định bảo tồn, không phải chỉ định mổ."
+      ],
+      "options": [
+        "Gãy cài Pauwels I ở người trẻ khoẻ",
+        "Gãy cổ xương đùi di lệch toàn phần",
+        "Gãy nền cổ không di lệch ở người trẻ",
+        "Gãy dạng cài nhau còn nhấc được gót"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Chỉ định phẫu thuật: gãy di lệch, có biến chứng ở cổ xương đùi (§5.2.2)",
+      "text": "Bốn bệnh nhân gãy cổ xương đùi được cân nhắc giữa điều trị bảo tồn và điều trị phẫu thuật theo chỉ định của barem. Trường hợp nào thuộc chỉ định điều trị phẫu thuật?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2: thay chỏm cho người già trên 60 tuổi, gãy sát chỏm, tiêu chỏm, khớp giả. Bệnh nhân 78 tuổi có tiêu chỏm thuộc đúng nhóm này.",
+      "id": "BY602-090",
+      "option_explanations": [
+        "Đúng: thay chỏm đúng chỉ định người già trên 60 tuổi có biến chứng tiêu chỏm theo §5.2.2.",
+        "Sai: thay khớp toàn bộ là chỉ định khi gãy cổ xương đùi có thoái hoá khớp, bệnh nhân này có tiêu chỏm nhưng không nêu thoái hoá khớp.",
+        "Sai: bọc chỏm bằng kim loại chỉ được barem liệt kê tên, không phải chỉ định cho người già trên 60 tuổi có tiêu chỏm.",
+        "Sai: đinh ba cánh Smith-Petersen chỉ được barem liệt kê tên, không phải phương pháp gắn với tiêu chỏm ở người già trên 60 tuổi."
+      ],
+      "options": [
+        "Thay chỏm xương đùi bằng kim loại nhân tạo",
+        "Thay khớp háng toàn bộ nhân tạo hai thành phần",
+        "Bọc chỏm xương đùi bằng chụp kim loại nhân tạo",
+        "Đóng đinh ba cánh Smith-Petersen vào cổ đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Thay chỏm: trên 60 tuổi, gãy sát chỏm, tiêu chỏm, khớp giả (§5.2.2)",
+      "text": "Bệnh nhân nam 78 tuổi gãy cổ xương đùi, nay đã có biến chứng tiêu chỏm xương đùi. Phương pháp điều trị thích hợp nhất cho bệnh nhân này theo barem là phương pháp nào?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem §5.2.2: gãy cổ xương đùi có thoái hoá khớp thì thay khớp toàn bộ, phân biệt với thay chỏm cho người già trên 60 tuổi, gãy sát chỏm, tiêu chỏm, khớp giả khi không nêu thoái hoá khớp.",
+      "id": "BY602-091",
+      "option_explanations": [
+        "Sai: thay chỏm đơn thuần là chỉ định cho gãy sát chỏm, tiêu chỏm, khớp giả ở người già, nhưng khi có thoái hoá khớp barem chỉ định thay toàn bộ.",
+        "Đúng: có thoái hoá khớp kèm theo nên thay khớp toàn bộ đúng chỉ định của barem.",
+        "Sai: làm cứng khớp chỉ được barem liệt kê tên, không phải chỉ định cho gãy kèm thoái hoá khớp.",
+        "Sai: bọc chỏm bằng kim loại chỉ được barem liệt kê tên, không phải chỉ định cho gãy kèm thoái hoá khớp."
+      ],
+      "options": [
+        "Thay chỏm xương đùi đơn thuần",
+        "Thay khớp háng toàn bộ nhân tạo",
+        "Làm cứng khớp háng bằng phẫu thuật",
+        "Bọc chỏm xương đùi bằng kim loại"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Gãy cổ xương đùi có thoái hoá khớp: thay khớp toàn bộ (§5.2.2)",
+      "text": "Bệnh nhân nữ 72 tuổi gãy sát chỏm xương đùi, đồng thời khớp háng bên gãy đã có thoái hoá khớp rõ. Khi cân nhắc giữa thay chỏm đơn thuần và thay khớp toàn bộ, phương pháp nào đúng với chỉ định của barem cho bệnh nhân này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2 xếp gãy cổ xương đùi đến muộn trong nhóm thay chỏm, cùng với người già trên 60 tuổi, gãy sát chỏm, tiêu chỏm, khớp giả. Barem không định nghĩa mốc thời gian của đến muộn.",
+      "id": "BY602-092",
+      "option_explanations": [
+        "Sai: đinh ba cánh Smith-Petersen chỉ được barem liệt kê tên, không phải phương pháp gắn với nhóm gãy đến muộn.",
+        "Sai: thay khớp toàn bộ là chỉ định khi có thoái hoá khớp kèm theo, bệnh nhân đến muộn này không có thoái hoá khớp.",
+        "Đúng: gãy cổ xương đùi đến muộn được barem xếp vào nhóm thay chỏm ở §5.2.2.",
+        "Sai: nẹp vít có ép DHS được barem đánh giá tốt nhất cho gãy nền cổ, không phải phương pháp gắn với nhóm gãy đến muộn."
+      ],
+      "options": [
+        "Đóng đinh ba cánh Smith-Petersen vào cổ đùi",
+        "Thay khớp háng toàn bộ nhân tạo hai thành phần",
+        "Thay chỏm xương đùi bằng kim loại nhân tạo",
+        "Bắt nẹp vít có ép DHS vào nền cổ xương đùi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Gãy cổ xương đùi đến muộn thuộc nhóm thay chỏm (§5.2.2)",
+      "text": "Một bệnh nhân gãy cổ xương đùi sau chấn thương nhiều tuần mới đến điều trị, thuộc nhóm đến muộn được barem xếp trong mục điều trị phẫu thuật, khớp háng không có thoái hoá khớp kèm theo. Phương pháp nào được barem gắn với nhóm gãy cổ xương đùi đến muộn này?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2: nẹp vít có ép DHS tốt nhất để điều trị gãy nền cổ xương đùi.",
+      "id": "BY602-093",
+      "option_explanations": [
+        "Đúng: nẹp vít có ép DHS được barem nêu là tốt nhất cho gãy nền cổ xương đùi.",
+        "Sai: nẹp gấp góc liền khối được liệt kê với góc 135 độ, 150 độ nhưng không phải tốt nhất cho nền cổ theo barem.",
+        "Sai: ghép xương có cuống mạch Judet không phải phương pháp barem đánh giá tốt nhất cho nền cổ.",
+        "Sai: đinh ba cánh Smith-Petersen được liệt kê trong phẫu thuật nhưng barem không đánh giá là tốt nhất cho nền cổ."
+      ],
+      "options": [
+        "Nẹp vít có ép DHS cho cổ đùi",
+        "Nẹp gấp góc liền khối cổ đùi",
+        "Ghép xương cuống mạch Judet",
+        "Đinh ba cánh Smith-Petersen"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Nẹp vít có ép DHS tốt nhất cho gãy nền cổ (§5.2.2)",
+      "text": "Bệnh nhân gãy nền cổ xương đùi, đường gãy sát mấu chuyển, được chỉ định phẫu thuật kết hợp xương. Phương pháp nào được barem đánh giá là tốt nhất để điều trị gãy nền cổ xương đùi?",
+      "topic": "Điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2: nẹp gấp góc liền khối góc 135 độ, góc 150 độ.",
+      "id": "BY602-094",
+      "option_explanations": [
+        "Sai: 150 độ đúng một góc nhưng 165 độ không phải góc còn lại trong barem.",
+        "Sai: 135 độ đúng một góc nhưng 120 độ không phải góc còn lại trong barem.",
+        "Sai: 90 độ và 110 độ không phải hai góc nẹp gấp góc liền khối trong barem.",
+        "Đúng: 135 độ và 150 độ là hai góc của nẹp gấp góc liền khối theo barem."
+      ],
+      "options": [
+        "Góc 150 độ và góc 165 độ",
+        "Góc 120 độ và góc 135 độ",
+        "Góc 90 độ và góc 110 độ",
+        "Góc 135 độ và góc 150 độ"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Nẹp gấp góc liền khối 135 độ và 150 độ (§5.2.2)",
+      "text": "Trong danh sách phương pháp phẫu thuật gãy cổ xương đùi, barem nêu nẹp gấp góc liền khối với hai số đo góc cụ thể. Hai số đo góc của nẹp gấp góc liền khối được barem nêu là hai góc nào?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2: ghép xương có cuống mạch nuôi theo phương pháp của Judet, phân biệt với đinh 3 cánh Smith-Petersen được liệt kê ngay trước đó.",
+      "id": "BY602-095",
+      "option_explanations": [
+        "Sai: Whitmann là bó bột chậu lưng chân, không phải ghép xương có cuống mạch nuôi.",
+        "Đúng: ghép xương có cuống mạch nuôi là phương pháp của Judet theo barem.",
+        "Sai: Braune là khung kéo liên tục xuyên kim lồi cầu đùi, không phải ghép xương có cuống mạch nuôi.",
+        "Sai: Kirschner là chùm đinh xuyên cổ xương đùi dưới màn tăng sáng, không phải ghép xương có cuống mạch nuôi."
+      ],
+      "options": [
+        "Ghép xương cuống mạch nuôi theo Whitmann",
+        "Ghép xương cuống mạch nuôi theo Judet",
+        "Ghép xương cuống mạch nuôi theo Braune",
+        "Ghép xương cuống mạch nuôi theo Kirschner"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Đinh ba cánh Smith-Petersen và ghép xương cuống mạch Judet (§5.2.2)",
+      "text": "Một phương pháp phẫu thuật gãy cổ xương đùi dùng mảnh ghép xương vẫn còn cuống mạch nuôi đi kèm, phân biệt với phương pháp đóng đinh ba cánh vào cổ xương đùi. Phương pháp ghép xương có cuống mạch nuôi đó mang tên nào trong barem?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2: đục xương dưới mấu chuyển để thay đổi vị trí tì nén.",
+      "id": "BY602-096",
+      "option_explanations": [
+        "Sai: làm cứng khớp là phương pháp riêng được liệt kê tên, không phải mục đích của đục xương dưới mấu chuyển.",
+        "Đúng: đục xương dưới mấu chuyển để thay đổi vị trí tì nén đúng mô tả của barem.",
+        "Sai: thay chỏm bằng kim loại là phương pháp thay chỏm, không phải mục đích của đục xương dưới mấu chuyển.",
+        "Sai: bọc chỏm bằng kim loại là phương pháp riêng được liệt kê tên, không phải mục đích của đục xương này."
+      ],
+      "options": [
+        "Làm cứng khớp háng một cách hoàn toàn",
+        "Thay đổi vị trí tì nén của khớp",
+        "Thay chỏm xương đùi bằng kim loại",
+        "Bọc chỏm xương đùi bằng kim loại"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Đục xương dưới mấu chuyển thay đổi vị trí tì nén (§5.2.2)",
+      "text": "Trong các phương pháp phẫu thuật gãy cổ xương đùi, có một phương pháp đục xương ở vị trí dưới mấu chuyển. Theo barem, phẫu thuật đục xương dưới mấu chuyển này nhằm đạt mục đích nào?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §5.2.2 liệt kê cuối danh sách phẫu thuật: bọc chỏm bằng kim loại và làm cứng khớp, không nêu chỉ định riêng. Kéo liên tục, vận động sớm và bó bột Whitmann thuộc điều trị bảo tồn §5.2.1.",
+      "id": "BY602-097",
+      "option_explanations": [
+        "Sai: thay chỏm và nẹp vít có ép DHS đều có chỉ định riêng trong §5.2.2, không phải cặp cuối chỉ liệt kê tên.",
+        "Sai: làm cứng khớp chỉ liệt kê tên ở cuối danh sách nhưng thay chỏm có chỉ định riêng, không thuộc cặp cuối chỉ liệt kê tên.",
+        "Sai: bọc chỏm chỉ liệt kê tên ở cuối danh sách nhưng thay chỏm có chỉ định riêng, không thuộc cặp cuối chỉ liệt kê tên.",
+        "Đúng: bọc chỏm bằng kim loại và làm cứng khớp là hai phương pháp cuối danh sách phẫu thuật, barem chỉ liệt kê tên, không nêu chỉ định riêng."
+      ],
+      "options": [
+        "Thay chỏm bằng kim loại và bắt nẹp vít DHS",
+        "Làm cứng khớp háng và thay chỏm bằng kim loại",
+        "Bọc chỏm bằng kim loại và thay chỏm kim loại",
+        "Bọc chỏm bằng kim loại và làm cứng khớp háng"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §5.2.2",
+      "subtopic": "Bọc chỏm kim loại và làm cứng khớp, chỉ liệt kê tên (§5.2.2)",
+      "text": "Cuối danh sách điều trị phẫu thuật gãy cổ xương đùi, barem chỉ liệt kê tên hai phương pháp mà không nêu chỉ định riêng cho từng phương pháp. Cặp phương pháp nào đều thuộc nhóm điều trị phẫu thuật được liệt kê đó?",
+      "topic": "Điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Barem §6.1: gãy cổ xương đùi nội khớp tiên lượng xấu, dễ tiêu chỏm, khớp giả; thể gãy dạng tiên lượng tốt hơn thể gãy khép; gãy cổ mấu chuyển và liên mấu chuyển nếu điều trị đúng, kịp thời tiên lượng tốt hơn gãy nội khớp.",
+      "id": "BY602-098",
+      "option_explanations": [
+        "Sai: ngược với barem, gãy liên mấu chuyển điều trị đúng, kịp thời tiên lượng tốt hơn gãy cổ xương đùi nội khớp.",
+        "Sai: ngược với barem, gãy nội khớp tiên lượng xấu, dễ tiêu chỏm và khớp giả, kém hơn gãy cổ mấu chuyển điều trị đúng, kịp thời.",
+        "Đúng: gãy cổ mấu chuyển điều trị đúng, kịp thời tiên lượng tốt hơn gãy cổ nội khớp sát chỏm theo §6.1.",
+        "Sai: ngược với barem, gãy cổ chính danh thể gãy dạng tiên lượng tốt hơn thể gãy khép."
+      ],
+      "options": [
+        "Gãy liên mấu chuyển điều trị đúng, kịp thời tiên lượng xấu hơn gãy cổ nội khớp sát chỏm",
+        "Gãy cổ nội khớp sát chỏm điều trị đúng, kịp thời tiên lượng tốt hơn gãy cổ mấu chuyển",
+        "Gãy cổ mấu chuyển điều trị đúng, kịp thời tiên lượng tốt hơn gãy cổ nội khớp sát chỏm",
+        "Gãy cổ chính danh thể dạng điều trị đúng, kịp thời tiên lượng xấu hơn thể gãy khép"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §6.1",
+      "subtopic": "Tiên lượng: nội khớp xấu, dạng tốt hơn khép, cổ mấu chuyển và liên mấu chuyển tốt hơn nội khớp (§6.1)",
+      "text": "Ba bệnh nhân lần lượt gãy cổ xương đùi nội khớp sát chỏm, gãy cổ chính danh thể dạng và gãy cổ mấu chuyển được điều trị đúng, kịp thời. Nhận định tiên lượng nào đúng với tiến triển được barem mô tả cho các thể gãy này?",
+      "topic": "Tiến triển và biến chứng",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §6.2: biến chứng toàn thân gồm viêm phổi, viêm tiết niệu, loét, huyết khối phổi. Tiêu chỏm, khớp giả, thoái hoá, can lệch, vôi quanh khớp là biến chứng tại chỗ.",
+      "id": "BY602-099",
+      "option_explanations": [
+        "Sai: viêm phổi và loét là biến chứng toàn thân nhưng tiêu chỏm và khớp giả là biến chứng tại chỗ.",
+        "Đúng: viêm phổi, viêm tiết niệu, loét và huyết khối phổi là toàn bộ nhóm biến chứng toàn thân ở §6.2.",
+        "Sai: viêm phổi và viêm tiết niệu là biến chứng toàn thân nhưng tiêu chỏm và khớp giả là biến chứng tại chỗ.",
+        "Sai: viêm tiết niệu và huyết khối phổi là biến chứng toàn thân nhưng tiêu chỏm và khớp giả là biến chứng tại chỗ."
+      ],
+      "options": [
+        "Viêm phổi, loét da, tiêu chỏm đùi, khớp giả cổ đùi",
+        "Viêm phổi, viêm tiết niệu, loét da, huyết khối phổi",
+        "Viêm phổi, viêm tiết niệu, tiêu chỏm đùi, khớp giả",
+        "Viêm tiết niệu, huyết khối phổi, tiêu chỏm, khớp giả"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §6.2",
+      "subtopic": "Biến chứng toàn thân do nằm lâu: viêm phổi, viêm tiết niệu, loét, huyết khối phổi (§6.2)",
+      "text": "Bệnh nhân cao tuổi gãy cổ xương đùi phải nằm lâu tại giường, đội điều trị lo ngại các biến chứng toàn thân xuất hiện sớm do nằm lâu. Nhóm nào gồm toàn các biến chứng toàn thân của gãy cổ xương đùi theo barem?",
+      "topic": "Tiến triển và biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Barem §6.2: biến chứng tại chỗ gồm tiêu chỏm, khớp giả, thoái hoá khớp háng, can lệch cổ xương đùi, vôi quanh khớp. Viêm phổi, viêm tiết niệu, loét, huyết khối phổi là biến chứng toàn thân do nằm lâu.",
+      "id": "BY602-100",
+      "option_explanations": [
+        "Sai: thoái hoá và can lệch là biến chứng tại chỗ nhưng viêm phổi, loét và huyết khối phổi là biến chứng toàn thân.",
+        "Sai: tiêu chỏm và khớp giả là biến chứng tại chỗ nhưng viêm phổi, loét và huyết khối phổi là biến chứng toàn thân.",
+        "Đúng: tiêu chỏm, khớp giả, thoái hoá khớp háng, can lệch cổ xương đùi và vôi quanh khớp là toàn bộ nhóm biến chứng tại chỗ ở §6.2.",
+        "Sai: vôi quanh khớp và tiêu chỏm là biến chứng tại chỗ nhưng viêm phổi, loét và huyết khối phổi là biến chứng toàn thân."
+      ],
+      "options": [
+        "Thoái hoá khớp, can lệch, viêm phổi, loét, huyết khối phổi",
+        "Tiêu chỏm đùi, khớp giả, viêm phổi, loét, huyết khối phổi",
+        "Tiêu chỏm, khớp giả, thoái hoá, can lệch, vôi quanh khớp",
+        "Vôi quanh khớp, tiêu chỏm, viêm phổi, loét, huyết khối phổi"
+      ],
+      "source": "Barem Bài 02 Gãy cổ xương đùi §6.2",
+      "subtopic": "Biến chứng tại chỗ muộn: tiêu chỏm, khớp giả, thoái hoá, can lệch, vôi quanh khớp (§6.2)",
+      "text": "Bệnh nhân gãy cổ xương đùi tái khám muộn với đau khớp háng kéo dài, bác sĩ cân nhắc các biến chứng tại chỗ muộn của ổ gãy. Nhóm nào gồm toàn các biến chứng tại chỗ của gãy cổ xương đùi theo barem?",
+      "topic": "Tiến triển và biến chứng",
+      "type": "vignette"
+    }
+  ]
+}
