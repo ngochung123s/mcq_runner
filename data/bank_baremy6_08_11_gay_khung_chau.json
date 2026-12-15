@@ -1,0 +1,1932 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_baremy6_08_11_gay_khung_chau",
+  "lesson": "CT-30",
+  "group": "Ngoại khoa",
+  "title": "Barem Y6 Chấn thương 08+11: Vỡ xương chậu — Gãy khung chậu",
+  "description": "MCQ SBA 4 lựa chọn từ barem Y6 Chấn thương bài 08 (slide vỡ xương chậu) + bài 11 (gãy khung chậu); key theo barem gốc, điểm mâu thuẫn giữa hai bài được neo nguồn trong stem.",
+  "updated": "2026-12-15T10:33:29+07:00",
+  "questions": [
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Vỡ xương chậu là cấp cứu nặng, hay nằm trong bệnh cảnh đa chấn thương; trong cấp cứu ưu tiên xử lý các biến chứng của vỡ xương chậu trước, điều trị thực thụ căn cứ vào phân loại và tổn thương phối hợp.",
+      "id": "BY608-001",
+      "option_explanations": [
+        "Đúng: barem nêu ưu tiên xử lý các biến chứng của vỡ xương chậu trước trong cấp cứu.",
+        "Sai: phân loại chi tiết không được đi trước xử trí biến chứng đe dọa tính mạng.",
+        "Sai: tổn thương phối hợp được cân nhắc cùng phân loại, không đặt trước biến chứng chậu.",
+        "Sai: chọn cố định theo phân loại là điều trị thực thụ, không thay thế ưu tiên biến chứng."
+      ],
+      "options": [
+        "Ưu tiên xử lý các biến chứng của vỡ xương chậu trước",
+        "Hoàn tất phân loại chi tiết rồi mới xử trí biến chứng",
+        "Xử trí mọi tổn thương phối hợp trước biến chứng chậu",
+        "Cố định xương chậu ngay theo phân loại tổn thương gãy"
+      ],
+      "source": "Barem 08 Đại cương",
+      "subtopic": "Ưu tiên biến chứng trong đa chấn thương",
+      "text": "Bệnh nhân đa chấn thương có vỡ xương chậu kèm biến chứng đe dọa tính mạng, phim chưa phân loại chi tiết tổn thương. Theo nguyên tắc chung của barem, thứ tự xử trí nào đúng nhất?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Barem 11 nêu dây chằng khớp mu phía trước và dây chằng chậu–cùng phía sau rất khỏe; khung chậu có chức năng bảo vệ và tỳ đè.",
+      "id": "BY608-002",
+      "option_explanations": [
+        "Sai: vị trí trước–sau của hai dây chằng bị đảo ngược.",
+        "Sai: dây chằng cùng–củ không nằm phía trước vòng chậu.",
+        "Sai: dây chằng cùng–gai không phải dây chằng phía sau được barem nhấn mạnh ở đại cương.",
+        "Đúng: khớp mu giữ phía trước, cùng–chậu giữ phía sau, cả hai đều rất khỏe."
+      ],
+      "options": [
+        "Dây chằng cùng–chậu phía trước và khớp mu phía sau",
+        "Dây chằng cùng–củ phía trước và cùng–chậu phía sau",
+        "Dây chằng khớp mu phía trước và cùng–gai ở phía sau",
+        "Dây chằng khớp mu phía trước và cùng–chậu phía sau"
+      ],
+      "source": "Barem 08 Giải phẫu–chức năng; Barem 11 §III Đại cương",
+      "subtopic": "Chức năng và dây chằng giữ vòng chậu",
+      "text": "Khung chậu bảo vệ tạng trong chậu và làm điểm tỳ đè. Cặp dây chằng nào được barem nhấn mạnh là rất khỏe, giữ phía trước và phía sau vòng chậu?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "concept"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Nguyên văn bài 11: ổ cối là nơi gặp nhau của xương chậu và xương ngồi. Cờ: cách nêu này thiếu xương mu so với cấu tạo 3 xương của khung chậu mà chính bài 11 vừa nêu; key theo nguyên văn được neo trong stem.",
+      "id": "BY608-003",
+      "option_explanations": [
+        "Đúng: đúng nguyên văn bài 11 về nơi gặp nhau tạo ổ cối.",
+        "Sai: bài 11 không nêu cặp xương mu và xương ngồi.",
+        "Sai: đây là điểm thiếu của nguyên văn bài 11, không phải đáp án theo nguồn đã neo.",
+        "Sai: bài 11 không nêu cặp xương chậu và xương mu."
+      ],
+      "options": [
+        "Xương chậu và xương ngồi",
+        "Xương mu và xương ngồi",
+        "Xương chậu, ngồi và mu",
+        "Xương chậu và xương mu"
+      ],
+      "source": "Barem 11 §III Đại cương",
+      "subtopic": "Cấu tạo xương chậu và ổ cối theo bài 11",
+      "text": "Bài 11 nêu xương chậu cấu tạo bởi xương ngồi, xương mu và xương chậu. Theo nguyên văn bài 11, ổ cối là nơi gặp nhau của những xương nào?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Gãy xương chậu tử vong cao chủ yếu do mất máu; chẩn đoán nhờ động tác ép khung chậu nhưng cần phát hiện sớm thủng tạng rỗng, đứt niệu đạo và chảy máu từ mạch lớn.",
+      "id": "BY608-004",
+      "option_explanations": [
+        "Sai: méo vòng chậu là di chứng, không thuộc bộ ba phát hiện sớm.",
+        "Sai: cứng khớp háng là di chứng muộn, không phải biến chứng phát hiện sớm.",
+        "Sai: rách âm đạo là biến chứng cần tìm nhưng không thuộc bộ ba phát hiện sớm nêu ở đại cương.",
+        "Đúng: đủ ba biến chứng bài 11 yêu cầu phát hiện sớm."
+      ],
+      "options": [
+        "Chảy máu mạch lớn, thủng tạng rỗng, méo vòng chậu",
+        "Đứt niệu đạo, chảy máu mạch lớn, cứng khớp háng",
+        "Thủng tạng rỗng, đứt niệu đạo, rách âm đạo",
+        "Thủng tạng rỗng, đứt niệu đạo, chảy máu mạch lớn"
+      ],
+      "source": "Barem 11 §III Đại cương",
+      "subtopic": "Tử vong do mất máu và biến chứng phát hiện sớm",
+      "text": "Bệnh nhân vỡ khung chậu tụt huyết áp, ép khung chậu gợi ý mất vững. Ngoài hồi sức, bộ biến chứng nào cần phát hiện sớm ngay theo bài 11?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Slide 08: A1 cơ chế gián tiếp, bong các mảnh xương ở mào chậu, gai chậu trước trên, ụ ngồi; A2 cơ chế trực tiếp, gãy cánh chậu, xương cùng, cụt.",
+      "id": "BY608-005",
+      "option_explanations": [
+        "Đúng: bong mảnh do co cơ là gián tiếp – A1; đập thẳng gây gãy là trực tiếp – A2.",
+        "Sai: mã đúng nhưng cơ chế trực tiếp/gián tiếp bị hoán đổi.",
+        "Sai: cơ chế đúng nhưng mã A1/A2 bị hoán đổi.",
+        "Sai: cả hai cơ chế và mã phân loại đều bị đảo ngược."
+      ],
+      "options": [
+        "BN1 gián tiếp – A1; BN2 trực tiếp – A2",
+        "BN1 trực tiếp – A1; BN2 gián tiếp – A2",
+        "BN1 gián tiếp – A2; BN2 trực tiếp – A1",
+        "BN1 trực tiếp – A2; BN2 gián tiếp – A1"
+      ],
+      "source": "Barem 08 Nguyên nhân chấn thương + Phân loại AO",
+      "subtopic": "Cơ chế trực tiếp – gián tiếp gắn A1/A2",
+      "text": "Bệnh nhân 1 co cơ mạnh đột ngột gây bong mảnh ụ ngồi. Bệnh nhân 2 bị vật nặng đập thẳng vào cánh chậu gây gãy tại chỗ. Cặp cơ chế – phân loại nào đúng theo bản tiếng Việt trong slide 08?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Slide 08 xếp lực một phía gây gãy 1 ngành xương mu, hoặc gãy ngành chậu–mu và ngồi–mu cùng một bên, vào tổn thương nhẹ, vững.",
+      "id": "BY608-006",
+      "option_explanations": [
+        "Sai: không vững xoay là đặc điểm loại B, không phải mẫu gãy này.",
+        "Sai: đè nát gồm cả hai cung và ổ khớp háng, nặng hơn hẳn ca này.",
+        "Sai: không vững cả xoay và dọc là loại C, cần tổn thương cung sau hoàn toàn.",
+        "Đúng: gãy hai ngành cùng một bên do lực một phía thuộc nhóm nhẹ, vững."
+      ],
+      "options": [
+        "Không vững xoay, còn vững chiều dọc",
+        "Gãy đè nát cả hai cung và ổ khớp háng",
+        "Không vững xoay và không vững dọc",
+        "Tổn thương nhẹ, khung chậu còn vững"
+      ],
+      "source": "Barem 08 Cơ chế chấn thương",
+      "subtopic": "Lực một phía nhẹ – vững: gãy ngành mu",
+      "text": "Lực tác động từ một phía gây gãy ngành chậu–mu và ngành ngồi–mu cùng một bên, cung sau còn nguyên. Theo slide 08, tổn thương này thuộc nhóm nào?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Slide 08 vẫn xếp gãy cả 2 ngành xương mu cả 2 bên, cũng như gãy 1 phần cánh chậu do lực một phía, vào tổn thương nhẹ, vững khi phần sau còn nguyên.",
+      "id": "BY608-007",
+      "option_explanations": [
+        "Sai: B1 cần toác khớp mu mở quyển vở do ép trước–sau.",
+        "Sai: Malgaigne là xé dọc di lệch lên trục dọc, không có trong ca này.",
+        "Sai: C3 cần gãy hoàn toàn cung sau hai bên, trái với phần sau còn nguyên.",
+        "Đúng: slide 08 xếp mẫu gãy này vào nhóm nhẹ, vững."
+      ],
+      "options": [
+        "Không vững xoay kiểu mở quyển vở B1",
+        "Không vững dọc kiểu xé dọc Malgaigne",
+        "Gãy hoàn toàn cung sau cả hai bên C3",
+        "Tổn thương nhẹ, khung chậu còn vững"
+      ],
+      "source": "Barem 08 Cơ chế chấn thương",
+      "subtopic": "Lực một phía nhẹ – vững: gãy hai bên ngành mu",
+      "text": "Sau lực tác động từ một phía, phim cho thấy gãy cả hai ngành xương mu ở cả hai bên nhưng phần sau vòng chậu còn nguyên. Theo slide 08, đánh giá nào đúng?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Slide 08 mô tả Malgaigne là gãy xé dọc, di lệch lên theo trục dọc, điển hình ngã cao với lực truyền từ chân duỗi lên khung chậu.",
+      "id": "BY608-008",
+      "option_explanations": [
+        "Sai: ép trước–sau mở quyển vở là cơ chế B1, di lệch xoay ngang.",
+        "Đúng: ngã cao, chân duỗi, di lệch lên trục dọc là xé dọc Malgaigne.",
+        "Sai: đập trực tiếp cánh chậu thuộc nhóm nhẹ, vững hoặc A2.",
+        "Sai: ép bên xoay trong là cơ chế B2 theo slide 08."
+      ],
+      "options": [
+        "Ép trước–sau mở khung chậu như quyển vở",
+        "Xé dọc khung chậu kiểu Malgaigne",
+        "Đập trực tiếp gây gãy một phần cánh chậu",
+        "Ép bên làm nửa khung chậu xoay trong"
+      ],
+      "source": "Barem 08 Malgaigne – Vertical Shear Fracture",
+      "subtopic": "Malgaigne xé dọc, ngã cao chân duỗi",
+      "text": "Bệnh nhân ngã từ trên cao, đáp xuống chân duỗi thẳng; nửa khung chậu di lệch lên trên theo trục dọc. Theo slide 08, cơ chế tổn thương này là gì?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Sơ đồ Malgaigne trong slide 08 ghi đứt dây chằng cùng–chậu (trước hoặc sau), cùng–gai và cùng–củ, làm khung chậu không vững theo chiều dọc.",
+      "id": "BY608-009",
+      "option_explanations": [
+        "Sai: thiếu cùng–củ so với bộ dây chằng đứt trong sơ đồ.",
+        "Sai: khớp mu thay cho cùng–củ, thiếu một dây chằng của bộ đứt.",
+        "Đúng: cùng–chậu trước hoặc sau, cùng–gai và cùng–củ là bộ dây chằng đứt trong sơ đồ.",
+        "Sai: thiếu cùng–gai, thừa khớp mu so với bộ dây chằng đứt."
+      ],
+      "options": [
+        "Cùng–chậu trước, cùng–chậu sau, cùng–gai",
+        "Cùng–chậu trước hoặc sau, cùng–gai, khớp mu",
+        "Cùng–chậu trước hoặc sau, cùng–gai, cùng–củ",
+        "Cùng–chậu trước hoặc sau, khớp mu, cùng–củ"
+      ],
+      "source": "Barem 08 Malgaigne – Vertical Shear Fracture",
+      "subtopic": "Dây chằng đứt trong Malgaigne",
+      "text": "Ở gãy Malgaigne theo slide 08, bộ dây chằng nào bị đứt?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Slide 08: gãy thành/rìa chậu gồm gai chậu trước trên, gai chậu trước dưới, cánh chậu; gãy vòng đai có thể một cung như gãy 2 ngành xương mu một bên, hoặc cả hai cung trước và sau như Malgaigne.",
+      "id": "BY608-010",
+      "option_explanations": [
+        "Sai: BN1 thuộc vòng đai một cung, BN2 gãy hai cung, BN3 thuộc rìa chậu.",
+        "Sai: BN2 và BN3 bị hoán đổi nhóm vị trí.",
+        "Sai: BN1 chỉ gãy một cung và BN3 thuộc rìa chậu, không phải vòng đai.",
+        "Đúng: một cung, hai cung và rìa chậu khớp lần lượt với ba bệnh nhân."
+      ],
+      "options": [
+        "BN1 gãy thành chậu; BN2 gãy một cung; BN3 gãy hai cung",
+        "BN1 gãy vòng đai một cung; BN2 gãy rìa chậu; BN3 gãy hai cung",
+        "BN1 gãy hai cung; BN2 gãy một cung; BN3 gãy vòng đai",
+        "BN1 gãy vòng đai một cung; BN2 gãy hai cung; BN3 gãy rìa chậu"
+      ],
+      "source": "Barem 08 Phân loại theo vị trí gãy",
+      "subtopic": "Phân loại theo vị trí: rìa chậu và vòng đai",
+      "text": "Bệnh nhân 1 gãy hai ngành xương mu một bên. Bệnh nhân 2 gãy cả cung trước và cung sau kiểu Malgaigne. Bệnh nhân 3 gãy gai chậu trước trên. Cách xếp theo vị trí gãy nào đúng theo slide 08?",
+      "topic": "Đại cương — giải phẫu — cơ chế",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Loại A là gãy vững: hệ dây chằng và eo khung chậu còn nguyên, phần sau còn nguyên, đáy chậu không tổn thương, chỉ gãy một phần nhỏ.",
+      "id": "BY608-011",
+      "option_explanations": [
+        "Sai: đè nát gãy cả hai cung và ổ khớp háng, không phải gãy phần nhỏ.",
+        "Đúng: mọi dấu hiệu trong stem khớp định nghĩa loại A vững.",
+        "Sai: loại B không vững xoay do cung sau tổn thương không hoàn toàn.",
+        "Sai: loại C mất vững cả xoay và dọc, trái với phần sau còn nguyên."
+      ],
+      "options": [
+        "Loại đè nát — gãy cả hai cung, ổ háng",
+        "Loại A — gãy vững, phần sau còn nguyên",
+        "Loại B — không vững xoay, vững dọc",
+        "Loại C — không vững xoay và dọc"
+      ],
+      "source": "Barem 08 Phân loại AO; Barem 11 §III Phân loại AO",
+      "subtopic": "Loại A vững",
+      "text": "Phim cho thấy gãy một phần nhỏ xương chậu; dây chằng và eo khung chậu còn nguyên, phần sau còn nguyên, đáy chậu không tổn thương. Phân loại AO nào phù hợp?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "A1 là bong các mảnh xương ngoài vòng chậu ở mào chậu, gai chậu trước trên, ụ ngồi; bài 11 còn liệt kê gai chậu trước dưới và gai mu.",
+      "id": "BY608-012",
+      "option_explanations": [
+        "Đúng: bong ụ ngồi ngoài vòng chậu là A1.",
+        "Sai: C1 cần gãy hoàn toàn cung sau một bên, mất vững dọc.",
+        "Sai: A2 là gãy vòng vững di lệch tối thiểu do cơ chế trực tiếp.",
+        "Sai: B1 cần toác khớp mu mở quyển vở do ép trước–sau."
+      ],
+      "options": [
+        "A1 — bong mảnh xương ngoài vòng chậu",
+        "C1 — gãy hoàn toàn cung sau một bên",
+        "A2 — gãy vòng chậu vững, di lệch tối thiểu",
+        "B1 — toác khớp mu, mở như quyển vở"
+      ],
+      "source": "Barem 08 Phân loại AO; Barem 11 §III Phân loại AO",
+      "subtopic": "A1 bong mảnh ngoài vòng chậu",
+      "text": "Vận động viên đau vùng ụ ngồi sau co cơ mạnh, phim thấy bong mảnh xương tại ụ ngồi, vòng chậu không bị gián đoạn. Mã phân loại AO nào đúng?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bản tiếng Việt slide 08: A2 cơ chế trực tiếp, gãy cánh chậu, xương cùng, cụt. Cờ: bản tiếng Anh trong slide xếp gãy cánh chậu vào A1; bài 11 liệt kê A2 gồm gãy xương cùng, trật cùng–cụt, gãy ngang xương cùng.",
+      "id": "BY608-013",
+      "option_explanations": [
+        "Đúng: đập trực tiếp gây gãy cánh chậu là A2 theo bản tiếng Việt slide 08.",
+        "Sai: A1 là bong mảnh do cơ chế gián tiếp, ngoài vòng chậu.",
+        "Sai: B2 là ép bên xoay trong, không vững xoay.",
+        "Sai: C1 là gãy hoàn toàn cung sau một bên, mất vững dọc."
+      ],
+      "options": [
+        "A2",
+        "A1",
+        "B2",
+        "C1"
+      ],
+      "source": "Barem 08 Phân loại AO",
+      "subtopic": "A2 theo slide 08: trực tiếp, di lệch tối thiểu",
+      "text": "Vật nặng đập trực tiếp vào cánh chậu gây gãy cánh chậu di lệch tối thiểu, vòng chậu còn vững. Theo bản tiếng Việt trong slide 08, mã phân loại nào đúng?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Bài 11 xếp A2 gồm gãy xương cùng, trật khớp cùng–cụt và gãy ngang xương cùng do lực trực tiếp. Cờ: sơ đồ Tile/AO trong slide 08 xếp gãy ngang xương cùng/cụt vào A3.",
+      "id": "BY608-014",
+      "option_explanations": [
+        "Đúng: trật cùng–cụt nằm trong danh sách A2 của bài 11.",
+        "Sai: B1 là toác khớp mu mở quyển vở do ép trước–sau.",
+        "Sai: A3 là mã của sơ đồ Tile/AO slide 08 cho gãy ngang cùng/cụt, không phải mã bài 11 cho ca này.",
+        "Sai: A1 là bong mảnh xương ở mào, gai chậu, ụ ngồi."
+      ],
+      "options": [
+        "A2 — nhóm tổn thương trực tiếp bài 11",
+        "B1 — toác khớp mu, mở như quyển vở",
+        "A3 — gãy ngang xương cùng hoặc cụt",
+        "A1 — bong mảnh xương ngoài vòng chậu"
+      ],
+      "source": "Barem 11 §III Phân loại AO",
+      "subtopic": "A2 theo bài 11",
+      "text": "Theo bài 11, bệnh nhân trật khớp cùng–cụt sau chấn thương trực tiếp được xếp vào mã AO nào?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Sơ đồ Tile/AO trong slide 08: A3 là gãy ngang xương cùng hoặc cụt. Cờ: bài 11 xếp gãy ngang xương cùng vào A2, nên stem phải neo sơ đồ Tile/AO.",
+      "id": "BY608-015",
+      "option_explanations": [
+        "Đúng: sơ đồ Tile/AO slide 08 xếp gãy ngang cùng/cụt là A3.",
+        "Sai: A2 trong sơ đồ là gãy vòng vững di lệch tối thiểu; bài 11 mới xếp gãy ngang xương cùng vào A2.",
+        "Sai: B3 là tổn thương B1 hoặc B2 ở cả hai bên.",
+        "Sai: A1 là bong mảnh ngoài vòng chậu."
+      ],
+      "options": [
+        "A3 — gãy ngang xương cùng hoặc cụt",
+        "A2 — gãy vòng vững, di lệch tối thiểu",
+        "B3 — tổn thương B1 hoặc B2 hai bên",
+        "A1 — bong mảnh xương ngoài vòng chậu"
+      ],
+      "source": "Barem 08 Sơ đồ Tile/AO Classification Type A",
+      "subtopic": "A3 theo sơ đồ Tile/AO slide 08",
+      "text": "Theo sơ đồ Tile/AO trong slide 08, gãy ngang xương cụt được xếp vào mã nào?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "A1: cơ chế gián tiếp, bong mảnh mào chậu, gai chậu trước trên, ụ ngồi, ngoài vòng chậu. A2: cơ chế trực tiếp, gãy cánh chậu, vòng vững di lệch tối thiểu.",
+      "id": "BY608-016",
+      "option_explanations": [
+        "Đúng: bong mào gián tiếp là A1; gãy cánh trực tiếp di lệch tối thiểu là A2.",
+        "Sai: hai mã bị hoán đổi giữa hai bệnh nhân.",
+        "Sai: BN1 bong mảnh ngoài vòng, không phải B2 ép bên xoay trong.",
+        "Sai: BN2 vòng còn vững, không phải B1 mở quyển vở."
+      ],
+      "options": [
+        "BN1 là A1; BN2 là A2",
+        "BN1 là A2; BN2 là A1",
+        "BN1 là B2; BN2 là A2",
+        "BN1 là A1; BN2 là B1"
+      ],
+      "source": "Barem 08 Phân loại AO (bản tiếng Việt)",
+      "subtopic": "Phân biệt A1 và A2",
+      "text": "Bệnh nhân 1 bong mào chậu do co cơ gián tiếp, vòng chậu nguyên. Bệnh nhân 2 gãy cánh chậu do đập trực tiếp, di lệch tối thiểu, vòng còn vững. Theo bản tiếng Việt trong slide 08, cặp mã AO nào đúng?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Loại B: cung sau tổn thương không hoàn toàn, không vững xoay nhưng còn vững dọc, đáy chậu không tổn thương.",
+      "id": "BY608-017",
+      "option_explanations": [
+        "Đúng: không vững xoay, vững dọc, cung sau không hoàn toàn là loại B.",
+        "Sai: loại C mất vững cả dọc, cần gãy hoàn toàn cung sau.",
+        "Sai: loại A vững hoàn toàn, phần sau còn nguyên, không di lệch xoay.",
+        "Sai: đè nát gãy cả hai cung và ổ khớp háng, nặng hơn ca này."
+      ],
+      "options": [
+        "Loại B — không vững xoay, vững dọc",
+        "Loại C — không vững xoay và dọc",
+        "Loại A — gãy vững, phần sau còn nguyên",
+        "Loại đè nát — gãy cả hai cung, ổ háng"
+      ],
+      "source": "Barem 08 Phân loại AO; Barem 11 §III Phân loại AO",
+      "subtopic": "Loại B không vững xoay, vững dọc",
+      "text": "Khung chậu di lệch xoay theo chiều ngang nhưng không di lệch lên theo chiều dọc; cung sau tổn thương không hoàn toàn, đáy chậu còn nguyên. Phân loại AO nào phù hợp?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "B1 là di lệch xoay mở như quyển vở do cơ chế ép trước–sau, toác khớp mu kèm tổn thương không hoàn toàn khớp cùng–chậu.",
+      "id": "BY608-018",
+      "option_explanations": [
+        "Sai: C1 cần gãy hoàn toàn cung sau một bên, mất vững dọc.",
+        "Sai: B3 là B1 hoặc B2 ở cả hai bên, ca này chỉ một mẫu tổn thương.",
+        "Đúng: ép trước–sau, toác khớp mu, mở quyển vở là B1.",
+        "Sai: B2 theo slide 08 là ép bên cùng bên, xoay trong."
+      ],
+      "options": [
+        "C1 — gãy hoàn toàn cung sau một bên",
+        "B3 — tổn thương B1 hoặc B2 hai bên",
+        "B1 — mở như quyển vở, ép trước–sau",
+        "B2 — ép bên, nửa khung chậu xoay trong"
+      ],
+      "source": "Barem 08 Phân loại AO; Barem 11 §III Phân loại AO",
+      "subtopic": "B1 open book ép trước – sau",
+      "text": "Tai nạn ép trước–sau làm toác khớp mu, khớp cùng–chậu tổn thương không hoàn toàn, khung chậu mở như quyển vở. Mã phân loại AO nào đúng?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Slide 08: B2 là khung chậu xoay trong do cơ chế ép bên, bản tiếng Anh ghi ép bên cùng bên. Cờ: bài 11 mô tả B2 là một bên di lệch lên cao gây méo khung, gọi malgainge.",
+      "id": "BY608-019",
+      "option_explanations": [
+        "Sai: B1 là ép trước–sau mở như quyển vở.",
+        "Đúng: ép bên cùng bên, xoay trong là B2 theo slide 08.",
+        "Sai: B3 là B1 hoặc B2 ở cả hai bên.",
+        "Sai: C1 cần gãy hoàn toàn cung sau một bên, mất vững dọc."
+      ],
+      "options": [
+        "B1 — mở như quyển vở, ép trước–sau",
+        "B2 — ép bên cùng bên, xoay trong",
+        "B3 — tổn thương B1 hoặc B2 hai bên",
+        "C1 — gãy hoàn toàn cung sau một bên"
+      ],
+      "source": "Barem 08 Phân loại AO",
+      "subtopic": "B2 theo slide 08: ép bên cùng bên",
+      "text": "Theo slide 08, lực ép bên phải làm nửa khung chậu phải xoay vào trong, cung sau tổn thương không hoàn toàn. Mã phân loại AO nào đúng?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Bài 11 xếp gãy một bên di lệch lên cao gây méo khung, gọi malgainge, vào B2. Cờ mâu thuẫn: slide 08 mô tả Malgaigne là xé dọc di lệch trục dọc thuộc nhóm không vững dọc, còn B2 của slide 08 là ép bên cùng bên xoay trong; key theo nguồn bài 11 đã neo trong stem.",
+      "id": "BY608-020",
+      "option_explanations": [
+        "Đúng: bài 11 gán mẫu một bên di lệch lên, méo khung, gọi malgainge vào B2.",
+        "Sai: B1 là ép trước–sau mở như quyển vở, toác khớp mu.",
+        "Sai: B3 là B1 hoặc B2 ở cả hai bên, ca này chỉ một bên.",
+        "Sai: C1 là mã gãy hoàn toàn cung sau một bên, không phải mã bài 11 gán cho mẫu này."
+      ],
+      "options": [
+        "B2 — nhóm ép bên, một bên khung chậu",
+        "B1 — toác mu, mở như quyển vở",
+        "B3 — tổn thương B1 hoặc B2 hai bên",
+        "C1 — gãy hoàn toàn cung sau một bên"
+      ],
+      "source": "Barem 11 §III Phân loại AO",
+      "subtopic": "B2 theo bài 11: di lệch lên cao, malgainge",
+      "text": "Theo bài 11, gãy khung chậu một bên di lệch lên cao gây méo khung chậu, được bài gọi là malgainge, xếp vào mã AO nào?",
+      "topic": "Phân loại AO/Tile",
+      "type": "vignette"
+    },
+    {
+      "id": "BY608-021",
+      "type": "vignette",
+      "topic": "Phân loại AO/Tile",
+      "subtopic": "B3 bản tiếng Việt — B1/B2 cả hai bên",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 08 phân loại AO loại B (bản tiếng Việt); Barem 11 §III loại B",
+      "text": "Bệnh nhân bị ép trước–sau, toác khớp mu và tổn thương khớp cùng–chậu không hoàn toàn ở cả hai bên, đáy chậu còn nguyên, khung chậu vững theo chiều dọc. Theo bản tiếng Việt trong slide 08 và bài 11, tổn thương này thuộc phân loại nào?",
+      "options": [
+        "Loại B2",
+        "Loại C3",
+        "Loại B1",
+        "Loại B3"
+      ],
+      "correct": 3,
+      "explanation": "Barem: B3 là B1 hoặc B2 ở cả hai bên (bản tiếng Việt slide 08 và bài 11). Cung sau tổn thương không hoàn toàn và vững dọc nên vẫn thuộc loại B, không phải C. Lưu ý bản tiếng Anh trong slide 08 định nghĩa B3 khác (xem câu BY608-022).",
+      "option_explanations": [
+        "Sai: B2 là xoay trong do ép bên, không phải B1/B2 cả hai bên.",
+        "Sai: C3 đòi gãy hoàn toàn cung sau hai bên, ca này cung sau không hoàn toàn.",
+        "Sai: B1 là di lệch xoay mở như quyển vở, không mô tả tổn thương cả hai bên.",
+        "Đúng: B1 hoặc B2 ở cả hai bên là B3 theo bản tiếng Việt và bài 11."
+      ]
+    },
+    {
+      "id": "BY608-022",
+      "type": "vignette",
+      "topic": "Phân loại AO/Tile",
+      "subtopic": "B3 bản tiếng Anh — ép bên đối bên/bucket handle",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 08 phân loại AO bản tiếng Anh (Type B)",
+      "text": "Bệnh nhân bị ép bên, tổn thương kiểu bucket handle với phía đối bên bị tác động, khung chậu không vững xoay nhưng vững dọc. Theo bản tiếng Anh trong slide 08, tổn thương này thuộc phân loại nào?",
+      "options": [
+        "Loại C2",
+        "Loại C3",
+        "Loại B2",
+        "Loại B3"
+      ],
+      "correct": 3,
+      "explanation": "Bản tiếng Anh slide 08: B3 là lateral compression, contralateral or bucket handle-type injury. Cờ mâu thuẫn: bản tiếng Việt slide 08 và bài 11 lại định nghĩa B3 là B1 hoặc B2 cả hai bên — stem đã neo nguồn tiếng Anh nên key theo bản đó.",
+      "option_explanations": [
+        "Sai: C2 thuộc loại C không vững cả xoay và dọc, ca này vững dọc.",
+        "Sai: C3 thuộc loại C, ca này chỉ không vững xoay, vững dọc.",
+        "Sai: B2 bản tiếng Anh là ép bên cùng bên (ipsilateral), ca này là đối bên.",
+        "Đúng: ép bên đối bên/bucket handle là B3 theo bản tiếng Anh trong slide 08."
+      ]
+    },
+    {
+      "id": "BY608-023",
+      "type": "vignette",
+      "topic": "Phân loại AO/Tile",
+      "subtopic": "Loại C — không vững xoay và dọc",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 08 phân loại AO loại C; Barem 11 §III loại C",
+      "text": "Bệnh nhân sau ngã cao có gãy hoàn toàn cung sau khung chậu, khung chậu di lệch cả theo chiều xoay lẫn chiều dọc. Tổn thương này thuộc nhóm nào?",
+      "options": [
+        "Vững xoay và vững dọc",
+        "Không vững xoay và dọc",
+        "Không vững xoay, vững dọc",
+        "Vững xoay, không vững dọc"
+      ],
+      "correct": 1,
+      "explanation": "Loại C: gãy hoàn toàn cung sau, mất vững cả chiều ngang (xoay) và chiều dọc. Loại B chỉ không vững xoay, vững dọc với cung sau tổn thương không hoàn toàn.",
+      "option_explanations": [
+        "Sai: vững cả hai chiều là loại A, ca này di lệch cả xoay và dọc.",
+        "Đúng: mất vững cả xoay và dọc với gãy hoàn toàn cung sau là loại C.",
+        "Sai: không vững xoay nhưng vững dọc là loại B, ca này mất vững dọc.",
+        "Sai: barem không mô tả nhóm vững xoay mà chỉ không vững dọc."
+      ]
+    },
+    {
+      "id": "BY608-024",
+      "type": "vignette",
+      "topic": "Phân loại AO/Tile",
+      "subtopic": "C1 — gãy hoàn toàn cung sau một bên",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 08 phân loại AO loại C; Barem 11 §III loại C",
+      "text": "Bệnh nhân mất vững khung chậu cả xoay và dọc, phim cho thấy gãy hoàn toàn cung sau ở một bên, bên còn lại nguyên vẹn. Theo bài 11, phân loại phù hợp nhất là gì?",
+      "options": [
+        "Loại C2",
+        "Loại C1",
+        "Loại B1",
+        "Loại C3"
+      ],
+      "correct": 1,
+      "explanation": "C1: gãy hoàn toàn cung sau một bên (unilateral), thuộc loại C không vững xoay và dọc.",
+      "option_explanations": [
+        "Sai: C2 liên quan cả hai bên, ca này chỉ một bên gãy hoàn toàn.",
+        "Đúng: gãy hoàn toàn cung sau một bên là C1.",
+        "Sai: B1 là mở như quyển vở, cung sau không hoàn toàn và vững dọc.",
+        "Sai: C3 là gãy hoàn toàn cung sau hai bên theo bài 11."
+      ]
+    },
+    {
+      "id": "BY608-025",
+      "type": "vignette",
+      "topic": "Phân loại AO/Tile",
+      "subtopic": "C2 — sơ đồ Tile/AO slide 08",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 08 sơ đồ Tile/AO Type C",
+      "text": "Bệnh nhân gãy khung chậu hai bên: một bên không vững xoay, bên còn lại không vững dọc. Theo sơ đồ Tile/AO trong slide 08, phân loại của bệnh nhân là gì?",
+      "options": [
+        "Loại B3",
+        "Loại C1",
+        "Loại C2",
+        "Loại C3"
+      ],
+      "correct": 2,
+      "explanation": "Sơ đồ Tile/AO slide 08: C2 là bilateral — một bên không vững xoay, một bên không vững dọc. Cờ: bài 11 mô tả C2 là gãy hoàn toàn cung sau nặng một bên, bên còn lại gãy không hoàn toàn; stem neo sơ đồ nên key theo sơ đồ.",
+      "option_explanations": [
+        "Sai: B3 thuộc loại B vững dọc, ca này có bên không vững dọc.",
+        "Sai: C1 chỉ một bên, ca này tổn thương cả hai bên.",
+        "Đúng: một bên xoay, một bên dọc là C2 theo sơ đồ Tile/AO slide 08.",
+        "Sai: C3 trên sơ đồ là cả hai bên hoàn toàn không vững."
+      ]
+    },
+    {
+      "id": "BY608-026",
+      "type": "vignette",
+      "topic": "Phân loại AO/Tile",
+      "subtopic": "C3 — hoàn toàn không vững hai bên",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 08 sơ đồ Tile/AO Type C; Barem 11 §III loại C",
+      "text": "Bệnh nhân gãy hoàn toàn cung sau cả hai bên, khung chậu hoàn toàn không vững cả xoay và dọc ở hai phía. Theo sơ đồ Tile/AO trong slide 08 và bài 11, phân loại là gì?",
+      "options": [
+        "Loại C2",
+        "Loại B3",
+        "Loại C3",
+        "Loại C1"
+      ],
+      "correct": 2,
+      "explanation": "C3 theo sơ đồ slide 08 là bilateral, both sides completely unstable; bài 11: gãy hoàn toàn cung sau hai bên. Cờ: bản tiếng Anh slide 08 định nghĩa C3 kèm gãy ổ cối (câu BY608-027).",
+      "option_explanations": [
+        "Sai: C2 không phải cả hai bên đều hoàn toàn không vững.",
+        "Sai: B3 thuộc loại B vững dọc, ca này mất vững dọc hai bên.",
+        "Đúng: hoàn toàn không vững/gãy hoàn toàn cung sau hai bên là C3.",
+        "Sai: C1 chỉ gãy hoàn toàn cung sau một bên."
+      ]
+    },
+    {
+      "id": "BY608-027",
+      "type": "vignette",
+      "topic": "Phân loại AO/Tile",
+      "subtopic": "C3 bản tiếng Anh — kèm gãy ổ cối",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem 08 phân loại AO bản tiếng Anh (Type C)",
+      "text": "Bệnh nhân gãy khung chậu không vững cả xoay và dọc, đồng thời có gãy ổ cối kèm theo. Theo bản tiếng Anh trong slide 08, phân loại của bệnh nhân là gì?",
+      "options": [
+        "Loại A3",
+        "Loại C3",
+        "Loại B3",
+        "Loại C2"
+      ],
+      "correct": 1,
+      "explanation": "Bản tiếng Anh slide 08: C3 là loại C kèm gãy ổ cối (associated with acetabular fracture). Cờ mâu thuẫn: sơ đồ Tile/AO slide 08 và bài 11 định nghĩa C3 là hoàn toàn không vững/gãy hoàn toàn cung sau hai bên — stem neo bản tiếng Anh.",
+      "option_explanations": [
+        "Sai: A3 thuộc loại A vững, ca này không vững xoay và dọc.",
+        "Đúng: loại C kèm gãy ổ cối là C3 theo bản tiếng Anh slide 08.",
+        "Sai: B3 thuộc loại B vững dọc, ca này mất vững dọc.",
+        "Sai: C2 bản tiếng Anh là bilateral, không nêu kèm gãy ổ cối."
+      ]
+    },
+    {
+      "id": "BY608-028",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Noland độ 1 — gãy một phần, vòng nguyên",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 11 §III phân loại Noland",
+      "text": "Bệnh nhân gãy gai chậu trước trên sau co cơ mạnh, vòng chậu còn nguyên vẹn trên phim. Theo phân loại Noland trong bài 11, tổn thương thuộc độ nào?",
+      "options": [
+        "Độ 4",
+        "Độ 1",
+        "Độ 3",
+        "Độ 2"
+      ],
+      "correct": 1,
+      "explanation": "Noland độ 1: gãy một phần xương chậu (gai chậu, một ngành…), vòng chậu còn nguyên vẹn.",
+      "option_explanations": [
+        "Sai: độ 4 là gãy đi qua khớp háng.",
+        "Đúng: gãy một phần, vòng nguyên là Noland độ 1.",
+        "Sai: độ 3 là gãy hai cung cả hai bên.",
+        "Sai: độ 2 là gãy rời một bên cả hai cung, đứt vòng chậu."
+      ]
+    },
+    {
+      "id": "BY608-029",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Noland độ 2 — đứt vòng một bên",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 11 §III phân loại Noland",
+      "text": "Bệnh nhân gãy rời một bên khung chậu ở cả cung trước và cung sau, vòng chậu bị đứt, bên còn lại nguyên vẹn. Theo phân loại Noland trong bài 11, tổn thương thuộc độ nào?",
+      "options": [
+        "Độ 3",
+        "Độ 2",
+        "Độ 4",
+        "Độ 1"
+      ],
+      "correct": 1,
+      "explanation": "Noland độ 2: gãy rời một bên cả hai cung gây đứt vòng chậu.",
+      "option_explanations": [
+        "Sai: độ 3 là gãy hai cung ở cả hai bên.",
+        "Đúng: gãy rời một bên cả hai cung, đứt vòng là độ 2.",
+        "Sai: độ 4 là gãy đi qua khớp háng.",
+        "Sai: độ 1 vòng chậu còn nguyên, ca này vòng đã đứt."
+      ]
+    },
+    {
+      "id": "BY608-030",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Noland độ 3 — gãy hai cung hai bên",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 11 §III phân loại Noland",
+      "text": "Bệnh nhân bị đè ép khung chậu, phim cho thấy gãy cả cung trước và cung sau ở cả hai bên, đường gãy không đi qua khớp háng. Theo phân loại Noland trong bài 11, tổn thương thuộc độ nào?",
+      "options": [
+        "Độ 2",
+        "Độ 4",
+        "Độ 1",
+        "Độ 3"
+      ],
+      "correct": 3,
+      "explanation": "Noland độ 3: gãy hai cung và cả hai bên.",
+      "option_explanations": [
+        "Sai: độ 2 chỉ gãy rời một bên cả hai cung.",
+        "Sai: độ 4 đòi đường gãy đi qua khớp háng, ca này không có.",
+        "Sai: độ 1 là gãy một phần, vòng chậu còn nguyên.",
+        "Đúng: gãy hai cung cả hai bên là Noland độ 3."
+      ]
+    },
+    {
+      "id": "BY608-031",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Noland độ 4 — gãy qua khớp háng",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 11 §III phân loại Noland",
+      "text": "Bệnh nhân gãy khung chậu với đường gãy đi qua khớp háng, tổn thương ổ cối kèm theo. Theo phân loại Noland trong bài 11, tổn thương thuộc độ nào?",
+      "options": [
+        "Độ 1",
+        "Độ 4",
+        "Độ 2",
+        "Độ 3"
+      ],
+      "correct": 1,
+      "explanation": "Noland độ 4: gãy đi qua khớp háng.",
+      "option_explanations": [
+        "Sai: độ 1 là gãy một phần, vòng chậu còn nguyên.",
+        "Đúng: gãy đi qua khớp háng là Noland độ 4.",
+        "Sai: độ 2 là gãy rời một bên cả hai cung, đứt vòng.",
+        "Sai: độ 3 là gãy hai cung cả hai bên, không nêu qua khớp háng."
+      ]
+    },
+    {
+      "id": "BY608-032",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Trunkey — gãy vững không cần bất động",
+      "bloom": "Evaluate",
+      "difficulty": 2,
+      "source": "Barem 11 §III phân loại chức năng Trunkey",
+      "text": "Bệnh nhân gãy khung chậu vững theo phân loại chức năng trong bài 11, không có tổn thương phối hợp. Theo đúng phân loại chức năng đó, xử trí nào được nêu?",
+      "options": [
+        "Kéo lồi cầu đùi liên tục",
+        "Mổ kết hợp xương ngay",
+        "Không cần bất động",
+        "Cố định ngoài khung chậu"
+      ],
+      "correct": 2,
+      "explanation": "Theo phân loại chức năng Trunkey trong bài 11: gãy vững không cần bất động; gãy không vững mới cần cố định ngoài hoặc mổ kết hợp xương. Cờ: mục điều trị bài 11/slide 08 vẫn nêu nằm giường/bất động cho gãy vững, một phần — stem neo phân loại chức năng nên key theo mục đó.",
+      "option_explanations": [
+        "Sai: kéo lồi cầu đùi không thuộc xử trí gãy vững trong phân loại này.",
+        "Sai: mổ kết hợp xương dành cho gãy không vững, không phải gãy vững.",
+        "Đúng: gãy vững theo phân loại chức năng bài 11 là không cần bất động.",
+        "Sai: cố định ngoài dành cho gãy không vững theo phân loại này."
+      ]
+    },
+    {
+      "id": "BY608-033",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Trunkey — đè nát hai cung và ổ khớp háng",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 11 §III phân loại chức năng Trunkey",
+      "text": "Bệnh nhân gãy cả hai cung khung chậu kèm gãy ổ khớp háng, nhiều tổn thương phối hợp. Nhận định nào đúng theo phân loại chức năng trong bài 11?",
+      "options": [
+        "Gãy đè nát, tử vong cao",
+        "Gãy vững, không cần bất động",
+        "Gãy không vững, cố định ngoài",
+        "Gãy một phần, nằm giường nghỉ"
+      ],
+      "correct": 0,
+      "explanation": "Trunkey: gãy kiểu đè nát là gãy cả hai cung và ổ khớp háng, rất nặng, nguy cơ tử vong cao, nhiều biến chứng nguy hiểm. Gãy không vững đơn thuần cần cố định ngoài hoặc mổ kết hợp xương.",
+      "option_explanations": [
+        "Đúng: đè nát hai cung và ổ khớp háng, tử vong cao là nhóm đè nát.",
+        "Sai: gãy vững không cần bất động, ca này đè nát cả hai cung.",
+        "Sai: gãy không vững cần cố định ngoài/mổ, nhưng ca này là đè nát.",
+        "Sai: gãy một phần vòng nguyên, ca này gãy cả hai cung và ổ khớp."
+      ]
+    },
+    {
+      "id": "BY608-034",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Gãy thành sau ổ cối — mổ đặt lại",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 11 §III phân loại vỡ ổ cối",
+      "text": "Bệnh nhân trật khớp háng ra sau kèm mảnh gãy lớn ở phía sau–trên ổ cối. Phân loại và xử trí nào phù hợp theo bài 11?",
+      "options": [
+        "Gãy chữ T, nằm võng khép khớp",
+        "Gãy ngang, kéo lồi cầu đùi",
+        "Gãy thành trước, nắn kín đơn thuần",
+        "Gãy thành sau, mổ đặt lại ổ cối"
+      ],
+      "correct": 3,
+      "explanation": "Gãy thành sau ổ cối thường gặp nhất, hay kèm trật ra sau, mảnh gãy ở phía sau, sau–trên hoặc sau–dưới; phải phẫu thuật đặt lại ổ cối.",
+      "option_explanations": [
+        "Sai: gãy chữ T có thêm đường dọc, không mô tả mảnh sau–trên này.",
+        "Sai: gãy ngang qua hai cột, chỏm di lệch vào trong.",
+        "Sai: thành trước hay kèm trật ra trước, ca này trật ra sau.",
+        "Đúng: mảnh sau–trên kèm trật sau là gãy thành sau, mổ đặt lại ổ cối."
+      ]
+    },
+    {
+      "id": "BY608-035",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Gãy thành trước ổ cối — trật ra trước",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem 11 §III phân loại vỡ ổ cối",
+      "text": "Bệnh nhân trật khớp háng ra trước, phim cho thấy mảnh gãy thuộc phần trước của ổ cối. Tổn thương này thuộc loại gãy ổ cối nào?",
+      "options": [
+        "Gãy ngang qua hai cột",
+        "Gãy cột trụ sau ổ cối",
+        "Gãy thành sau ổ cối",
+        "Gãy thành trước ổ cối"
+      ],
+      "correct": 3,
+      "explanation": "Bài 11: nhiều trường hợp mảnh gãy thành trước ổ cối kèm trật khớp háng ra trước.",
+      "option_explanations": [
+        "Sai: gãy ngang chỏm di lệch vào trong, trần còn nguyên.",
+        "Sai: cột trụ sau chỏm thường trật ra sau.",
+        "Sai: thành sau hay kèm trật ra sau, ca này trật ra trước.",
+        "Đúng: mảnh phần trước kèm trật ra trước là gãy thành trước."
+      ]
+    },
+    {
+      "id": "BY608-036",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Gãy cột trụ sau — đường gãy",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 11 §III phân loại vỡ ổ cối",
+      "text": "Phim khung chậu cho thấy đường gãy bắt đầu ngang mức gai ngồi lớn, đi qua ổ cối tới đáy ổ cối rồi cắt ngang ngành ngồi–mu, tổn thương gần toàn bộ phần sau ổ cối. Đây là loại gãy nào?",
+      "options": [
+        "Gãy ngang qua hai cột",
+        "Gãy cột trụ sau ổ cối",
+        "Gãy thành sau ổ cối",
+        "Gãy cột trụ trước ổ cối"
+      ],
+      "correct": 1,
+      "explanation": "Gãy cột trụ sau: gãy gần toàn bộ phần sau ổ cối, đường gãy từ ngang gai ngồi lớn qua ổ cối tới đáy ổ cối, cắt ngang ngành ngồi–mu.",
+      "option_explanations": [
+        "Sai: gãy ngang đi qua hai cột, trần nguyên, chỏm vào trong.",
+        "Đúng: đường gãy gai ngồi lớn–đáy ổ cối–ngành ngồi–mu là cột trụ sau.",
+        "Sai: thành sau là mảnh sau/sau–trên/sau–dưới, không theo đường này.",
+        "Sai: cột trụ trước là nửa phần trước, hướng về gai/cánh chậu."
+      ]
+    },
+    {
+      "id": "BY608-037",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Cột trụ sau — trật sau, trần nguyên",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 11 §III phân loại vỡ ổ cối",
+      "text": "Bệnh nhân gãy gần toàn bộ phần sau ổ cối, chỏm xương đùi trật ra sau nhưng trần ổ cối còn nguyên vẹn. Phân biệt với các loại gãy ổ cối khác, tổn thương này là gì?",
+      "options": [
+        "Gãy phối hợp hai cột",
+        "Gãy thành trước ổ cối",
+        "Gãy cột trụ sau ổ cối",
+        "Gãy ngang qua hai cột"
+      ],
+      "correct": 2,
+      "explanation": "Bài 11: gãy cột trụ sau — chỏm thường trật ra sau, trần ổ cối còn nguyên vẹn. Gãy ngang cũng trần nguyên nhưng chỏm di lệch vào trong và đường gãy qua hai cột.",
+      "option_explanations": [
+        "Sai: gãy phối hợp là cả hai cột kèm trật trung tâm.",
+        "Sai: thành trước hay kèm trật khớp háng ra trước.",
+        "Đúng: phần sau gần toàn bộ, trật sau, trần nguyên là cột trụ sau.",
+        "Sai: gãy ngang chỏm di lệch vào trong, không trật ra sau."
+      ]
+    },
+    {
+      "id": "BY608-038",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Gãy cột trụ trước — đường gãy",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 11 §III phân loại vỡ ổ cối",
+      "text": "Phim cho thấy gãy nửa phần trước ổ cối, đường gãy hướng về phía gai chậu và cánh chậu ở trên, ở dưới cắt rời ngành ngồi–mu. Đây là loại gãy nào?",
+      "options": [
+        "Gãy thành sau ổ cối",
+        "Gãy chữ T ổ cối kèm dọc",
+        "Gãy cột trụ trước ổ cối",
+        "Gãy cột trụ sau ổ cối"
+      ],
+      "correct": 2,
+      "explanation": "Gãy cột trụ trước: gãy nửa phần trước ổ cối, đường gãy hướng về xương chậu/gai chậu, có thể ngang vào cánh chậu; ở dưới cắt rời ngành ngồi–mu.",
+      "option_explanations": [
+        "Sai: thành sau là mảnh sau kèm trật ra sau.",
+        "Sai: chữ T là gãy ngang kèm đường dọc tỏa trước/sau.",
+        "Đúng: nửa trước, hướng gai/cánh chậu, cắt ngành ngồi–mu là cột trụ trước.",
+        "Sai: cột trụ sau là gần toàn bộ phần sau ổ cối."
+      ]
+    },
+    {
+      "id": "BY608-039",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Gãy ngang ổ cối — chỏm vào trong",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 11 §III phân loại vỡ ổ cối",
+      "text": "Bệnh nhân gãy ổ cối với đường gãy nằm ngang qua cả hai cột trụ, trần ổ cối còn nguyên, chỏm xương đùi di lệch vào trong. Đây là loại gãy nào?",
+      "options": [
+        "Gãy cột trụ sau ổ cối",
+        "Gãy thành trước ổ cối",
+        "Gãy ngang ổ cối hai cột",
+        "Gãy chữ T ổ cối kèm dọc"
+      ],
+      "correct": 2,
+      "explanation": "Gãy ngang ổ cối: đường gãy ngang qua hai cột trụ, trần ổ cối còn nguyên, chỏm di lệch vào trong.",
+      "option_explanations": [
+        "Sai: cột trụ sau chỏm thường trật ra sau.",
+        "Sai: thành trước hay kèm trật khớp háng ra trước.",
+        "Đúng: ngang qua hai cột, trần nguyên, chỏm vào trong là gãy ngang.",
+        "Sai: chữ T có thêm đường gãy dọc tỏa trước hoặc sau."
+      ]
+    },
+    {
+      "id": "BY608-040",
+      "type": "vignette",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "subtopic": "Gãy chữ T ổ cối",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 11 §III phân loại vỡ ổ cối",
+      "text": "Phim ổ cối cho thấy một đường gãy ngang kèm thêm một đường gãy dọc tỏa hướng ra sau. Đây là loại gãy nào?",
+      "options": [
+        "Gãy phối hợp hai cột",
+        "Gãy ngang ổ cối đơn thuần",
+        "Gãy thành sau ổ cối",
+        "Gãy chữ T ổ cối kèm dọc"
+      ],
+      "correct": 3,
+      "explanation": "Gãy chữ T: gãy ngang kèm một đường gãy dọc tỏa hướng ra trước hoặc ra sau.",
+      "option_explanations": [
+        "Sai: gãy phối hợp là cả hai cột kèm trật khớp háng trung tâm.",
+        "Sai: gãy ngang đơn thuần không có đường dọc kèm theo.",
+        "Sai: thành sau là mảnh sau/sau–trên/sau–dưới kèm trật sau.",
+        "Đúng: ngang kèm đường dọc tỏa trước/sau là gãy chữ T."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem 11, gãy phối hợp là gãy cả hai cột trụ kèm trật khớp háng trung tâm; chỏm di lệch vào trong tiểu khung trong ca này tương ứng trật trung tâm.",
+      "id": "BY608-041",
+      "option_explanations": [
+        "Sai: gãy thành sau chỉ tổn thương thành sau và thường kèm trật chỏm ra sau, không phải vào trong tiểu khung.",
+        "Đúng: cả hai cột trụ đều gãy và chỏm di lệch vào trong, đúng gãy phối hợp kèm trật khớp háng trung tâm.",
+        "Sai: gãy ngang qua hai cột trụ nhưng trần ổ cối còn nguyên và không định nghĩa bằng gãy cả hai cột kèm trật trung tâm.",
+        "Sai: gãy chữ T là gãy ngang kèm một đường gãy dọc tỏa ra trước hoặc ra sau."
+      ],
+      "options": [
+        "Gãy thành sau kèm trật ra sau ổ cối",
+        "Gãy phối hợp hai cột trụ ổ cối",
+        "Gãy ngang ổ cối, trần ổ cối còn nguyên",
+        "Gãy chữ T kèm đường gãy dọc ổ cối"
+      ],
+      "source": "Barem 11 § Phân loại vỡ ổ cối",
+      "subtopic": "Gãy phối hợp ổ cối",
+      "text": "Bệnh nhân chấn thương háng, X-quang cho thấy đường gãy qua cả cột trụ trước và cột trụ sau của ổ cối, kèm trật khớp háng trung tâm, chỏm xương đùi di lệch vào trong tiểu khung. Phân loại tổn thương ổ cối này là gì?",
+      "topic": "Phân loại Noland — Trunkey — ổ cối",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem 11 nêu đa phần máu chảy ra khoang trước và sau phúc mạc rồi tự cầm; đáp ứng hồi sức và ổn định dần phù hợp diễn biến này, chưa đạt ngưỡng mổ thăm dò của barem.",
+      "id": "BY608-042",
+      "option_explanations": [
+        "Đúng: đa phần chảy máu khung chậu vào khoang trước/sau phúc mạc rồi tự cầm, phù hợp đáp ứng hồi sức.",
+        "Sai: tổn thương mạch lớn được đặt ra khi hồi sức tích cực mà huyết áp vẫn không lên, không phải khi đã ổn định dần.",
+        "Sai: ca này không có dữ kiện máu tự do ổ bụng buộc mổ ngay; khối máu tụ nằm sau phúc mạc và bệnh nhân đáp ứng.",
+        "Sai: thắt hai động mạch chậu trong dành cho tình huống mổ thấy máu chảy từ xương, không bắt buộc ở ca đã ổn định."
+      ],
+      "options": [
+        "Máu vào khoang trước và sau phúc mạc rồi tự cầm",
+        "Máu từ mạch lớn sau phúc mạc vẫn đang chảy mạnh",
+        "Máu vào ổ bụng tự do cần mổ thăm dò ngay lập tức",
+        "Máu từ xương gãy bắt buộc thắt hai động mạch chậu"
+      ],
+      "source": "Barem 11 §4.1",
+      "subtopic": "Sốc mất máu tự cầm",
+      "text": "Bệnh nhân gãy khung chậu có tụt huyết áp và khối máu tụ sau phúc mạc. Sau hồi sức tích cực, mạch và huyết áp cải thiện rõ và ổn định dần. Nhận định phù hợp nhất về diễn biến chảy máu là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Barem 11: hồi sức tích cực sau 1 giờ, truyền 2 lít máu mà huyết áp không lên thì phải mổ thăm dò xem có tổn thương mạch máu lớn sau phúc mạc hay không.",
+      "id": "BY608-043",
+      "option_explanations": [
+        "Đúng: đây là ngưỡng barem 11 chỉ định mổ thăm dò tổn thương mạch máu lớn sau phúc mạc.",
+        "Sai: nằm võng là điều trị chỉnh hình loại B sau giai đoạn sốc, không xử trí sốc mất máu không đáp ứng.",
+        "Sai: đã đạt ngưỡng 1 giờ truyền 2 lít máu mà huyết áp không lên, không tiếp tục chờ đợi đơn thuần.",
+        "Sai: dẫn lưu bàng quang và Retzius là xử trí đứt niệu đạo, ca này không có dữ kiện tổn thương niệu đạo."
+      ],
+      "options": [
+        "Mổ thăm dò tìm tổn thương mạch lớn sau phúc mạc",
+        "Nằm võng khép khớp mu và khớp cùng chậu đơn thuần",
+        "Tiếp tục theo dõi thêm vài giờ tại phòng cấp cứu",
+        "Dẫn lưu bàng quang và khoang Retzius cấp cứu ngay"
+      ],
+      "source": "Barem 11 §4.1",
+      "subtopic": "Ngưỡng mổ thăm dò mạch lớn",
+      "text": "Bệnh nhân gãy khung chậu sốc mất máu được hồi sức tích cực, truyền 2 lít máu trong 1 giờ nhưng huyết áp vẫn không lên. Bước xử trí tiếp theo theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem 11: nếu máu chảy từ xương ra thì thắt 2 động mạch chậu trong. Barem có ghi kèm một tỉ lệ phần trăm với nghĩa mơ hồ nên không dùng số đó làm căn cứ quyết định.",
+      "id": "BY608-044",
+      "option_explanations": [
+        "Sai: khâu nối niệu đạo chỉ đặt ra khi có đứt niệu đạo và điều kiện cho phép, không phải cầm máu từ xương.",
+        "Sai: hậu môn nhân tạo đại tràng xích ma là xử trí rách trực tràng, ca này không có tổn thương trực tràng.",
+        "Sai: khâu bàng quang và dẫn lưu Retzius là điều trị vỡ bàng quang, không cầm máu diện xương gãy.",
+        "Đúng: máu chảy từ xương gãy là chỉ định thắt hai động mạch chậu trong theo barem 11."
+      ],
+      "options": [
+        "Khâu nối ngay niệu đạo đứt trong cùng cuộc mổ",
+        "Làm hậu môn nhân tạo ở đại tràng xích ma ngay",
+        "Khâu chỗ vỡ bàng quang và dẫn lưu khoang Retzius",
+        "Thắt hai động mạch chậu trong để cầm máu xương"
+      ],
+      "source": "Barem 11 §4.1",
+      "subtopic": "Thắt động mạch chậu trong",
+      "text": "Bệnh nhân gãy khung chậu sốc mất máu không đáp ứng hồi sức được mổ thăm dò. Trong mổ không thấy tổn thương mạch lớn, máu rỉ ra từ diện xương gãy. Xử trí cầm máu theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem 11 §4.5: vỡ xương chậu thường gây khối máu tụ lớn sau phúc mạc, rất khó cầm máu trong mổ, nhiều khi phải thắt động mạch chậu trong hai bên.",
+      "id": "BY608-045",
+      "option_explanations": [
+        "Sai: nằm võng và kéo là điều trị chỉnh hình khung chậu sau sốc, không thay thế cầm máu trong mổ.",
+        "Đúng: khối máu tụ sau phúc mạc lớn khó cầm trong mổ nhiều khi phải thắt động mạch chậu trong hai bên.",
+        "Sai: ca này không có điểm chảy khu trú để khâu buộc và máu thấm lan tỏa rất khó cầm tại chỗ.",
+        "Sai: dẫn lưu Retzius thuộc xử trí tổn thương bàng quang/niệu đạo, không cầm khối máu tụ sau phúc mạc lớn."
+      ],
+      "options": [
+        "Chỉ nằm võng và kéo liên tục qua lồi cầu đùi",
+        "Thắt động mạch chậu trong cả hai bên cầm máu",
+        "Chỉ khâu buộc một điểm chảy khu trú duy nhất trong mổ",
+        "Chỉ dẫn lưu khoang Retzius rồi đóng bụng lại"
+      ],
+      "source": "Barem 11 §4.5",
+      "subtopic": "Máu tụ sau phúc mạc lớn",
+      "text": "Bệnh nhân vỡ xương chậu có khối máu tụ sau phúc mạc rất lớn. Trong mổ, máu thấm lan tỏa và rất khó cầm tại chỗ, không tìm thấy một điểm chảy khu trú để khâu buộc. Xử trí thường phải làm theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Barem 11 phân biệt: sốc không đáp ứng thì mổ thăm dò tổn thương mạch lớn sau phúc mạc; nếu máu chảy từ xương ra thì thắt 2 động mạch chậu trong.",
+      "id": "BY608-046",
+      "option_explanations": [
+        "Đúng: mạch lớn sau phúc mạc là đối tượng thăm dò, còn máu từ xương thì thắt hai động mạch chậu trong.",
+        "Sai: bệnh nhân máu chảy từ xương cần thắt hai động mạch chậu trong, không phải dẫn lưu bàng quang.",
+        "Sai: dẫn lưu bàng quang là xử trí đứt niệu đạo, không phải bước thăm dò mạch lớn gây sốc.",
+        "Sai: cặp này đảo ngược hai xử trí, không khớp nguồn chảy của từng bệnh nhân."
+      ],
+      "options": [
+        "Tìm mạch lớn sau phúc mạc; thắt hai động mạch chậu trong",
+        "Tìm mạch lớn sau phúc mạc; dẫn lưu bàng quang cấp cứu",
+        "Dẫn lưu bàng quang cấp cứu; thắt hai động mạch chậu trong",
+        "Thắt hai động mạch chậu trong; tìm mạch lớn sau phúc mạc"
+      ],
+      "source": "Barem 11 §4.1",
+      "subtopic": "Phân biệt nguồn chảy máu",
+      "text": "Hai bệnh nhân gãy khung chậu sốc mất máu không đáp ứng hồi sức đều được mổ thăm dò: bệnh nhân thứ nhất nghi tổn thương mạch lớn sau phúc mạc, bệnh nhân thứ hai máu chảy từ xương gãy. Cặp xử trí đúng theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem 11: di lệch các ngành xương mu làm tổn thương bàng quang và niệu đạo; đứt niệu đạo sau ở đoạn tiền liệt tuyến hay niệu đạo màng, với đáy chậu giữa giằng đứt.",
+      "id": "BY608-047",
+      "option_explanations": [
+        "Sai: đoạn trong thành bàng quang không phải vị trí đứt niệu đạo sau được barem nêu.",
+        "Đúng: đứt niệu đạo sau đoạn tiền liệt tuyến hoặc đoạn màng là tổn thương barem 11 mô tả.",
+        "Sai: niệu đạo trước đoạn xốp không phải đoạn đứt điển hình khi ngành xương mu di lệch trong gãy khung chậu.",
+        "Sai: đoạn hành thuộc niệu đạo trước, không phải đoạn tiền liệt/màng của niệu đạo sau."
+      ],
+      "options": [
+        "Niệu đạo đoạn trong thành bàng quang tại cổ",
+        "Niệu đạo sau đoạn tiền liệt hoặc đoạn màng",
+        "Niệu đạo trước đoạn xốp ở thân dương vật",
+        "Niệu đạo trước đoạn hành ở đáy chậu nông"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Đứt niệu đạo sau",
+      "text": "Bệnh nhân nam gãy di lệch các ngành xương mu, sau chấn thương không đái được và có máu ở miệng sáo. Đoạn niệu đạo bị tổn thương điển hình trong cơ chế này là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem 11 chẩn đoán đứt niệu đạo dựa vào không thông đái được, mót đái, thời gian bãi nước tiểu cuối, máu ở miệng sáo, cầu bàng quang và thăm trực tràng.",
+      "id": "BY608-048",
+      "option_explanations": [
+        "Sai: đau/phản ứng dưới rốn và dịch tự do hướng tới vỡ bàng quang hơn đứt niệu đạo sau.",
+        "Đúng: không thông đái được kèm mót đái, máu miệng sáo và cầu bàng quang là bộ dấu hiệu đứt niệu đạo.",
+        "Sai: ra máu âm đạo và vết rách khi thăm là dấu hiệu rách âm đạo do đầu xương gãy.",
+        "Sai: thông đái dễ, không cầu bàng quang và ống thông có máu là bộ dấu hiệu vỡ bàng quang theo barem."
+      ],
+      "options": [
+        "Đau dưới rốn, phản ứng thành bụng, siêu âm dịch tự do",
+        "Không thông đái được, mót đái, máu miệng sáo, cầu bàng quang",
+        "Ra máu âm đạo, đau tầng sinh môn, thăm thấy vết rách",
+        "Thông đái dễ, không cầu bàng quang, nước tiểu có máu"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Chẩn đoán đứt niệu đạo",
+      "text": "Bệnh nhân gãy ngành xương mu di lệch được đánh giá tổn thương đường tiểu dưới, gồm hỏi lần tiểu cuối và thăm trực tràng. Bộ dấu hiệu nào ủng hộ nhất chẩn đoán đứt niệu đạo sau?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem 11: mổ dẫn lưu bàng quang, dẫn lưu khoang Retzius cấp cứu, còn niệu đạo sẽ nối thì sau; siêu âm cho phép đánh giá mức đẩy của bàng quang.",
+      "id": "BY608-049",
+      "option_explanations": [
+        "Sai: khâu chỗ vỡ là điều trị vỡ bàng quang, tổn thương ở đây là đứt niệu đạo sau.",
+        "Sai: khâu nối ngay chỉ khi bệnh nhân ổn định và phẫu thuật viên có kinh nghiệm, ca này còn sốc.",
+        "Đúng: dẫn lưu bàng quang và khoang Retzius cấp cứu, nối niệu đạo thì sau là xử trí chuẩn của barem.",
+        "Sai: hậu môn nhân tạo đại tràng xích ma là xử trí rách trực tràng, không phải đứt niệu đạo."
+      ],
+      "options": [
+        "Khâu chỗ vỡ bàng quang và giảm áp bàng quang",
+        "Khâu nối ngay niệu đạo đứt trong mọi trường hợp",
+        "Dẫn lưu bàng quang, dẫn lưu Retzius, nối niệu đạo sau",
+        "Làm hậu môn nhân tạo và xử trí vết thương trực tràng"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Điều trị đứt niệu đạo",
+      "text": "Bệnh nhân gãy khung chậu đứt niệu đạo sau, siêu âm đánh giá mức đẩy của bàng quang, toàn trạng chưa ổn định do sốc mất máu. Xử trí cấp cứu đường tiểu theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Barem 11: nếu tình trạng bệnh nhân ổn định và phẫu thuật viên có kinh nghiệm, cho phép khâu nối ngay niệu đạo đứt, thay cho nối thì sau.",
+      "id": "BY608-050",
+      "option_explanations": [
+        "Đúng: đủ hai điều kiện bệnh nhân ổn định và phẫu thuật viên kinh nghiệm nên được khâu nối ngay.",
+        "Sai: hậu môn nhân tạo là xử trí rách trực tràng, ca này không có tổn thương trực tràng.",
+        "Sai: khâu đỉnh bàng quang là điều trị vỡ bàng quang trong phúc mạc, không phải tổn thương ca này.",
+        "Sai: bỏ qua đường tiểu dưới không xử trí đứt niệu đạo; tối thiểu phải dẫn lưu bàng quang và Retzius."
+      ],
+      "options": [
+        "Khâu nối ngay niệu đạo đứt trong cuộc mổ này",
+        "Làm hậu môn nhân tạo ở đại tràng xích ma ngay",
+        "Khâu chỗ vỡ đỉnh bàng quang trong phúc mạc",
+        "Chỉ dẫn lưu Retzius và bỏ qua đường tiểu dưới"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Khâu nối niệu đạo ngay",
+      "text": "Bệnh nhân gãy khung chậu đứt niệu đạo sau đã qua sốc, toàn trạng ổn định, và phẫu thuật viên trực có nhiều kinh nghiệm xử trí tổn thương này. Lựa chọn nào được barem 11 cho phép trong điều kiện này?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 1,
+      "explanation": "Barem 11: vỡ bàng quang trong phúc mạc thường ở đỉnh bàng quang do tăng áp lực đột ngột, phù hợp bàng quang căng bị ép mạnh.",
+      "id": "BY608-051",
+      "option_explanations": [
+        "Sai: cổ bàng quang phía dưới không phải vị trí vỡ trong phúc mạc điển hình của barem.",
+        "Đúng: vỡ trong phúc mạc thường ở đỉnh bàng quang khi áp lực tăng đột ngột.",
+        "Sai: vỡ ngoài phúc mạc mặt trước do ngành xương mu gãy đâm vào, không phải tăng áp lực đột ngột.",
+        "Sai: barem nêu vị trí đỉnh bàng quang, không phải mặt sau thấp."
+      ],
+      "options": [
+        "Vỡ ngoài phúc mạc ở cổ bàng quang phía dưới",
+        "Vỡ trong phúc mạc ở đỉnh bàng quang phía trên",
+        "Vỡ ngoài phúc mạc ở mặt trước bàng quang",
+        "Vỡ trong phúc mạc ở mặt sau bàng quang thấp"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Vỡ bàng quang trong phúc mạc",
+      "text": "Bệnh nhân bàng quang đang căng bị lực ép mạnh đột ngột vào vùng hạ vị trong tai nạn, sau đó đau bụng và siêu âm có dịch tự do ổ bụng. Vị trí và kiểu vỡ bàng quang điển hình là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem 11: vỡ bàng quang ngoài phúc mạc hay gặp thủng mặt trước bàng quang do một ngành xương mu gãy đâm vào.",
+      "id": "BY608-052",
+      "option_explanations": [
+        "Sai: mặt sau thấp không phải vị trí thủng do ngành xương mu theo barem.",
+        "Đúng: ngành xương mu gãy đâm thủng mặt trước gây vỡ bàng quang ngoài phúc mạc.",
+        "Sai: barem nêu mặt trước bàng quang, không phải cổ bàng quang phía dưới.",
+        "Sai: vỡ trong phúc mạc ở đỉnh do tăng áp lực đột ngột, không do mảnh ngành mu đâm."
+      ],
+      "options": [
+        "Vỡ trong phúc mạc ở mặt sau bàng quang thấp",
+        "Vỡ ngoài phúc mạc thủng mặt trước bàng quang",
+        "Vỡ ngoài phúc mạc ở cổ bàng quang phía dưới",
+        "Vỡ trong phúc mạc ở đỉnh bàng quang phía trên"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Vỡ bàng quang ngoài phúc mạc",
+      "text": "Bệnh nhân gãy ngành xương mu di lệch, mảnh xương sắc hướng vào vùng sau khớp mu và bệnh nhân có dấu hiệu tổn thương bàng quang. Kiểu vỡ bàng quang điển hình trong cơ chế này là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Barem 11 chẩn đoán vỡ bàng quang: đau/phản ứng dưới rốn, không cầu bàng quang, thông đái dễ không áp lực và có máu; siêu âm dịch tự do, chọc rửa lấy dịch thử sinh hóa hỗ trợ thêm.",
+      "id": "BY608-053",
+      "option_explanations": [
+        "Sai: rách âm đạo biểu hiện ra máu âm đạo và vết rách khi thăm/soi âm đạo, không phải bộ dấu hiệu này.",
+        "Sai: đứt niệu đạo sau gây không thông đái được, mót đái, máu miệng sáo và cầu bàng quang, ngược với ca này.",
+        "Đúng: bộ dấu hiệu khám, thông đái và siêu âm khớp chẩn đoán vỡ bàng quang của barem 11.",
+        "Sai: rách trực tràng chẩn đoán bằng thăm trực tràng hoặc nội soi trực tràng, không có bộ dấu hiệu này."
+      ],
+      "options": [
+        "Rách âm đạo do đầu xương gãy đâm vào thành",
+        "Đứt niệu đạo sau đoạn tiền liệt hoặc đoạn màng",
+        "Vỡ bàng quang kèm dịch tự do trong ổ bụng",
+        "Rách trực tràng do đầu xương gãy đâm vào thành"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Chẩn đoán vỡ bàng quang",
+      "text": "Bệnh nhân gãy khung chậu đau và phản ứng dưới rốn, không có cầu bàng quang; đặt ống thông vào dễ, nước tiểu không có áp lực và ống thông có máu, siêu âm thấy dịch tự do ổ bụng. Chẩn đoán phù hợp nhất là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem 11: mổ cấp cứu khâu lại chỗ vỡ bàng quang, dẫn lưu bàng quang để giảm áp và dẫn lưu khoang Retzius.",
+      "id": "BY608-054",
+      "option_explanations": [
+        "Đúng: đủ ba thành phần khâu chỗ vỡ, dẫn lưu bàng quang giảm áp và dẫn lưu khoang Retzius.",
+        "Sai: hậu môn nhân tạo thuộc rách trực tràng, không nằm trong điều trị vỡ bàng quang.",
+        "Sai: đây là xử trí đứt niệu đạo, thiếu khâu chỗ vỡ bàng quang của ca này.",
+        "Sai: khâu rách âm đạo thuộc tổn thương âm đạo, không thay khâu chỗ vỡ bàng quang."
+      ],
+      "options": [
+        "Khâu chỗ vỡ, dẫn lưu bàng quang, dẫn lưu Retzius",
+        "Khâu chỗ vỡ, hậu môn nhân tạo, dẫn lưu Retzius",
+        "Dẫn lưu bàng quang, dẫn lưu Retzius, nối niệu đạo sau",
+        "Khâu chỗ rách âm đạo, dẫn lưu bàng quang, Retzius"
+      ],
+      "source": "Barem 11 §4.2",
+      "subtopic": "Điều trị vỡ bàng quang",
+      "text": "Bệnh nhân gãy khung chậu được chẩn đoán vỡ bàng quang và chỉ định mổ cấp cứu. Bộ xử trí đầy đủ theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Barem 11: rách trực tràng do đầu xương gãy đâm vào, chẩn đoán dựa vào thăm trực tràng hoặc nội soi trực tràng.",
+      "id": "BY608-055",
+      "option_explanations": [
+        "Sai: chọc rửa sinh hóa thuộc chẩn đoán vỡ bàng quang/tổn thương bụng, không thay thăm trực tràng.",
+        "Sai: siêu âm mức đẩy bàng quang thuộc đánh giá đứt niệu đạo sau.",
+        "Đúng: thăm trực tràng hoặc nội soi trực tràng là cách chẩn đoán rách trực tràng của barem.",
+        "Sai: thăm từng thành và soi âm đạo là chẩn đoán rách âm đạo, không phải rách trực tràng."
+      ],
+      "options": [
+        "Chọc rửa ổ bụng lấy dịch thử sinh hóa ngay",
+        "Siêu âm đánh giá mức đẩy của bàng quang lên",
+        "Thăm trực tràng hoặc nội soi trực tràng kiểm tra",
+        "Thăm kỹ từng thành âm đạo hoặc soi âm đạo"
+      ],
+      "source": "Barem 11 §4.3",
+      "subtopic": "Chẩn đoán rách trực tràng",
+      "text": "Bệnh nhân gãy khung chậu có đầu xương gãy hướng vào tiểu khung và nghi tổn thương trực tràng. Thăm khám nào dùng để chẩn đoán tổn thương này theo barem 11?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem 11 điều trị rách trực tràng: làm hậu môn nhân tạo ở đại tràng xích ma và xử trí vết thương trực tràng.",
+      "id": "BY608-056",
+      "option_explanations": [
+        "Sai: khâu bàng quang và dẫn lưu Retzius là điều trị vỡ bàng quang, không phải rách trực tràng.",
+        "Sai: khâu chỗ rách sau soi là điều trị rách âm đạo, không phải rách trực tràng.",
+        "Đúng: hậu môn nhân tạo đại tràng xích ma kèm xử trí vết thương trực tràng là điều trị của barem.",
+        "Sai: dẫn lưu bàng quang và nối niệu đạo sau là xử trí đứt niệu đạo."
+      ],
+      "options": [
+        "Khâu chỗ vỡ bàng quang và dẫn lưu khoang Retzius",
+        "Khâu lại chỗ rách âm đạo sau khi soi kiểm tra kỹ",
+        "Hậu môn nhân tạo xích ma, xử trí vết thương",
+        "Dẫn lưu bàng quang cấp cứu, nối niệu đạo thì sau"
+      ],
+      "source": "Barem 11 §4.3",
+      "subtopic": "Điều trị rách trực tràng",
+      "text": "Bệnh nhân gãy khung chậu được xác định rách trực tràng do đầu xương gãy đâm vào. Xử trí theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem 11: rách âm đạo chẩn đoán dựa vào ra máu âm đạo, thăm âm đạo tìm kỹ từng thành hoặc soi âm đạo; điều trị khâu lại chỗ rách.",
+      "id": "BY608-057",
+      "option_explanations": [
+        "Sai: siêu âm mức đẩy bàng quang và nối niệu đạo thuộc đứt niệu đạo sau.",
+        "Sai: thông đái và dẫn lưu bàng quang/Retzius thuộc tổn thương niệu đạo, không tìm vết rách âm đạo.",
+        "Sai: thăm trực tràng và hậu môn nhân tạo thuộc rách trực tràng, không đánh giá thành âm đạo.",
+        "Đúng: thăm kỹ từng thành hoặc soi âm đạo để tìm rách rồi khâu lại là xử trí của barem."
+      ],
+      "options": [
+        "Siêu âm mức đẩy bàng quang, nối niệu đạo thì sau",
+        "Thông đái kiểm tra, dẫn lưu bàng quang và Retzius",
+        "Thăm trực tràng, hậu môn nhân tạo đại tràng xích ma",
+        "Thăm kỹ từng thành hoặc soi âm đạo, khâu chỗ rách"
+      ],
+      "source": "Barem 11 §4.3",
+      "subtopic": "Rách âm đạo",
+      "text": "Bệnh nhân nữ gãy khung chậu ra máu âm đạo sau chấn thương, nghi đầu xương gãy đâm vào thành âm đạo. Cách đánh giá và xử trí đúng theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem 11: vỡ tạng đặc hoặc tạng rỗng rất khó phát hiện vì bụng trướng, đau do khối máu tụ sau phúc mạc che lấp.",
+      "id": "BY608-058",
+      "option_explanations": [
+        "Sai: barem nêu rõ bụng trướng, đau do khối máu tụ sau phúc mạc.",
+        "Sai: bụng trướng và đau không loại trừ vỡ tạng, chính là yếu tố làm chẩn đoán khó.",
+        "Đúng: trướng và đau do máu tụ sau phúc mạc làm vỡ tạng đặc/rỗng rất khó phát hiện.",
+        "Sai: đau có thể do khối máu tụ sau phúc mạc, không luôn đồng nghĩa vỡ tạng rỗng."
+      ],
+      "options": [
+        "Máu tụ sau phúc mạc thường ít gây trướng và đau bụng đáng kể",
+        "Bụng trướng và đau thường loại trừ vỡ tạng kèm theo",
+        "Vỡ tạng đặc hoặc rỗng rất khó phát hiện trong cảnh này",
+        "Đau bụng trong gãy chậu thường do vỡ tạng rỗng kèm theo"
+      ],
+      "source": "Barem 11 §4.3",
+      "subtopic": "Vỡ tạng khó phát hiện",
+      "text": "Bệnh nhân gãy khung chậu bụng trướng và đau nhiều, nhưng khám bụng không phân biệt được đau do tổn thương tạng trong ổ bụng hay do máu tụ. Nhận định đúng theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "concept"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Barem 11: máu tụ thấm dịch vào ổ bụng nên chọc rửa và siêu âm dương tính giả rất cao; khi nghi chấn thương bụng, cách tốt nhất là mổ/nội soi rửa để chẩn đoán vừa xử trí tổn thương.",
+      "id": "BY608-059",
+      "option_explanations": [
+        "Sai: máu tụ lớn không loại trừ chấn thương bụng thật sự khi vẫn còn nghi ngờ.",
+        "Sai: thắt chậu trong là xử trí chảy máu từ xương, không phải cách xác định chấn thương bụng khi nghi ngờ.",
+        "Đúng: mổ/nội soi rửa vừa chẩn đoán vừa xử trí là cách tốt nhất barem nêu khi nghi chấn thương bụng.",
+        "Sai: nội soi chẩn đoán đơn thuần không rửa, không xử trí tổn thương như cách barem nêu."
+      ],
+      "options": [
+        "Loại trừ chấn thương bụng chỉ dựa vào máu tụ sau phúc mạc lớn",
+        "Thắt hai động mạch chậu trong và rửa ổ bụng đồng thời",
+        "Mổ hoặc nội soi rửa chẩn đoán đồng thời xử trí tổn thương",
+        "Nội soi ổ bụng chẩn đoán đơn thuần, không rửa, không xử trí"
+      ],
+      "source": "Barem 11 §4.3",
+      "subtopic": "Dương tính giả chọc rửa siêu âm",
+      "text": "Bệnh nhân gãy khung chậu có khối máu tụ sau phúc mạc lớn, siêu âm và chọc rửa ổ bụng đều dương tính nhưng vẫn còn nghi ngờ chấn thương bụng thật sự. Cách xác định và xử trí tốt nhất theo barem 11 là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem 11 §4.4: cơ chế chỏm xương đùi thúc từ dưới lên làm thần kinh hông to bị chèn ép, có thể gặp tổn thương thần kinh hông khoeo ngoài, phù hợp yếu gấp mu bàn chân.",
+      "id": "BY608-060",
+      "option_explanations": [
+        "Đúng: tổn thương hông khoeo ngoài có thể gặp khi chỏm thúc lên chèn ép thần kinh hông to.",
+        "Sai: thần kinh mông trên chi phối dạng háng, không gây yếu gấp mu bàn chân và mất cảm giác mu chân.",
+        "Sai: thần kinh bịt chi phối khép đùi, không chi phối gấp mu bàn chân.",
+        "Sai: thần kinh đùi chi phối gấp háng/duỗi gối, không giải thích yếu gấp mu bàn chân."
+      ],
+      "options": [
+        "Thần kinh hông khoeo ngoài chi phối gấp mu chân",
+        "Thần kinh mông trên chi phối dạng háng khi đi lại",
+        "Thần kinh bịt chi phối khép đùi và mặt trong đùi",
+        "Thần kinh đùi chi phối gấp háng và duỗi gối"
+      ],
+      "source": "Barem 11 §4.4",
+      "subtopic": "Tổn thương thần kinh hông khoeo ngoài",
+      "text": "Bệnh nhân gãy ổ cối, chỏm xương đùi bị thúc từ dưới lên chèn ép vùng sau khớp háng; khám thấy yếu gấp mu bàn chân và mất cảm giác mu bàn chân. Tổn thương thần kinh nào có thể gặp theo barem 11?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo bài 11, tiến triển phụ thuộc gãy đơn giản hay phức tạp; gãy phức tạp hoặc có biến chứng điều trị rất khó khăn. Toác khớp cùng–chậu và khớp mu thường gây đau mạn tính, và khi toác khớp không nắn được có thể gây ngắn chi.",
+      "id": "BY608-061",
+      "option_explanations": [
+        "Sai: cả hai thành phần đều ngược với tiến triển ghi trong bài 11.",
+        "Sai: đau mạn tính đúng, nhưng hệ quả chiều dài chi trong barem là ngắn chi.",
+        "Sai: ngắn chi đúng, nhưng toác khớp thường gây đau mạn tính chứ không hết đau sớm.",
+        "Đúng: toác khớp gây đau mạn tính, không nắn được gây ngắn chi theo bài 11."
+      ],
+      "options": [
+        "Hết đau sớm và dài chi",
+        "Đau mạn tính và dài chi",
+        "Hết đau sớm và ngắn chi",
+        "Đau mạn tính và ngắn chi"
+      ],
+      "source": "Barem 11 §V Tiến triển của gãy xương chậu",
+      "subtopic": "Tiến triển gãy phức tạp, toác khớp không nắn được",
+      "text": "Bệnh nhân gãy khung chậu phức tạp kèm biến chứng, toác khớp cùng–chậu và khớp mu không nắn được. Theo bài 11, diễn biến muộn nào phù hợp nhất ở bệnh nhân này?",
+      "topic": "Tiến triển — di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Bài 11 ghi thoái hóa khớp háng do can xương xấu làm ổ khớp méo mó, điều trị bằng thay khớp toàn bộ. Thay chỏm là một lựa chọn của hoại tử chỏm, không phải đáp án ghi cho thoái hóa do méo ổ.",
+      "id": "BY608-062",
+      "option_explanations": [
+        "Sai: thay chỏm được ghi cho hoại tử chỏm, còn thoái hóa do méo ổ điều trị thay khớp toàn bộ.",
+        "Đúng: đúng điều trị thoái hóa khớp háng do can xấu méo ổ theo bài 11.",
+        "Sai: đai võng dùng khép khớp mu/cùng–chậu trong gãy không vững, không trị thoái hóa khớp háng.",
+        "Sai: kéo lồi cầu thuộc điều trị gãy không vững loại C hoặc vỡ đáy hõm, không trị thoái hóa muộn."
+      ],
+      "options": [
+        "Thay chỏm xương đùi đơn thuần",
+        "Thay khớp háng toàn bộ",
+        "Nằm đai võng khép khớp mu",
+        "Kéo liên tục lồi cầu đùi"
+      ],
+      "source": "Barem 11 §VI Di chứng — thoái hóa khớp háng",
+      "subtopic": "Thoái hóa khớp háng do can xấu làm méo ổ khớp",
+      "text": "Sau gãy ổ cối, bệnh nhân đau khớp háng tăng dần; hình ảnh cho thấy can xương xấu làm ổ khớp méo mó, khớp háng thoái hóa. Theo bài 11, điều trị di chứng này là gì?",
+      "topic": "Tiến triển — di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Bài 11 ghi hoại tử chỏm do tổn thương mạch máu nuôi chỏm, điều trị bằng thay chỏm hoặc thay khớp toàn bộ.",
+      "id": "BY608-063",
+      "option_explanations": [
+        "Sai: bó bột Watson–Jones là phương pháp nắn cố định gãy không vững theo slide 08, không trị hoại tử chỏm.",
+        "Sai: đai võng khép vòng chậu trong gãy không vững, không xử trí chỏm đã hoại tử.",
+        "Sai: kéo lồi cầu sáu tuần thuộc điều trị loại C, không phải điều trị hoại tử chỏm muộn.",
+        "Đúng: đúng hai lựa chọn thay khớp ghi trong bài 11 cho hoại tử chỏm."
+      ],
+      "options": [
+        "Bó bột cố định theo tư thế Watson–Jones",
+        "Nằm đai võng khép khớp mu và khớp cùng–chậu",
+        "Kéo liên tục qua lồi cầu đùi trong sáu tuần",
+        "Thay chỏm hoặc thay khớp háng toàn bộ"
+      ],
+      "source": "Barem 11 §VI Di chứng — hoại tử chỏm",
+      "subtopic": "Hoại tử chỏm do tổn thương mạch nuôi",
+      "text": "Sau chấn thương khớp háng, chỏm xương đùi hoại tử do tổn thương mạch máu nuôi chỏm, gây đau và hạn chế vận động. Theo bài 11, lựa chọn điều trị di chứng này là gì?",
+      "topic": "Tiến triển — di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Bài 11 ghi cứng khớp háng là di chứng chung của gãy xương, trật khớp. Thoái hóa gắn với can xấu méo ổ, hoại tử gắn với tổn thương mạch nuôi chỏm, méo vòng chậu gắn với lệch trục chi.",
+      "id": "BY608-064",
+      "option_explanations": [
+        "Sai: thoái hóa trong barem gắn với can xương xấu làm ổ khớp méo mó, không có trong ca này.",
+        "Sai: méo vòng chậu gây lệch trục chi dưới, không mô tả khớp háng cứng giảm biên độ.",
+        "Đúng: cứng khớp háng là di chứng chung của gãy xương, trật khớp theo bài 11.",
+        "Sai: hoại tử chỏm gắn với tổn thương mạch nuôi chỏm, không có trong ca này."
+      ],
+      "options": [
+        "Thoái hóa khớp háng thứ phát",
+        "Méo vòng chậu lệch trục chi",
+        "Cứng khớp háng sau chấn thương",
+        "Hoại tử chỏm xương đùi muộn"
+      ],
+      "source": "Barem 11 §VI Di chứng — cứng khớp háng",
+      "subtopic": "Cứng khớp háng là di chứng chung của gãy, trật khớp",
+      "text": "Sau gãy xương và trật khớp háng đã điều trị, bệnh nhân còn giảm rõ biên độ vận động khớp háng, không ghi nhận can méo ổ hay hoại tử chỏm. Theo bài 11, di chứng chung này được gọi là gì?",
+      "topic": "Tiến triển — di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Bài 11 ghi méo vòng chậu làm bệnh nhân lệch trục chi dưới, ảnh hưởng vận động về sau; đặc biệt ở phụ nữ ảnh hưởng quá trình sinh nở.",
+      "id": "BY608-065",
+      "option_explanations": [
+        "Sai: hạn chế vận động và ảnh hưởng sinh nở đúng, nhưng méo vòng chậu làm lệch trục chi.",
+        "Sai: lệch trục chi đúng, nhưng vận động và sinh nở đều bị ảnh hưởng theo barem.",
+        "Đúng: đủ ba hệ quả của méo vòng chậu ở phụ nữ theo bài 11.",
+        "Sai: cả ba thành phần đều ngược với di chứng méo vòng chậu trong bài 11."
+      ],
+      "options": [
+        "Trục chi thẳng, hạn chế vận động, ảnh hưởng sinh nở",
+        "Lệch trục chi, vận động bình thường, sinh nở dễ dàng",
+        "Lệch trục chi, hạn chế vận động, ảnh hưởng sinh nở",
+        "Trục chi thẳng, vận động bình thường, sinh nở dễ dàng"
+      ],
+      "source": "Barem 11 §VI Di chứng — méo vòng chậu",
+      "subtopic": "Méo vòng chậu: lệch trục chi, vận động, sinh nở ở nữ",
+      "text": "Phụ nữ trẻ sau gãy khung chậu còn méo vòng chậu, trục chi dưới lệch. Khi tư vấn hệ quả lâu dài theo bài 11, nhận định nào đúng nhất cho bệnh nhân này?",
+      "topic": "Tiến triển — di chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Bài 11 mục cấp cứu ban đầu ghi bất động bệnh nhân bằng cách cho nằm ngửa trên ván cứng, độn khoeo.",
+      "id": "BY608-066",
+      "option_explanations": [
+        "Sai: nằm nghiêng gấp háng không phải tư thế bất động ban đầu ghi trong bài 11.",
+        "Sai: ván cứng và độn khoeo đúng, nhưng tư thế trong barem là nằm ngửa.",
+        "Sai: nằm ngửa đúng, nhưng barem yêu cầu ván cứng và độn khoeo.",
+        "Đúng: đúng nguyên văn bất động cấp cứu ban đầu theo bài 11."
+      ],
+      "options": [
+        "Nằm nghiêng trên ván cứng, gấp háng",
+        "Nằm sấp trên ván cứng, độn khoeo",
+        "Nằm ngửa trên giường mềm, duỗi gối",
+        "Nằm ngửa trên ván cứng, độn khoeo"
+      ],
+      "source": "Barem 11 §6.1 Cấp cứu ban đầu",
+      "subtopic": "Cấp cứu ban đầu: nằm ngửa ván cứng, độn khoeo",
+      "text": "Bệnh nhân nghi gãy khung chậu sau tai nạn giao thông cần bất động ngay trong cấp cứu ban đầu. Theo bài 11, tư thế bất động đúng là gì?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bài 11 ghi chống sốc bằng truyền máu hoặc các dịch thay thế, dựa vào mạch, huyết áp và số lượng hồng cầu.",
+      "id": "BY608-067",
+      "option_explanations": [
+        "Đúng: đúng phương tiện chống sốc và ba tiêu chí điều chỉnh theo bài 11.",
+        "Sai: tri giác và nước tiểu giờ không phải bộ tiêu chí chống sốc ghi trong barem này.",
+        "Sai: truyền máu hoặc dịch đúng hướng, nhưng tiêu chí điều chỉnh trong barem là mạch, huyết áp, hồng cầu.",
+        "Sai: chỉ dịch thay thế và tiêu chí nhịp thở, độ bão hòa không phải bộ tiêu chí ghi trong bài 11."
+      ],
+      "options": [
+        "Truyền máu/dịch thay thế, chỉnh theo mạch, huyết áp, hồng cầu",
+        "Truyền máu toàn phần, chỉnh theo tri giác, nước tiểu, đau",
+        "Truyền máu hoặc dịch, chỉnh theo mạch, nhiệt độ, tri giác",
+        "Truyền dịch thay thế, chỉnh theo nhịp thở, bão hòa, nước tiểu"
+      ],
+      "source": "Barem 11 §6.1 Cấp cứu ban đầu — chống sốc",
+      "subtopic": "Chống sốc truyền máu/dịch thay thế theo mạch, huyết áp, hồng cầu",
+      "text": "Bệnh nhân gãy khung chậu có sốc mất máu. Theo bài 11, chống sốc ở bệnh nhân này được thực hiện và điều chỉnh dựa vào đâu?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Bài 11 ghi giảm đau khi đã loại trừ các tổn thương phối hợp hoặc các biến chứng; điều trị thực thụ tiến hành sau khi đã qua giai đoạn sốc và đã xử trí các thương tổn phối hợp.",
+      "id": "BY608-068",
+      "option_explanations": [
+        "Sai: chống sốc bị đặt thứ ba, sau giảm đau, ngược trình tự bài 11.",
+        "Sai: giảm đau đặt đầu tiên, trước chống sốc và trước khi loại trừ phối hợp/biến chứng.",
+        "Đúng: chống sốc và xử trí phối hợp, loại trừ biến chứng rồi mới giảm đau và điều trị thực thụ.",
+        "Sai: điều trị thực thụ chỉ sau khi qua sốc và xử trí phối hợp, không làm đầu tiên."
+      ],
+      "options": [
+        "Xử trí phối hợp → giảm đau → chống sốc → thực thụ",
+        "Giảm đau → chống sốc → xử trí phối hợp → thực thụ",
+        "Chống sốc → xử trí phối hợp → giảm đau → thực thụ",
+        "Thực thụ → giảm đau → xử trí phối hợp → chống sốc"
+      ],
+      "source": "Barem 11 §6.1–6.2 Cấp cứu ban đầu và điều trị thực thụ",
+      "subtopic": "Giảm đau sau loại trừ phối hợp; điều trị thực thụ sau sốc",
+      "text": "Bệnh nhân gãy khung chậu đang sốc, đau nhiều, chưa loại trừ tổn thương phối hợp và biến chứng. Theo bài 11, trình tự xử trí nào đúng nhất cho bệnh nhân này?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Slide 08 ghi bong chỗ bám cơ: nằm ngửa bất động, háng gấp làm chùng cơ, bất động trong 3 tuần.",
+      "id": "BY608-069",
+      "option_explanations": [
+        "Sai: tư thế đúng, nhưng thời gian bất động ghi trong slide là 3 tuần.",
+        "Sai: nằm võng kéo tạ thuộc gãy không vững gián đoạn vòng, không phải bong bám cơ.",
+        "Sai: thời gian đúng, nhưng háng phải gấp để chùng cơ, không duỗi căng cơ.",
+        "Đúng: đúng tư thế chùng cơ và thời gian bất động 3 tuần theo slide 08."
+      ],
+      "options": [
+        "Nằm ngửa, háng gấp chùng cơ, bất động 6 tuần",
+        "Nằm võng, háng gấp chùng cơ, kéo tạ 3 tuần",
+        "Nằm ngửa, háng duỗi căng cơ, bất động đủ 3 tuần",
+        "Nằm ngửa, háng gấp chùng cơ, bất động 3 tuần"
+      ],
+      "source": "Barem 08 Điều trị thực thụ — bong chỗ bám cơ",
+      "subtopic": "Bong chỗ bám cơ: nằm ngửa háng gấp chùng cơ, bất động 3 tuần",
+      "text": "Vận động viên trẻ bong chỗ bám cơ ở ụ ngồi sau động tác co cơ mạnh, không gián đoạn vòng chậu. Theo slide 08, điều trị thực thụ cho tổn thương này là gì?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Slide 08 ghi gãy khung chậu vững với chỉ định gãy 1 ngành chậu–mu hay ngồi–mu một bên: nằm ngửa bất động trong vòng 45 ngày. Cờ nguồn: bài 11 ghi mốc khác cho gãy vững/một phần (nằm giường 4–6 tuần rồi tập ngồi; mục tiến triển ghi 2 tháng can liền) nên stem neo slide 08.",
+      "id": "BY608-070",
+      "option_explanations": [
+        "Sai: 2 tháng là mốc nằm giường can liền của gãy một phần ở mục tiến triển bài 11.",
+        "Đúng: đúng mốc 45 ngày của slide 08 cho gãy vững một ngành một bên.",
+        "Sai: 4–6 tuần là mốc nằm giường rồi tập ngồi của bài 11, không phải mốc slide 08 hỏi ở đây.",
+        "Sai: 3 tuần là bất động bong chỗ bám cơ theo slide 08, không phải gãy vững một ngành."
+      ],
+      "options": [
+        "Nằm ngửa bất động đủ 2 tháng",
+        "Nằm ngửa bất động 45 ngày",
+        "Nằm ngửa bất động 6 tuần",
+        "Nằm ngửa bất động 3 tuần"
+      ],
+      "source": "Barem 08 Điều trị thực thụ — gãy khung chậu vững",
+      "subtopic": "Gãy vững 1 ngành chậu–mu/ngồi–mu: nằm ngửa bất động 45 ngày",
+      "text": "Bệnh nhân gãy khung chậu vững, chỉ gãy một ngành chậu–mu một bên. Theo slide 08, thời gian nằm ngửa bất động cho trường hợp này là bao lâu?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Bài 11 ghi đa số gãy vững, gãy một phần xương chậu, vòng chậu bình thường thì không cần can thiệp ngoại khoa (80%): bệnh nhân nằm nghỉ tại giường, sau 4–6 tuần cho tập ngồi.",
+      "id": "BY608-071",
+      "option_explanations": [
+        "Sai: mốc tập ngồi đúng, nhưng đa số ca này không cần can thiệp ngoại khoa.",
+        "Đúng: đúng hướng không mổ và mốc tập ngồi sau 4–6 tuần theo bài 11.",
+        "Sai: mổ kết hợp xương dành cho gãy không vững di lệch nhiều, không phải đa số ca vững này.",
+        "Sai: không mổ đúng, nhưng mốc tập ngồi ghi trong bài 11 là sau 4–6 tuần."
+      ],
+      "options": [
+        "Mổ kết hợp xương, tập ngồi sau 4–6 tuần",
+        "Nằm giường không mổ, tập ngồi sau 4–6 tuần",
+        "Mổ kết hợp xương, tập ngồi sau 2 tháng",
+        "Nằm giường không mổ, tập ngồi sau 3 tuần"
+      ],
+      "source": "Barem 11 §6.2 Điều trị thực thụ — gãy vững, gãy một phần",
+      "subtopic": "Gãy vững/một phần 80% không mổ, nằm giường 4–6 tuần tập ngồi",
+      "text": "Bệnh nhân gãy vững một phần xương chậu, vòng chậu bình thường, thuộc đa số trường hợp không cần can thiệp ngoại khoa. Theo bài 11, hướng xử trí và mốc tập ngồi nào đúng cho bệnh nhân này?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Mục Tiến triển bài 11 ghi gãy xương chậu một phần chỉ cần nằm giường trong vòng 2 tháng can xương sẽ liền tốt. Phân biệt: 4–6 tuần là mốc tập ngồi ở mục điều trị bài 11, 45 ngày là mốc slide 08 cho gãy vững một ngành, 3 tuần là bất động bong bám cơ slide 08.",
+      "id": "BY608-072",
+      "option_explanations": [
+        "Sai: 3 tuần là bất động bong chỗ bám cơ theo slide 08.",
+        "Sai: 45 ngày là mốc nằm ngửa bất động gãy vững một ngành theo slide 08.",
+        "Đúng: đúng mốc 2 tháng can liền tốt của gãy một phần ở mục Tiến triển bài 11.",
+        "Sai: 4–6 tuần là mốc nằm giường rồi tập ngồi ở mục điều trị bài 11, không phải mốc can liền ở mục tiến triển."
+      ],
+      "options": [
+        "Nằm giường trong 3 tuần",
+        "Nằm giường trong 45 ngày",
+        "Nằm giường trong 2 tháng",
+        "Nằm giường trong 4–6 tuần"
+      ],
+      "source": "Barem 11 §V Tiến triển của gãy xương chậu",
+      "subtopic": "Gãy một phần nằm giường 2 tháng can liền, phân biệt mốc tiến triển",
+      "text": "Bệnh nhân gãy xương chậu một phần, không biến chứng. Theo mục Tiến triển của bài 11, bệnh nhân cần nằm giường trong bao lâu để can xương liền tốt?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Slide 08 ghi gãy khung chậu không vững gián đoạn vòng chậu có 2 phương pháp điều trị chính: kéo và nắn trên đai võng Asthey–Cooper, và nắn với tư thế và bó bột theo Watson–Jones.",
+      "id": "BY608-073",
+      "option_explanations": [
+        "Sai: bó bột Watson–Jones đúng một nửa, nẹp vít khớp mu không nằm trong cặp hai phương pháp chính này.",
+        "Sai: đai võng đúng, nhưng khung Braun kéo tạ thuộc vỡ đáy hõm khớp không trật trung tâm.",
+        "Đúng: đúng cặp hai phương pháp chính của slide 08 cho gãy không vững gián đoạn vòng.",
+        "Sai: cả khung Braun và nẹp vít khớp mu đều thuộc chỉ định khác, không phải cặp phương pháp chính slide 08."
+      ],
+      "options": [
+        "Bó bột Watson–Jones; mổ nẹp vít khớp mu cố định",
+        "Kéo nắn đai võng Asthey–Cooper; khung Braun kéo tạ liên tục",
+        "Kéo nắn đai võng Asthey–Cooper; bó bột Watson–Jones",
+        "Khung Braun kéo tạ; mổ nẹp vít khớp mu cố định"
+      ],
+      "source": "Barem 08 Điều trị thực thụ — gãy khung chậu không vững",
+      "subtopic": "Gãy không vững gián đoạn vòng: hai phương pháp chính slide 08",
+      "text": "Bệnh nhân gãy khung chậu không vững, gián đoạn vòng chậu kiểu toác khớp mu, toác khớp cùng–chậu, gãy Malgaigne. Theo slide 08, hai phương pháp điều trị chính cho nhóm này là gì?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "concept"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Slide 08 ghi phương pháp kéo nắn trên đai võng Asthey–Cooper là phương pháp đơn giản trong các trường hợp vỡ xương chậu có kèm tổn thương phối hợp, với hạn chế nắn chỉnh không hoàn hảo.",
+      "id": "BY608-074",
+      "option_explanations": [
+        "Sai: mổ nẹp vít không phải phương pháp đơn giản được slide nêu cho ca kèm tổn thương phối hợp này.",
+        "Sai: bó bột Watson–Jones là phương pháp chính còn lại, nhưng tính đơn giản kèm phối hợp được gắn cho đai võng.",
+        "Sai: khung Braun kéo tạ thuộc vỡ đáy hõm khớp, không phải lựa chọn slide nêu cho ca này.",
+        "Đúng: đai võng là phương pháp đơn giản khi có tổn thương phối hợp, nắn không hoàn hảo theo slide 08."
+      ],
+      "options": [
+        "Mổ kết hợp xương nẹp vít khung chậu ngay",
+        "Bó bột cố định theo tư thế Watson–Jones",
+        "Kéo tạ liên tục trên khung Braun sáu tuần",
+        "Kéo nắn trên đai võng Asthey–Cooper"
+      ],
+      "source": "Barem 08 Điều trị thực thụ — đai võng Asthey–Cooper",
+      "subtopic": "Đai võng đơn giản khi có tổn thương phối hợp, nắn không hoàn hảo",
+      "text": "Bệnh nhân vỡ xương chậu không vững kèm nhiều tổn thương phối hợp, cần phương pháp đơn giản và chấp nhận nắn chỉnh không hoàn hảo. Theo slide 08, lựa chọn nào phù hợp nhất cho bệnh nhân này?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 1,
+      "explanation": "Bài 11 ghi nằm trên võng khi toác khớp mu, khớp cùng–chậu (loại B) rất hữu dụng để khép lại khớp mu và khớp cùng–chậu.",
+      "id": "BY608-075",
+      "option_explanations": [
+        "Đúng: võng khép lại cả khớp mu và khớp cùng–chậu ở loại B theo bài 11.",
+        "Sai: khép khớp cùng–chậu đúng, nhưng võng cũng khép khớp mu chứ không mở.",
+        "Sai: khép khớp mu đúng, nhưng võng cũng khép khớp cùng–chậu chứ không mở.",
+        "Sai: mở cả hai khớp ngược với mục đích khép khớp của nằm võng."
+      ],
+      "options": [
+        "Khép cả khớp mu và khớp cùng–chậu",
+        "Mở khớp mu, khép khớp cùng–chậu",
+        "Khép khớp mu, mở khớp cùng–chậu ra hai bên",
+        "Mở cả khớp mu và khớp cùng–chậu"
+      ],
+      "source": "Barem 11 §6.2 Điều trị chỉnh hình — nằm võng loại B",
+      "subtopic": "Nằm võng loại B khép khớp mu và khớp cùng–chậu",
+      "text": "Bệnh nhân gãy khung chậu loại B, toác khớp mu và khớp cùng–chậu, được điều trị chỉnh hình nằm trên võng theo bài 11. Mục đích của nằm võng ở bệnh nhân này là gì?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bài 11 ghi nằm võng và kéo liên tục qua lồi cầu đùi, trọng lượng 11 đến 12 kg trong 6 tuần (một hay hai bên), khi tổn thương loại C mất vững cả trục dọc và trục ngang.",
+      "id": "BY608-076",
+      "option_explanations": [
+        "Đúng: đúng trọng lượng 11–12 kg và thời gian 6 tuần cho loại C theo bài 11.",
+        "Sai: cả trọng lượng và thời gian đều thấp hơn mức ghi cho loại C trong bài 11.",
+        "Sai: thời gian đúng, nhưng trọng lượng kéo ghi trong bài là 11–12 kg.",
+        "Sai: trọng lượng đúng, nhưng thời gian kéo ghi trong bài là 6 tuần."
+      ],
+      "options": [
+        "Võng + kéo lồi cầu đùi 11–12 kg trong 6 tuần",
+        "Võng + kéo lồi cầu đùi 5–6 kg trong 3 tuần",
+        "Võng + kéo lồi cầu đùi 5–6 kg trong 6 tuần",
+        "Võng + kéo lồi cầu đùi 11–12 kg trong đủ 3 tuần"
+      ],
+      "source": "Barem 11 §6.2 Điều trị chỉnh hình — nằm võng và kéo liên tục loại C",
+      "subtopic": "Loại C: võng + kéo lồi cầu đùi 11–12 kg trong 6 tuần",
+      "text": "Bệnh nhân gãy khung chậu loại C, mất vững cả trục dọc và trục ngang, được nằm võng và kéo liên tục qua lồi cầu đùi một bên. Theo bài 11, trọng lượng kéo và thời gian kéo đúng là bao nhiêu?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "calc"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Bài 11 ghi kết hợp xương khi gãy không vững, di lệch nhiều; nẹp vít xương mu cho toác khớp mu đơn thuần hay gãy xương mu phối hợp, khi toác khớp mu trên 2,5 mm theo nguyên văn. Cờ: ngưỡng 2,5 mm nghi lỗi đơn vị (có thể là cm) trong barem, giữ nguyên văn không tự đổi đơn vị.",
+      "id": "BY608-077",
+      "option_explanations": [
+        "Sai: cố định ngoài đơn thuần không phải chỉ định bài 11 cho toác mu vượt ngưỡng này, cần nẹp vít xương mu.",
+        "Sai: nằm võng khép khớp thuộc điều trị chỉnh hình loại B, không đủ cho ca không vững di lệch nhiều vượt ngưỡng này.",
+        "Đúng: gãy không vững di lệch nhiều và toác mu vượt ngưỡng nguyên văn là chỉ định nẹp vít xương mu.",
+        "Sai: kéo lồi cầu đơn thuần thuộc phác đồ võng cộng kéo loại C, không thay nẹp vít mu ở ca này."
+      ],
+      "options": [
+        "Mổ cố định ngoài khung chậu",
+        "Nằm đai võng khép khớp mu",
+        "Mổ kết hợp xương, nẹp vít xương mu",
+        "Kéo liên tục lồi cầu đùi"
+      ],
+      "source": "Barem 11 §6.2 Kết hợp xương — nẹp vít xương mu",
+      "subtopic": "Kết hợp xương không vững di lệch nhiều; nẹp vít mu, ngưỡng nguyên văn bài 11",
+      "text": "Bệnh nhân gãy không vững di lệch nhiều, toác khớp mu đơn thuần vượt ngưỡng ghi nguyên văn trong bài 11 là trên 2,5 mm. Theo bài 11, xử trí nào đúng cho bệnh nhân này?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Slide 08 ghi gãy phía sau–trên hõm khớp kèm trật chỏm ra sau có chỉ định mổ cố định mảnh gãy bằng nẹp vít; trước khi mổ phải nắn chỉnh khớp háng bằng bó bột hoặc kéo liên tục.",
+      "id": "BY608-078",
+      "option_explanations": [
+        "Sai: khung Braun kéo 3–4 tuần tập sớm thuộc vỡ đáy hõm không trật trung tâm.",
+        "Đúng: nắn khớp háng bằng bó bột hoặc kéo liên tục trước, rồi mổ nẹp vít mảnh gãy.",
+        "Sai: mổ nẹp vít đúng, nhưng trước mổ bắt buộc nắn chỉnh khớp háng trước.",
+        "Sai: đai võng khép khớp mu không xử trí mảnh gãy sau–trên hõm kèm trật chỏm sau."
+      ],
+      "options": [
+        "Kéo khung Braun 3–4 tuần, tập vận động sớm",
+        "Nắn khớp háng trước, rồi mổ nẹp vít mảnh gãy",
+        "Mổ nẹp vít ngay, không nắn khớp háng trước mổ",
+        "Nằm đai võng khép khớp mu, không mổ mảnh gãy"
+      ],
+      "source": "Barem 08 Điều trị thực thụ — gãy hõm khớp và trật chỏm trung tâm",
+      "subtopic": "Gãy sau–trên hõm khớp trật chỏm sau: nắn trước, mổ nẹp vít",
+      "text": "Bệnh nhân gãy phía sau–trên hõm khớp kèm trật chỏm ra sau. Theo slide 08, trình tự xử trí nào đúng cho bệnh nhân này?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Slide 08 ghi vỡ đáy hõm khớp không có trật khớp trung tâm: gác chân trên khung Braun, kéo tạ liên tục qua lồi cầu xương đùi 3–4 tuần, sau đó tập vận động sớm. Kéo liên tục kèm phẫu thuật là cho vỡ đáy hõm kèm trật khớp trung tâm.",
+      "id": "BY608-079",
+      "option_explanations": [
+        "Sai: đai võng khép khớp mu thuộc gãy không vững gián đoạn vòng, không phải vỡ đáy hõm này.",
+        "Sai: mổ nẹp vít mảnh sau–trên thuộc gãy sau–trên hõm kèm trật chỏm ra sau.",
+        "Sai: kéo kèm phẫu thuật là cho vỡ đáy hõm kèm trật khớp trung tâm, ca này không trật.",
+        "Đúng: đúng khung Braun, kéo lồi cầu 3–4 tuần rồi tập sớm cho ca không trật trung tâm."
+      ],
+      "options": [
+        "Đai võng Asthey–Cooper khép khớp mu",
+        "Mổ nẹp vít mảnh sau–trên hõm khớp",
+        "Kéo liên tục rồi phẫu thuật ổ cối ngay",
+        "Khung Braun, kéo lồi cầu 3–4 tuần, tập sớm"
+      ],
+      "source": "Barem 08 Điều trị thực thụ — vỡ đáy hõm khớp",
+      "subtopic": "Vỡ đáy hõm không trật trung tâm: khung Braun kéo 3–4 tuần tập sớm",
+      "text": "Bệnh nhân vỡ đáy hõm khớp, không có trật khớp trung tâm, chỏm vẫn nằm trong ổ. Theo slide 08, xử trí nào đúng cho bệnh nhân này?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Slide 08 liệt kê chỉ định phẫu thuật: toác khớp mu rộng điều trị chỉnh hình không kết quả (nẹp vít hoặc buộc chỉ thép); vỡ ổ cối trật khớp trung tâm ở người trẻ nắn chỉnh không được; gãy xương mu hình chữ X di lệch nhiều; gãy chỗ bám cơ di lệch nhiều mổ bắt vít mảnh gãy.",
+      "id": "BY608-080",
+      "option_explanations": [
+        "Sai: vỡ đáy hõm không trật trung tâm điều trị khung Braun kéo 3–4 tuần tập sớm, không thuộc tập hợp chỉ định mổ này.",
+        "Sai: gãy vững một ngành chậu–mu điều trị nằm ngửa bất động 45 ngày theo slide 08, không thuộc chỉ định mổ.",
+        "Sai: ba mục đầu đúng, nhưng bong bám cơ không di lệch điều trị nằm ngửa bất động 3 tuần, không mổ.",
+        "Đúng: cả bốn mục đều là chỉ định phẫu thuật liệt kê trong slide 08."
+      ],
+      "options": [
+        "Toác mu rộng chỉnh hình thất bại; vỡ ổ cối trật trung tâm trẻ nắn không được; gãy mu chữ X di lệch nhiều; vỡ đáy hõm không trật trung tâm",
+        "Toác mu rộng chỉnh hình thất bại; vỡ ổ cối trật trung tâm trẻ nắn không được; gãy vững một ngành chậu–mu; bám cơ di lệch nhiều bắt vít",
+        "Toác mu rộng chỉnh hình thất bại; vỡ ổ cối trật trung tâm trẻ nắn không được; gãy mu chữ X di lệch nhiều; bong bám cơ không di lệch",
+        "Toác mu rộng chỉnh hình thất bại; vỡ ổ cối trật trung tâm trẻ nắn không được; gãy mu chữ X di lệch nhiều; bám cơ di lệch nhiều bắt vít"
+      ],
+      "source": "Barem 08 Điều trị — một số chỉ định phẫu thuật",
+      "subtopic": "Chỉ định phẫu thuật tổng hợp slide 08",
+      "text": "Theo slide 08, tập hợp nào dưới đây gồm toàn các chỉ định phẫu thuật trong vỡ xương chậu?",
+      "topic": "Cấp cứu — điều trị",
+      "type": "concept"
+    }
+  ]
+}

@@ -1,0 +1,2412 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_baremy6_07_vet_thuong_khop",
+  "lesson": "CT-27",
+  "group": "Ngoại khoa",
+  "title": "Barem Y6 Chấn thương 07: Vết thương khớp",
+  "description": "Bank MCQ SBA 4 lựa chọn từ barem gốc Y6 Bài 07 Vết thương khớp (100 idea-unit, coverage 100%).",
+  "updated": "2026-12-15T10:27:12+07:00",
+  "questions": [
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Theo barem, vết thương khớp là vết thương thấu khớp làm rách bao khớp hoặc để lộ mặt khớp, thông ổ khớp với bên ngoài. Ca này rách bao khớp, thông ổ khớp và không gãy xương nên là vết thương thấu khớp đơn thuần.",
+      "id": "BY607-001",
+      "option_explanations": [
+        "Đúng: bao khớp rách, ổ khớp thông ra ngoài, không gãy xương.",
+        "Sai: thấu khớp đúng, nhưng ca này không có gãy đầu xương kèm theo.",
+        "Sai: bao khớp đã rách và ổ khớp thông ra ngoài, không còn là phần mềm quanh khớp.",
+        "Sai: không có trật khớp trong bệnh cảnh này."
+      ],
+      "options": [
+        "Vết thương thấu khớp gối, không kèm gãy xương",
+        "Vết thương thấu khớp gối kèm gãy đầu xương",
+        "Vết thương phần mềm quanh khớp, bao khớp nguyên",
+        "Trật khớp gối hở kèm rách bao khớp rộng rãi"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.1",
+      "subtopic": "Định nghĩa vết thương khớp",
+      "text": "Một bệnh nhân bị dao đâm vào mặt trước gối. Khi mổ thăm dò, bao khớp bị rách và ổ khớp thông với môi trường bên ngoài, mặt sụn khớp còn nguyên, không gãy xương. Chẩn đoán phù hợp nhất là gì?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem nêu rõ trật khớp hở và gãy xương hở thấu khớp cũng là các vết thương khớp.",
+      "id": "BY607-002",
+      "option_explanations": [
+        "Đúng: trật khớp hở thuộc nhóm vết thương khớp.",
+        "Sai: mặt khớp đã lộ và thông ra ngoài, vượt quá phần mềm quanh khớp.",
+        "Sai: vết thương xương khớp là thể kèm gãy đầu xương thông ổ khớp, ca này là trật khớp hở.",
+        "Sai: trật khớp hở được xếp vào vết thương khớp theo barem."
+      ],
+      "options": [
+        "Xếp vết thương khớp kèm trật khớp hở",
+        "Xếp vết thương phần mềm, ngoài nhóm thấu khớp",
+        "Xếp vết thương xương khớp kèm gãy đầu xương",
+        "Xếp trật khớp đơn độc, ngoài nhóm vết thương khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.1",
+      "subtopic": "Trật khớp hở và gãy xương hở thấu khớp",
+      "text": "Một bệnh nhân tai nạn giao thông bị trật khớp cổ chân hở, đầu xương lộ qua vết rách da và mặt khớp thông với bên ngoài. Cách xếp loại đúng nhất theo barem là gì?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Phần lớn vết thương khớp là vết thương trực tiếp làm thủng bao hoạt dịch; một số ít là gián tiếp do đầu xương nhọn đâm thủng qua sụn mặt khớp.",
+      "id": "BY607-003",
+      "option_explanations": [
+        "Sai: đầu xương đâm từ trong không phải cơ chế trực tiếp.",
+        "Sai: đầu xương đâm từ trong là cơ chế gián tiếp và chỉ chiếm số ít.",
+        "Sai: vật nhọn từ ngoài chọc vào là cơ chế trực tiếp, không phải gián tiếp.",
+        "Đúng: phần lớn là trực tiếp, vật nhọn từ ngoài chọc vào khớp."
+      ],
+      "options": [
+        "Trực tiếp, đầu xương nhọn đâm thủng bao hoạt dịch",
+        "Gián tiếp, đầu xương nhọn đâm thủng bao hoạt dịch",
+        "Gián tiếp, vật nhọn sắc chọc thủng bao hoạt dịch",
+        "Trực tiếp, vật nhọn sắc chọc từ ngoài vào khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.1",
+      "subtopic": "Cơ chế trực tiếp và gián tiếp",
+      "text": "Tại khoa chấn thương, hai cơ chế gây vết thương khớp được ghi nhận: vật nhọn từ ngoài chọc thủng bao hoạt dịch, hoặc đầu xương nhọn đâm thủng qua sụn mặt khớp. Cơ chế chiếm phần lớn các trường hợp là cơ chế nào?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Remember",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Barem ghi vết thương khớp chiếm 8–10% tổng số vết thương nói chung và đứng thứ 3 trong các vết thương ở chi.",
+      "id": "BY607-004",
+      "option_explanations": [
+        "Sai: tỷ lệ thấp hơn số liệu barem.",
+        "Sai: tỷ lệ thấp hơn số liệu barem.",
+        "Đúng: 8–10% tổng vết thương, đứng thứ 3 ở chi.",
+        "Sai: tỷ lệ cao hơn số liệu barem."
+      ],
+      "options": [
+        "2–4% tổng vết thương, đứng thứ 3 ở chi",
+        "5–7% tổng vết thương, đứng thứ 3 ở chi",
+        "8–10% tổng vết thương, đứng thứ 3 ở chi",
+        "11–13% tổng vết thương, đứng thứ 3 ở chi"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.2",
+      "subtopic": "Tỷ lệ vết thương khớp trong tổng số vết thương",
+      "text": "Theo barem, tỷ lệ vết thương khớp trong tổng số vết thương nói chung và vị trí của nó trong các vết thương ở chi là gì?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Vết thương khớp vùng gối chiếm khoảng 50%, sau đó đến cổ chân, khuỷu, cổ tay và các đốt ngón tay, thường gặp hơn khớp vai và khớp háng.",
+      "id": "BY607-005",
+      "option_explanations": [
+        "Đúng: khớp gối chiếm khoảng 50% vết thương khớp.",
+        "Sai: khuỷu hay gặp hơn vai, háng nhưng không chiếm khoảng một nửa số ca.",
+        "Sai: cổ chân hay gặp sau gối, không chiếm khoảng một nửa số ca.",
+        "Sai: cổ tay hay gặp hơn vai, háng nhưng không chiếm khoảng một nửa số ca."
+      ],
+      "options": [
+        "Khớp gối, khoảng 50% tổng số ca",
+        "Khớp khuỷu tay, khoảng 50% tổng số ca",
+        "Khớp cổ chân, khoảng 50% tổng số ca",
+        "Khớp cổ tay, khoảng 50% tổng số ca"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.2",
+      "subtopic": "Phân bố theo khớp",
+      "text": "Một khoa chấn thương thống kê các vết thương khớp trong năm và thấy một khớp chiếm khoảng 50% tổng số ca. Khớp đó là khớp nào?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem nêu vết thương các khớp ngón tay thường kết hợp với gãy xương và giập nát mô mềm.",
+      "id": "BY607-006",
+      "option_explanations": [
+        "Đúng: gãy xương kèm giập nát mô mềm là tổn thương phối hợp thường gặp.",
+        "Sai: thiếu thành phần giập nát mô mềm thường đi kèm ở khớp ngón tay.",
+        "Sai: thiếu thành phần gãy xương thường đi kèm ở khớp ngón tay.",
+        "Sai: thiếu thành phần gãy xương thường đi kèm ở khớp ngón tay."
+      ],
+      "options": [
+        "Gãy xương kèm giập nát mô mềm",
+        "Gãy xương kèm đứt gân gấp ngón tay",
+        "Giập nát mô mềm kèm đứt gân gấp ngón",
+        "Giập nát mô mềm kèm tổn thương mạch máu"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.2",
+      "subtopic": "Vết thương khớp ngón tay",
+      "text": "Một bệnh nhân bị máy ép dập vào ngón tay, vết thương thông vào khớp liên đốt. Khi đánh giá tổn thương, bác sĩ cần đặc biệt tìm tổn thương phối hợp nào thường đi kèm ở vị trí này?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Vết thương khớp rất dễ bỏ sót khi rách da nhỏ, nhất là vết thương khớp đơn thuần, xương không bị tổn thương. Không gãy xương trên X-quang không loại trừ thấu khớp.",
+      "id": "BY607-007",
+      "option_explanations": [
+        "Sai: dịch lẫn máu chảy qua vết là dấu có giá trị, vắng mặt không loại trừ thấu khớp.",
+        "Sai: lộ hẳn diện khớp là dấu của thể điển hình, không phải điều kiện bắt buộc.",
+        "Sai: đường gãy thông ổ khớp là vết thương xương khớp, thấu khớp đơn thuần không cần gãy xương.",
+        "Đúng: rách da nhỏ, không gãy xương là tình huống dễ bỏ sót vết thương khớp đơn thuần."
+      ],
+      "options": [
+        "Thấu khớp cần kèm dịch lẫn máu chảy qua vết",
+        "Thấu khớp cần kèm lộ hẳn diện sụn mặt khớp",
+        "Thấu khớp cần kèm đường gãy thông vào ổ khớp",
+        "Thấu khớp đơn thuần vẫn gặp dù xương nguyên vẹn"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.2",
+      "subtopic": "Nguy cơ bỏ sót vết thương khớp",
+      "text": "Một bệnh nhân bị vật nhọn chọc gần gối, da chỉ rách một lỗ nhỏ, X-quang không thấy gãy xương. Bác sĩ trực định cho về với chẩn đoán vết thương phần mềm. Nhận định nào đúng nhất về nguy cơ ở bệnh nhân này?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Vết thương khớp kèm gãy đầu xương, đường gãy thông vào ổ khớp gọi là vết thương xương khớp; tiên lượng thường nặng hơn vết thương khớp đơn thuần.",
+      "id": "BY607-008",
+      "option_explanations": [
+        "Đúng: vết thương xương khớp thường nặng hơn thể đơn thuần.",
+        "Sai: thêm gãy đầu xương thông ổ khớp làm tiên lượng nặng hơn, không nhẹ hơn.",
+        "Sai: tiên lượng nặng hơn đã có ở vết thương xương khớp, không cần thêm trật khớp hở hay tổn thương mạch.",
+        "Sai: barem phân biệt rõ tiên lượng hai thể này."
+      ],
+      "options": [
+        "Nặng hơn thể đơn thuần trong đa số trường hợp",
+        "Nhẹ hơn thể đơn thuần khi mặt khớp được giải áp",
+        "Nặng hơn khi kèm trật khớp hở, tổn thương mạch máu",
+        "Tương đương thể đơn thuần khi khớp còn vững chắc"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.2",
+      "subtopic": "Vết thương xương khớp và tiên lượng",
+      "text": "Hai bệnh nhân cùng bị vết thương khớp gối: bệnh nhân thứ nhất chỉ rách bao khớp, bệnh nhân thứ hai gãy đầu xương với đường gãy thông vào ổ khớp. So với bệnh nhân thứ nhất, tiên lượng của bệnh nhân thứ hai thế nào?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Vết thương khớp gặp ở mọi lứa tuổi và thường do tai nạn giao thông chiếm tỷ lệ nhiều nhất.",
+      "id": "BY607-009",
+      "option_explanations": [
+        "Đúng: mọi lứa tuổi, tai nạn giao thông chiếm tỷ lệ nhiều nhất.",
+        "Sai: vết thương khớp gặp ở mọi lứa tuổi và giao thông chiếm nhiều nhất.",
+        "Sai: lứa tuổi đúng, nhưng nguyên nhân nhiều nhất là tai nạn giao thông.",
+        "Sai: vết thương khớp gặp ở mọi lứa tuổi và giao thông chiếm nhiều nhất."
+      ],
+      "options": [
+        "Mọi lứa tuổi, tai nạn giao thông chiếm nhiều nhất",
+        "Người trẻ tuổi, tai nạn lao động chiếm nhiều nhất",
+        "Mọi lứa tuổi, tai nạn lao động chiếm nhiều nhất",
+        "Người cao tuổi, tai nạn lao động chiếm nhiều nhất"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.2",
+      "subtopic": "Lứa tuổi và nguyên nhân thường gặp",
+      "text": "Một bệnh nhi bị vết thương khớp được đưa vào viện. Nhận định nào đúng nhất về lứa tuổi mắc và nguyên nhân chiếm tỷ lệ nhiều nhất của vết thương khớp?",
+      "topic": "Đại cương và dịch tễ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Da rách nhỏ thì dễ xử trí, nhưng da bầm dập sẽ dễ hoại tử, nên vùng da bầm dập quanh vết thương khớp cần theo dõi sát nguy cơ hoại tử.",
+      "id": "BY607-010",
+      "option_explanations": [
+        "Sai: dễ xử trí là đặc điểm của da rách nhỏ, không phải da bầm dập.",
+        "Sai: mất da rộng lộ khớp là tình trạng khác với da bầm dập còn che phủ.",
+        "Sai: dinh dưỡng kém do cuống nhỏ là tình trạng da lóc rộng.",
+        "Đúng: da bầm dập dễ hoại tử theo barem."
+      ],
+      "options": [
+        "Dễ xử trí, đóng kín như vết rách da nhỏ gọn",
+        "Mất da rộng lộ khớp, xử trí thêm phức tạp",
+        "Dinh dưỡng kém do cuống da nhỏ, lóc rộng",
+        "Dễ hoại tử, cần theo dõi sát phần da tổn thương"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Tổn thương da quanh khớp",
+      "text": "Một bệnh nhân bị vết thương khớp khuỷu, da quanh vết thương bầm dập tím tái trên diện rộng, khác với vết rách da nhỏ gọn ở bệnh nhân bên cạnh. Bác sĩ cần lường trước nguy cơ nào ở vùng da bầm dập này?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 2,
+      "difficulty": 3,
+      "explanation": "Da lóc rộng để lại cuống nhỏ làm dinh dưỡng da kém; da mất rộng làm lộ khớp hoàn toàn làm xử trí vết thương khớp thêm phức tạp.",
+      "id": "BY607-011",
+      "option_explanations": [
+        "Sai: ca này da lóc rộng và mất da lộ khớp, không phải rách nhỏ che kín.",
+        "Sai: rách bao khớp nhỏ dễ bỏ sót là thể thấu khớp đơn thuần phần mềm nhỏ.",
+        "Đúng: cuống nhỏ gây dinh dưỡng da kém và mất da lộ khớp làm xử trí phức tạp.",
+        "Sai: dễ hoại tử là nguy cơ của da bầm dập, không phải khó khăn chính của cuống da nhỏ kèm lộ khớp."
+      ],
+      "options": [
+        "Da rách nhỏ dễ xử trí, ổ khớp được che kín",
+        "Bao khớp rách nhỏ, dễ bỏ sót gây viêm mủ khớp",
+        "Dinh dưỡng da kém, xử trí khớp thêm phức tạp",
+        "Da bầm dập dễ hoại tử, cần theo dõi phần da"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Da lóc rộng và mất da lộ khớp",
+      "text": "Một bệnh nhân bị vết thương khớp cổ chân với da lóc rộng chỉ còn cuống nhỏ, đồng thời mất da rộng làm lộ khớp hoàn toàn. Khó khăn chính trong xử trí trường hợp này là gì?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bao khớp ngoài gồm mô liên kết lỏng lẻo và nhiều mạch máu; khi bị vết thương, phản ứng viêm rầm rộ khu trú ổ nhiễm trùng.",
+      "id": "BY607-012",
+      "option_explanations": [
+        "Đúng: bao ngoài là mô lỏng lẻo, nhiều mạch, viêm khu trú ổ nhiễm trùng.",
+        "Sai: cả cấu trúc sợi dẹt ít mạch và ngăn bạch cầu đều thuộc bao trong.",
+        "Sai: ngăn bạch cầu vào khớp là vai trò màng lọc của bao hoạt dịch.",
+        "Sai: sợi dẹt, ít mạch là bao khớp trong; vai trò khu trú ổ nhiễm trùng thuộc bao ngoài."
+      ],
+      "options": [
+        "Mô lỏng lẻo, nhiều mạch, khu trú ổ nhiễm trùng",
+        "Sợi dẹt, ít mạch máu, ngăn bạch cầu vào khớp",
+        "Mô lỏng lẻo, nhiều mạch, ngăn bạch cầu vào khớp",
+        "Sợi dẹt, ít mạch máu, viêm khu trú ổ nhiễm trùng"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Bao khớp ngoài",
+      "text": "Khi cắt lọc vết thương khớp, lớp bao khớp ngoài được nhận diện. Đặc điểm cấu trúc và phản ứng viêm nào đúng với bao khớp ngoài?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "concept"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Bao khớp ngoài tiết ra chất dịch gồm những phần tử albumin có trọng lượng phân tử cao, là môi trường không thích hợp cho sự phát triển của vi khuẩn.",
+      "id": "BY607-013",
+      "option_explanations": [
+        "Sai: môi trường này không thích hợp cho vi khuẩn, không phải rất hợp.",
+        "Sai: cả trọng lượng phân tử và tính hợp với vi khuẩn đều ngược barem.",
+        "Sai: albumin trong dịch tiết này có trọng lượng phân tử cao, không phải thấp.",
+        "Đúng: dịch chứa albumin phân tử lượng cao, không thích hợp cho vi khuẩn phát triển."
+      ],
+      "options": [
+        "Dịch albumin phân tử cao, rất hợp vi khuẩn",
+        "Dịch albumin phân tử thấp, rất hợp vi khuẩn",
+        "Dịch albumin phân tử thấp, không hợp vi khuẩn",
+        "Dịch albumin phân tử cao, không hợp vi khuẩn"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Dịch tiết của bao khớp ngoài",
+      "text": "Theo barem, bao khớp ngoài khi bị vết thương tiết ra một chất dịch có tính chất đặc biệt đối với vi khuẩn. Tính chất đó là gì?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Bao khớp trong còn gọi là bao hoạt dịch, gồm các sợi dẹt, ít mạch máu; bao khớp ngoài mới là mô liên kết lỏng lẻo và nhiều mạch máu.",
+      "id": "BY607-014",
+      "option_explanations": [
+        "Đúng: bao khớp trong là bao hoạt dịch, sợi dẹt, ít mạch máu.",
+        "Sai: lớp trong cùng không phải bao khớp ngoài.",
+        "Sai: tên gọi đúng nhưng bao hoạt dịch ít mạch máu, không phải mô lỏng lẻo nhiều mạch.",
+        "Sai: mô lỏng lẻo nhiều mạch là bao khớp ngoài, không phải lớp trong cùng."
+      ],
+      "options": [
+        "Bao hoạt dịch, sợi dẹt ít mạch máu",
+        "Bao khớp ngoài, sợi dẹt ít mạch máu nuôi dưỡng",
+        "Bao hoạt dịch, mô liên kết lỏng lẻo nhiều mạch",
+        "Bao khớp ngoài, mô liên kết lỏng lẻo nhiều mạch"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Bao khớp trong (bao hoạt dịch)",
+      "text": "Trong lúc mổ vết thương khớp gối, phẫu thuật viên bộc lộ lớp trong cùng của bao khớp. Lớp này được gọi là gì và có cấu trúc ra sao?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Theo chữ barem, nếu bao hoạt dịch được đóng kín sẽ có vai trò như một màng lọc, chỉ có các chất albumin có trọng lượng phân tử cao thấm qua.",
+      "id": "BY607-015",
+      "option_explanations": [
+        "Sai: barem ghi albumin phân tử lượng cao thấm qua, không phải phân tử lượng thấp.",
+        "Sai: màng lọc có chọn lọc, không cho mọi albumin thấm qua tự do như nhau.",
+        "Sai: vẫn có albumin phân tử lượng cao thấm qua, không phải bị chặn hoàn toàn.",
+        "Đúng: theo barem, chỉ albumin có trọng lượng phân tử cao thấm qua màng lọc này."
+      ],
+      "options": [
+        "Chỉ albumin phân tử lượng thấp thấm qua",
+        "Mọi albumin đều thấm qua tự do như nhau",
+        "Không chất albumin nào thấm qua được",
+        "Chỉ albumin phân tử lượng cao thấm qua"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Chức năng màng lọc của bao hoạt dịch",
+      "text": "Theo barem, khi bao hoạt dịch được đóng kín, nó đóng vai trò như một màng lọc đối với các chất albumin. Màng lọc này cho phép chất nào thấm qua?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "concept"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Bao hoạt dịch hạn chế sự thấm qua của kháng sinh, thường thấp dưới nồng độ cần thiết có hiệu quả với vi khuẩn, nên kháng sinh toàn thân đơn độc không thay thế xử trí trực tiếp ổ khớp.",
+      "id": "BY607-016",
+      "option_explanations": [
+        "Đúng: thuốc vào khớp không đủ nồng độ hiệu quả nên vẫn cần xử trí ổ khớp trực tiếp.",
+        "Sai: ca đến sớm dẫn lưu ngoài khớp, không dẫn lưu trong khớp.",
+        "Sai: kháng sinh thấm qua bao hoạt dịch thấp, dưới nồng độ hiệu quả.",
+        "Sai: tăng liều toàn thân không khắc phục hàng rào thấm của bao hoạt dịch theo barem."
+      ],
+      "options": [
+        "Chưa đủ, cần xử trí trực tiếp ổ khớp bị thương",
+        "Chưa đủ, cần dẫn lưu trong khớp ngay từ đầu",
+        "Đủ, thuốc thấm qua bao hoạt dịch nồng độ cao",
+        "Đủ, tăng liều toàn thân đạt nồng độ trong khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Kháng sinh thấm qua bao hoạt dịch",
+      "text": "Một bệnh nhân vết thương thấu khớp gối đến sớm. Một ý kiến đề xuất chỉ dùng kháng sinh toàn thân liều cao, không cần xử trí trực tiếp ổ khớp, với lập luận thuốc sẽ thấm vào khớp đủ nồng độ. Đánh giá nào đúng nhất về đề xuất này?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Bao hoạt dịch ngăn cản hoàn toàn không cho vi khuẩn và bạch cầu thấm qua vào trong ổ khớp khi chức năng màng lọc còn được giữ.",
+      "id": "BY607-017",
+      "option_explanations": [
+        "Sai: cả vi khuẩn và bạch cầu đều bị ngăn cản thấm qua.",
+        "Đúng: bao hoạt dịch ngăn cả vi khuẩn lẫn bạch cầu thấm vào ổ khớp.",
+        "Sai: vi khuẩn cũng bị ngăn, không được cho qua vào ổ khớp.",
+        "Sai: bạch cầu cũng bị ngăn, không được cho qua vào ổ khớp."
+      ],
+      "options": [
+        "Cho cả vi khuẩn và bạch cầu vào ổ khớp",
+        "Ngăn vi khuẩn và bạch cầu vào ổ khớp",
+        "Cho vi khuẩn, ngăn bạch cầu vào ổ khớp",
+        "Ngăn vi khuẩn, cho bạch cầu vào ổ khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Bao hoạt dịch ngăn vi khuẩn và bạch cầu",
+      "text": "Một bệnh nhân vết thương khớp được đóng kín bao hoạt dịch kịp thời, ổ khớp bên trong vẫn sạch. Hàng rào bao hoạt dịch lúc này đang ngăn cản điều gì?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Chức năng màng lọc chỉ giữ được 12–24 giờ sau khi bị thương; sau đó nếu bao khớp không được đóng kín, vi khuẩn và bạch cầu ồ ạt tiến vào gây nhiễm trùng mủ khớp. Ca này đã quá 30 giờ.",
+      "id": "BY607-018",
+      "option_explanations": [
+        "Sai: khu trú ổ nhiễm trùng là phản ứng của bao khớp ngoài, ổ khớp lúc này không còn được bảo vệ.",
+        "Sai: viêm tiềm tàng xuất hiện chậm sau 10–15 ngày, không phải diễn biến dự báo ở mốc này.",
+        "Sai: quá mốc 12–24 giờ và bao khớp chưa đóng kín, màng lọc không còn giữ được.",
+        "Đúng: quá thời gian màng lọc, vi khuẩn và bạch cầu ồ ạt vào gây mủ khớp."
+      ],
+      "options": [
+        "Vi khuẩn, bạch cầu khu trú bao ngoài, khớp sạch",
+        "Vi khuẩn và bạch cầu vào chậm gây viêm tiềm tàng",
+        "Vi khuẩn và bạch cầu bị ngăn, ổ khớp còn sạch",
+        "Vi khuẩn và bạch cầu ồ ạt vào gây mủ khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Thời gian giữ chức năng màng lọc",
+      "text": "Một bệnh nhân vết thương thấu khớp đến viện sau 30 giờ, bao khớp chưa được đóng kín và vết thương chưa được xử trí tốt. Diễn biến nào được dự báo ở ổ khớp của bệnh nhân này?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Sụn khớp là tổ chức biệt hóa cao, rất nghèo mạch máu và khả năng tái tạo rất kém, nên mảng sụn đã mất khó tự hồi phục.",
+      "id": "BY607-019",
+      "option_explanations": [
+        "Sai: sụn khớp nghèo mạch máu, không phải giàu mạch.",
+        "Sai: cả mạch máu và khả năng tái tạo đều ngược đặc điểm sụn khớp.",
+        "Sai: khả năng tái tạo của sụn khớp kém, không phải tốt.",
+        "Đúng: sụn khớp nghèo mạch và tái tạo kém."
+      ],
+      "options": [
+        "Giàu mạch máu, khả năng tái tạo kém sau tổn thương",
+        "Giàu mạch máu, khả năng tái tạo tốt sau tổn thương",
+        "Nghèo mạch máu, khả năng tái tạo tốt sau tổn thương",
+        "Nghèo mạch máu, khả năng tái tạo kém rõ"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Sụn khớp nghèo mạch, tái tạo kém",
+      "text": "Một bệnh nhân vết thương khớp gối bị mất một mảng sụn khớp. Khi tư vấn về khả năng tự hồi phục của mảng sụn đã mất, bác sĩ cần dựa trên đặc điểm nào của sụn khớp?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Sụn khớp được nuôi dưỡng từ hai nguồn: lớp nông nhờ các chất cấu trúc phân tử thấp từ dịch khớp, lớp sâu từ lớp mạch máu của tổ chức xương xốp dưới sụn.",
+      "id": "BY607-020",
+      "option_explanations": [
+        "Sai: lớp sâu được nuôi từ mạch xương xốp dưới sụn.",
+        "Sai: lớp nông được nuôi từ dịch khớp.",
+        "Sai: hai nguồn bị đảo ngược.",
+        "Đúng: lớp nông từ dịch khớp, lớp sâu từ xương xốp."
+      ],
+      "options": [
+        "Cả hai lớp từ dịch khớp, chất phân tử thấp nuôi",
+        "Cả hai lớp từ xương xốp, mạch máu dưới sụn nuôi",
+        "Lớp nông từ mạch xương xốp, lớp sâu từ dịch khớp",
+        "Lớp nông từ dịch khớp, lớp sâu từ xương xốp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Hai nguồn nuôi dưỡng sụn khớp",
+      "text": "Một sinh viên được hỏi nguồn nuôi dưỡng của sụn khớp. Đáp án đúng là gì?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem nêu hai ý riêng: xương xốp chống nhiễm trùng kém; khi bị mất một lớp sụn khớp thì dễ gây dính khớp. Hậu quả gắn trực tiếp với mất lớp sụn là dính khớp, không cần điều kiện xương xốp đã nhiễm trùng.",
+      "id": "BY607-021",
+      "option_explanations": [
+        "Sai: lỏng khớp do mất vững thuộc vết thương xương khớp nặng vỡ lớn đầu xương, không có ở bệnh nhân này.",
+        "Sai: viêm mủ khớp là hậu quả khi vết thấu khớp nhỏ bị bỏ sót, còn bệnh nhân này được mổ xử trí ngay.",
+        "Sai: hoại tử da liên quan da bầm dập hoặc lóc rộng cuống nhỏ, không có ở bệnh nhân này.",
+        "Đúng: theo barem, khi mất một lớp sụn khớp thì dễ gây dính khớp."
+      ],
+      "options": [
+        "Lỏng khớp sau vỡ lớn đầu xương",
+        "Viêm mủ khớp sau bỏ sót thấu khớp",
+        "Hoại tử da tại vùng bầm dập rộng",
+        "Dính khớp tại mặt khớp tổn thương"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Xương xốp dưới sụn và dính khớp",
+      "text": "Một bệnh nhân nam 34 tuổi bị vết thương thấu khớp gối được mổ xử trí ngay. Da quanh khớp không bầm dập rộng, đầu xương không vỡ lớn, nhưng một lớp sụn khớp đã mất. Theo barem, hậu quả tại chỗ nào dễ xảy ra nhất liên quan trực tiếp đến tổn thương mặt khớp này?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem nêu xương xốp khi bị vỡ thì liền xương nhanh chóng, nhưng phải mất thời gian dài mới phục hồi được sức tỳ nén khi đi đứng. Hai quá trình này không song hành.",
+      "id": "BY607-022",
+      "option_explanations": [
+        "Sai vế sau: sức tỳ nén không hồi phục nhanh dù xương đã liền.",
+        "Sai cả hai vế: xương xốp vỡ liền nhanh, còn sức tỳ nén hồi phục chậm.",
+        "Đúng: liền xương nhanh nhưng phục hồi sức tỳ nén khi đi đứng cần thời gian dài.",
+        "Sai vế đầu: xương xốp vỡ liền xương nhanh chóng theo barem."
+      ],
+      "options": [
+        "Liền xương nhanh, tỳ nén hồi phục nhanh",
+        "Liền xương chậm, tỳ nén hồi phục nhanh",
+        "Liền xương nhanh, tỳ nén hồi phục chậm",
+        "Liền xương chậm, tỳ nén hồi phục chậm"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Xương xốp vỡ: liền xương và sức tỳ nén",
+      "text": "Một bệnh nhân bị vỡ xương xốp ở đầu xương trong vết thương xương khớp và được theo dõi quá trình hồi phục sau xử trí. Theo barem, diễn biến nào phù hợp nhất đối với xương xốp đã vỡ?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Dịch khớp là sản phẩm phân từ huyết tương, giàu acid hyaluronic, có tính chất trong, sánh, màu hanh vàng và không đông. Dịch giàu albumin phân tử cao là dịch bao khớp ngoài tiết ra.",
+      "id": "BY607-023",
+      "option_explanations": [
+        "Đúng: dịch khớp giàu acid hyaluronic và không đông.",
+        "Sai vế đầu: albumin phân tử cao là đặc điểm dịch bao khớp ngoài tiết, không phải dịch khớp.",
+        "Sai vế sau: dịch khớp giàu acid hyaluronic nhưng không đông.",
+        "Sai cả hai vế: dịch này không giàu albumin phân tử cao và không đông."
+      ],
+      "options": [
+        "Giàu acid hyaluronic và không đông",
+        "Giàu albumin phân tử cao, không đông",
+        "Giàu acid hyaluronic và dễ đông lại",
+        "Giàu albumin phân tử cao, dễ đông lại"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Đặc điểm dịch khớp",
+      "text": "Một bệnh nhân bị vết thương vùng cổ tay. Qua vết thương chảy ra một ít dịch trong, sánh, màu hanh vàng. Nhận định nào đúng nhất về dịch này theo barem?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem nêu dịch khớp không phải môi trường thuận lợi cho vi khuẩn phát triển chỉ khi không lẫn máu và dị vật bẩn. Khi đã lẫn máu và dị vật bẩn, điều kiện bảo vệ đó mất đi và môi trường trở nên thuận lợi cho vi khuẩn.",
+      "id": "BY607-024",
+      "option_explanations": [
+        "Sai cả hai vế: dịch sạch không thuận lợi, dịch lẫn máu và dị vật bẩn thì thuận lợi cho vi khuẩn.",
+        "Đúng: bệnh nhân 1 dịch sạch nên không thuận lợi, bệnh nhân 2 lẫn máu và dị vật bẩn nên thuận lợi cho vi khuẩn.",
+        "Sai vế bệnh nhân 1: dịch không lẫn máu và dị vật bẩn không phải môi trường thuận lợi cho vi khuẩn.",
+        "Sai vế bệnh nhân 2: lẫn máu và dị vật bẩn làm mất tính không thuận lợi vốn có của dịch khớp."
+      ],
+      "options": [
+        "Bệnh nhân 1 thuận lợi, bệnh nhân 2 không thuận lợi",
+        "Bệnh nhân 1 không thuận lợi, bệnh nhân 2 thuận lợi",
+        "Cả hai bệnh nhân đều thuận lợi cho vi khuẩn phát triển",
+        "Cả hai bệnh nhân đều không thuận lợi cho vi khuẩn"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.3",
+      "subtopic": "Thành phần dịch khớp và môi trường vi khuẩn",
+      "text": "Hai bệnh nhân vết thương khớp có dịch khớp khác nhau: bệnh nhân thứ nhất dịch không lẫn máu và dị vật bẩn, bệnh nhân thứ hai dịch lẫn nhiều máu và dị vật bẩn. Theo barem, nhận định nào đúng về môi trường đối với vi khuẩn trong ổ khớp của hai bệnh nhân?",
+      "topic": "Giải phẫu bệnh và sinh lý bệnh",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Phân loại theo cơ chế: vết thương khớp trực tiếp do vật nhọn sắc chọc từ bên ngoài vào; vết thương gián tiếp do đầu xương chọc từ bên trong ra. Trường hợp này vật nhọn từ ngoài vào nên là trực tiếp.",
+      "id": "BY607-025",
+      "option_explanations": [
+        "Sai: đầu xương chọc từ trong ra thuộc cơ chế gián tiếp, và bệnh nhân không gãy xương.",
+        "Sai: gián tiếp là đầu xương chọc từ trong ra, không phải vật nhọn từ ngoài.",
+        "Đúng: vật nhọn sắc chọc từ bên ngoài vào là cơ chế trực tiếp.",
+        "Sai: mô tả đúng cơ chế gián tiếp nhưng không khớp bệnh nhân này."
+      ],
+      "options": [
+        "Trực tiếp, đầu xương chọc từ trong ra",
+        "Gián tiếp, vật nhọn chọc từ ngoài vào",
+        "Trực tiếp, vật nhọn chọc từ ngoài",
+        "Gián tiếp, đầu xương chọc từ trong ra"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.1",
+      "subtopic": "Cơ chế trực tiếp",
+      "text": "Một bệnh nhân bị dao nhọn đâm vào mặt trước khớp gối, đầu dao chọc thủng bao hoạt dịch và vào ổ khớp. Không có gãy xương. Vết thương này được phân loại theo cơ chế gây tổn thương như thế nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Vết thương khớp gián tiếp do đầu xương chọc từ bên trong ra, kể cả đầu xương nhọn đâm thủng qua sụn mặt khớp. Đây là số ít trường hợp so với phần lớn vết thương trực tiếp thủng bao hoạt dịch.",
+      "id": "BY607-026",
+      "option_explanations": [
+        "Sai: cơ chế gián tiếp không do vật nhọn từ ngoài mà do đầu xương từ trong.",
+        "Sai: trực tiếp là vật nhọn sắc từ bên ngoài chọc vào, không có ở bệnh nhân này.",
+        "Sai: đầu xương chọc từ trong ra thuộc cơ chế gián tiếp, không phải trực tiếp.",
+        "Đúng: đầu xương chọc từ bên trong ra là cơ chế gián tiếp."
+      ],
+      "options": [
+        "Gián tiếp, vật nhọn chọc từ ngoài vào",
+        "Trực tiếp, vật nhọn chọc từ ngoài vào",
+        "Trực tiếp, đầu xương chọc từ trong ra",
+        "Gián tiếp, đầu xương chọc từ trong ra"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.1",
+      "subtopic": "Cơ chế gián tiếp",
+      "text": "Một bệnh nhân gãy đầu xương gần khớp sau tai nạn. Đầu xương gãy nhọn đâm thủng qua sụn mặt khớp vào ổ khớp, trong khi không có vật nào từ bên ngoài chọc vào khớp. Vết thương khớp này được phân loại theo cơ chế gây tổn thương như thế nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Vết thương khớp thời bình do bị chém, bị chọc là những vết thương nhỏ nên rất dễ bỏ sót trong đời sống hằng ngày. Bỏ sót vết thấu khớp nhỏ có thể dẫn tới viêm mủ khớp.",
+      "id": "BY607-027",
+      "option_explanations": [
+        "Sai: sốc do đau và mất máu hay gặp ở vết thương khớp lớn như khớp háng và người già, không phải vết chọc nhỏ này.",
+        "Sai: kèm tổn thương mạch và thần kinh là đặc điểm vết thương hỏa khí hoặc mức nặng nhất, không phải vết chọc nhỏ này.",
+        "Đúng: vết chém, chọc thời bình nhỏ nên rất dễ bỏ sót tổn thương thấu khớp.",
+        "Sai: lộ hẳn diện khớp là thể điển hình vết thương rộng ở khớp nông, chẩn đoán dễ, không phải vết chọc nhỏ."
+      ],
+      "options": [
+        "Dễ gây sốc do đau và mất máu nhiều",
+        "Dễ kèm tổn thương mạch và thần kinh",
+        "Dễ bỏ sót tổn thương thấu khớp kín",
+        "Dễ lộ diện khớp để chẩn đoán ngay"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.2",
+      "subtopic": "Vết thương chém chọc thời bình",
+      "text": "Trong sinh hoạt hằng ngày, một thanh niên bị vật nhọn chọc một vết nhỏ ngay cạnh khớp gối và đến khám ngay sau đó. Theo phân loại nguyên nhân trong barem, đặc điểm nào của loại vết thương thời bình này cần được cảnh giác nhất?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem nêu vết thương xương–khớp là loại hay gặp nhất trong tai nạn thời bình, đứng đầu là tai nạn giao thông rồi đến tai nạn lao động.",
+      "id": "BY607-028",
+      "option_explanations": [
+        "Sai: tai nạn lao động đứng sau tai nạn giao thông.",
+        "Sai: loại hay gặp nhất là vết thương xương–khớp, không phải đơn thuần.",
+        "Đúng: xương–khớp hay gặp nhất, tai nạn giao thông đứng đầu.",
+        "Sai cả hai vế: loại hay gặp nhất là xương–khớp và giao thông đứng đầu."
+      ],
+      "options": [
+        "Xương–khớp, tai nạn lao động đứng đầu",
+        "Đơn thuần, tai nạn giao thông đứng đầu",
+        "Xương–khớp, tai nạn giao thông đứng đầu",
+        "Đơn thuần, tai nạn lao động đứng đầu"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.2",
+      "subtopic": "Loại hay gặp nhất và nguyên nhân đứng đầu",
+      "text": "Khi tổng kết các vết thương khớp do tai nạn thời bình tại một khoa chấn thương, theo barem, loại vết thương nào hay gặp nhất và nguyên nhân nào đứng đầu?",
+      "topic": "Phân loại",
+      "type": "concept"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Vết thương khớp do hỏa khí là do mảnh đạn, bom mìn bắn vào khớp, tổn thương nặng nề do tổn thương xương phức tạp, mức độ ô nhiễm cao và thường kèm thương tích ở xương, mạch, thần kinh.",
+      "id": "BY607-029",
+      "option_explanations": [
+        "Đúng: hỏa khí gây ô nhiễm cao và thường kèm tổn thương mạch, thần kinh.",
+        "Sai vế đầu: có gãy xương phức tạp do mảnh mìn nên không phải thấu khớp đơn thuần không tổn thương xương.",
+        "Sai vế giữa: hỏa khí có mức độ ô nhiễm cao, không phải thấp.",
+        "Sai vế sau: hỏa khí thường kèm thương tích mạch, thần kinh, và bệnh nhân này đã có tổn thương đó."
+      ],
+      "options": [
+        "Hỏa khí, ô nhiễm cao, thường kèm mạch–thần kinh",
+        "Đơn thuần, ô nhiễm cao, thường kèm mạch–thần kinh",
+        "Hỏa khí, ô nhiễm thấp, thường kèm mạch–thần kinh",
+        "Hỏa khí, ô nhiễm cao, hiếm kèm mạch–thần kinh"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.2",
+      "subtopic": "Vết thương hỏa khí",
+      "text": "Một bệnh nhân bị mảnh mìn bắn vào khớp gối. Khám và chụp phim thấy tổn thương xương phức tạp, vết thương bẩn nhiều, đồng thời có tổn thương mạch máu và thần kinh quanh khớp. Nhận định nào đúng nhất về loại vết thương này theo barem?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Vết thương phần mềm nhỏ thấu khớp, gặp khi vật nhọn chọc vào khớp làm rách bao hoạt dịch, thuộc nhóm thấu khớp đơn thuần không tổn thương xương và thường bị bỏ sót gây viêm mủ khớp.",
+      "id": "BY607-030",
+      "option_explanations": [
+        "Đúng: phần mềm nhỏ thấu khớp, không tổn thương xương, bị bỏ sót gây viêm mủ khớp.",
+        "Sai: xương khớp nhẹ có tổn thương đầu xương và sụn, bệnh nhân không tổn thương xương.",
+        "Sai: xương khớp nặng có vỡ lớn đầu xương, mất quan hệ mặt khớp, không có ở đây.",
+        "Sai: phần mềm ở bệnh nhân này nhỏ, không rộng lộ khớp."
+      ],
+      "options": [
+        "Đơn thuần, phần mềm nhỏ thấu khớp",
+        "Xương khớp nhẹ, mặt khớp còn quan hệ",
+        "Xương khớp nặng, mặt khớp mất vững",
+        "Đơn thuần, phần mềm rộng lộ khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.3",
+      "subtopic": "Thấu khớp đơn thuần phần mềm nhỏ bị bỏ sót",
+      "text": "Một bệnh nhân bị vật nhọn chọc vào khớp gối tạo vết phần mềm nhỏ, rách bao hoạt dịch, không tổn thương xương. Vết thương bị bỏ sót, không được xử trí, sau đó bệnh nhân bị viêm mủ khớp. Tổn thương ban đầu thuộc phân loại nào theo mức độ tổn thương giải phẫu bệnh?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Trong nhóm thấu khớp đơn thuần không tổn thương xương, barem liệt kê thể vết thương dập nát nhiều các thành phần của khớp. Không có gãy đầu xương nên không xếp vào vết thương xương khớp.",
+      "id": "BY607-031",
+      "option_explanations": [
+        "Sai: xương khớp nhẹ cần có tổn thương đầu xương và sụn khớp.",
+        "Đúng: dập nát nhiều thành phần khớp mà không tổn thương xương thuộc thấu khớp đơn thuần.",
+        "Sai: xương khớp nặng cần vỡ lớn đầu xương và mất quan hệ mặt khớp.",
+        "Sai: phần mềm nhỏ rách bao hoạt dịch là thể nhẹ bị bỏ sót, không phải dập nát nhiều thành phần."
+      ],
+      "options": [
+        "Xương khớp nhẹ, quan hệ mặt khớp còn giữ",
+        "Đơn thuần, dập nát nhiều thành phần khớp",
+        "Xương khớp nặng, vỡ lớn đầu xương mất vững",
+        "Đơn thuần, phần mềm nhỏ rách bao hoạt dịch"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.3",
+      "subtopic": "Thấu khớp đơn thuần dập nát nhiều thành phần khớp",
+      "text": "Một bệnh nhân bị máy ép dập vùng khớp khuỷu. Khi mổ thấy nhiều thành phần của khớp bị dập nát, nhưng đầu xương không gãy và đường gãy không thông vào ổ khớp. Tổn thương này thuộc phân loại nào theo mức độ tổn thương giải phẫu bệnh?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem xếp vết thương phần mềm rộng làm lộ khớp nhưng không có dị vật bẩn vào nhóm thấu khớp đơn thuần, phân biệt với thể phần mềm lớn có dị vật khớp và thể phần mềm nhỏ.",
+      "id": "BY607-032",
+      "option_explanations": [
+        "Sai cả hai vế: phần mềm rộng và không có dị vật khớp.",
+        "Sai: phần mềm ở đây rộng làm lộ khớp, không phải phần mềm nhỏ.",
+        "Đúng: phần mềm rộng lộ khớp, không dị vật bẩn, không tổn thương xương.",
+        "Sai: khi mổ không có dị vật bẩn trong ổ khớp."
+      ],
+      "options": [
+        "Đơn thuần, phần mềm nhỏ, có dị vật khớp",
+        "Đơn thuần, phần mềm nhỏ, không dị vật bẩn",
+        "Đơn thuần, phần mềm rộng, không dị vật bẩn",
+        "Đơn thuần, phần mềm rộng, có dị vật khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.3",
+      "subtopic": "Thấu khớp đơn thuần phần mềm rộng không dị vật bẩn",
+      "text": "Một bệnh nhân bị chém rộng vùng khớp gối làm lộ diện khớp. Khi mổ, không thấy gãy xương và không có dị vật bẩn trong ổ khớp. Tổn thương này thuộc phân loại nào theo mức độ tổn thương giải phẫu bệnh?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Vết thương phần mềm lớn có dị vật khớp là một thể của thấu khớp đơn thuần không tổn thương xương, phân biệt với thể phần mềm rộng lộ khớp nhưng không có dị vật bẩn.",
+      "id": "BY607-033",
+      "option_explanations": [
+        "Đúng: phần mềm lớn, có dị vật trong khớp, không tổn thương xương.",
+        "Sai cả hai vế: phần mềm lớn và có dị vật khớp.",
+        "Sai: ổ khớp có dị vật, không phải không dị vật bẩn.",
+        "Sai: phần mềm ở đây lớn, không phải phần mềm nhỏ."
+      ],
+      "options": [
+        "Đơn thuần, phần mềm lớn, có dị vật khớp",
+        "Đơn thuần, phần mềm nhỏ, không dị vật bẩn",
+        "Đơn thuần, phần mềm lớn, không dị vật bẩn",
+        "Đơn thuần, phần mềm nhỏ, có dị vật khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.3",
+      "subtopic": "Thấu khớp đơn thuần phần mềm lớn có dị vật khớp",
+      "text": "Một bệnh nhân có vết thương phần mềm lớn vùng khớp cổ chân sau tai nạn lao động. Khi mổ thấy mảnh dị vật nằm trong ổ khớp, đầu xương không gãy. Tổn thương này thuộc phân loại nào theo mức độ tổn thương giải phẫu bệnh?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Vết thương xương, khớp nhẹ là khi có thương tổn đầu xương và sụn khớp nhưng quan hệ mặt khớp và khớp vẫn vững. Có tổn thương xương nên không còn là thấu khớp đơn thuần.",
+      "id": "BY607-034",
+      "option_explanations": [
+        "Sai: đơn thuần rộng không kèm tổn thương đầu xương.",
+        "Đúng: tổn thương đầu xương và sụn nhưng quan hệ mặt khớp còn, khớp vẫn vững.",
+        "Sai: thể nặng có vỡ lớn đầu xương, mất quan hệ mặt khớp và khớp mất vững.",
+        "Sai: đơn thuần nhỏ không có tổn thương đầu xương và sụn như bệnh nhân này."
+      ],
+      "options": [
+        "Đơn thuần rộng, diện khớp bị lộ rõ",
+        "Xương khớp nhẹ, mặt khớp còn quan hệ",
+        "Xương khớp nặng, mặt khớp mất vững",
+        "Đơn thuần nhỏ, bao hoạt dịch bị rách"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.3",
+      "subtopic": "Vết thương xương khớp nhẹ",
+      "text": "Một bệnh nhân vết thương khớp gối có tổn thương đầu xương và sụn khớp. Đánh giá khi mổ cho thấy quan hệ mặt khớp vẫn còn và khớp vẫn vững. Tổn thương này được xếp vào loại nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Vết thương xương khớp nặng gây vỡ lớn đầu xương, mất quan hệ mặt khớp và khớp mất vững, thậm chí dập nát vùng khớp. Đây là thể tiên lượng nặng hơn vết thương khớp đơn thuần.",
+      "id": "BY607-035",
+      "option_explanations": [
+        "Đúng: vỡ lớn đầu xương, mất quan hệ mặt khớp, mất vững và dập nát vùng khớp.",
+        "Sai: đơn thuần rộng lộ khớp nhưng không vỡ lớn đầu xương mất vững.",
+        "Sai: thể nhẹ giữ quan hệ mặt khớp và khớp vẫn vững.",
+        "Sai: đơn thuần nhỏ không có tổn thương xương."
+      ],
+      "options": [
+        "Xương khớp nặng, mặt khớp mất vững",
+        "Đơn thuần rộng, diện khớp bị lộ rõ",
+        "Xương khớp nhẹ, mặt khớp còn quan hệ",
+        "Đơn thuần nhỏ, bao hoạt dịch bị rách"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.3",
+      "subtopic": "Vết thương xương khớp nặng",
+      "text": "Một bệnh nhân tai nạn giao thông bị vết thương vùng khớp gối. Phim X-quang và khám khi mổ cho thấy vỡ lớn đầu xương, mất quan hệ mặt khớp, khớp mất vững và vùng khớp dập nát. Tổn thương này được xếp vào loại nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Phân loại theo thời gian gồm vết thương khớp tới sớm và tới muộn; mốc xử trí trong barem là đến sớm trước 24 giờ. Đến ở giờ thứ 30 đã sau mốc 24 giờ nên thuộc tới muộn.",
+      "id": "BY607-036",
+      "option_explanations": [
+        "Sai: 30 giờ đã vượt mốc đến sớm trước 24 giờ.",
+        "Sai: mốc phân loại xử trí là 24 giờ, không phải 3 ngày; 3 ngày liên quan viêm khớp cấp đến muộn không xử trí.",
+        "Đúng: đến sau 24 giờ thuộc nhóm tới muộn.",
+        "Sai: bệnh nhân mới 30 giờ, chưa sau 3 ngày, nhưng đã là tới muộn theo mốc 24 giờ."
+      ],
+      "options": [
+        "Tới sớm, trong mốc 24 giờ đầu",
+        "Tới sớm, trong mốc 3 ngày đầu",
+        "Tới muộn, sau mốc 24 giờ đầu",
+        "Tới muộn, sau mốc 3 ngày đầu"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.4",
+      "subtopic": "Phân loại theo thời gian tới sớm tới muộn",
+      "text": "Một bệnh nhân bị vết thương khớp gối nhưng 30 giờ sau chấn thương mới đến bệnh viện. Theo phân loại theo thời gian và mốc xử trí trong barem, bệnh nhân này thuộc nhóm nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Trong hệ bốn mức, mức 1 là vết thương phần mềm nhỏ, bao khớp bị rách. Mức 2 là phần mềm rộng, mức 3 là gãy hở đầu xương chọc vào khớp, mức 4 là gãy xương sai khớp kèm tổn thương mạch máu và thần kinh.",
+      "id": "BY607-037",
+      "option_explanations": [
+        "Sai: mức 2 là phần mềm rộng, bao khớp rách một đến nhiều chỗ.",
+        "Đúng: phần mềm nhỏ, bao khớp rách là mức 1.",
+        "Sai: mức 3 cần gãy hở đầu xương chọc vào khớp.",
+        "Sai: mức 4 cần gãy xương sai khớp kèm tổn thương mạch máu, thần kinh."
+      ],
+      "options": [
+        "Mức 2, phần mềm rộng, bao khớp bị rách",
+        "Mức 1, phần mềm nhỏ, bao khớp bị rách",
+        "Mức 3, gãy hở đầu xương chọc vào khớp",
+        "Mức 4, gãy sai khớp tổn thương mạch–thần kinh"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.5",
+      "subtopic": "Hệ phân loại bốn mức: mức 1",
+      "text": "Một bệnh nhân có vết thương phần mềm nhỏ vùng khớp, bao khớp bị rách, không gãy xương và không tổn thương mạch máu, thần kinh. Theo hệ phân loại bốn mức trong barem, tổn thương này ở mức nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Mức 2 trong hệ bốn mức là vết thương phần mềm rộng, bao khớp bị rách một đến nhiều chỗ. Chưa có gãy hở đầu xương nên chưa phải mức 3.",
+      "id": "BY607-038",
+      "option_explanations": [
+        "Sai: mức 3 cần gãy hở đầu xương chọc vào khớp.",
+        "Đúng: phần mềm rộng, bao khớp rách một đến nhiều chỗ là mức 2.",
+        "Sai: mức 4 cần gãy xương sai khớp kèm tổn thương mạch máu, thần kinh.",
+        "Sai: mức 1 là phần mềm nhỏ, không phải phần mềm rộng rách nhiều chỗ."
+      ],
+      "options": [
+        "Mức 3, gãy hở đầu xương chọc vào khớp",
+        "Mức 2, phần mềm rộng, bao khớp bị rách",
+        "Mức 4, gãy sai khớp tổn thương mạch–thần kinh",
+        "Mức 1, phần mềm nhỏ, bao khớp bị rách"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.5",
+      "subtopic": "Hệ phân loại bốn mức: mức 2",
+      "text": "Một bệnh nhân có vết thương phần mềm rộng vùng khớp gối, bao khớp bị rách ở nhiều chỗ, không gãy xương và không tổn thương mạch máu, thần kinh. Theo hệ phân loại bốn mức trong barem, tổn thương này ở mức nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Mức 3 trong hệ bốn mức là gãy hở đầu xương chọc vào khớp. Vì chưa có gãy xương sai khớp kèm tổn thương mạch máu, thần kinh nên chưa phải mức 4.",
+      "id": "BY607-039",
+      "option_explanations": [
+        "Sai: mức 4 cần thêm sai khớp và tổn thương mạch máu, thần kinh.",
+        "Sai: mức 1 chỉ là phần mềm nhỏ, bao khớp rách, không gãy xương.",
+        "Đúng: gãy hở đầu xương chọc vào khớp là mức 3.",
+        "Sai: mức 2 là phần mềm rộng rách bao khớp, không có gãy hở đầu xương."
+      ],
+      "options": [
+        "Mức 4, gãy sai khớp tổn thương mạch–thần kinh",
+        "Mức 1, phần mềm nhỏ, bao khớp bị rách",
+        "Mức 3, gãy hở đầu xương chọc vào khớp",
+        "Mức 2, phần mềm rộng, bao khớp bị rách"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.5",
+      "subtopic": "Hệ phân loại bốn mức: mức 3",
+      "text": "Một bệnh nhân bị gãy hở đầu xương, đầu xương gãy chọc vào trong khớp. Khớp không sai khớp và không có tổn thương mạch máu, thần kinh. Theo hệ phân loại bốn mức trong barem, tổn thương này ở mức nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Mức 4, mức cao nhất trong hệ bốn mức, là vết thương gây gãy xương sai khớp có tổn thương mạch máu và thần kinh. Tổn thương mạch–thần kinh kèm sai khớp phân biệt mức này với mức 3 chỉ gãy hở đầu xương chọc vào khớp.",
+      "id": "BY607-040",
+      "option_explanations": [
+        "Sai: mức 3 là gãy hở đầu xương chọc vào khớp, chưa kèm sai khớp và tổn thương mạch–thần kinh.",
+        "Đúng: gãy xương sai khớp kèm tổn thương mạch máu, thần kinh là mức 4.",
+        "Sai: mức 1 chỉ là phần mềm nhỏ, bao khớp rách.",
+        "Sai: mức 2 là phần mềm rộng, bao khớp rách một đến nhiều chỗ, không gãy sai khớp."
+      ],
+      "options": [
+        "Mức 3, gãy hở đầu xương chọc vào khớp",
+        "Mức 4, gãy sai khớp tổn thương mạch–thần kinh",
+        "Mức 1, phần mềm nhỏ, bao khớp bị rách",
+        "Mức 2, phần mềm rộng, bao khớp bị rách"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §II.4.5",
+      "subtopic": "Hệ phân loại bốn mức: mức 4",
+      "text": "Một bệnh nhân tai nạn giao thông bị gãy xương kèm sai khớp vùng khớp gối, đồng thời có tổn thương mạch máu và thần kinh quanh khớp. Theo hệ phân loại bốn mức trong barem, tổn thương này ở mức nào?",
+      "topic": "Phân loại",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Thể điển hình vết thương rộng ở khớp nông lộ diện khớp thì chẩn đoán dễ, nhưng barem yêu cầu đánh giá tình trạng toàn thân, tổn thương phối hợp, đồng thời tại chỗ đánh giá tổn thương xương khớp và các thành phần quanh khớp. Khả năng tỳ nén, cứng khớp và teo cơ là vấn đề của giai đoạn sau, không thuộc bộ nội dung đánh giá ban đầu này.",
+      "id": "BY607-041",
+      "option_explanations": [
+        "Thiếu đánh giá toàn thân và chèn nguy cơ teo cơ về sau, nên tổ hợp này sai một thành phần.",
+        "Ba nội dung đầu đúng hướng, nhưng cứng khớp là biến chứng về sau, không thay được đánh giá xương khớp tại chỗ.",
+        "Ba nội dung đầu đúng hướng, nhưng khả năng tỳ nén của chi là phục hồi muộn của xương xốp, không phải nội dung đánh giá ban đầu theo barem.",
+        "Đúng: đủ bốn nội dung barem yêu cầu ở thể điển hình lộ diện khớp."
+      ],
+      "options": [
+        "Tổn thương phối hợp, xương khớp, quanh khớp, nguy cơ teo cơ về sau",
+        "Toàn thân, tổn thương phối hợp, quanh khớp, mức độ cứng khớp về sau",
+        "Toàn thân, tổn thương phối hợp, xương khớp, khả năng tỳ nén của chi",
+        "Toàn thân, tổn thương phối hợp, xương khớp, thành phần quanh khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Thể điển hình: đánh giá toàn thân, tổn thương phối hợp và tại chỗ",
+      "text": "Nam 28 tuổi, tai nạn giao thông, vết thương rộng mặt trước gối lộ rõ diện khớp, chảy máu vừa, tỉnh táo. Theo barem, bộ nội dung đánh giá ban đầu đúng với thể này gồm những gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Theo barem, bệnh nhân vết thương khớp có thể sốc chấn thương vì đau và mất máu, đặc biệt hay gặp khi bị ở khớp lớn như khớp háng và ở người già. Ca này hội đủ cả hai yếu tố nguy cơ đó, ngay trong giai đoạn cấp sau tai nạn.",
+      "id": "BY607-042",
+      "option_explanations": [
+        "Sốc nhiễm khuẩn thuộc biến chứng viêm khớp đến muộn, không phù hợp vết thương mới kèm mất máu cấp.",
+        "Đúng: đau, mất máu, khớp háng là khớp lớn và bệnh nhân cao tuổi, đúng bối cảnh sốc chấn thương trong barem.",
+        "Không có dữ kiện đau ngực hay bệnh tim cấp; stem hướng rõ tới đau và mất máu sau tai nạn.",
+        "Không có dữ kiện dùng thuốc rồi xuất hiện phản vệ; đau và mất máu đã giải thích được tình trạng."
+      ],
+      "options": [
+        "Sốc nhiễm khuẩn trong viêm khớp cấp đến muộn",
+        "Sốc chấn thương trong giai đoạn cấp sau tai nạn",
+        "Sốc tim trong nhồi máu cơ tim cấp phối hợp",
+        "Sốc phản vệ sau dùng thuốc trong cấp cứu ban đầu"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Sốc chấn thương ở khớp lớn và người già",
+      "text": "Cụ bà 78 tuổi, vết thương rộng vùng háng sau ngã, đau nhiều, mất máu tại vết thương, mạch nhanh, huyết áp thấp, da lạnh. Tình trạng toàn thân cần nhận diện ngay ở bệnh nhân này là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Barem liệt kê triệu chứng cơ năng của thể điển hình gồm đau, chảy máu và mất vận động vùng khớp, đúng bộ ba bệnh nhân này biểu hiện.",
+      "id": "BY607-043",
+      "option_explanations": [
+        "Chưa có mạch nhanh, huyết áp thấp hay dấu sốc toàn thân trong stem.",
+        "Đây là biểu hiện lâm sàng, không phải hình ảnh cận lâm sàng.",
+        "Triệu chứng thực thể là rách da, cân, bao khớp nhìn thấy khi khám, không phải bộ ba trong stem.",
+        "Đúng: đau, chảy máu và mất vận động là triệu chứng cơ năng theo barem."
+      ],
+      "options": [
+        "Triệu chứng toàn thân của sốc chấn thương",
+        "Triệu chứng cận lâm sàng trên phim X-quang",
+        "Triệu chứng thực thể khi thăm khám vùng khớp",
+        "Triệu chứng cơ năng của vùng khớp bị thương"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Triệu chứng cơ năng của thể điển hình",
+      "text": "Nam 35 tuổi bị chém vào cổ tay, đến viện ngay, than đau dữ dội vùng khớp, máu chảy qua vết thương và không cử động được cổ tay. Nhóm triệu chứng trên thuộc loại nào trong thể điển hình?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Triệu chứng thực thể trong barem là vùng khớp có vết thương rách da, cân, bao khớp, thuộc thể điển hình vết thương rộng ở khớp nông. Cơ năng là đau, chảy máu, mất vận động; thể không điển hình là vết nhỏ ở khớp sâu.",
+      "id": "BY607-044",
+      "option_explanations": [
+        "Đúng thể điển hình nhưng sai nhóm triệu chứng: cơ năng là đau, chảy máu và mất vận động.",
+        "Đúng nhóm thực thể nhưng sai thể: vết rộng lộ ổ khớp ở khuỷu không phải vết nhỏ khớp sâu.",
+        "Đúng: rách da, cân và bao khớp là triệu chứng thực thể của thể điển hình theo barem.",
+        "Sai cả hai trục: đây là dấu khám được, không phải cơ năng, và vết rộng ở khớp nông là thể điển hình."
+      ],
+      "options": [
+        "Cơ năng của thể điển hình, vết rộng ở khớp nông",
+        "Thực thể của thể không điển hình, vết nhỏ ở khớp sâu",
+        "Thực thể của thể điển hình, vết rộng ở khớp nông",
+        "Cơ năng của thể không điển hình, vết nhỏ ở khớp sâu"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Triệu chứng thực thể: rách da, cân, bao khớp",
+      "text": "Nữ 24 tuổi, vết thương rộng mặt sau khuỷu sau tai nạn lao động. Khám thấy da rách, lớp cân rách và bao khớp rách lộ ổ khớp. Nhận định đúng nhất về các dấu hiệu khám được này là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Một trong hai triệu chứng có giá trị chẩn đoán vết thương thấu khớp là lộ hẳn diện khớp, nhìn thấy mặt sụn khớp. Đây là dấu hiệu chắc chắn, không chỉ khả nghi, và không tự nó nói lên gãy đầu xương hay viêm khớp cấp.",
+      "id": "BY607-045",
+      "option_explanations": [
+        "Viêm khớp cấp đến muộn có sưng nóng đỏ đau, rỉ dịch viêm và chọc dò có mủ, không phải dấu hiệu trong stem.",
+        "Gãy đầu xương phối hợp được gợi ý bởi biến dạng khớp, không phải bởi việc thấy mặt sụn đơn thuần.",
+        "Đúng: lộ diện khớp, thấy mặt sụn khớp là dấu chắc chắn theo barem.",
+        "Dấu khả nghi là vị trí gần khớp, phản ứng khớp, tràn dịch hoặc chọc dò ra máu; ca này đã vượt mức khả nghi."
+      ],
+      "options": [
+        "Dấu khả nghi của viêm cấp đến muộn sau 3 ngày",
+        "Dấu chắc chắn của gãy đầu xương gây biến dạng",
+        "Dấu chắc chắn của vết thương thấu khớp tại chỗ",
+        "Dấu khả nghi của thấu khớp chưa lộ diện khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Dấu hiệu giá trị: lộ diện khớp, thấy mặt sụn khớp",
+      "text": "Nam 30 tuổi bị vật sắc chém vào gối, vết thương rộng, khi khám nhìn rõ mặt sụn khớp trắng bóng trong vết thương. Dấu hiệu này có giá trị chẩn đoán như thế nào?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Triệu chứng có giá trị thứ hai trong barem là nhìn thấy dịch khớp lẫn máu chảy qua vết thương, ngang mức chắc chắn với lộ diện khớp thấy mặt sụn. Tràn dịch, chọc dò ra máu và vị trí sát khớp chỉ là dấu khả nghi.",
+      "id": "BY607-046",
+      "option_explanations": [
+        "Vị trí vết thương ở hay gần khớp chỉ là dấu khả nghi, thấp hơn dấu hiệu dịch chảy trong stem.",
+        "Tràn dịch và chọc dò ra máu đúng là dấu khả nghi, nhưng dịch khớp lẫn máu chảy qua vết thương đã ở mức chắc chắn.",
+        "Đúng: dịch khớp lẫn máu chảy qua vết thương là dấu chắc chắn theo barem.",
+        "Rỉ dịch viêm thuộc viêm khớp cấp đến muộn kèm sưng nóng đỏ đau, không phải ca mới này."
+      ],
+      "options": [
+        "Dấu khả nghi, ngang mức vết thương ở sát vùng khớp",
+        "Dấu khả nghi, ngang mức tràn dịch và chọc dò ra máu",
+        "Dấu chắc chắn, ngang mức lộ diện khớp thấy mặt sụn",
+        "Dấu biến chứng, ngang mức rỉ dịch viêm khớp cấp muộn"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Dấu hiệu giá trị: dịch khớp lẫn máu chảy qua vết thương",
+      "text": "Nữ 40 tuổi, vết thương nhỏ mặt trước cổ chân do mảnh kính, dịch trong sánh lẫn máu rỉ liên tục qua vết thương, không lộ diện khớp. Nhận định đúng nhất về dấu hiệu dịch chảy này là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem nêu những trường hợp có gãy đầu xương phối hợp thì thấy triệu chứng biến dạng khớp. Biến dạng rõ kèm đầu xương lồi bất thường hướng tới tổn thương này.",
+      "id": "BY607-047",
+      "option_explanations": [
+        "Thấu khớp đơn thuần không tổn thương xương thường không gây biến dạng khớp rõ như stem.",
+        "Tràn dịch gây sưng khớp, không làm đầu xương lồi bất thường và biến dạng trục khớp.",
+        "Đúng: biến dạng khớp là dấu hiệu gãy đầu xương phối hợp theo barem.",
+        "Thể tiềm tàng xuất hiện chậm sau 10–15 ngày, không giải thích biến dạng ngay sau tai nạn."
+      ],
+      "options": [
+        "Rách bao hoạt dịch đơn thuần không tổn thương xương",
+        "Tràn dịch khớp đơn thuần sau chấn thương phần mềm",
+        "Gãy đầu xương phối hợp với vết thương khớp",
+        "Viêm mủ khớp tiềm tàng xuất hiện sau 10–15 ngày"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Biến dạng khớp khi gãy đầu xương phối hợp",
+      "text": "Nam 45 tuổi, tai nạn giao thông, vết thương rộng vùng gối, khớp gối biến dạng rõ, đầu xương lồi bất thường dưới da rách. Biến dạng khớp ở bệnh nhân này gợi ý tổn thương phối hợp nào?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem nhấn mạnh khớp gối là khớp rộng, nhiều ngóc ngách dễ thông với khoang hoạt dịch nên dễ nhiễm trùng và khi nhiễm trùng điều trị rất phức tạp. Trong so sánh gối với cổ tay, chính cấu trúc rộng nhiều ngóc ngách của gối tạo nguy cơ cao hơn.",
+      "id": "BY607-048",
+      "option_explanations": [
+        "Kết luận cổ tay dễ nhiễm hơn mâu thuẫn với điểm barem nhấn mạnh ở khớp gối trong so sánh này.",
+        "Đúng: gối rộng, nhiều ngóc ngách thông khoang hoạt dịch nên dễ nhiễm trùng, điều trị phức tạp.",
+        "Đảo ngược cấu trúc của gối: barem mô tả gối rộng và nhiều ngóc ngách, không hẹp ít ngóc ngách.",
+        "Gán cấu trúc rộng nhiều ngóc ngách cho cổ tay và đảo ngược chiều nguy cơ so với barem."
+      ],
+      "options": [
+        "Cổ tay hẹp, ít ngóc ngách nên cổ tay dễ nhiễm hơn gối",
+        "Gối rộng, nhiều ngóc ngách nên gối dễ nhiễm trùng hơn cổ tay",
+        "Gối hẹp, ít ngóc ngách nên gối ít nhiễm trùng hơn cổ tay",
+        "Cổ tay rộng, nhiều ngóc ngách nên cổ tay dễ nhiễm hơn gối"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Khớp gối rộng, nhiều ngóc ngách, dễ nhiễm trùng",
+      "text": "Hai bệnh nhân cùng đến sớm với vết thương thấu khớp đơn thuần, một ở gối và một ở cổ tay, mức ô nhiễm tương đương. Theo barem, đặc điểm nào của khớp gối làm ca này đáng lo hơn về nhiễm trùng?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem nêu khớp ngón tay là khớp nhỏ dễ coi nhẹ, thường tới muộn nên dễ gây ảnh hưởng chức năng bàn ngón tay. Ca này đúng diễn biến coi nhẹ vết nhỏ rồi đến muộn; stem không có vỡ lớn đầu xương, mất sụn hay lóc da rộng.",
+      "id": "BY607-049",
+      "option_explanations": [
+        "Hoại tử do lóc da rộng cuống nhỏ thuộc tổn thương phần mềm rộng, ngược với vết nhỏ trong stem.",
+        "Dính khớp khi mất lớp sụn là cơ chế của tổn thương mặt khớp, không phải nguy cơ chính barem nêu cho ca đến muộn này.",
+        "Mất vững do vỡ lớn đầu xương thuộc vết thương xương khớp nặng, không có trong stem vết nhỏ này.",
+        "Đúng: đến muộn ở khớp ngón tay đe dọa chức năng bàn và ngón tay theo barem."
+      ],
+      "options": [
+        "Hoại tử da ngón do lóc da rộng với cuống nuôi nhỏ",
+        "Dính khớp ngón do mất lớp sụn lộ xương xốp dưới sụn",
+        "Mất vững khớp ngón do vỡ lớn đầu xương mặt khớp",
+        "Ảnh hưởng chức năng bàn và ngón tay khi đến muộn"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.1",
+      "subtopic": "Khớp ngón tay nhỏ, dễ coi nhẹ, đến muộn",
+      "text": "Nam 26 tuổi bị dao cắt vào khớp ngón tay, vết nhỏ nên tự băng ở nhà, vài ngày sau mới đến viện, ngón sưng đau. Theo barem, nguy cơ chính cần cảnh báo ở khớp ngón tay này là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Thể không điển hình là vết thương khớp nhỏ và vết thương ở khớp sâu thường do vật nhọn đâm vào; việc chẩn đoán xem vết thương có thấu khớp hay không thường khó khăn. Ba tình huống còn lại đều là ca dễ nhận diện, ngược với stem.",
+      "id": "BY607-050",
+      "option_explanations": [
+        "Stem không có biến dạng khớp hay dấu gãy đầu xương phối hợp.",
+        "Đúng: vết nhỏ, khớp sâu do vật nhọn làm khó xác định thấu khớp, đúng thể không điển hình.",
+        "Đó là thể điển hình khớp nông lộ diện khớp, ngược với vết nhỏ ở háng trong stem.",
+        "Stem ghi rõ không thấy dịch chảy, nên chưa có dấu chắc chắn này."
+      ],
+      "options": [
+        "Khớp biến dạng rõ làm gãy đầu xương dễ nhận diện ngay",
+        "Vết nhỏ ở khớp sâu làm thấu khớp khó xác định chắc chắn",
+        "Vết rộng ở khớp nông làm diện khớp lộ rõ dễ nhận diện",
+        "Dịch lẫn máu chảy rõ làm dấu chắc chắn dễ nhận diện ngay"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.2",
+      "subtopic": "Thể không điển hình: vết nhỏ, khớp sâu do vật nhọn",
+      "text": "Nữ 33 tuổi bị kim nhọn đâm vào vùng háng, vết da rất nhỏ, không lộ diện khớp, không thấy dịch chảy, đau sâu khi vận động. Khó khăn chẩn đoán chính ở ca này theo barem là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Ở thể không điển hình, dịch khớp chảy cùng máu ít điển hình, vì vậy với những vết thương khớp nhỏ, barem đặt nguyên tắc mổ thăm dò để xác định thấu khớp. Thăm dò bằng dụng cụ bị cấm và chọc dò ra máu chỉ là dấu khả nghi.",
+      "id": "BY607-051",
+      "option_explanations": [
+        "Chọc dò hút ra máu chỉ là dấu khả nghi, không đủ kết luận chắc chắn.",
+        "Vết nhỏ dễ bỏ sót và gây viêm mủ khớp, không được băng kín theo dõi tại nhà.",
+        "Barem cấm dùng dụng cụ thăm dò thông ổ khớp dù vô khuẩn.",
+        "Đúng: nguyên tắc với vết thương khớp nhỏ chưa rõ thấu khớp là mổ thăm dò."
+      ],
+      "options": [
+        "Chọc dò khớp hút máu để khẳng định chắc chắn thấu khớp",
+        "Băng kín vết thương nhỏ và theo dõi tại nhà vài ngày",
+        "Thăm dò bằng dụng cụ vô khuẩn để kiểm tra ổ khớp",
+        "Mổ thăm dò vết thương nhỏ để xác định thấu khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.2",
+      "subtopic": "Nguyên tắc mổ thăm dò ở vết thương khớp nhỏ",
+      "text": "Nam 29 tuổi bị vật nhọn chọc vào gối, vết nhỏ, chỉ rỉ ít dịch lẫn máu không điển hình, chưa khẳng định được thấu khớp. Theo barem, quyết định xử trí chẩn đoán đúng nhất là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem cấm dùng dụng cụ thăm dò xem vết thương có thông với ổ khớp hay không, dù là dụng cụ vô khuẩn, vì làm vậy đã đưa vi khuẩn từ nông vào sâu gây nhiễm khuẩn nặng hơn. Thăm dò không cải thiện hàng rào bao hoạt dịch hay độ thấm kháng sinh.",
+      "id": "BY607-052",
+      "option_explanations": [
+        "Ngừng chảy dịch không phải tác dụng của que thăm và không phải lý do barem nêu.",
+        "Đúng: thăm dò bằng dụng cụ đưa vi khuẩn từ nông vào sâu, gây nhiễm khuẩn nặng hơn.",
+        "Kháng sinh thấm qua bao hoạt dịch vốn thấp; que thăm không làm nồng độ trong khớp cao hơn.",
+        "Ngược với thực tế barem cảnh báo: thăm dò không làm bao hoạt dịch ngăn bạch cầu tốt hơn."
+      ],
+      "options": [
+        "Dụng cụ khiến dịch khớp lẫn máu ngừng chảy qua vết thương",
+        "Dụng cụ đưa vi khuẩn từ nông vào sâu trong ổ khớp",
+        "Dụng cụ khiến kháng sinh vào ổ khớp đạt nồng độ cao hơn",
+        "Dụng cụ khiến bao hoạt dịch ngăn bạch cầu tốt hơn trước"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.2",
+      "subtopic": "Cấm thăm dò bằng dụng cụ qua vết thương",
+      "text": "Trong ca vết thương nhỏ gần khớp chưa rõ thấu khớp, một học viên đề xuất dùng que thăm vô khuẩn luồn vào vết thương để kiểm tra thông ổ khớp. Theo barem, đề xuất này phải bị bác bỏ vì lý do nào?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem chỉ định chụp phim X-quang khớp hai tư thế thẳng và nghiêng để thấy bóng hơi trong khớp, dị vật và tổn thương xương, mặt khớp. Cắt lớp vi tính, nội soi và chọc dò trả lời các câu hỏi khác.",
+      "id": "BY607-053",
+      "option_explanations": [
+        "Nội soi xác định tổn thương dây chằng và mặt khớp, không thay X-quang tìm dị vật, bóng hơi.",
+        "Đúng: X-quang hai tư thế thẳng và nghiêng tìm bóng hơi, dị vật và tổn thương xương, mặt khớp.",
+        "Chọc dò tìm mủ thuộc bối cảnh viêm khớp cấp đến muộn, không phải ca mới nghi dị vật.",
+        "Cắt lớp vi tính cho biết tổn thương cụ thể trong khớp, không phải lựa chọn đầu tiên cho bóng hơi và dị vật kim loại."
+      ],
+      "options": [
+        "Nội soi khớp tìm tổn thương dây chằng và mặt khớp trong ổ",
+        "X-quang khớp thẳng và nghiêng tìm bóng hơi, dị vật",
+        "Chọc dò khớp tìm mủ trong viêm khớp cấp đến muộn",
+        "Cắt lớp vi tính vùng khớp tìm tổn thương cụ thể trong khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.3",
+      "subtopic": "X-quang hai tư thế: bóng hơi, dị vật, tổn thương xương",
+      "text": "Nam 38 tuổi, vết thương gối do mảnh kim loại, nghi thấu khớp, chưa rõ dị vật và tổn thương mặt khớp. Cận lâm sàng đầu tiên theo barem để tìm bóng hơi trong khớp, dị vật và tổn thương xương là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem nêu chụp cắt lớp vi tính và cộng hưởng từ vùng khớp sẽ cho biết các tổn thương cụ thể trong khớp, đúng nhu cầu đánh giá thêm sau X-quang trong stem.",
+      "id": "BY607-054",
+      "option_explanations": [
+        "Đúng: cắt lớp vi tính hoặc cộng hưởng từ vùng khớp cho biết tổn thương cụ thể trong khớp.",
+        "Nội soi xác định dây chằng và mặt khớp, nhưng câu hỏi yêu cầu chỉ định hình ảnh tiếp theo.",
+        "X-quang đã chụp; chụp lại không cho thêm chi tiết tổn thương cụ thể trong khớp như yêu cầu.",
+        "Chọc dò hút máu chỉ là dấu khả nghi, không mô tả tổn thương cụ thể trong khớp."
+      ],
+      "options": [
+        "Chụp cắt lớp vi tính hoặc cộng hưởng từ vùng khớp",
+        "Nội soi khớp để xác định dây chằng và mặt khớp",
+        "Chụp lại X-quang khớp hai tư thế thẳng và nghiêng lần nữa",
+        "Chọc dò khớp hút máu để khẳng định dấu khả nghi"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §5.3",
+      "subtopic": "CT/MRI vùng khớp cho tổn thương cụ thể trong khớp",
+      "text": "Nữ 31 tuổi, vết thương khớp khuỷu, X-quang đã chụp nhưng cần biết tổn thương cụ thể bên trong khớp trước mổ. Theo barem, chỉ định hình ảnh nào phù hợp nhất tiếp theo?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Barem lưu ý nhiều trường hợp vết thương khớp không có dấu hiệu chắc chắn nào. X-quang giúp xác định tổn thương mặt khớp, còn nội soi khớp xác định các tổn thương dây chằng và mặt khớp; mổ thăm dò và chọc dò trả lời câu hỏi thấu khớp ở mức khác.",
+      "id": "BY607-055",
+      "option_explanations": [
+        "Đúng: nội soi khớp xác định tổn thương dây chằng và mặt khớp theo barem.",
+        "X-quang xác định tổn thương mặt khớp và bóng hơi nhưng không đánh giá được dây chằng như yêu cầu của stem.",
+        "Chọc dò hút ra máu chỉ là dấu khả nghi, không xác định được dây chằng và mặt khớp.",
+        "Mổ thăm dò xác định vết thương có thấu khớp hay không, không phải cách barem nêu để đánh giá dây chằng."
+      ],
+      "options": [
+        "Nội soi khớp xác định tổn thương dây chằng và mặt khớp",
+        "X-quang khớp xác định tổn thương mặt khớp và bóng hơi",
+        "Chọc dò khớp hút máu xác định dấu khả nghi thấu khớp",
+        "Mổ thăm dò vết thương xác định thấu khớp qua từng lớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §6",
+      "subtopic": "Dấu chắc chắn có thể vắng; nội soi xác định dây chằng và mặt khớp",
+      "text": "Nam 36 tuổi, vết thương gần gối do vật nhọn, không lộ diện khớp, không dịch lẫn máu chảy ra, nhưng nghi tổn thương dây chằng và mặt khớp. Theo barem, cách xác định tổn thương dây chằng và mặt khớp phù hợp nhất là gì?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Vị trí vết thương ở hay gần khớp, phản ứng khớp, tràn dịch và chọc dò hút ra máu chỉ là dấu khả nghi. Khi cắt lọc dần qua từng lớp vết thương vào ổ khớp sẽ khẳng định có vết thương khớp.",
+      "id": "BY607-056",
+      "option_explanations": [
+        "Chọc dò hút ra máu là dấu khả nghi, chưa đủ kết luận chắc chắn thấu khớp.",
+        "Đúng: cắt lọc dần từng lớp vào ổ khớp là bước khẳng định theo barem.",
+        "Chưa có dấu chắc chắn không loại trừ vết thương khớp; băng theo dõi dễ bỏ sót.",
+        "Barem cấm thăm dò bằng dụng cụ dù vô khuẩn vì đưa vi khuẩn từ nông vào sâu."
+      ],
+      "options": [
+        "Kết luận chắc chắn thấu khớp từ chọc dò hút ra máu",
+        "Cắt lọc dần từng lớp một của vết thương vào tới ổ khớp",
+        "Băng vô khuẩn bất động khớp và theo dõi tràn dịch thêm",
+        "Dùng dụng cụ vô khuẩn thăm dò thông ổ khớp qua vết thương"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §6",
+      "subtopic": "Dấu khả nghi và cắt lọc từng lớp để khẳng định",
+      "text": "Nữ 27 tuổi, vết thương ngay cạnh khớp cổ chân, khớp sưng tràn dịch, chọc dò hút ra máu, nhưng chưa thấy lộ diện khớp hay dịch khớp chảy. Theo barem, bước nào khẳng định được có vết thương khớp hay không?",
+      "topic": "Triệu chứng và chẩn đoán",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Viêm khớp cấp thường là vết thương khớp đến muộn sau 3 ngày, không được xử trí, với khớp sưng nóng đỏ đau và rỉ dịch viêm. Ca này đến ngày thứ tư, đúng mốc đó.",
+      "id": "BY607-057",
+      "option_explanations": [
+        "Thể tiềm tàng xuất hiện chậm sau 10–15 ngày, muộn hơn nhiều so với ngày thứ tư.",
+        "Đúng: đến muộn sau 3 ngày không xử trí, sưng nóng đỏ đau và rỉ dịch viêm là viêm khớp cấp.",
+        "Thể tối cấp diễn biến rất nhanh, nhiễm độc nặng, thường có hoại thư sinh hơi; stem không có các dấu đó.",
+        "Teo cơ, cứng khớp là biến chứng hay gặp ở vết thương xương khớp, không phải biểu hiện viêm cấp này."
+      ],
+      "options": [
+        "Viêm khớp tiềm tàng xuất hiện chậm sau 10–15 ngày",
+        "Viêm khớp cấp do vết thương đến muộn không xử trí",
+        "Viêm khớp tối cấp hoại thư sinh hơi diễn biến nhanh",
+        "Teo cơ và cứng khớp sau vết thương xương khớp nặng"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §7.1",
+      "subtopic": "Viêm khớp cấp ở vết thương đến muộn sau 3 ngày",
+      "text": "Nam 44 tuổi bị chém vào gối, tự băng ở nhà không xử trí, ngày thứ tư khớp sưng nóng đỏ đau, sốt cao, rỉ dịch viêm qua vết thương. Thể biến chứng phù hợp nhất theo barem là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Toàn thân trong viêm khớp cấp có biểu hiện nhiễm trùng, nhiễm độc, sốt cao 39–40°, môi khô, lưỡi bẩn, mạch nhanh. Thể tiềm tàng xuất hiện chậm 10–15 ngày, thể tối cấp sốt trên 40° và suy nhược nặng hơn.",
+      "id": "BY607-058",
+      "option_explanations": [
+        "Sốc chấn thương do đau và mất máu xảy ra sớm ở khớp lớn, không kèm môi khô, lưỡi bẩn của nhiễm độc.",
+        "Thể tiềm tàng xuất hiện sau 10–15 ngày và triệu chứng bị kháng sinh làm giảm, không điển hình như stem.",
+        "Đúng: sốt 39–40°, môi khô, lưỡi bẩn, mạch nhanh là nhiễm trùng, nhiễm độc toàn thân của viêm khớp cấp.",
+        "Thể tối cấp diễn biến rất nhanh, sốt trên 40°, suy nhược nặng, thường có hoại thư sinh hơi; stem chưa tới mức đó."
+      ],
+      "options": [
+        "Sốc chấn thương giai đoạn sớm sau mất máu khớp lớn",
+        "Viêm khớp tiềm tàng xuất hiện chậm 10–15 ngày sau thương",
+        "Viêm khớp cấp với nhiễm trùng, nhiễm độc toàn thân",
+        "Viêm khớp tối cấp với sốt trên 40° và suy nhược nặng"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §7.1",
+      "subtopic": "Viêm khớp cấp: dấu hiệu toàn thân nhiễm trùng, nhiễm độc",
+      "text": "Nữ 52 tuổi, vết thương khớp cổ chân đến muộn, sốt 39,5°, môi khô, lưỡi bẩn, mạch nhanh, mệt lả. Tổ hợp dấu hiệu toàn thân này gợi ý tình trạng nào theo barem?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Tại chỗ viêm khớp cấp: khớp sưng nóng đỏ đau nhất là khi vận động khớp, rỉ dịch viêm qua vết thương, và chọc dò khớp có mủ. Không thấy mủ là thể tối cấp, hút ra máu là dấu khả nghi, dịch trong sánh là dịch khớp bình thường.",
+      "id": "BY607-059",
+      "option_explanations": [
+        "Dịch trong, sánh, hanh vàng, không đông là dịch khớp bình thường, không phải mủ viêm.",
+        "Chọc dò hút ra máu là dấu khả nghi của vết thương thấu khớp, không phải dấu viêm mủ.",
+        "Chọc dò không thấy mủ do diễn biến nhanh là đặc điểm thể tối cấp, không phải viêm cấp thông thường.",
+        "Đúng: chọc dò có mủ là dấu tại chỗ của viêm khớp cấp theo barem."
+      ],
+      "options": [
+        "Thấy dịch trong sánh hanh vàng và không đông",
+        "Hút ra máu trong dấu khả nghi của thấu khớp",
+        "Không thấy mủ trong diễn biến tối cấp rất nhanh",
+        "Thấy mủ trong ổ khớp ở giai đoạn viêm cấp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §7.1",
+      "subtopic": "Viêm khớp cấp: dấu hiệu tại chỗ và chọc dò có mủ",
+      "text": "Nam 39 tuổi, vết thương gối đến muộn sau 3 ngày, khớp sưng nóng đỏ, đau tăng rõ khi vận động, rỉ dịch viêm qua vết thương. Kết quả chọc dò nào tại khớp ủng hộ viêm khớp cấp mủ theo barem?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 0,
+      "difficulty": 3,
+      "explanation": "Viêm khớp thể tối cấp là loại nhiễm trùng, nhiễm độc nặng, thường có nhiễm trùng yếm khí hoại thư sinh hơi, diễn biến nhanh chóng. Tốc độ xấu đi rất nhanh trong stem là điểm phân biệt.",
+      "id": "BY607-060",
+      "option_explanations": [
+        "Đúng: nhiễm trùng, nhiễm độc nặng, diễn biến nhanh, thường do yếm khí hoại thư sinh hơi là thể tối cấp.",
+        "Teo cơ, cứng khớp là biến chứng chức năng muộn, không gây nhiễm độc nặng diễn biến nhanh.",
+        "Thể tiềm tàng xuất hiện chậm sau 10–15 ngày, ngược với diễn biến rất nhanh trong stem.",
+        "Viêm cấp thường ở vết thương đến muộn sau 3 ngày, diễn biến không tối cấp như stem."
+      ],
+      "options": [
+        "Viêm khớp tối cấp, thường do yếm khí hoại thư sinh hơi",
+        "Teo cơ, cứng khớp sau vết thương xương khớp kéo dài",
+        "Viêm khớp tiềm tàng xuất hiện chậm sau 10–15 ngày chấn thương",
+        "Viêm khớp cấp ở vết thương đến muộn sau 3 ngày, không được xử trí"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §7.2",
+      "subtopic": "Viêm khớp tối cấp: nhiễm độc nặng, yếm khí hoại thư sinh hơi",
+      "text": "Nam 60 tuổi, vết thương khớp gối dập nát ô nhiễm nặng, diễn biến toàn thân xấu đi rất nhanh với nhiễm trùng, nhiễm độc nặng. Thể biến chứng cần nghĩ tới trước tiên theo barem là gì?",
+      "topic": "Biến chứng",
+      "type": "vignette"
+    },
+    {
+      "id": "BY607-061",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Viêm khớp tối cấp — dấu hiệu tại chỗ và toàn thân",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 Chấn thương Bài 07 §7.2",
+      "text": "Một bệnh nhân bị vết thương thấu khớp gối, diễn biến xấu đi rất nhanh trong thời gian ngắn. Bệnh nhân suy nhược, sốt trên 40 độ, khớp gối sưng to và căng đau, da quanh khớp nhợt nhạt kèm những vùng hoại tử, sờ khớp có tiếng lạo xạo và gõ khớp kêu vang.\nThể biến chứng nào phù hợp nhất với bệnh nhân này?",
+      "options": [
+        "Viêm khớp thể tối cấp",
+        "Viêm khớp cấp thông thường",
+        "Viêm khớp tiềm tàng",
+        "Teo cơ và cứng khớp"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem, viêm khớp thể tối cấp là nhiễm trùng, nhiễm độc nặng, thường có nhiễm trùng yếm khí hoại thư sinh hơi, diễn biến nhanh: toàn thân suy nhược, sốt trên 40 độ; tại chỗ khớp sưng to, căng đau, da nhợt nhạt, có vùng hoại tử, sờ có tiếng lạo xạo, gõ kêu vang.",
+      "option_explanations": [
+        "Đúng: sốt trên 40 độ kèm suy nhược, da nhợt có vùng hoại tử, lạo xạo khi sờ và gõ vang là bộ dấu hiệu của thể tối cấp theo barem.",
+        "Viêm khớp cấp thường đến muộn sau 3 ngày, sốt 39–40 độ, khớp sưng nóng đỏ đau và chọc dò có mủ, không có da nhợt, hoại tử, lạo xạo và gõ vang như ca này.",
+        "Viêm khớp tiềm tàng xuất hiện chậm sau 10–15 ngày với sốt 39 độ, khớp sưng đau, không diễn biến tối cấp kèm hoại tử da như ca này.",
+        "Teo cơ, cứng khớp là biến chứng hay gặp ở vết thương xương khớp, không giải thích được sốt trên 40 độ và dấu hiệu hoại tử tại khớp."
+      ]
+    },
+    {
+      "id": "BY607-062",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Viêm khớp tối cấp — chọc dò không mủ và xử trí cứu mạng",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "Barem Y6 Chấn thương Bài 07 §7.2",
+      "text": "Một bệnh nhân vết thương khớp gối diễn biến tối cấp với suy nhược, sốt trên 40 độ, khớp sưng to căng đau, da nhợt và có vùng hoại tử lan rộng. Chọc dò khớp không thấy mủ. Tình trạng toàn thân tiếp tục xấu đi nhanh.\nXử trí nào phù hợp nhất theo barem cho bệnh nhân này?",
+      "options": [
+        "Điều trị nhanh, mạnh; cắt cụt chi cứu mạng khi cần",
+        "Nhỏ giọt liên tục Betadin loãng, dẫn lưu kín trong vài ngày",
+        "Rửa sạch ổ khớp, đóng kín bao khớp, dẫn lưu kín vài ngày",
+        "Cắt bỏ bao hoạt dịch, chuẩn bị làm cứng khớp cơ năng"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem, thể tối cấp chọc dò không thấy mủ do diễn biến quá nhanh, không kịp làm mủ; phải điều trị thật nhanh, mạnh, có khi cắt cụt chi để cứu tính mạng.",
+      "option_explanations": [
+        "Đúng: điều trị thật nhanh, mạnh và cân nhắc cắt cụt chi để cứu mạng là yêu cầu của barem ở thể tối cấp.",
+        "Nhỏ giọt liên tục kèm dẫn lưu kín là cách dùng khi nghi không rửa sạch được ổ khớp nhiễm khuẩn, không thay được xử trí nhanh, mạnh ở thể tối cấp này.",
+        "Đây là cách xử trí khớp đã nhiễm khuẩn sau khi rửa sạch được ổ khớp, không đủ mức cho nhiễm trùng, nhiễm độc nặng diễn biến tối cấp đe dọa tính mạng.",
+        "Cắt bỏ bao hoạt dịch hoặc làm cứng khớp cơ năng là phẫu thuật cho viêm khớp mãn, không phải xử trí cấp cứu cứu mạng."
+      ]
+    },
+    {
+      "id": "BY607-063",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Viêm khớp tiềm tàng — thời điểm xuất hiện 10–15 ngày",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §7.3",
+      "text": "Một bệnh nhân bị vật nhọn chọc vào khớp gối để lại vết thương da rất nhỏ và không được xử trí. Sau 12 ngày, bệnh nhân bắt đầu sốt, khớp gối sưng và đau tăng dần, không có dấu hiệu hoại tử da quanh khớp.\nThể biến chứng nào phù hợp nhất với bệnh nhân này?",
+      "options": [
+        "Viêm khớp mãn tính",
+        "Viêm khớp thể tối cấp",
+        "Viêm khớp cấp đến muộn",
+        "Viêm khớp tiềm tàng"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem, viêm khớp tiềm tàng có triệu chứng lâm sàng xuất hiện chậm sau 10–15 ngày sau chấn thương, là thể gặp nhiều nhất hiện nay do không điều trị kịp thời, không đúng hoặc bỏ sót những vết thương nhỏ.",
+      "option_explanations": [
+        "Viêm khớp mãn là giai đoạn muộn được xử trí bằng cắt bỏ bao hoạt dịch hoặc làm cứng khớp cơ năng, không phải thể xuất hiện ở ngày thứ 12 này.",
+        "Viêm khớp tối cấp diễn biến nhanh, sốt trên 40 độ, da nhợt, hoại tử, lạo xạo và gõ vang, không phù hợp ca này.",
+        "Viêm khớp cấp thường là vết thương đến muộn sau 3 ngày không được xử trí, với sốt 39–40 độ và chọc dò có mủ, sớm hơn mốc của ca này.",
+        "Đúng: triệu chứng xuất hiện sau 12 ngày ở vết thương nhỏ bị bỏ sót là diễn biến điển hình của viêm khớp tiềm tàng."
+      ]
+    },
+    {
+      "id": "BY607-064",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Viêm khớp tiềm tàng — kháng sinh làm giảm triệu chứng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §7.3",
+      "text": "Một bệnh nhân vết thương khớp có tổn thương phần mềm rộng đã được dùng kháng sinh, các triệu chứng nhiễm trùng giảm bớt. Đến ngày thứ 13 sau chấn thương, bệnh nhân sốt 39 độ, khớp vẫn sưng và đau.\nNhận định nào phù hợp nhất với diễn biến của bệnh nhân này?",
+      "options": [
+        "Viêm khớp tối cấp đang diễn tiến trong ổ khớp",
+        "Viêm khớp cấp đang diễn tiến trong ổ khớp",
+        "Viêm khớp tiềm tàng đang diễn tiến trong ổ khớp",
+        "Viêm khớp mãn đang diễn tiến trong ổ khớp"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem, viêm khớp tiềm tàng xuất hiện chậm sau 10–15 ngày, thường ở vết thương phần mềm rộng được dùng kháng sinh làm giảm triệu chứng nhiễm trùng; bệnh nhân sốt 39 độ, khớp sưng đau.",
+      "option_explanations": [
+        "Viêm tối cấp diễn biến nhanh, sốt trên 40 độ kèm da nhợt, hoại tử, lạo xạo và gõ vang, không phải diễn biến chậm này.",
+        "Viêm khớp cấp thường là vết thương đến muộn sau 3 ngày không xử trí, sốt 39–40 độ và chọc dò có mủ, sớm hơn mốc ngày thứ 13 của ca này.",
+        "Đúng: ngày thứ 13, sốt 39 độ, khớp sưng đau sau khi kháng sinh làm giảm triệu chứng phù hợp viêm khớp tiềm tàng.",
+        "Viêm khớp mãn là giai đoạn muộn xử trí bằng cắt bỏ bao hoạt dịch hoặc làm cứng khớp cơ năng, không phải thể mới biểu hiện ở ngày thứ 13."
+      ]
+    },
+    {
+      "id": "BY607-065",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Viêm khớp tiềm tàng — lan ngoài khớp, viêm xương khớp",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 Chấn thương Bài 07 §7.3",
+      "text": "Một bệnh nhân viêm khớp tiềm tàng sau vết thương khớp gối được điều trị không tốt. Vùng sưng đau nay lan ra ngoài khớp dọc theo các vách cơ và đường đi của bó mạch thần kinh ở cẳng chân.\nNguy cơ chính nào đang hình thành ở bệnh nhân này?",
+      "options": [
+        "Hồi phục chức năng khớp hoàn toàn một cách tự nhiên",
+        "Lan tỏa thành viêm xương khớp ngoài ổ khớp",
+        "Tiến triển thành trật khớp hở thứ phát sau chấn thương",
+        "Khu trú hoàn toàn trong bao hoạt dịch của ổ khớp"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem, viêm khớp tiềm tàng nếu điều trị không tốt sẽ lan tỏa ổ nhiễm trùng ra ngoài khớp, lan dọc theo các vách cơ hoặc đường đi của bó mạch thần kinh, làm viêm xương khớp, và đây là nguy cơ chính của thể này.",
+      "option_explanations": [
+        "Diễn biến lan tỏa nhiễm trùng không hướng tới hồi phục tự nhiên; đây là dấu hiệu điều trị không tốt cần xử trí triệt để.",
+        "Đúng: lan dọc vách cơ, bó mạch thần kinh dẫn tới viêm xương khớp là nguy cơ chính của viêm tiềm tàng điều trị không tốt.",
+        "Trật khớp hở là một dạng vết thương khớp lúc chấn thương, không phải hướng lan của nhiễm trùng trong ca này.",
+        "Nhiễm trùng đã lan ra ngoài khớp dọc vách cơ và bó mạch thần kinh nên không còn khu trú trong bao hoạt dịch."
+      ]
+    },
+    {
+      "id": "BY607-066",
+      "type": "vignette",
+      "topic": "Biến chứng",
+      "subtopic": "Teo cơ, cứng khớp ở vết thương xương khớp",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §7.4",
+      "text": "Một bệnh nhân bị vết thương xương khớp gối có gãy đầu xương thông vào ổ khớp. Sau giai đoạn điều trị, cơ đùi bên tổn thương teo rõ và khớp gối gấp duỗi hạn chế nhiều.\nBiến chứng nào hay gặp ở loại vết thương này theo barem?",
+      "options": [
+        "Viêm khớp tiềm tàng",
+        "Sốc chấn thương do mất máu",
+        "Teo cơ và cứng khớp",
+        "Viêm khớp thể tối cấp"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem, teo cơ và cứng khớp là biến chứng hay gặp ở những vết thương xương khớp, đúng với hình ảnh cơ đùi teo và khớp gối hạn chế gấp duỗi sau vết thương xương khớp.",
+      "option_explanations": [
+        "Viêm tiềm tàng xuất hiện chậm sau 10–15 ngày với sốt 39 độ, khớp sưng đau, không phải hình ảnh teo cơ, cứng khớp sau điều trị.",
+        "Sốc chấn thương do đau và mất máu là biểu hiện toàn thân giai đoạn đầu, nhất là khớp lớn và người già, không phải biến chứng muộn này.",
+        "Đúng: barem nêu teo cơ, cứng khớp hay gặp ở vết thương xương khớp.",
+        "Viêm tối cấp là nhiễm trùng, nhiễm độc nặng diễn biến nhanh với sốt trên 40 độ và hoại tử, không phải teo cơ, hạn chế vận động đơn thuần."
+      ]
+    },
+    {
+      "id": "BY607-067",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Sơ cứu — sát khuẩn rộng, băng vô khuẩn, không thăm dò",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.1",
+      "text": "Tại tuyến sơ cứu, một bệnh nhân có vết thương vùng gối lộ diện khớp, quanh vết thương còn dính bẩn. Bệnh nhân tỉnh, mạch và huyết áp ổn định, chưa được xử trí gì.\nViệc sơ cứu tại chỗ nào đúng theo barem?",
+      "options": [
+        "Sát khuẩn rộng, băng vô khuẩn, không thăm dò ổ khớp",
+        "Sát khuẩn rộng, để hở theo dõi dịch khớp, không thăm dò",
+        "Sát khuẩn rộng, băng vô khuẩn, thăm dò bằng dụng cụ vô khuẩn",
+        "Sát khuẩn hẹp quanh miệng vết, băng vô khuẩn, không thăm dò"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem, sơ cứu vết thương khớp gồm sát khuẩn rộng vùng khớp, băng vô khuẩn vết thương và không được thăm dò ổ khớp.",
+      "option_explanations": [
+        "Đúng: sát khuẩn rộng, băng vô khuẩn và không thăm dò ổ khớp là đủ ba điểm sơ cứu tại chỗ theo barem.",
+        "Để hở vết thương trái yêu cầu băng vô khuẩn, làm ổ khớp tiếp tục thông với môi trường ngoài.",
+        "Thăm dò ổ khớp bị cấm dù bằng dụng cụ vô khuẩn, vì đưa vi khuẩn từ nông vào sâu gây nhiễm khuẩn nặng hơn.",
+        "Sát khuẩn phải rộng vùng khớp, không chỉ hẹp quanh miệng vết thương."
+      ]
+    },
+    {
+      "id": "BY607-068",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Sơ cứu — bất động khớp tư thế cơ năng",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.1",
+      "text": "Một bệnh nhân vết thương thấu khớp khuỷu đã được sát khuẩn rộng và băng vô khuẩn tại tuyến sơ cứu. Khớp khuỷu đau nhiều, bệnh nhân không cử động được tay bên tổn thương.\nCách bất động nào đúng trong sơ cứu theo barem?",
+      "options": [
+        "Vận động tăng dần thận trọng khi máu lắng bình thường",
+        "Bất động tư thế cơ năng bằng nẹp cố định tạm thời",
+        "Bất động vững chắc liên tục bằng bột tới hết nhiễm trùng",
+        "Kéo liên tục giữ trục chi ở tư thế sinh lý sau mổ"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem, sơ cứu vết thương khớp phải bất động khớp ở tư thế cơ năng.",
+      "option_explanations": [
+        "Vận động tăng dần thận trọng chỉ đặt ra khi nhiễm trùng khớp đã ổn định và máu lắng trở về bình thường.",
+        "Đúng: bất động khớp ở tư thế cơ năng là nguyên tắc sơ cứu theo barem.",
+        "Bất động vững chắc liên tục là yêu cầu khi ổ khớp còn nhiễm trùng ở giai đoạn điều trị thực thụ, không phải cách bất động sơ cứu được hỏi.",
+        "Kéo liên tục là một cách bất động sau mổ điều trị thực thụ ở một số trường hợp, không phải bất động sơ cứu tại tuyến đầu."
+      ]
+    },
+    {
+      "id": "BY607-069",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Sơ cứu — phòng chống sốc ở vết thương khớp lớn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.1",
+      "text": "Một bệnh nhân cao tuổi bị vết thương khớp háng rộng, mất máu nhiều, mạch nhanh, huyết áp tụt. Ekip sơ cứu chuẩn bị truyền dịch và máu để phòng, chống sốc trước khi chuyển tuyến.\nViệc truyền dịch, máu cần dựa vào các chỉ số nào theo barem?",
+      "options": [
+        "Truyền dịch, máu dựa vào huyết áp, hematocrit, hồng cầu, màu da",
+        "Truyền dịch, máu dựa vào mạch, huyết áp, hematocrit, hồng cầu",
+        "Truyền dịch, máu dựa vào mạch, huyết áp, hematocrit, nhiệt độ",
+        "Truyền dịch, máu dựa vào mạch, huyết áp, hồng cầu, nhịp thở"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem, phòng và chống sốc với vết thương khớp lớn bằng các loại dịch, máu dựa vào mạch, huyết áp, hematocrit và hồng cầu.",
+      "option_explanations": [
+        "Màu da không thuộc bộ chỉ số barem nêu; còn thiếu mạch.",
+        "Đúng: mạch, huyết áp, hematocrit và hồng cầu là bộ chỉ số barem nêu để dựa vào khi truyền dịch, máu.",
+        "Nhiệt độ cơ thể không thuộc bộ chỉ số barem nêu; còn thiếu hồng cầu.",
+        "Nhịp thở không thuộc bộ chỉ số barem nêu; còn thiếu hematocrit."
+      ]
+    },
+    {
+      "id": "BY607-070",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Sơ cứu — tiêm phòng uốn ván và kháng sinh liều cao",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.1",
+      "text": "Một bệnh nhân vết thương thấu khớp cổ chân do tai nạn lao động đã được sát khuẩn, băng vô khuẩn và bất động tư thế cơ năng tại tuyến sơ cứu.\nBiện pháp toàn thân nào cần làm thêm trong sơ cứu theo barem?",
+      "options": [
+        "Tiêm phòng uốn ván, kháng sinh toàn thân liều thường",
+        "Kháng sinh toàn thân liều cao, hoãn tiêm phòng uốn ván",
+        "Tiêm phòng uốn ván, kháng sinh toàn thân liều cao",
+        "Tiêm phòng uốn ván, kháng sinh liều cao nhỏ giọt tại khớp"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem, sơ cứu vết thương khớp gồm tiêm phòng uốn ván và dùng kháng sinh liều cao.",
+      "option_explanations": [
+        "Kháng sinh trong sơ cứu phải dùng liều cao, không phải liều thường.",
+        "Hoãn tiêm phòng uốn ván là thiếu một phần bắt buộc của sơ cứu theo barem.",
+        "Đúng: tiêm phòng uốn ván kết hợp kháng sinh liều cao là biện pháp toàn thân trong sơ cứu theo barem.",
+        "Nhỏ giọt liên tục vào ổ khớp là biện pháp khi khớp đã nhiễm khuẩn và nghi không rửa sạch được, không thay kháng sinh toàn thân liều cao trong sơ cứu."
+      ]
+    },
+    {
+      "id": "BY607-071",
+      "type": "vignette",
+      "topic": "Sơ cứu",
+      "subtopic": "Sơ cứu — ổn định rồi chuyển tuyến chuyên khoa",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.1",
+      "text": "Một bệnh nhân vết thương khớp gối tại trạm y tế đã được sát khuẩn rộng, băng vô khuẩn, bất động tư thế cơ năng, tiêm phòng uốn ván, dùng kháng sinh liều cao và tình trạng toàn thân đã ổn định.\nBước tiếp theo nào đúng theo barem?",
+      "options": [
+        "Vận động khớp tăng dần khi máu lắng bình thường",
+        "Để hở khớp tạm thời, khâu mô mềm bảo vệ mặt khớp",
+        "Giữ tại trạm, bất động bột và để hở da theo dõi",
+        "Chuyển tuyến chuyên khoa sau khi đã ổn định"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem, sau sơ cứu, bệnh nhân ổn định thì chuyển lên tuyến chuyên khoa để điều trị thực thụ.",
+      "option_explanations": [
+        "Vận động tăng dần chỉ đặt ra khi nhiễm trùng khớp ổn định và máu lắng bình thường, không phải bước sau sơ cứu này.",
+        "Để hở khớp tạm thời và khâu mô mềm bảo vệ mặt khớp dành cho nhiễm trùng dập nát nhiều, mất một phần bao khớp.",
+        "Bất động bột và để hở da là xử trí vết thương đến muộn chưa nhiễm khuẩn ở tuyến điều trị, không phải giữ bệnh nhân lại tuyến sơ cứu.",
+        "Đúng: bệnh nhân đã ổn định sau sơ cứu thì chuyển tuyến chuyên khoa theo barem."
+      ]
+    },
+    {
+      "id": "BY607-072",
+      "type": "vignette",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Đến sớm trước 24 giờ không gãy mặt khớp — mổ cấp cứu",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Một bệnh nhân đến viện 6 giờ sau vết thương thấu khớp gối, lộ diện khớp, dịch khớp lẫn máu chảy qua vết thương. X-quang không thấy gãy xương mặt khớp, toàn thân ổn định.\nChỉ định điều trị nào đúng theo barem cho bệnh nhân này?",
+      "options": [
+        "Rửa sạch ổ khớp, đóng kín bao khớp, dẫn lưu kín",
+        "Mổ xử trí như đến sớm, để hở da, bất động bột",
+        "Nhỏ giọt liên tục vào khớp, dẫn lưu kín vài ngày",
+        "Mổ cấp cứu, đóng kín bao hoạt dịch sau rửa sạch"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem, bệnh nhân đến sớm trước 24 giờ, không gãy xương mặt khớp có chỉ định mổ cấp cứu; sau rửa sạch thì đóng kín bao hoạt dịch.",
+      "option_explanations": [
+        "Rửa sạch, đóng kín bao khớp kèm dẫn lưu kín là cách xử trí khớp đã nhiễm khuẩn, không phải ca đến sớm chưa nhiễm khuẩn.",
+        "Xử trí như đến sớm nhưng để hở da và bất động bột là cách cho vết thương đến sau 24 giờ chưa nhiễm khuẩn, không phải ca đến sớm này.",
+        "Nhỏ giọt liên tục kèm dẫn lưu kín dùng khi đã nhiễm khuẩn và nghi không rửa sạch được ổ khớp.",
+        "Đúng: đến sớm 6 giờ, không gãy mặt khớp là chỉ định mổ cấp cứu, đóng kín bao hoạt dịch sau rửa sạch."
+      ]
+    },
+    {
+      "id": "BY607-073",
+      "type": "concept",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Lý do mổ sớm — chức năng khớp và ngăn nhiễm trùng",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Một bệnh nhân vết thương khớp đến sớm thắc mắc vì vết thương không đe dọa tính mạng nhưng vẫn được chỉ định mổ cấp cứu ngay.\nMục đích chính của mổ sớm trong trường hợp này là gì?",
+      "options": [
+        "Ngăn nhiễm trùng toàn thân, tránh tiêm phòng uốn ván",
+        "Bảo vệ chức năng khớp, tránh kháng sinh liều cao",
+        "Bảo vệ chức năng khớp, ngăn nhiễm trùng toàn thân",
+        "Bảo vệ mặt khớp, rút ngắn bất động bột sau mổ"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem, tuy vết thương khớp đến sớm không đe dọa tính mạng nhưng xử trí sớm tốt cho chức năng khớp sau này và ngăn nhiễm trùng, nhiễm độc ảnh hưởng toàn thân.",
+      "option_explanations": [
+        "Mổ sớm không thay thế tiêm phòng uốn ván trong sơ cứu và xử trí vết thương khớp.",
+        "Mổ sớm không thay thế kháng sinh toàn thân liều cao trong xử trí vết thương khớp.",
+        "Đúng: tốt cho chức năng khớp về sau và ngăn nhiễm trùng, nhiễm độc toàn thân là hai mục đích barem nêu.",
+        "Rút ngắn bất động bột không phải mục đích barem nêu cho chỉ định mổ cấp cứu đến sớm."
+      ]
+    },
+    {
+      "id": "BY607-074",
+      "type": "vignette",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Cắt lọc ngoài vào trong, thay găng dụng cụ mỗi lớp",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Trong mổ cấp cứu vết thương khớp đến sớm, phẫu thuật viên cắt lọc phần mềm qua từng lớp và sắp vào hẳn trong ổ khớp. Bộ dụng cụ đang dùng đã qua các lớp phần mềm bẩn bên ngoài.\nCách cắt lọc nào đúng theo barem ở thời điểm này?",
+      "options": [
+        "Cắt lọc ngoài vào trong, chỉ thay một lần trước vào khớp",
+        "Cắt lọc ngoài vào trong, thay găng, dụng cụ mỗi lớp",
+        "Cắt lọc ngoài vào trong, thay găng, dụng cụ sau vào khớp",
+        "Cắt lọc trong ra ngoài, thay găng, dụng cụ mỗi lớp"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem, cắt lọc phần mềm tuần tự từ ngoài vào trong, cắt lọc đến đâu sạch đến đấy, thay găng và dụng cụ mỗi khi qua một lớp, nhất là trước khi vào hẳn trong khớp.",
+      "option_explanations": [
+        "Sai: barem yêu cầu thay găng và dụng cụ mỗi khi qua một lớp, nhất là trước khi vào hẳn trong khớp; chỉ thay một lần là chưa đủ.",
+        "Đúng: ngoài vào trong và thay găng, dụng cụ mỗi lớp, nhất là trước khi vào hẳn khớp.",
+        "Thay găng, dụng cụ sau khi đã vào khớp là quá muộn; phải thay mỗi lớp, nhất là trước khi vào hẳn khớp.",
+        "Cắt lọc từ trong ra ngoài trái tuần tự ngoài vào trong của barem và đưa bẩn từ lớp nông vào sâu."
+      ]
+    },
+    {
+      "id": "BY607-075",
+      "type": "vignette",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Tiết kiệm bao khớp, bao hoạt dịch khi cắt lọc",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Khi cắt lọc vết thương khớp đến sớm, phẫu thuật viên thấy bao khớp và bao hoạt dịch bị rách nhưng phần lớn còn bảo tồn được, chỉ một phần nhỏ dập nát phải cắt bỏ.\nNguyên tắc xử trí bao khớp, bao hoạt dịch nào đúng theo barem?",
+      "options": [
+        "Tiết kiệm tối đa bao khớp và bao hoạt dịch",
+        "Cắt bỏ bao hoạt dịch, giữ bao khớp che phủ khớp",
+        "Cắt lọc rộng bao khớp, đóng kín bao hoạt dịch còn lại",
+        "Để hở phần bao thiếu, khâu mô mềm bảo vệ mặt khớp"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem, khi cắt lọc vết thương khớp đến sớm phải hết sức tiết kiệm bao khớp, bao hoạt dịch.",
+      "option_explanations": [
+        "Đúng: hết sức tiết kiệm bao khớp, bao hoạt dịch khi cắt lọc là nguyên tắc của barem.",
+        "Cắt bỏ bao hoạt dịch là phẫu thuật cho viêm khớp mãn, trái nguyên tắc tiết kiệm khi cắt lọc ca đến sớm.",
+        "Cắt lọc rộng bao khớp trái nguyên tắc tiết kiệm tối đa, dù bao hoạt dịch còn lại được đóng kín.",
+        "Để hở khớp và khâu mô mềm bảo vệ mặt khớp dành cho nhiễm trùng dập nát nhiều, mất một phần bao khớp."
+      ]
+    },
+    {
+      "id": "BY607-076",
+      "type": "vignette",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Lấy hết dị vật, máu cục, mảnh sụn tự do",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Khi mở ổ khớp gối trong mổ vết thương khớp đến sớm, phẫu thuật viên thấy dị vật bẩn, nhiều máu cục và vài mảnh sụn tự do nằm trong khớp, mặt khớp còn lại nguyên vẹn.\nXử trí trong ổ khớp nào đúng theo barem?",
+      "options": [
+        "Lấy dị vật, mảnh sụn; giữ máu cục tránh chảy máu lại",
+        "Lấy dị vật, máu cục; giữ mảnh sụn tự do bảo tồn sụn",
+        "Lấy hết dị vật, máu cục và mảnh sụn tự do",
+        "Lấy máu cục, mảnh sụn; giữ dị vật nhỏ tránh tổn thương thêm"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem, trong mổ vết thương khớp đến sớm phải lấy hết dị vật trong khớp, máu cục và các mảnh sụn tự do trong khớp.",
+      "option_explanations": [
+        "Giữ lại máu cục trong khớp trái yêu cầu lấy hết máu cục của barem.",
+        "Giữ lại mảnh sụn tự do là chưa làm sạch ổ khớp theo yêu cầu lấy hết của barem.",
+        "Đúng: lấy hết cả dị vật, máu cục và mảnh sụn tự do trong khớp.",
+        "Giữ lại dị vật, dù nhỏ, trái yêu cầu lấy hết dị vật trong khớp của barem."
+      ]
+    },
+    {
+      "id": "BY607-077",
+      "type": "vignette",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Bơm rửa huyết thanh mặn pha Betadin nhiều lần",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Sau khi cắt lọc và lấy hết dị vật, máu cục, mảnh sụn tự do trong ổ khớp ở ca vết thương khớp đến sớm, phẫu thuật viên chuẩn bị bơm rửa ổ khớp trước khi đóng kín bao hoạt dịch.\nCách bơm rửa nào đúng theo barem?",
+      "options": [
+        "Bơm rửa nhiều lần huyết thanh mặn pha Betadin",
+        "Nhỏ giọt liên tục thuốc tím loãng vào ổ khớp",
+        "Bơm rửa nhiều lần oxy già pha huyết thanh mặn",
+        "Nhỏ giọt liên tục nước muối sinh lý vào ổ khớp"
+      ],
+      "correct": 0,
+      "explanation": "Theo barem, ổ khớp được bơm rửa sạch nhiều lần bằng huyết thanh mặn pha Betadin và không được rửa khớp bằng oxy già.",
+      "option_explanations": [
+        "Đúng: bơm rửa sạch nhiều lần bằng huyết thanh mặn pha Betadin là cách barem nêu cho ca đến sớm.",
+        "Thuốc tím loãng là dung dịch nhỏ giọt liên tục khi khớp đã nhiễm khuẩn và nghi không rửa sạch được, không phải bơm rửa ca đến sớm.",
+        "Oxy già bị barem cấm dùng để rửa khớp, dù pha với huyết thanh mặn.",
+        "Nước muối sinh lý nhỏ giọt liên tục cũng là biện pháp cho khớp đã nhiễm khuẩn nghi không rửa sạch được."
+      ]
+    },
+    {
+      "id": "BY607-078",
+      "type": "concept",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Cấm rửa khớp bằng oxy già",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Trong phòng mổ vết thương khớp đến sớm, trên bàn dụng cụ có sẵn nhiều dung dịch để rửa ổ khớp sau cắt lọc. Phẫu thuật viên nhắc lại nguyên tắc của barem về dung dịch rửa khớp.\nDung dịch nào KHÔNG được dùng để rửa khớp theo barem?",
+      "options": [
+        "Dung dịch Betadin loãng để nhỏ giọt vào ổ khớp",
+        "Huyết thanh mặn pha Betadin để bơm rửa nhiều lần",
+        "Oxy già để bơm rửa trực tiếp vào trong ổ khớp",
+        "Nước muối sinh lý để tưới rửa liên tục ổ khớp"
+      ],
+      "correct": 2,
+      "explanation": "Theo barem, bơm rửa sạch nhiều lần bằng huyết thanh mặn pha Betadin và không được rửa khớp bằng oxy già.",
+      "option_explanations": [
+        "Betadin loãng cũng là dung dịch nhỏ giọt liên tục khi nhiễm khuẩn, không phải dung dịch bị cấm.",
+        "Huyết thanh mặn pha Betadin chính là dung dịch barem chỉ định bơm rửa nhiều lần ổ khớp đến sớm.",
+        "Đúng: oxy già là dung dịch barem cấm dùng để rửa khớp.",
+        "Nước muối sinh lý là một trong các dung dịch nhỏ giọt liên tục khi khớp đã nhiễm khuẩn, không bị cấm như oxy già."
+      ]
+    },
+    {
+      "id": "BY607-079",
+      "type": "vignette",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Đóng kín bao hoạt dịch sau rửa sạch",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Ở ca vết thương khớp đến sớm, sau cắt lọc tiết kiệm bao khớp, lấy hết dị vật, máu cục, mảnh sụn tự do và bơm rửa nhiều lần, ổ khớp đã sạch, bao hoạt dịch còn đủ để khâu lại.\nBước xử trí bao hoạt dịch nào đúng theo barem?",
+      "options": [
+        "Để hở khớp, khâu mô mềm bảo vệ mặt khớp",
+        "Đóng kín bao hoạt dịch sau khi rửa sạch",
+        "Để hở da, bất động khớp bằng bột sau rửa sạch",
+        "Đóng kín bao khớp, đặt dẫn lưu kín trong khớp"
+      ],
+      "correct": 1,
+      "explanation": "Theo barem, sau bơm rửa sạch ổ khớp ở ca đến sớm thì đóng kín bao hoạt dịch, rồi dẫn lưu ngoài khớp và bất động tư thế cơ năng.",
+      "option_explanations": [
+        "Để hở khớp và khâu mô mềm bảo vệ mặt khớp dành cho nhiễm trùng dập nát nhiều, mất một phần bao khớp.",
+        "Đúng: đóng kín bao hoạt dịch sau khi rửa sạch là bước barem nêu cho ca đến sớm.",
+        "Để hở da và bất động bột là xử trí vết thương đến sau 24 giờ chưa nhiễm khuẩn, không phải bước đóng bao hoạt dịch ca đến sớm.",
+        "Đóng kín bao khớp kèm dẫn lưu kín là cách xử trí khớp đã nhiễm khuẩn sau rửa sạch; ca đến sớm không dẫn lưu trong khớp."
+      ]
+    },
+    {
+      "id": "BY607-080",
+      "type": "vignette",
+      "topic": "Điều trị thực thụ",
+      "subtopic": "Dẫn lưu ngoài khớp, không dẫn lưu trong khớp khi đến sớm",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "text": "Một bệnh nhân vết thương khớp đến sớm trước 24 giờ, chưa nhiễm khuẩn, đã được cắt lọc, bơm rửa sạch và đóng kín bao hoạt dịch. Phẫu thuật viên cân nhắc vị trí đặt ống dẫn lưu sau mổ.\nVị trí dẫn lưu nào đúng theo barem cho bệnh nhân này?",
+      "options": [
+        "Không dẫn lưu ở bất kỳ vị trí nào quanh vùng khớp",
+        "Dẫn lưu trong khớp, đặt ống nằm ngay trong ổ khớp",
+        "Dẫn lưu kín trong khớp kèm nhỏ giọt liên tục vài ngày",
+        "Dẫn lưu ngoài khớp, không đặt ống trong ổ khớp"
+      ],
+      "correct": 3,
+      "explanation": "Theo barem, ở vết thương khớp đến sớm sau khi đóng kín bao hoạt dịch thì dẫn lưu ngoài khớp, không được dẫn lưu trong khớp.",
+      "option_explanations": [
+        "Barem yêu cầu dẫn lưu ngoài khớp sau mổ đến sớm, không phải bỏ hẳn dẫn lưu.",
+        "Đặt ống trong ổ khớp trái nguyên tắc của barem cho ca đến sớm đã đóng kín bao hoạt dịch.",
+        "Dẫn lưu kín kèm nhỏ giọt liên tục là cách xử trí khi khớp đã nhiễm khuẩn và nghi không rửa sạch được, không phải ca đến sớm chưa nhiễm khuẩn này.",
+        "Đúng: dẫn lưu ngoài khớp, không dẫn lưu trong khớp là nguyên tắc cho ca đến sớm theo barem."
+      ]
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §8.2: đến sớm không gãy mặt khớp, sau cắt lọc và đóng kín bao hoạt dịch thì bất động khớp ở tư thế cơ năng bằng nẹp bột, cũng có trường hợp cho kéo liên tục.",
+      "id": "BY607-081",
+      "option_explanations": [
+        "Sai: bất động vững chắc liên tục tới khi máu lắng bình thường là quy tắc khi ổ khớp còn nhiễm trùng, không phải mốc của ca đến sớm này.",
+        "Đúng: đúng tư thế cơ năng, đúng phương tiện nẹp bột và trường hợp kéo liên tục barem nêu.",
+        "Sai: đặt lại xương rồi kết hợp xương thì hai là đường xử trí gãy mặt khớp nặng; bệnh nhân này không gãy mặt khớp.",
+        "Sai: vận động tăng dần thận trọng chỉ đặt ra khi nhiễm trùng đã ổn định và máu lắng về bình thường, không phải ngay sau mổ cấp cứu."
+      ],
+      "options": [
+        "Bất động bột vững chắc liên tục tới khi máu lắng bình thường",
+        "Nẹp bột ở tư thế cơ năng, một số trường hợp kéo liên tục",
+        "Đặt lại xương, bất động bột rồi kết hợp xương thì hai sau",
+        "Nẹp bột ở tư thế cơ năng, vận động tăng dần thận trọng ngay"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến sớm không gãy mặt khớp — bất động sau mổ",
+      "text": "Bệnh nhân vết thương thấu khớp gối đến trước 24 giờ, không gãy mặt khớp, đã cắt lọc, đóng kín bao hoạt dịch và dẫn lưu ngoài khớp. Theo barem, bất động khớp sau mổ nên thực hiện thế nào?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 1,
+      "explanation": "Barem §8.2 liệt kê trong xử trí đến sớm không gãy mặt khớp: điều trị kháng sinh toàn thân liều cao, bên cạnh cắt lọc, đóng kín bao hoạt dịch và bất động tư thế cơ năng.",
+      "id": "BY607-082",
+      "option_explanations": [
+        "Sai: đúng mức liều cao nhưng barem yêu cầu đường toàn thân, không phải tại chỗ.",
+        "Sai: sai cả đường dùng lẫn mức liều so với kháng sinh toàn thân liều cao của barem.",
+        "Sai: đúng đường toàn thân nhưng barem yêu cầu liều cao, không phải liều thấp.",
+        "Đúng: đúng đường toàn thân và đúng mức liều cao theo barem."
+      ],
+      "options": [
+        "Kháng sinh tại chỗ liều cao sau mổ cấp cứu",
+        "Kháng sinh tại chỗ liều thấp sau mổ cấp cứu",
+        "Kháng sinh toàn thân liều thấp sau mổ cấp cứu",
+        "Kháng sinh toàn thân liều cao sau mổ cấp cứu"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến sớm không gãy mặt khớp — kháng sinh toàn thân",
+      "text": "Bệnh nhân vết thương thấu khớp cổ chân đến trước 24 giờ, không gãy mặt khớp, đã mổ cấp cứu cắt lọc và đóng kín bao hoạt dịch. Theo barem, kháng sinh đi kèm nên dùng thế nào?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §8.2, trường hợp nhẹ đến sớm có gãy mặt khớp: đặt lại xương, giữ trục chi ở tư thế sinh lý, hoặc kết hợp xương ngay để tạo điều kiện tập luyện khớp về sau. Câu này hỏi lựa chọn nền không kết hợp xương ngay.",
+      "id": "BY607-083",
+      "option_explanations": [
+        "Sai: giữ trục sinh lý là đúng hướng nhưng xương gãy mặt khớp vẫn cần được đặt lại, không để tại chỗ.",
+        "Sai: bất động bột một thời gian rồi kết hợp xương thì hai là cách của trường hợp nặng, không phải lựa chọn nền của ca nhẹ.",
+        "Đúng: đặt lại xương kèm giữ trục chi tư thế sinh lý là lựa chọn nền barem nêu cho trường hợp nhẹ.",
+        "Sai: cắt bỏ mặt khớp dập nát thuộc trường hợp nặng khớp bị tiêu hủy nhiều, không áp dụng khi mặt khớp còn quan hệ và khớp vững."
+      ],
+      "options": [
+        "Để xương tại chỗ, giữ trục chi tư thế sinh lý bằng bột",
+        "Đặt lại xương, bất động bột rồi kết hợp xương thì hai",
+        "Đặt lại xương, giữ trục chi ở tư thế sinh lý của chi",
+        "Cắt bỏ mặt khớp dập nát, giữ trục chi tư thế sinh lý"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến sớm gãy mặt khớp nhẹ — đặt lại xương, giữ trục chi",
+      "text": "Bệnh nhân đến trước 24 giờ với vết thương xương khớp nhẹ: tổn thương đầu xương và sụn khớp nhưng quan hệ mặt khớp còn, khớp vẫn vững. Ê-kíp chọn lựa chọn nền, không kết hợp xương ngay trong lần mổ này. Theo barem, nguyên tắc xử trí xương của lựa chọn nền đó là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §8.2 nêu hai lựa chọn thay thế nhau cho trường hợp nhẹ: đặt lại xương giữ trục sinh lý, hoặc kết hợp xương ngay để tạo điều kiện tập luyện khớp về sau. Câu này hỏi lựa chọn thay thế thứ hai.",
+      "id": "BY607-084",
+      "option_explanations": [
+        "Sai: cắt bỏ mặt khớp dập nát thuộc trường hợp nặng khớp bị tiêu hủy nhiều, và barem ghi ngày nay ít làm.",
+        "Sai: bất động bột một thời gian rồi kết hợp xương thì hai là cách của trường hợp nặng, không phải ca nhẹ này.",
+        "Sai: đây là lựa chọn nền của ca nhẹ, đúng nói chung nhưng không phải lựa chọn thay thế nhằm tập luyện sớm mà stem hỏi.",
+        "Đúng: kết hợp xương ngay là lựa chọn thay thế barem nêu cho ca nhẹ để tạo điều kiện tập luyện khớp về sau."
+      ],
+      "options": [
+        "Cắt bỏ mặt khớp dập nát, bất động bột một thời gian sau",
+        "Đặt lại xương, bất động bột, kết hợp xương thì hai sau",
+        "Đặt lại xương, giữ trục sinh lý, bất động bằng nẹp bột",
+        "Kết hợp xương ngay trong lần mổ cấp cứu của bệnh nhân"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến sớm gãy mặt khớp nhẹ — kết hợp xương ngay",
+      "text": "Bệnh nhân đến trước 24 giờ, gãy mặt khớp nhẹ, khớp còn vững, mặt khớp còn quan hệ. Ngoài lựa chọn nền đặt lại xương giữ trục sinh lý, ê-kíp cân nhắc lựa chọn thay thế của barem nhằm tạo điều kiện tập luyện khớp sớm về sau. Lựa chọn thay thế đó là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §8.2, trường hợp nặng: khớp bị tiêu hủy nhiều thì cắt bỏ mặt khớp bị dập nát, kèm ghi chú ngày nay ít làm; cách còn lại là đặt lại xương, bất động bột rồi kết hợp xương thì hai.",
+      "id": "BY607-085",
+      "option_explanations": [
+        "Sai: rửa sạch, đóng kín bao khớp kèm dẫn lưu kín là cách xử trí vết thương đã nhiễm khuẩn rửa sạch được.",
+        "Sai: nhỏ giọt liên tục kèm dẫn lưu kín là cách khi nghi không rửa sạch được ổ khớp đã nhiễm khuẩn.",
+        "Sai: kết hợp xương ngay là lựa chọn của trường hợp nhẹ để tập luyện khớp về sau.",
+        "Đúng: đây là biện pháp barem nêu cho khớp tiêu hủy nhiều và ghi rõ ngày nay ít làm."
+      ],
+      "options": [
+        "Rửa sạch ổ khớp rồi đóng kín bao khớp kèm dẫn lưu kín",
+        "Nhỏ giọt liên tục vào ổ khớp kèm dẫn lưu kín vài ngày",
+        "Đặt lại xương rồi kết hợp xương ngay trong mổ cấp cứu",
+        "Cắt bỏ mặt khớp bị dập nát trong mổ cấp cứu"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến sớm gãy mặt khớp nặng — cắt bỏ mặt khớp dập nát",
+      "text": "Theo barem, ở vết thương khớp đến sớm thuộc trường hợp nặng, khớp bị tiêu hủy nhiều, biện pháp nào được nêu nhưng ghi rõ ngày nay ít làm?",
+      "topic": "Điều trị thực thụ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §8.2, trường hợp nặng đến sớm: đặt lại xương, bất động bột một thời gian, sau đó kết hợp xương thì hai; cắt cụt chỉ khi dập nát mặt khớp nguy hiểm tính mạng.",
+      "id": "BY607-086",
+      "option_explanations": [
+        "Sai: đặt lại xương giữ trục sinh lý không kết hợp xương là lựa chọn nền của trường hợp nhẹ, chưa đủ cho ca nặng mất vững.",
+        "Đúng: đúng trình tự đặt lại xương, bất động bột một thời gian rồi kết hợp xương thì hai cho trường hợp nặng.",
+        "Sai: kết hợp xương ngay để tập luyện sớm là lựa chọn thay thế của trường hợp nhẹ, không phải vỡ lớn mất quan hệ mặt khớp.",
+        "Sai: cắt cụt chỉ có chỉ định khi dập nát mặt khớp nguy hiểm tính mạng; bệnh nhân này chưa nguy hiểm tính mạng."
+      ],
+      "options": [
+        "Đặt lại xương, giữ trục sinh lý, không kết hợp xương",
+        "Đặt lại xương, bột một thời gian, kết hợp xương thì hai",
+        "Kết hợp xương ngay, tập luyện khớp sớm ngay sau mổ",
+        "Cắt cụt chi ngay, bất động mỏm cụt bằng bột một thời gian"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến sớm gãy mặt khớp nặng — bất động bột rồi kết hợp thì hai",
+      "text": "Bệnh nhân đến trước 24 giờ với vết thương xương khớp nặng: vỡ lớn đầu xương, mất quan hệ mặt khớp, khớp mất vững, nhưng chưa nguy hiểm tính mạng. Theo barem, kế hoạch xử trí xương phù hợp là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §8.2: một số trường hợp dập nát mặt khớp, nguy hiểm đến tính mạng của bệnh nhân thì có chỉ định cắt cụt chi.",
+      "id": "BY607-087",
+      "option_explanations": [
+        "Sai: rửa sạch, đóng kín bao khớp kèm dẫn lưu kín là cách xử trí ổ khớp đã nhiễm khuẩn rửa sạch được.",
+        "Sai: đặt lại xương, bất động bột rồi kết hợp thì hai là của trường hợp nặng chưa nguy hiểm tính mạng.",
+        "Sai: kết hợp xương ngay là lựa chọn của gãy mặt khớp nhẹ, không giải quyết đe dọa tính mạng do dập nát nặng.",
+        "Đúng: dập nát mặt khớp nguy hiểm tính mạng là chỉ định cắt cụt chi theo barem."
+      ],
+      "options": [
+        "Rửa sạch ổ khớp, đóng kín bao khớp và dẫn lưu kín khớp",
+        "Đặt lại xương, bất động bột, rồi kết hợp xương thì hai",
+        "Kết hợp xương ngay trong mổ để tập luyện khớp về sau này",
+        "Cắt cụt chi để cứu tính mạng của bệnh nhân bị thương"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Dập nát mặt khớp nguy hiểm tính mạng — cắt cụt chi",
+      "text": "Bệnh nhân đến sớm với mặt khớp dập nát nặng, tình trạng tổn thương đe dọa tính mạng, các biện pháp bảo tồn khớp không còn bảo đảm an toàn cho bệnh nhân. Theo barem, chỉ định nào được đặt ra trong tình huống này?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §8.2: vết thương khớp đến muộn thường có tiên lượng nặng, nhất là các khớp lớn như khớp vai, khớp gối, khớp háng.",
+      "id": "BY607-088",
+      "option_explanations": [
+        "Sai: hai trường hợp không nặng ngang nhau; khớp lớn đến muộn được barem xếp tiên lượng nặng hơn.",
+        "Đúng: khớp háng là một trong các khớp lớn barem nêu có tiên lượng nặng khi đến muộn.",
+        "Sai: khớp ngón tay là khớp nhỏ; barem nhấn tiên lượng nặng của đến muộn ở các khớp lớn như háng, vai, gối.",
+        "Sai: đến muộn không nhẹ; barem ghi tiên lượng thường nặng, nhất là ở khớp lớn."
+      ],
+      "options": [
+        "Hai khớp đến muộn tiên lượng nặng ngang nhau như nhau",
+        "Khớp háng đến muộn tiên lượng nặng hơn khớp ngón tay",
+        "Khớp ngón tay đến muộn tiên lượng nặng hơn khớp háng",
+        "Hai khớp đến muộn tiên lượng nhẹ ngang nhau như nhau"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến muộn — tiên lượng nặng ở khớp lớn",
+      "text": "Hai bệnh nhân cùng đến muộn với vết thương khớp có mức tổn thương tương đương: một người ở khớp háng, một người ở khớp ngón tay. Theo barem, nhận định tiên lượng nào đúng?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Analyze",
+      "correct": 3,
+      "difficulty": 3,
+      "explanation": "Barem §8.2: khi viêm xương khớp đã lan rộng, nguy cơ hoại tử đầu xương rất lớn và ảnh hưởng toàn thân, chính vì vậy xử trí vết thương khớp nhiễm khuẩn phải triệt để.",
+      "id": "BY607-089",
+      "option_explanations": [
+        "Sai: xử trí hạn chế rồi theo dõi trái với yêu cầu triệt để khi viêm đã lan rộng và ảnh hưởng toàn thân.",
+        "Sai: bất động và kháng sinh là phụ trợ; barem yêu cầu xử trí vết thương khớp nhiễm khuẩn phải triệt để, không thể bỏ cắt lọc triệt để.",
+        "Sai: đóng kín bao hoạt dịch, dẫn lưu ngoài khớp, để hở da là các điểm của ca đến sớm hoặc đến muộn chưa nhiễm khuẩn, không thay xử trí triệt để ổ nhiễm đã lan rộng.",
+        "Đúng: viêm xương khớp lan rộng có nguy cơ hoại tử đầu xương lớn nên xử trí nhiễm khuẩn phải triệt để."
+      ],
+      "options": [
+        "Xử trí ổ nhiễm khuẩn hạn chế, theo dõi thêm vài ngày",
+        "Chỉ bất động bột, kháng sinh cao, không cắt lọc triệt để",
+        "Đóng kín bao hoạt dịch, dẫn lưu ngoài khớp, để hở da",
+        "Xử trí ổ nhiễm khuẩn thật triệt để trong lần mổ này"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Viêm xương khớp lan rộng — xử trí nhiễm khuẩn triệt để",
+      "text": "Bệnh nhân vết thương khớp gối đến muộn, viêm xương khớp đã lan rộng, toàn thân bị ảnh hưởng. Theo barem, nguyên tắc xử trí nhiễm khuẩn trong tình huống này phải thế nào?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §8.2: vết thương khớp đến sau 24 giờ, chưa nhiễm khuẩn thì xử trí như vết thương khớp đến sớm, đồng thời để hở da và bất động khớp bằng bột.",
+      "id": "BY607-090",
+      "option_explanations": [
+        "Sai: đóng kín bao khớp kèm dẫn lưu kín sau rửa sạch là cách cho khớp đã nhiễm khuẩn rửa sạch được; bệnh nhân này chưa nhiễm khuẩn.",
+        "Sai: nhỏ giọt liên tục kèm dẫn lưu kín là cách cho khớp đã nhiễm khuẩn nghi không rửa sạch được, không phải ca chưa nhiễm khuẩn.",
+        "Đúng: chưa nhiễm khuẩn dù sau 24 giờ vẫn xử trí như đến sớm, kèm để hở da và bất động bột.",
+        "Sai: cắt bỏ bao hoạt dịch hoặc làm cứng khớp cơ năng là phẫu thuật của viêm khớp mãn, không phải hướng nền của ca này."
+      ],
+      "options": [
+        "Xử trí như khớp đã nhiễm khuẩn rửa sạch được ổ khớp",
+        "Xử trí như khớp đã nhiễm khuẩn nghi không rửa sạch",
+        "Xử trí như vết thương khớp đến sớm trước 24 giờ",
+        "Xử trí như viêm khớp mãn đã ổn định tình trạng khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến muộn sau 24 giờ chưa nhiễm khuẩn — xử trí như đến sớm",
+      "text": "Bệnh nhân vết thương thấu khớp đến sau 24 giờ, khám chưa thấy dấu hiệu nhiễm khuẩn tại khớp và toàn thân. Theo barem, hướng xử trí nền cho trường hợp này là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 3,
+      "difficulty": 2,
+      "explanation": "Barem §8.2: đến sau 24 giờ chưa nhiễm khuẩn thì xử trí như đến sớm — trong đó có đóng kín bao hoạt dịch — đồng thời để hở da và bất động khớp bằng bột.",
+      "id": "BY607-091",
+      "option_explanations": [
+        "Sai: sai cả hai vế: da phải để hở và bao hoạt dịch phải đóng kín trong trường hợp này.",
+        "Sai: đóng kín bao hoạt dịch là đúng, nhưng khâu kín da trái với điểm riêng của đến muộn chưa nhiễm khuẩn là để hở da.",
+        "Sai: để hở da là đúng, nhưng để hở bao hoạt dịch trái với xử trí như đến sớm là đóng kín bao hoạt dịch; để hở khớp thuộc ca nhiễm trùng dập nát mất bao khớp.",
+        "Đúng: để hở da là điểm riêng của đến muộn chưa nhiễm khuẩn, còn bao hoạt dịch vẫn đóng kín như ca đến sớm."
+      ],
+      "options": [
+        "Khâu kín da vết thương, để hở bao hoạt dịch của khớp",
+        "Khâu kín da vết thương, đóng kín bao hoạt dịch khớp",
+        "Để hở da vết thương, để hở bao hoạt dịch của khớp",
+        "Để hở da vết thương, đóng kín bao hoạt dịch khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến muộn chưa nhiễm khuẩn — để hở da",
+      "text": "Bệnh nhân vết thương thấu khớp đến sau 24 giờ, chưa nhiễm khuẩn, đã được xử trí như vết thương đến sớm. Theo barem, kết hợp nào đúng về da vết thương và bao hoạt dịch?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 1,
+      "explanation": "Barem §8.2: đến sau 24 giờ chưa nhiễm khuẩn thì xử trí như đến sớm, để hở da, bất động khớp bằng bột; tư thế bất động của vết thương khớp là tư thế cơ năng.",
+      "id": "BY607-092",
+      "option_explanations": [
+        "Sai: kéo liên tục ở tư thế cơ năng là trường hợp có thể dùng ở ca đến sớm không gãy mặt khớp; ca đến muộn chưa nhiễm khuẩn barem nêu bất động bằng bột.",
+        "Sai: sai cả phương tiện lẫn tư thế so với bất động bằng bột ở tư thế cơ năng.",
+        "Đúng: bất động khớp bằng bột ở tư thế cơ năng là cách barem nêu cho đến muộn chưa nhiễm khuẩn.",
+        "Sai: đúng phương tiện bột nhưng tư thế gấp tối đa không phải tư thế cơ năng của khớp."
+      ],
+      "options": [
+        "Kéo liên tục khớp, giữ khớp ở tư thế cơ năng của chi",
+        "Kéo liên tục khớp, giữ khớp ở tư thế gấp tối đa khớp",
+        "Bất động bằng bột, giữ khớp ở tư thế cơ năng của chi",
+        "Bất động bằng bột, giữ khớp ở tư thế gấp tối đa khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đến muộn chưa nhiễm khuẩn — bất động bằng bột",
+      "text": "Bệnh nhân vết thương thấu khớp đến sau 24 giờ, chưa nhiễm khuẩn, đã xử trí như đến sớm và để hở da. Theo barem, bất động khớp trong trường hợp này bằng cách nào, ở tư thế nào?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Understand",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §8.2: đã nhiễm khuẩn thì tổ chức viêm ứ đọng nhiều ở các ngóc ngách của khớp, nên ngoài cắt lọc tỉ mỉ, dẫn lưu mủ thật triệt để và rửa sạch khớp rất khó khăn.",
+      "id": "BY607-093",
+      "option_explanations": [
+        "Sai: sai cả hai vế so với mô tả của barem về khớp đã nhiễm khuẩn.",
+        "Sai: khó rửa sạch là đúng, nhưng barem nói viêm ứ đọng nhiều ngóc ngách, không phải khu trú một ngóc ngách.",
+        "Đúng: viêm ứ đọng nhiều ngóc ngách làm dẫn lưu mủ triệt để và rửa sạch khớp rất khó, đúng điểm barem nhấn.",
+        "Sai: viêm ứ đọng nhiều ngóc ngách là đúng, nhưng hệ quả barem nêu là rất khó rửa sạch, không phải dễ."
+      ],
+      "options": [
+        "Viêm khu trú một ngóc ngách, dễ rửa sạch được khớp",
+        "Viêm khu trú một ngóc ngách, khó rửa sạch được khớp",
+        "Viêm ứ đọng nhiều ngóc ngách, khó rửa sạch được khớp",
+        "Viêm ứ đọng nhiều ngóc ngách, dễ rửa sạch được khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đã nhiễm khuẩn — khó dẫn lưu mủ và rửa sạch khớp",
+      "text": "Theo barem, điểm khó chính khi xử trí vết thương khớp đã nhiễm khuẩn là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §8.2, cách thứ nhất cho khớp đã nhiễm khuẩn: sau khi rửa sạch ổ khớp, đóng kín bao khớp đồng thời dẫn lưu kín.",
+      "id": "BY607-094",
+      "option_explanations": [
+        "Đúng: đóng kín bao khớp đồng thời dẫn lưu kín là cách thứ nhất barem nêu khi rửa sạch được ổ khớp.",
+        "Sai: để hở khớp là cách khi nhiễm trùng dập nát nhiều mất một phần bao khớp; ở đây bao khớp còn đóng kín được sau rửa sạch.",
+        "Sai: đóng kín bao khớp là đúng, nhưng barem yêu cầu đồng thời dẫn lưu kín, không bỏ dẫn lưu.",
+        "Sai: nhỏ giọt liên tục kèm dẫn lưu kín là cách khi nghi ngờ không rửa sạch được ổ khớp, khác với đánh giá ở bệnh nhân này."
+      ],
+      "options": [
+        "Đóng kín bao khớp, dẫn lưu kín ổ khớp sau xử trí",
+        "Để hở bao khớp, dẫn lưu kín ổ khớp trong vài ngày",
+        "Đóng kín bao khớp, không đặt dẫn lưu vào ổ khớp",
+        "Nhỏ giọt liên tục vào khớp, dẫn lưu kín vài ngày"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đã nhiễm khuẩn rửa sạch được — đóng kín bao khớp, dẫn lưu kín",
+      "text": "Bệnh nhân vết thương khớp đã nhiễm khuẩn, trong mổ ê-kíp đánh giá rửa sạch được ổ khớp sau cắt lọc tỉ mỉ. Theo barem, cách giải quyết phù hợp là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §8.2: nếu nghi ngờ không rửa sạch được ổ khớp, dùng biện pháp nhỏ giọt liên tục vào ổ khớp bằng dung dịch thuốc tím loãng, dung dịch Betadin hoặc nước muối sinh lý, kèm dẫn lưu kín trong vài ngày. Barem cấm rửa khớp bằng oxy già.",
+      "id": "BY607-095",
+      "option_explanations": [
+        "Đúng: nhỏ giọt liên tục nước muối sinh lý kèm dẫn lưu kín là một trong các dung dịch barem nêu khi nghi không rửa sạch.",
+        "Sai: tạm để hở khớp, khâu mô mềm bảo vệ mặt khớp là cách khi nhiễm trùng dập nát nhiều, mất một phần bao khớp.",
+        "Sai: đóng kín bao khớp kèm dẫn lưu kín là cách khi rửa sạch được ổ khớp; ở đây ê-kíp nghi không rửa sạch được.",
+        "Sai: đúng hình thức nhỏ giọt liên tục nhưng sai dung dịch; barem cấm rửa khớp bằng oxy già và chỉ nêu thuốc tím loãng, Betadin hoặc nước muối sinh lý."
+      ],
+      "options": [
+        "Nhỏ giọt liên tục nước muối sinh lý, dẫn lưu kín vài ngày",
+        "Để hở khớp tới khi ổn định, khâu mô mềm bảo vệ mặt khớp",
+        "Đóng kín bao khớp ngay sau mổ, dẫn lưu kín vài ngày sau",
+        "Nhỏ giọt liên tục oxy già pha loãng, dẫn lưu kín vài ngày"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Đã nhiễm khuẩn nghi không rửa sạch — nhỏ giọt liên tục",
+      "text": "Bệnh nhân vết thương khớp đã nhiễm khuẩn, trong mổ ê-kíp nghi ngờ không rửa sạch được ổ khớp dù đã cắt lọc tỉ mỉ. Theo barem, biện pháp nào nên dùng trong tình huống này?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 0,
+      "difficulty": 2,
+      "explanation": "Barem §8.2 nêu nguyên tắc tưới rửa: ống dẫn dịch vào nằm ở vị trí thấp nhất, ống dẫn dịch ra ở vị trí cao nhất để dịch tưới rửa tràn khắp các vị trí trong khớp trước khi ra bên ngoài.",
+      "id": "BY607-096",
+      "option_explanations": [
+        "Đúng: ống vào thấp nhất, ống ra cao nhất là nguyên tắc barem nêu cho tưới rửa ổ khớp.",
+        "Sai: cả hai ống cùng thấp nhất không bảo đảm dịch tràn khắp các vị trí trong khớp.",
+        "Sai: cả hai ống cùng cao nhất không bảo đảm dịch tưới rửa tràn khắp khớp trước khi ra ngoài.",
+        "Sai: đặt ngược vào cao, ra thấp làm dịch thoát ra ngay, không tràn khắp khớp trước khi ra."
+      ],
+      "options": [
+        "Ống vào ở vị trí thấp nhất, ống ra ở vị trí cao nhất",
+        "Ống vào ở vị trí thấp nhất, ống ra ở vị trí thấp nhất",
+        "Ống vào ở vị trí cao nhất, ống ra ở vị trí cao nhất",
+        "Ống vào ở vị trí cao nhất, ống ra ở vị trí thấp nhất"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Nguyên tắc tưới rửa — ống vào thấp nhất, ống ra cao nhất",
+      "text": "Khi nhỏ giọt liên tục tưới rửa ổ khớp đã nhiễm khuẩn, theo barem vị trí đặt hai ống dẫn dịch thế nào?",
+      "topic": "Điều trị thực thụ",
+      "type": "concept"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 2,
+      "explanation": "Barem §8.2: biện pháp nhỏ giọt liên tục vào ổ khớp được thực hiện kèm dẫn lưu kín trong vài ngày.",
+      "id": "BY607-097",
+      "option_explanations": [
+        "Sai: duy trì nhỏ giọt là đúng, nhưng barem yêu cầu dẫn lưu kín, không phải dẫn lưu hở.",
+        "Đúng: nhỏ giọt liên tục kèm dẫn lưu kín trong vài ngày là đúng cách barem mô tả.",
+        "Sai: dẫn lưu kín là đúng, nhưng ngừng nhỏ giọt ngay sau mổ bỏ mất biện pháp tưới rửa liên tục barem nêu.",
+        "Sai: sai cả hai vế: phải duy trì nhỏ giọt liên tục và dẫn lưu kín trong vài ngày."
+      ],
+      "options": [
+        "Duy trì nhỏ giọt liên tục, dẫn lưu hở trong vài ngày",
+        "Duy trì nhỏ giọt liên tục, dẫn lưu kín trong vài ngày",
+        "Ngừng nhỏ giọt ngay sau mổ, dẫn lưu kín trong vài ngày",
+        "Ngừng nhỏ giọt ngay sau mổ, dẫn lưu hở trong vài ngày"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Nhỏ giọt liên tục kèm dẫn lưu kín trong vài ngày",
+      "text": "Bệnh nhân khớp đã nhiễm khuẩn, nghi không rửa sạch được, đã đặt hệ thống nhỏ giọt liên tục vào ổ khớp. Theo barem, hệ thống này được duy trì thế nào sau mổ?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem §8.2: trường hợp nhiễm trùng dập nát nhiều, mất một phần bao khớp, có thể tạm thời để hở khớp đến khi ổn định nhưng phải khâu mô mềm để bảo vệ mặt khớp.",
+      "id": "BY607-098",
+      "option_explanations": [
+        "Sai: nhỏ giọt liên tục kèm dẫn lưu kín là cách khi nghi không rửa sạch được, không phải khi mất một phần bao khớp dập nát nhiều.",
+        "Đúng: tạm để hở khớp tới ổn định kèm khâu mô mềm bảo vệ mặt khớp là cách barem nêu khi mất một phần bao khớp.",
+        "Sai: cắt bỏ bao hoạt dịch hoặc làm cứng khớp cơ năng là phẫu thuật của viêm khớp mãn.",
+        "Sai: đóng kín bao khớp kèm dẫn lưu kín là cách khi rửa sạch được và bao khớp còn đủ để đóng; ở đây đã mất một phần bao khớp."
+      ],
+      "options": [
+        "Nhỏ giọt liên tục vào ổ khớp, dẫn lưu kín trong vài ngày sau",
+        "Tạm để hở khớp tới khi ổn định, khâu mô mềm bảo vệ mặt khớp",
+        "Cắt bỏ bao hoạt dịch, làm cứng khớp ở tư thế cơ năng về sau",
+        "Đóng kín bao khớp ngay, dẫn lưu kín sau khi rửa sạch ổ khớp"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Nhiễm trùng dập nát nhiều mất bao khớp — tạm để hở khớp",
+      "text": "Bệnh nhân vết thương khớp nhiễm trùng dập nát nhiều, đã mất một phần bao khớp, không còn đủ bao khớp để đóng kín ổ khớp. Theo barem, cách giải quyết phù hợp là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Evaluate",
+      "correct": 1,
+      "difficulty": 3,
+      "explanation": "Barem §8.2: cần bất động vững chắc và liên tục khi ổ khớp còn nhiễm trùng; chỉ khi nhiễm trùng khớp ổn định và máu lắng trở về bình thường mới vận động khớp tăng dần và thận trọng.",
+      "id": "BY607-099",
+      "option_explanations": [
+        "Sai: vận động tối đa ngay trái ngược yêu cầu bất động vững chắc liên tục khi ổ khớp còn nhiễm trùng.",
+        "Đúng: còn nhiễm trùng thì tiếp tục bất động vững chắc, liên tục, chưa vận động tăng dần.",
+        "Sai: vận động tăng dần thận trọng chỉ khi nhiễm trùng ổn định và máu lắng bình thường; bệnh nhân này chưa đạt cả hai điều kiện.",
+        "Sai: làm cứng khớp cơ năng là phẫu thuật của viêm khớp mãn, không phải quyết định lúc ổ khớp còn nhiễm trùng."
+      ],
+      "options": [
+        "Vận động khớp tối đa ngay, không cần bất động vững chắc nữa",
+        "Tiếp tục bất động vững chắc, liên tục, chưa vận động tăng dần thêm",
+        "Bắt đầu vận động tăng dần, thận trọng và bỏ bất động liên tục",
+        "Làm cứng khớp cơ năng ngay, không cần bất động liên tục nữa"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Bất động khi còn nhiễm trùng — vận động khi ổn định, máu lắng bình thường",
+      "text": "Bệnh nhân vết thương khớp đã nhiễm khuẩn đang được xử trí, ổ khớp còn nhiễm trùng và máu lắng chưa trở về bình thường. Có đề xuất bắt đầu vận động khớp tăng dần ngay lúc này. Theo barem, quyết định đúng là gì?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    },
+    {
+      "bloom": "Apply",
+      "correct": 2,
+      "difficulty": 2,
+      "explanation": "Barem §8.2 kết thúc phần điều trị: đối với viêm khớp mãn, phẫu thuật cắt bỏ bao hoạt dịch hoặc làm cứng khớp cơ năng.",
+      "id": "BY607-100",
+      "option_explanations": [
+        "Sai: tạm để hở khớp, khâu mô mềm bảo vệ mặt khớp là cách khi nhiễm trùng dập nát nhiều, mất một phần bao khớp.",
+        "Sai: rửa sạch, đóng kín bao khớp kèm dẫn lưu kín là cách xử trí khớp đã nhiễm khuẩn rửa sạch được, không phải viêm mãn.",
+        "Đúng: cắt bỏ bao hoạt dịch hoặc làm cứng khớp cơ năng là phẫu thuật barem nêu cho viêm khớp mãn.",
+        "Sai: nhỏ giọt liên tục kèm dẫn lưu kín là cách khi nghi không rửa sạch được ổ khớp nhiễm khuẩn."
+      ],
+      "options": [
+        "Tạm để hở khớp tới ổn định, khâu mô mềm bảo vệ mặt khớp",
+        "Rửa sạch ổ khớp, đóng kín bao khớp và dẫn lưu kín ổ khớp",
+        "Cắt bỏ bao hoạt dịch hoặc làm cứng khớp ở tư thế cơ năng",
+        "Nhỏ giọt liên tục vào ổ khớp và dẫn lưu kín trong vài ngày"
+      ],
+      "source": "Barem Y6 Chấn thương Bài 07 §8.2",
+      "subtopic": "Viêm khớp mãn — cắt bỏ bao hoạt dịch hoặc làm cứng khớp",
+      "text": "Bệnh nhân sau vết thương khớp tiến triển thành viêm khớp mãn, được chỉ định phẫu thuật xử trí tình trạng mãn tính này. Theo barem, phẫu thuật nào được nêu cho viêm khớp mãn?",
+      "topic": "Điều trị thực thụ",
+      "type": "vignette"
+    }
+  ]
+}

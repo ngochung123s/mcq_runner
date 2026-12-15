@@ -1,0 +1,2412 @@
+{
+  "format": "medmcq-bank",
+  "version": 1,
+  "id": "bank_baremy6_09_10_chan_thuong_cot_song",
+  "lesson": "CT-29",
+  "group": "Ngoại khoa",
+  "title": "Barem Y6 Chấn thương 09+10: Chấn thương cột sống",
+  "description": "Bank MCQ SBA 4 lựa chọn từ barem gốc bài 09 (slide) + bài 10 (giáo trình) Chấn thương cột sống, bộ Barem Y6 Chấn thương. Key theo barem; chỗ 2 bài mâu thuẫn stem neo rõ nguồn.",
+  "updated": "2026-12-15T10:40:00+07:00",
+  "questions": [
+    {
+      "id": "BY609-001",
+      "type": "vignette",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Bẫy 10% liệt tủy và cột sống cổ",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 §I; Barem 10 — Đại cương",
+      "text": "Một khoa tiếp nhận 100 bệnh nhân chấn thương cột sống trong một năm. Sinh viên dự đoán khoảng 10 bệnh nhân trong số này thuộc nhóm được slide bài 09 nhắc tới ở phần đại cương.\nTheo slide bài 09, khoảng 10 bệnh nhân đó thuộc nhóm nào?",
+      "options": [
+        "Khoảng 10 ca có liệt tủy kèm theo chấn thương",
+        "Khoảng 10 ca gãy vỡ thân đốt thành nhiều mảnh",
+        "Khoảng 10 ca mất vững cột sống sau chấn thương",
+        "Khoảng 10 ca tổn thương cột sống cổ kèm theo"
+      ],
+      "correct": 0,
+      "explanation": "Slide bài 09 §I: khoảng 10% chấn thương cột sống có liệt tủy; đây là chấn thương nặng, cần phát hiện sớm và điều trị đúng để tránh di chứng nặng nề. Cờ mâu thuẫn: giáo trình bài 10 dùng con số khoảng 10% với nghĩa khác — khoảng 10% chấn thương cột sống là cột sống cổ — nên stem đã neo rõ slide bài 09.",
+      "option_explanations": [
+        "Đúng: slide bài 09 §I ghi khoảng 10% chấn thương cột sống có liệt tủy.",
+        "Sai: barem không gắn tỉ lệ 10% với gãy vỡ nhiều mảnh.",
+        "Sai: barem không gắn tỉ lệ 10% với mất vững cột sống.",
+        "Sai: khoảng 10% là cột sống cổ là số của giáo trình bài 10, không phải slide bài 09."
+      ]
+    },
+    {
+      "id": "BY609-002",
+      "type": "vignette",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Vị trí hay gặp và nguyên tắc điều trị",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Đại cương",
+      "text": "Bệnh nhân ngã cao gãy một đốt sống, kèm chấn thương bụng phối hợp. Ê-kíp lập kế hoạch điều trị cho bệnh nhân này.\nTheo giáo trình bài 10, nhận định nào đúng về vị trí gãy thường gặp và yếu tố chi phối điều trị?",
+      "options": [
+        "Cổ và vùng nối cổ–ngực thường chiếm đa số; theo mức độ và phối hợp",
+        "Ngực, thắt lưng, vùng nối thường chiếm đa số; theo cơ chế và tuổi bệnh nhân",
+        "Cùng, cụt, vùng nối thắt lưng–cùng thường chiếm đa số; theo cơ chế và tuổi",
+        "Ngực, thắt lưng, vùng nối thường chiếm đa số; theo mức độ và phối hợp"
+      ],
+      "correct": 3,
+      "explanation": "Giáo trình bài 10, Đại cương: gãy cột sống đa phần ở cột sống ngực, thắt lưng hoặc vùng nối ngực–thắt lưng (thoracolumbar junction); điều trị phụ thuộc mức độ nghiêm trọng của tổn thương và những tổn thương phối hợp.",
+      "option_explanations": [
+        "Sai: cột sống cổ chỉ khoảng 10% theo bài 10, không chiếm đa số ca gãy.",
+        "Sai: vị trí thường gặp đúng, nhưng yếu tố chi phối điều trị trong bài 10 là mức độ tổn thương và tổn thương phối hợp.",
+        "Sai: đoạn cùng–cụt không phải vị trí chiếm đa số, và cơ chế/ tuổi không phải cặp yếu tố bài 10 nêu.",
+        "Đúng: đúng vị trí thường gặp và đúng hai yếu tố quyết định điều trị của bài 10."
+      ]
+    },
+    {
+      "id": "BY609-003",
+      "type": "vignette",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Năng lượng chấn thương và hướng điều trị",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Đại cương",
+      "text": "Bệnh nhân nữ lớn tuổi loãng xương trượt ngã thấp tại nhà, đau lưng, không liệt, hình ảnh cho thấy lún nhẹ một thân đốt sống. Bệnh nhân cùng phòng bị tai nạn giao thông năng lượng cao với tổn thương cột sống nghiêm trọng.\nHướng điều trị và kỳ vọng di chứng nào phù hợp với bệnh nhân ngã thấp loãng xương?",
+      "options": [
+        "Điều trị bảo tồn, thường di chứng nặng",
+        "Điều trị cấp cứu, ít để lại di chứng",
+        "Điều trị cấp cứu, thường di chứng nặng",
+        "Điều trị bảo tồn, ít để lại di chứng"
+      ],
+      "correct": 3,
+      "explanation": "Giáo trình bài 10, Đại cương: chấn thương nhẹ như ngã thấp, loãng xương chỉ cần điều trị bảo tồn, ít để lại di chứng; ngược lại chấn thương năng lượng cao cần điều trị cấp cứu và thường để lại di chứng rất nặng nề.",
+      "option_explanations": [
+        "Sai: bảo tồn đúng hướng nhưng kỳ vọng di chứng nặng không đúng với nhóm ngã thấp.",
+        "Sai: điều trị cấp cứu không phải hướng của nhóm ngã thấp loãng xương trong barem.",
+        "Sai: cặp cấp cứu–di chứng nặng thuộc về chấn thương năng lượng cao như bệnh nhân cùng phòng.",
+        "Đúng: đúng cặp bảo tồn–ít di chứng của ngã thấp/loãng xương theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-004",
+      "type": "concept",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Số đốt sống, số đoạn và đốt trục",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem 09 §I",
+      "text": "Phim cột sống cổ của bệnh nhân đau cổ sau tai nạn ghi tổn thương đốt trục (axis).\nTheo slide bài 09, đốt trục thuộc đoạn nào, và toàn bộ cột sống gồm bao nhiêu đốt chia thành mấy đoạn?",
+      "options": [
+        "Đoạn ngực T1–T12; tổng số 32–35 đốt, chia 5 đoạn",
+        "Đoạn cổ C1–C7; tổng số 32–35 đốt, chia 5 đoạn",
+        "Đoạn cổ C1–C7; tổng số 28–31 đốt, chia 4 đoạn",
+        "Đoạn cổ C1–C7; tổng số 36–39 đốt, chia 6 đoạn"
+      ],
+      "correct": 1,
+      "explanation": "Slide bài 09 §I: cột sống gồm 32–35 đốt sống, chia làm 5 đoạn; đoạn cổ C1–C7 với C2 là đốt trục (axis), đoạn ngực T1–T12, đoạn thắt lưng L1–L5, rồi đoạn cùng và đoạn cụt.",
+      "option_explanations": [
+        "Sai: T1–T12 là đoạn ngực, không chứa đốt trục C2.",
+        "Đúng: C2 axis thuộc đoạn cổ C1–C7; cột sống 32–35 đốt, 5 đoạn.",
+        "Sai: đoạn cổ đúng nhưng tổng số đốt và số đoạn không đúng barem 09.",
+        "Sai: đoạn cổ đúng nhưng 36–39 đốt, 6 đoạn không phải số của slide bài 09."
+      ]
+    },
+    {
+      "id": "BY609-005",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "Mốc cảm giác khoanh tủy ngực",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 — Dermatomes khoanh tủy ngực",
+      "text": "Bệnh nhân gãy cột sống ngực sau ngã cao mất cảm giác từ ngang rốn trở xuống, phía trên rốn cảm giác còn nguyên.\nMức khoanh cảm giác tương ứng với mốc rốn là mức nào?",
+      "options": [
+        "Mức khoanh cảm giác T3",
+        "Mức khoanh cảm giác T6",
+        "Mức khoanh cảm giác T10",
+        "Mức khoanh cảm giác T12"
+      ],
+      "correct": 2,
+      "explanation": "Slide bài 09, sơ đồ khoanh cảm giác tủy ngực (thoracic dermatomes): T3 khoang liên sườn 3, T4 ngang núm vú, T6 ngang mỏm ức, T10 ngang rốn, T12 ngang bẹn. Mất cảm giác từ rốn trở xuống ứng với mức T10.",
+      "option_explanations": [
+        "Sai: T3 là mốc khoang liên sườn 3, cao hơn mức mất cảm giác của bệnh nhân này.",
+        "Sai: T6 là mốc mỏm ức, vẫn cao hơn mốc rốn.",
+        "Đúng: T10 là mốc ngang rốn theo sơ đồ dermatomes bài 09.",
+        "Sai: T12 là mốc bẹn, thấp hơn mức mất cảm giác từ rốn."
+      ]
+    },
+    {
+      "id": "BY609-006",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "Nhận diện chuỗi MRI T1 và T2",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 — Minh họa MRI cột sống",
+      "text": "Trên ảnh cộng hưởng từ cột sống cắt dọc của bệnh nhân, cả mô mỡ và nước (dịch não tủy) đều hiện sáng rõ.\nTheo minh họa MRI của slide bài 09, ảnh này thuộc chuỗi xung nào?",
+      "options": [
+        "Chuỗi T2: mỡ hiện sáng, nước sáng rõ trên ảnh",
+        "Chuỗi STIR: mỡ bị xóa, nước sáng rõ trên ảnh",
+        "Chuỗi PD: mỡ sáng vừa, nước sáng vừa trên ảnh",
+        "Chuỗi T1: mỡ sáng rõ, nước hiện tối trên ảnh"
+      ],
+      "correct": 0,
+      "explanation": "Slide bài 09, minh họa MRI cột sống: ảnh T1 có 1 loại mô sáng là mỡ (fat); ảnh T2 có 2 loại mô sáng là mỡ và nước (fat and water). Cả mỡ và nước cùng sáng là đặc điểm của T2 theo minh họa này. Cờ: đây là cách trình bày đơn giản hóa của slide bài 09, key neo theo slide.",
+      "option_explanations": [
+        "Đúng: T2 là chuỗi mà cả mỡ và nước đều sáng theo minh họa slide bài 09.",
+        "Sai: mỡ bị xóa không khớp ảnh mỡ sáng rõ của bệnh nhân.",
+        "Sai: mô tả sáng vừa cả hai mô không phải cặp mô tả T1/T2 của slide bài 09 cho ảnh sáng rõ này.",
+        "Sai: trên T1 theo slide bài 09 chỉ mỡ sáng, nước không sáng cùng mỡ."
+      ]
+    },
+    {
+      "id": "BY609-007",
+      "type": "vignette",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Cơ chế gập–xoay",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Cơ chế chấn thương",
+      "text": "Bệnh nhân tai nạn giao thông tổn thương cột sống cổ; hình ảnh cho thấy trật khớp hai bên, rách dây chằng, gãy xương và một đốt sống trượt bất thường so với đốt dưới, kèm yếu tứ chi và đau theo rễ.\nCơ chế chấn thương nào giải thích toàn bộ hình ảnh này?",
+      "options": [
+        "Gập–xoay thường kèm trật khớp và trượt đốt sống",
+        "Ép dọc thường kèm lún chêm và gù tại chỗ tổn thương",
+        "Ưỡn quá mức thường kèm tổn thương đĩa đệm đoạn cổ",
+        "Gập dọc trục thường kèm lún mặt trước thân đốt sống"
+      ],
+      "correct": 0,
+      "explanation": "Giáo trình bài 10, Cơ chế chấn thương: tổn thương gập–xoay hay gặp ở cột sống cổ, thắt lưng; thường mất vững do trật khớp một hoặc hai bên, dây chằng rách, xương gãy; tủy bị kéo giãn, ép, và trượt bất thường giữa các đốt gây tổn thương tủy kèm rễ thần kinh.",
+      "option_explanations": [
+        "Đúng: gập–xoay giải thích trật khớp hai bên, rách dây chằng, trượt đốt và tổn thương tủy kèm rễ.",
+        "Sai: ép dọc gây lún hình chêm ở lưng/thắt lưng, không gây trật khớp hai bên kiểu này.",
+        "Sai: ưỡn quá mức ở cổ do đầu hất trước–sau, không giải thích trật khớp kèm trượt đốt.",
+        "Sai: lún mặt trước thân đốt không giải thích trật khớp hai bên và trượt đốt của ca này."
+      ]
+    },
+    {
+      "id": "BY609-008",
+      "type": "vignette",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Cơ chế ép và lún hình chêm",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Cơ chế chấn thương",
+      "text": "Bệnh nhân ngã ngồi xuống nền cứng, đau lưng; phim cho thấy một thân đốt thắt lưng lún hình chêm, gù nhẹ tại chỗ, không liệt và không rối loạn cảm giác.\nNhận định nào đúng về độ vững và nguy cơ tổn thương tủy/rễ ở cơ chế này?",
+      "options": [
+        "Vững tùy mức lún và số đốt; tủy/rễ thường tổn thương nặng",
+        "Vững tùy mức gù và tuổi; tủy/rễ thường tổn thương nặng",
+        "Vững tùy trật khớp và trượt đốt; tủy/rễ ít bị ảnh hưởng",
+        "Vững tùy mức lún và số đốt tổn thương; tủy/rễ ít bị ảnh hưởng"
+      ],
+      "correct": 3,
+      "explanation": "Giáo trình bài 10, Cơ chế chấn thương: tổn thương ép hay gặp ở cột sống lưng và thắt lưng, gây lún hình chêm và biến dạng gù; mức độ vững dựa vào mức lún của đốt sống và số lượng đốt bị tổn thương; tổn thương chủ yếu giới hạn ở thân đốt nên tủy và rễ ít khi bị ảnh hưởng.",
+      "option_explanations": [
+        "Sai: yếu tố quyết định độ vững đúng, nhưng tủy và rễ ở cơ chế ép ít khi bị ảnh hưởng.",
+        "Sai: mức gù và tuổi không phải cặp yếu tố bài 10 nêu, và tủy/rễ thường không tổn thương nặng ở cơ chế này.",
+        "Sai: trật khớp và trượt đốt thuộc cơ chế gập–xoay, không phải yếu tố độ vững của cơ chế ép.",
+        "Đúng: đúng hai yếu tố quyết định độ vững và tủy/rễ ít bị ảnh hưởng của cơ chế ép."
+      ]
+    },
+    {
+      "id": "BY609-009",
+      "type": "vignette",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Whiplash ưỡn quá mức",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Cơ chế chấn thương",
+      "text": "Bệnh nhân ngồi trong xe hơi bị đâm từ phía sau, đầu hất về phía trước rồi bật ra phía sau đột ngột và mạnh. Bệnh nhân đau cổ, yếu hai tay rõ hơn hai chân.\nCơ chế và kiểu tổn thương nào phù hợp nhất?",
+      "options": [
+        "Ép dọc thường kèm lún chêm và gù đoạn lưng",
+        "Ưỡn quá mức thường kèm tổn thương tủy trung tâm",
+        "Gập–xoay thường kèm trật khớp và trượt đốt sống",
+        "Gập dọc trục thường kèm vỡ thân đốt nhiều mảnh"
+      ],
+      "correct": 1,
+      "explanation": "Giáo trình bài 10, Cơ chế chấn thương: tổn thương ưỡn quá mức (whiplash) thường ở cột sống cổ trong tai nạn xe hơi khi đầu di chuyển về phía trước rồi về phía sau đột ngột và mạnh; gây tổn thương xương, dây chằng, đĩa đệm, tổn thương tủy không hoàn toàn và tủy trung tâm.",
+      "option_explanations": [
+        "Sai: ép dọc lún chêm hay gặp ở lưng/thắt lưng, không giải thích yếu tay rõ hơn chân ở ca cổ này.",
+        "Đúng: đúng cơ chế whiplash và kiểu tổn thương tủy trung tâm không hoàn toàn của bài 10.",
+        "Sai: gập–xoay gây trật khớp và trượt đốt, không phải đầu hất trước–sau trong xe hơi.",
+        "Sai: vỡ thân nhiều mảnh không phải hình ảnh whiplash của bệnh nhân này."
+      ]
+    },
+    {
+      "id": "BY609-010",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh và thuyết Denis",
+      "subtopic": "Tổn thương xương cột sống",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem 09 §3.1; Barem 10 — Tổn thương giải phẫu bệnh",
+      "text": "Chụp cắt lớp của bệnh nhân gãy cột sống cho thấy vỡ thân đốt sống, gãy cung sau và gãy eo; đĩa đệm và các dây chằng còn nguyên vẹn.\nTổ hợp cấu trúc nào thuộc cùng nhóm tổn thương với bệnh nhân này?",
+      "options": [
+        "Mỏm gai, đĩa đệm, dây chằng vàng, mỏm ngang",
+        "Mỏm ngang, đĩa đệm, dây chằng dọc sau, diện khớp",
+        "Mỏm gai, mỏm ngang, diện khớp, mỏm khớp",
+        "Diện khớp, đĩa đệm, tổ chức cạnh sống, mỏm khớp"
+      ],
+      "correct": 2,
+      "explanation": "Slide bài 09 §3.1 và giáo trình bài 10: tổn thương xương gồm lún/vỡ thân đốt sống, gãy các mỏm xương, gãy cung đốt sống; bài 10 liệt kê thân đốt sống, cung sau, eo, mỏm gai, mỏm ngang, diện và mỏm khớp hai bên.",
+      "option_explanations": [
+        "Sai: đĩa đệm và dây chằng vàng thuộc thành phần liên kết, còn nguyên vẹn ở bệnh nhân này.",
+        "Sai: đĩa đệm và dây chằng dọc sau thuộc thành phần liên kết, không cùng nhóm xương.",
+        "Đúng: mỏm gai, mỏm ngang, diện khớp và mỏm khớp đều là thành phần xương như các tổn thương của bệnh nhân.",
+        "Sai: đĩa đệm và tổ chức cạnh cột sống thuộc thành phần liên kết."
+      ]
+    },
+    {
+      "id": "BY609-011",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh và thuyết Denis",
+      "subtopic": "Tổn thương thành phần liên kết",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §3.2; Barem 10 — Tổn thương giải phẫu bệnh",
+      "text": "Cộng hưởng từ của bệnh nhân chấn thương cột sống cho thấy sập đĩa đệm, rách vòng xơ kèm thoát vị đĩa; thân đốt sống không vỡ.\nTổ hợp cấu trúc nào thuộc cùng nhóm tổn thương với bệnh nhân này?",
+      "options": [
+        "Thân đốt, tổ chức cạnh sống, diện khớp, đĩa đệm",
+        "Liên gai, trên gai, dọc trước, dọc sau",
+        "Thân đốt, cung sau, dây chằng vàng, eo đốt sống",
+        "Cung sau, đĩa đệm, mỏm gai, dây chằng vàng"
+      ],
+      "correct": 1,
+      "explanation": "Slide bài 09 §3.2: tổn thương tổ chức liên kết gồm dây chằng, đĩa đệm, các tổ chức cạnh cột sống. Giáo trình bài 10 liệt kê đĩa đệm và các dây chằng liên gai, trên mỏm gai, dọc trước, dọc sau, dây chằng vàng; tổn thương đĩa đệm gồm sập đĩa, rách vòng xơ, thoát vị.",
+      "option_explanations": [
+        "Sai: thân đốt và diện khớp là thành phần xương, không phải liên kết.",
+        "Đúng: các dây chằng liên gai, trên gai, dọc trước và dọc sau cùng thuộc thành phần liên kết như đĩa đệm.",
+        "Sai: thân đốt, cung sau và eo là xương, mà thân đốt của bệnh nhân không vỡ.",
+        "Sai: cung sau và mỏm gai là thành phần xương, không cùng nhóm liên kết."
+      ]
+    },
+    {
+      "id": "BY609-012",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh và thuyết Denis",
+      "subtopic": "Tổn thương tủy hồi phục và không hồi phục",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 §3.3",
+      "text": "Hai bệnh nhân cùng bị chấn thương cột sống ngực. Bệnh nhân thứ nhất có phù nề tủy và tụ máu gây chèn ép tủy trên cộng hưởng từ. Bệnh nhân thứ hai có dập tủy rõ trên hình ảnh.\nTheo slide bài 09, khả năng hồi phục của hai bệnh nhân được xếp thế nào?",
+      "options": [
+        "Bệnh nhân thứ nhất không thể hồi phục, bệnh nhân thứ hai có thể",
+        "Bệnh nhân thứ nhất không thể hồi phục, bệnh nhân thứ hai cũng không thể",
+        "Bệnh nhân thứ nhất có thể hồi phục, bệnh nhân thứ hai không thể",
+        "Bệnh nhân thứ nhất có thể hồi phục, bệnh nhân thứ hai cũng có thể"
+      ],
+      "correct": 2,
+      "explanation": "Slide bài 09 §3.3: đứt tủy/dập tủy là tổn thương không thể phục hồi; tủy bị chèn ép, tụ máu tủy, tủy phù nề và shock tủy là tổn thương có thể hồi phục. Stem neo slide bài 09 vì giáo trình bài 10 diễn đạt tiên lượng theo mức tổn thương hoàn toàn/không hoàn toàn.",
+      "option_explanations": [
+        "Sai: đảo ngược hai nhóm của slide bài 09 §3.3.",
+        "Sai: phù nề và tụ máu chèn ép được slide bài 09 xếp vào nhóm có thể hồi phục.",
+        "Đúng: chèn ép/tụ máu/phù nề thuộc nhóm có thể hồi phục, dập tủy thuộc nhóm không thể phục hồi.",
+        "Sai: dập tủy được slide bài 09 xếp vào nhóm không thể phục hồi."
+      ]
+    },
+    {
+      "id": "BY609-013",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh và thuyết Denis",
+      "subtopic": "Cột trước theo Denis",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Thuyết 3 cột trụ của Denis",
+      "text": "Bệnh nhân gãy đốt sống thắt lưng có tổn thương dây chằng dọc trước cùng phần trước của thân đốt sống và đĩa đệm. Ê-kíp đối chiếu thuyết 3 cột trụ của Denis theo giáo trình bài 10 để xác định cột bị tổn thương.\nTổn thương này thuộc cột nào với thành phần nào?",
+      "options": [
+        "Cột giữa: 1/3 sau thân/đĩa, dây chằng dọc sau",
+        "Cột trước: 1/3 trước thân/đĩa, dây chằng dọc trước",
+        "Cột trước: 1/2 trước thân/đĩa, dây chằng dọc trước",
+        "Cột trước: 2/3 trước thân/đĩa, dây chằng dọc trước"
+      ],
+      "correct": 3,
+      "explanation": "Giáo trình bài 10, thuyết 3 cột trụ của Denis: cột trụ trước gồm dây chằng dọc trước, 2/3 thân đốt sống phía trước, 2/3 đĩa đệm phía trước. Cờ mâu thuẫn: slide bài 09 ghi cột trước là nửa thân đốt sống và đĩa đệm phía trước, nên stem neo giáo trình bài 10.",
+      "option_explanations": [
+        "Sai: đó là thành phần cột giữa theo bài 10, không khớp tổn thương phía trước của bệnh nhân.",
+        "Sai: cột trước đúng hướng nhưng tỉ lệ 1/3 không phải tỉ lệ của giáo trình bài 10.",
+        "Sai: tỉ lệ 1/2 là cách ghi của slide bài 09, không phải giáo trình bài 10 mà stem đã neo.",
+        "Đúng: đúng cột trước với tỉ lệ 2/3 của giáo trình bài 10."
+      ]
+    },
+    {
+      "id": "BY609-014",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh và thuyết Denis",
+      "subtopic": "Cột giữa theo Denis",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Thuyết 3 cột trụ của Denis",
+      "text": "Hình ảnh của bệnh nhân gãy cột sống cho thấy tổn thương phần sau của thân đốt sống và đĩa đệm kèm rách dây chằng dọc sau, trong khi dây chằng dọc trước còn nguyên.\nTheo giáo trình bài 10, đây là tổn thương cột nào với thành phần nào?",
+      "options": [
+        "Cột giữa: 1/3 sau thân/đĩa, dây chằng dọc sau",
+        "Cột giữa: 1/2 sau thân/đĩa, dây chằng dọc sau",
+        "Cột giữa: 2/3 sau thân/đĩa, dây chằng dọc sau",
+        "Cột sau: cuống, diện khớp, cung, dây chằng vàng"
+      ],
+      "correct": 0,
+      "explanation": "Giáo trình bài 10, thuyết 3 cột trụ của Denis: cột trụ giữa gồm 1/3 sau của thân đốt sống, 1/3 sau của đĩa đệm và dây chằng dọc sau. Cờ mâu thuẫn: slide bài 09 ghi cột giữa là nửa thân sống và đĩa đệm phía sau, nên stem neo giáo trình bài 10.",
+      "option_explanations": [
+        "Đúng: đúng cột giữa với tỉ lệ 1/3 sau của giáo trình bài 10.",
+        "Sai: tỉ lệ 1/2 sau là cách ghi của slide bài 09, không phải bài 10 đã neo trong stem.",
+        "Sai: tỉ lệ 2/3 thuộc phần trước của cột trước, không phải cột giữa.",
+        "Sai: cuống, diện khớp, cung và dây chằng vàng thuộc cột sau."
+      ]
+    },
+    {
+      "id": "BY609-015",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh và thuyết Denis",
+      "subtopic": "Cột sau theo Denis",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Thuyết 3 cột trụ của Denis",
+      "text": "Bệnh nhân gãy cột sống có gãy cuống và rách dây chằng vàng; thân đốt sống, đĩa đệm cùng hai dây chằng dọc trước và dọc sau còn nguyên.\nTheo giáo trình bài 10, tổn thương này thuộc cột nào với thành phần nào?",
+      "options": [
+        "Cột giữa: 1/3 sau thân/đĩa, dây chằng dọc sau",
+        "Cột trước: 2/3 trước thân/đĩa, dây chằng dọc trước",
+        "Cột sau: cuống, mỏm khớp, dây chằng vàng, dọc sau",
+        "Cột sau: diện khớp, mỏm khớp, cung, dây liên kết"
+      ],
+      "correct": 3,
+      "explanation": "Giáo trình bài 10, thuyết 3 cột trụ của Denis: cột trụ sau gồm tất cả thành phần phía sau — cuống, diện khớp, mỏm khớp, dây chằng vàng, cung đốt sống và các dây chằng liên kết. Cờ mâu thuẫn: slide bài 09 ghi thêm dây chằng dọc sau vào phức hợp cột sau, trong khi bài 10 xếp dây chằng dọc sau vào cột giữa; stem neo giáo trình bài 10.",
+      "option_explanations": [
+        "Sai: cột giữa gồm phần sau thân/đĩa và dây chằng dọc sau, đều còn nguyên ở bệnh nhân này.",
+        "Sai: cột trước gồm phần trước thân/đĩa và dây chằng dọc trước, không tổn thương ở ca này.",
+        "Sai: dây chằng dọc sau thuộc cột giữa theo bài 10; ghi vào cột sau là cách của slide bài 09.",
+        "Đúng: diện khớp, mỏm khớp, cung và dây chằng liên kết đều thuộc cột sau theo bài 10, cùng cột với cuống và dây chằng vàng đã tổn thương."
+      ]
+    },
+    {
+      "id": "BY609-016",
+      "type": "vignette",
+      "topic": "Giải phẫu bệnh và thuyết Denis",
+      "subtopic": "Mất vững theo số cột tổn thương",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Sự mất vững của cột sống; Barem 09 §4.3",
+      "text": "Bệnh nhân thứ nhất tổn thương cả cột giữa và cột sau. Bệnh nhân thứ hai chỉ tổn thương một cột trụ duy nhất. Ê-kíp đánh giá độ vững theo giáo trình bài 10.\nĐánh giá nào đúng cho hai bệnh nhân?",
+      "options": [
+        "Hai cột kề nhau thường mất vững; một cột thường mất vững",
+        "Hai cột kề nhau thường vững; một cột thường mất vững",
+        "Hai cột kề nhau thường mất vững; một cột thường vững",
+        "Hai cột kề nhau thường vững; một cột thường vững"
+      ],
+      "correct": 2,
+      "explanation": "Giáo trình bài 10: khi tổn thương 2 cột trụ liền kề, cột sống mất vững; tổn thương vững là khi chỉ bao gồm 1 cột trụ. Cờ mâu thuẫn: slide bài 09 §4.3 ghi tổn thương 2/3 cột trụ được coi là mất vững, nên stem neo giáo trình bài 10.",
+      "option_explanations": [
+        "Sai: tổn thương chỉ 1 cột trụ được bài 10 xếp là vững.",
+        "Sai: đảo ngược cả hai vế so với giáo trình bài 10.",
+        "Đúng: đúng ngưỡng 2 cột liền kề mất vững và 1 cột vững của bài 10.",
+        "Sai: tổn thương 2 cột liền kề được bài 10 xếp là mất vững."
+      ]
+    },
+    {
+      "id": "BY609-017",
+      "type": "vignette",
+      "topic": "Phân loại và Frankel",
+      "subtopic": "Phân loại giải phẫu gãy cột sống",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 09 §4.1",
+      "text": "Phim cột sống của bệnh nhân sau ngã cao cho thấy thân một đốt sống vỡ thành nhiều mảnh rời, không kèm trật khớp và không chỉ đơn thuần giảm chiều cao thân đốt.\nTheo slide bài 09, đây là kiểu gãy nào?",
+      "options": [
+        "Gãy lún: giảm chiều cao thân đốt sống đơn thuần",
+        "Gãy nhiều mảnh: thân đốt sống vỡ thành nhiều mảnh",
+        "Gãy lún: thân đốt sống vỡ thành nhiều mảnh rời nhau",
+        "Gãy trật: vỡ hoặc lún kèm theo trật khớp đốt sống"
+      ],
+      "correct": 1,
+      "explanation": "Slide bài 09 §4.1, phân loại dựa vào tổn thương giải phẫu: gãy lún là giảm chiều cao thân đốt sống; gãy nhiều mảnh là thân vỡ làm nhiều mảnh; gãy trật là đốt sống ngoài vỡ, lún còn kèm theo trật khớp.",
+      "option_explanations": [
+        "Sai: gãy lún chỉ giảm chiều cao thân đốt, không vỡ thành nhiều mảnh rời.",
+        "Đúng: thân vỡ thành nhiều mảnh là định nghĩa gãy nhiều mảnh của bài 09 §4.1.",
+        "Sai: vỡ nhiều mảnh không mang tên gãy lún trong phân loại bài 09.",
+        "Sai: gãy trật phải kèm trật khớp, mà bệnh nhân này không có trật khớp."
+      ]
+    },
+    {
+      "id": "BY609-018",
+      "type": "vignette",
+      "topic": "Phân loại và Frankel",
+      "subtopic": "Phân loại theo liệt tủy và độ vững",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem 09 §4.2, §4.3",
+      "text": "Bệnh nhân gãy cột sống kèm liệt tủy hai chi dưới, và đánh giá hình ảnh kết luận cột sống không vững.\nTheo slide bài 09, bệnh nhân này được xếp vào nhóm nào theo tổn thương tủy và độ vững?",
+      "options": [
+        "Gãy cột sống liệt tủy, không vững",
+        "Gãy cột sống liệt tủy, vững chắc",
+        "Gãy cột sống không liệt tủy, không vững",
+        "Gãy cột sống không liệt tủy, vững"
+      ],
+      "correct": 0,
+      "explanation": "Slide bài 09 §4.2 phân loại dựa vào tổn thương tủy: gãy cột sống không liệt tủy và gãy cột sống liệt tủy; §4.3 phân loại dựa vào độ vững: gãy cột sống vững và gãy cột sống không vững. Bệnh nhân này thuộc nhóm liệt tủy, không vững.",
+      "option_explanations": [
+        "Đúng: đúng cặp liệt tủy–không vững theo §4.2 và §4.3 bài 09.",
+        "Sai: vế liệt tủy đúng nhưng độ vững của bệnh nhân là không vững.",
+        "Sai: vế không vững đúng nhưng bệnh nhân có liệt tủy.",
+        "Sai: bệnh nhân có liệt tủy và cột sống không vững, ngược cả hai vế."
+      ]
+    },
+    {
+      "id": "BY609-019",
+      "type": "vignette",
+      "topic": "Phân loại và Frankel",
+      "subtopic": "Frankel A và B",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 — Frankel; Barem 10 — Phân độ Frankel",
+      "text": "Bệnh nhân chấn thương cột sống ngực mất hoàn toàn vận động hai chi dưới dưới mức tổn thương, nhưng khám cảm giác cho thấy chức năng cảm giác vẫn còn.\nBệnh nhân này thuộc mức Frankel nào?",
+      "options": [
+        "Frankel D: còn cảm giác, sức cơ chính 4/5",
+        "Frankel A: mất hoàn toàn vận động và cảm giác",
+        "Frankel C: còn cảm giác, sức cơ chính 2–3/5",
+        "Frankel B: mất vận động, còn chức năng cảm giác"
+      ],
+      "correct": 3,
+      "explanation": "Slide bài 09 và giáo trình bài 10, phân độ Frankel: A mất hoàn toàn vận động và cảm giác dưới chỗ tổn thương; B mất hoàn toàn vận động nhưng còn chức năng cảm giác; C còn cảm giác, vận động yếu sức cơ 2/5–3/5; D còn cảm giác, vận động giảm ít sức cơ 4/5.",
+      "option_explanations": [
+        "Sai: Frankel D còn vận động sức cơ 4/5, không khớp mất vận động hoàn toàn.",
+        "Sai: Frankel A mất cả cảm giác, trong khi bệnh nhân này còn cảm giác.",
+        "Sai: Frankel C còn vận động yếu 2–3/5, bệnh nhân này mất hoàn toàn vận động.",
+        "Đúng: mất vận động hoàn toàn nhưng còn cảm giác là Frankel B."
+      ]
+    },
+    {
+      "id": "BY609-020",
+      "type": "vignette",
+      "topic": "Phân loại và Frankel",
+      "subtopic": "Frankel C, D, E và liệt không hoàn toàn",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 — Frankel; Barem 10 — Phân độ Frankel",
+      "text": "Ba bệnh nhân chấn thương cột sống đều còn cảm giác dưới mức tổn thương: bệnh nhân thứ nhất mất hoàn toàn vận động, bệnh nhân thứ hai có sức cơ các nhóm chính 2–3/5, bệnh nhân thứ ba có sức cơ các nhóm chính 4/5.\nNhận định nào đúng về phân độ Frankel của bệnh nhân thứ ba và tính hoàn toàn của cả ba?",
+      "options": [
+        "Bệnh nhân 3 Frankel D; nhóm không hoàn toàn gồm ba người này",
+        "Bệnh nhân 3 Frankel D; không hoàn toàn gồm người 2 và 3",
+        "Bệnh nhân 3 Frankel C; không hoàn toàn gồm người 2 và 3",
+        "Bệnh nhân 3 Frankel E; không hoàn toàn gồm người 2 và 3"
+      ],
+      "correct": 0,
+      "explanation": "Slide bài 09 và giáo trình bài 10: Frankel B mất vận động còn cảm giác, C sức cơ chính 2/5–3/5, D sức cơ 4/5, E vận động và cảm giác bình thường sức cơ 5/5. Bài 10 xếp B, C, D đều là liệt không hoàn toàn, nên cả ba bệnh nhân đều không hoàn toàn và bệnh nhân sức cơ 4/5 là Frankel D.",
+      "option_explanations": [
+        "Đúng: sức cơ 4/5 là Frankel D, và B/C/D đều là liệt không hoàn toàn.",
+        "Sai: Frankel B và C cũng là liệt không hoàn toàn theo bài 10, không chỉ riêng người 2 và 3.",
+        "Sai: Frankel C là sức cơ 2–3/5 như bệnh nhân thứ hai, không phải 4/5.",
+        "Sai: Frankel E là bình thường sức cơ 5/5, bệnh nhân thứ ba chỉ đạt 4/5."
+      ]
+    },
+    {
+      "id": "BY609-021",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Tổn thương tủy hoàn toàn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 §6.3",
+      "text": "Bệnh nhân ngã từ độ cao, tổn thương tủy ngực. Dưới mức tổn thương mất hoàn toàn vận động và cảm giác, kèm rối loạn chức năng tự động và cơ tròn. Chẩn đoán phù hợp nhất là gì?",
+      "options": [
+        "Hội chứng Brown–Séquard",
+        "Hội chứng tủy phía trước",
+        "Tủy tổn thương hoàn toàn",
+        "Hội chứng tủy trung tâm"
+      ],
+      "correct": 2,
+      "explanation": "Barem 10 §6.3: tổn thương tủy hoàn toàn là nghiêm trọng nhất, mất hoàn toàn khả năng gửi tín hiệu từ não xuống dưới tổn thương, liệt hoàn toàn vận động, cảm giác, rối loạn tự động và cơ tròn.",
+      "option_explanations": [
+        "Sai: Brown–Séquard yếu cùng bên và mất cảm giác đối bên.",
+        "Sai: tủy trước theo barem còn cảm giác nhưng liệt vận động.",
+        "Đúng: mất hoàn toàn vận động, cảm giác, tự động và cơ tròn dưới mức tổn thương.",
+        "Sai: tủy trung tâm yếu tay rõ hơn chân, không mất hoàn toàn mọi chức năng dưới mức tổn thương."
+      ]
+    },
+    {
+      "id": "BY609-022",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Tủy hoàn toàn giai đoạn sau",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Chẩn đoán tổn thương tủy hoàn toàn",
+      "text": "Bệnh nhân tổn thương tủy hoàn toàn, ban đầu liệt mềm, mất phản xạ cơ thắt hậu môn, dương vật cương cứng liên tục. Vài tháng sau khám thấy tăng phản xạ gân xương, đái và ỉa tự động. Nhận định về giai đoạn hiện tại là gì?",
+      "options": [
+        "Giai đoạn hồi phục vận động hoàn toàn",
+        "Giai đoạn tự động tủy sau tổn thương",
+        "Giai đoạn shock thần kinh cấp tính đầu",
+        "Giai đoạn shock tủy cấp tính ban đầu"
+      ],
+      "correct": 1,
+      "explanation": "Barem 10 phần Chẩn đoán: tủy hoàn toàn ban đầu liệt mềm, mất phản xạ cơ thắt hậu môn, cương liên tục; giai đoạn sau có tự động tủy với tăng phản xạ gân xương, đái ỉa tự động.",
+      "option_explanations": [
+        "Sai: tăng phản xạ và đái ỉa tự động không phải hồi phục vận động hoàn toàn.",
+        "Đúng: tự động tủy đặc trưng tăng phản xạ gân xương, đái ỉa tự động.",
+        "Sai: shock thần kinh là hạ huyết áp, mạch chậm do mất giao cảm.",
+        "Sai: giai đoạn đầu là liệt mềm, mất phản xạ cơ thắt hậu môn."
+      ]
+    },
+    {
+      "id": "BY609-023",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Hội chứng tủy trước",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 §6.4",
+      "text": "Bệnh nhân chấn thương cột sống, tổn thương phần trước của tủy sống. Khám dưới mức tổn thương còn cảm giác nhưng liệt vận động. Hội chứng tủy phù hợp nhất là gì?",
+      "options": [
+        "Tổn thương tủy hoàn toàn hẳn",
+        "Hội chứng tủy trung tâm",
+        "Hội chứng Brown–Séquard",
+        "Hội chứng tủy phía trước"
+      ],
+      "correct": 3,
+      "explanation": "Barem 10 §6.4: hội chứng tủy trước tổn thương phần trước tủy, bệnh nhân còn cảm giác nhưng liệt vận động. Cờ diễn đạt: cùng mục barem viết phá hủy đường vận động và cảm giác, key theo câu kết còn cảm giác nhưng liệt vận động.",
+      "option_explanations": [
+        "Sai: tủy hoàn toàn mất cả vận động và cảm giác.",
+        "Sai: tủy trung tâm yếu, liệt tay rõ hơn chân, mất hoạt động tinh tế.",
+        "Sai: Brown–Séquard yếu cùng bên, mất cảm giác đối bên.",
+        "Đúng: tổn thương phần trước tủy, còn cảm giác, liệt vận động."
+      ]
+    },
+    {
+      "id": "BY609-024",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Hội chứng tủy trung tâm",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 §6.4",
+      "text": "Bệnh nhân chấn thương cổ, hai tay yếu và liệt rõ, hai chân yếu ít hơn nhiều, bàn tay mất khéo léo, kèm mất kiểm soát bàng quang. Cặp hội chứng và kiểu yếu phù hợp nhất là gì?",
+      "options": [
+        "Hội chứng tủy trung tâm — tay thường yếu rõ hơn chân, mất khéo léo",
+        "Tổn thương tủy hoàn toàn — mất vận động và cảm giác dưới tổn thương",
+        "Hội chứng Brown–Séquard — thường yếu cùng bên, mất cảm giác đối bên",
+        "Hội chứng tủy phía trước — thường còn cảm giác, liệt vận động"
+      ],
+      "correct": 0,
+      "explanation": "Barem 10 §6.4: hội chứng tủy trung tâm mất hoạt động tinh tế, yếu liệt tay nhưng không rõ ở chân, một số mất kiểm soát bàng quang, ruột, hoạt động tình dục.",
+      "option_explanations": [
+        "Đúng: tay yếu liệt rõ hơn chân, mất hoạt động tinh tế của bàn tay.",
+        "Sai: tủy hoàn toàn mất vận động và cảm giác dưới mức tổn thương.",
+        "Sai: Brown–Séquard yếu liệt cùng bên, mất cảm giác bên đối diện.",
+        "Sai: tủy trước còn cảm giác nhưng liệt vận động, không nhấn tay yếu rõ hơn chân."
+      ]
+    },
+    {
+      "id": "BY609-025",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Hội chứng Brown–Séquard",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 §6.4",
+      "text": "Bệnh nhân bị thương tổn một bên tủy sống. Dưới mức tổn thương, chân cùng bên yếu và liệt, còn cảm giác mất ở bên đối diện. Hội chứng tủy phù hợp nhất là gì?",
+      "options": [
+        "Hội chứng tủy trung tâm",
+        "Hội chứng Brown–Séquard",
+        "Hội chứng tủy phía trước",
+        "Tổn thương tủy hoàn toàn"
+      ],
+      "correct": 1,
+      "explanation": "Barem 10 §6.4: hội chứng tủy bên Brown–Séquard là thương tổn một bên tủy, yếu liệt cùng bên, mất cảm giác bên đối diện dưới mức tổn thương.",
+      "option_explanations": [
+        "Sai: tủy trung tâm yếu tay rõ hơn chân, hai bên.",
+        "Đúng: yếu liệt cùng bên, mất cảm giác đối bên.",
+        "Sai: tủy trước còn cảm giác nhưng liệt vận động.",
+        "Sai: tủy hoàn toàn mất vận động và cảm giác cả hai bên."
+      ]
+    },
+    {
+      "id": "BY609-026",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Liệt tứ chi",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Kiểu liệt",
+      "text": "Bệnh nhân sau chấn thương cột sống liệt cả hai tay và hai chân, mất kiểm soát bàng quang, ruột và hô hấp. Cặp kiểu liệt và mức tổn thương phù hợp nhất là gì?",
+      "options": [
+        "Liệt hai chi dưới, thường gặp khi tổn thương tủy ngực, lưng",
+        "Liệt ba chi, có thể gặp khi tổn thương tủy không hoàn toàn",
+        "Liệt tứ chi, tổn thương tủy cổ càng cao thường càng nặng",
+        "Liệt một chi trên, thường gặp khi tổn thương khu trú một tay"
+      ],
+      "correct": 2,
+      "explanation": "Barem 10 phần kiểu liệt: liệt tứ chi gặp trong tổn thương tủy cổ, có thể mất kiểm soát bàng quang, ruột, hô hấp; tổn thương cột sống cổ càng cao thì triệu chứng càng nghiêm trọng.",
+      "option_explanations": [
+        "Sai: liệt hai chi dưới thường do tổn thương tủy ngực, lưng, hai tay còn vận động.",
+        "Sai: liệt ba chi là một tay và hai chân do tổn thương tủy không hoàn toàn.",
+        "Đúng: liệt cả hai tay và hai chân do tổn thương tủy cổ, càng cao càng nặng.",
+        "Sai: liệt một chi trên chỉ ảnh hưởng một tay, không gồm hai chân và hô hấp."
+      ]
+    },
+    {
+      "id": "BY609-027",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Liệt ba chi",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Kiểu liệt",
+      "text": "Bệnh nhân tổn thương tủy không hoàn toàn, mất cảm giác và vận động ở một tay cùng cả hai chân, tay còn lại vận động và cảm giác bình thường. Kiểu liệt phù hợp nhất là gì?",
+      "options": [
+        "Liệt hai chi dưới đơn thuần",
+        "Liệt một chi trên đơn thuần",
+        "Liệt ba chi không hoàn toàn",
+        "Liệt tứ chi do tổn thương tủy cổ"
+      ],
+      "correct": 2,
+      "explanation": "Barem 10 phần kiểu liệt: liệt ba chi là mất cảm giác, vận động một tay và hai chân do tổn thương tủy không hoàn toàn; phân biệt liệt tứ chi tủy cổ và liệt hai chi dưới tủy ngực, lưng.",
+      "option_explanations": [
+        "Sai: liệt hai chi dưới không gồm một tay.",
+        "Sai: liệt một chi trên không gồm hai chân.",
+        "Đúng: một tay và hai chân, tổn thương tủy không hoàn toàn.",
+        "Sai: liệt tứ chi ảnh hưởng cả hai tay và hai chân."
+      ]
+    },
+    {
+      "id": "BY609-028",
+      "type": "concept",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Cơ chế shock thần kinh",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem 10 — mục Shock thần kinh (trước §6.2)",
+      "text": "Bệnh nhân chấn thương cột sống cổ, huyết áp giảm, mạch chậm, da ấm, hạ thân nhiệt. Theo giáo trình bài 10, cơ chế huyết động của tình trạng này là gì?",
+      "options": [
+        "Mất máu cấp làm giảm thể tích tuần hoàn, mạch thường nhanh bù rõ",
+        "Cắt đường dẫn truyền tự động, mất trương lực giao cảm, giãn mạch",
+        "Neuron ngoại vi tạm thời không đáp ứng kích thích, phản xạ mất",
+        "Chèn ép tủy có thể gây phù nề, tụ máu, tổn thương thứ phát thêm"
+      ],
+      "correct": 1,
+      "explanation": "Barem 10 mục Shock thần kinh (trước §6.2) và slide 09: shock thần kinh do cắt đứt đường dẫn truyền tự động ở tủy, mất trương lực giao cảm, giãn mạch đột ngột, huyết áp giảm, mạch chậm, hạ thân nhiệt.",
+      "option_explanations": [
+        "Sai: mất máu cấp thường mạch nhanh bù, da lạnh ẩm, không phải da ấm mạch chậm.",
+        "Đúng: cắt đường dẫn truyền tự động, mất trương lực giao cảm, giãn mạch.",
+        "Sai: neuron ngoại vi tạm không đáp ứng là cơ chế shock tủy theo bảng slide 09.",
+        "Sai: chèn ép, phù nề, tụ máu là tổn thương tủy, không phải cơ chế huyết động này."
+      ]
+    },
+    {
+      "id": "BY609-029",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Biểu hiện shock thần kinh",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 — Neurogenic shock",
+      "text": "Bệnh nhân chấn thương cột sống cổ, đường dẫn truyền tự động bị cắt, trương lực giao cảm mất đột ngột. Tổ hợp biểu hiện phù hợp nhất theo slide bài 09 là gì?",
+      "options": [
+        "Huyết áp giảm, mạch chậm không bù, da ấm đỏ, hạ thân nhiệt",
+        "Liệt mềm tạm thời, mất phản xạ, mất cảm giác, bí tiểu giữ lại",
+        "Huyết áp giảm, mạch thường nhanh bù, da lạnh ẩm, vã mồ hôi",
+        "Huyết áp thường tăng vọt, mạch chậm, đổ mồ hôi, đau đầu rất dữ dội"
+      ],
+      "correct": 0,
+      "explanation": "Slide 09 Neurogenic shock và barem 10 mục Shock thần kinh: huyết áp giảm, mạch chậm không bù tăng nhịp, da ấm đỏ, hạ thân nhiệt, dương vật cương do giãn mạch sau mất trương lực giao cảm.",
+      "option_explanations": [
+        "Đúng: hạ huyết áp, mạch chậm không bù, da ấm đỏ, hạ thân nhiệt.",
+        "Sai: liệt mềm, mất phản xạ, mất cảm giác, bí tiểu là hình ảnh shock tủy cấp.",
+        "Sai: mạch nhanh bù, da lạnh ẩm hướng tới shock mất máu do tổn thương phối hợp.",
+        "Sai: tăng huyết áp, đổ mồ hôi, đau đầu thuộc rối loạn phản xạ tự động giai đoạn sau."
+      ]
+    },
+    {
+      "id": "BY609-030",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Mốc hô hấp C3 C5",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem 09 — Neurogenic shock",
+      "text": "Theo slide bài 09, bệnh nhân tổn thương tủy trên mức C3 rơi vào suy hô hấp ngay sau chấn thương. Cơ chế trực tiếp được slide nêu là gì?",
+      "options": [
+        "Mất kiểm soát thần kinh cơ liên sườn",
+        "Mất phản xạ hành hang dưới tổn thương",
+        "Mất trương lực giao cảm gây giãn mạch",
+        "Mất kiểm soát thần kinh cơ hoành"
+      ],
+      "correct": 3,
+      "explanation": "Slide 09 Neurogenic shock: tổn thương trên C3 mất kiểm soát cơ hoành, suy hô hấp ngay; tổn thương dưới C5 mất kiểm soát cơ liên sườn, cần đặt nội khí quản theo slide.",
+      "option_explanations": [
+        "Sai: mất cơ liên sườn là mốc dưới C5 theo slide 09.",
+        "Sai: mất phản xạ hành hang thuộc shock tủy.",
+        "Sai: giãn mạch gây hạ huyết áp, không phải suy hô hấp ngay trên C3.",
+        "Đúng: trên C3 mất kiểm soát cơ hoành, suy hô hấp ngay."
+      ]
+    },
+    {
+      "id": "BY609-031",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Thuốc shock thần kinh",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem 09 — Neurogenic shock",
+      "text": "Bệnh nhân shock thần kinh, huyết áp vẫn thấp dù đã dùng dopamine, mạch không chậm. Theo slide bài 09, thuốc vận mạch được nêu dùng đầu tay hoặc khi không đáp ứng đủ với dopamine là gì?",
+      "options": [
+        "Ephedrine tiêm tĩnh mạch chậm",
+        "Dopamine tiếp tục đơn độc mãi",
+        "Atropine tiêm tĩnh mạch chậm",
+        "Phenylephrine truyền tĩnh mạch"
+      ],
+      "correct": 3,
+      "explanation": "Slide 09 Neurogenic shock: dopamine dùng đơn độc hoặc phối hợp tăng co bóp; phenylephrine đầu tay hoặc thứ phát khi không đáp ứng đủ dopamine; ephedrine, norepinephrine là vận mạch khác; atropine cho mạch chậm.",
+      "option_explanations": [
+        "Sai: ephedrine được liệt kê nhưng không gắn với không đáp ứng dopamine.",
+        "Sai: huyết áp vẫn thấp dù đã dùng dopamine.",
+        "Sai: atropine dùng cho mạch chậm, bệnh nhân mạch không chậm.",
+        "Đúng: phenylephrine đầu tay hoặc khi dopamine không đủ đáp ứng."
+      ]
+    },
+    {
+      "id": "BY609-032",
+      "type": "concept",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Định nghĩa shock tủy",
+      "bloom": "Understand",
+      "difficulty": 1,
+      "source": "Barem 09 — Spinal shock",
+      "text": "Theo slide bài 09, hiện tượng quanh cắt ngang tủy gây mất hoặc giảm tạm thời hầu hết hoạt động phản xạ tủy dưới mức tổn thương được gọi là gì?",
+      "options": [
+        "Shock thần kinh do mất giao cảm",
+        "Tổn thương tủy hoàn toàn hẳn",
+        "Shock tủy quanh cắt ngang tủy",
+        "Hội chứng tủy trung tâm cổ"
+      ],
+      "correct": 2,
+      "explanation": "Slide 09 Spinal shock: hiện tượng quanh cắt ngang tủy, mất hoặc giảm tạm thời phản xạ, sức cơ, cảm giác dưới mức tổn thương.",
+      "option_explanations": [
+        "Sai: shock thần kinh là mất giao cảm, giãn mạch, hạ huyết áp, mạch chậm.",
+        "Sai: tủy hoàn toàn mất tín hiệu não xuống, không định nghĩa là tạm thời.",
+        "Đúng: mất hoặc giảm tạm thời phản xạ dưới tổn thương quanh cắt ngang tủy.",
+        "Sai: tủy trung tâm yếu tay rõ hơn chân."
+      ]
+    },
+    {
+      "id": "BY609-033",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Phân biệt spinal và neurogenic",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 — Spinal v/s neurogenic shock",
+      "text": "Bệnh nhân ngay sau chấn thương tủy có hạ huyết áp, mạch chậm, liệt mềm, mất sức cơ, cảm giác, phản xạ dưới tổn thương và phản xạ hành hang vắng. Theo bảng so sánh slide bài 09, cặp chẩn đoán và cơ chế phù hợp nhất là gì?",
+      "options": [
+        "Shock thần kinh — neuron ngoại vi tạm không đáp ứng não",
+        "Shock tủy — neuron ngoại vi tạm không đáp ứng não",
+        "Shock thần kinh — mất trương lực giao cảm, giãn mạch",
+        "Shock tủy — mất trương lực giao cảm, giãn mạch"
+      ],
+      "correct": 1,
+      "explanation": "Bảng slide 09 Spinal v/s neurogenic shock: cả hai đều hạ huyết áp, mạch chậm nên dấu huyết động không phân biệt được; shock tủy có phản xạ hành hang vắng, liệt mềm mất sức cơ, cảm giác, phản xạ, cơ chế neuron ngoại vi tạm không đáp ứng não; shock thần kinh phản xạ hành hang thay đổi, cơ chế mất trương lực giao cảm gây giãn mạch.",
+      "option_explanations": [
+        "Sai: cơ chế neuron ngoại vi tạm không đáp ứng thuộc shock tủy, không phải shock thần kinh.",
+        "Đúng: hành hang vắng, liệt mềm mất phản xạ và cơ chế neuron ngoại vi tạm không đáp ứng.",
+        "Sai: cặp này đúng cho shock thần kinh nói chung, nhưng hành hang vắng và mất phản xạ của bệnh nhân hướng tới shock tủy.",
+        "Sai: mất trương lực giao cảm, giãn mạch là cơ chế shock thần kinh, không phải shock tủy."
+      ]
+    },
+    {
+      "id": "BY609-034",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Shock tủy cấp và mạn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 — Spinal shock",
+      "text": "Bệnh nhân vừa cắt ngang tủy, đang ở giai đoạn cấp của shock tủy theo slide bài 09. Tổ hợp biểu hiện dự kiến là gì?",
+      "options": [
+        "Thường giảm trương lực, mất phản xạ, mất cảm giác, bí tiểu giữ lại",
+        "Thường da ấm đỏ, mạch chậm, hạ huyết áp, cương cứng do giãn mạch",
+        "Thường tăng trương lực, tăng phản xạ, bàng quang co cứng, tiểu không tự chủ",
+        "Thường phản xạ ban đầu trở lại, hành hang trở lại, trương lực còn giảm"
+      ],
+      "correct": 0,
+      "explanation": "Slide 09 Spinal shock: giai đoạn cấp liệt giảm trương lực, mất phản xạ, mất cảm giác, rối loạn tự động, bí tiểu do mất phản xạ làm rỗng bàng quang; giai đoạn mạn tăng trương lực, tăng phản xạ, bàng quang co cứng, tiểu không tự chủ.",
+      "option_explanations": [
+        "Đúng: giai đoạn cấp giảm trương lực, mất phản xạ, mất cảm giác, bí tiểu.",
+        "Sai: da ấm đỏ, mạch chậm, cương do giãn mạch thuộc shock thần kinh.",
+        "Sai: tăng trương lực, tăng phản xạ, tiểu không tự chủ là giai đoạn mạn của shock tủy.",
+        "Sai: phản xạ và hành hang trở lại là dấu hiệu thoát choáng tủy, không phải giai đoạn cấp."
+      ]
+    },
+    {
+      "id": "BY609-035",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Shock tủy giai đoạn 1 2",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 §6.2",
+      "text": "Theo giáo trình bài 10, bệnh nhân chấn thương cột sống nghiêm trọng ngày thứ 2 bắt đầu có những phản xạ ban đầu trở lại dưới tổn thương. Bệnh nhân đang ở giai đoạn shock tủy nào?",
+      "options": [
+        "Giai đoạn 1: vài giờ đến 1 ngày",
+        "Giai đoạn 4: từ 1 đến 12 tháng",
+        "Giai đoạn 3: từ 1 đến 4 tuần",
+        "Giai đoạn 2: từ 1 đến 3 ngày"
+      ],
+      "correct": 3,
+      "explanation": "Barem 10 §6.2: giai đoạn 1 vài giờ đến 1 ngày mất hoặc yếu phản xạ; giai đoạn 2 từ 1–3 ngày phản xạ ban đầu trở lại.",
+      "option_explanations": [
+        "Sai: giai đoạn 1 vài giờ đến 1 ngày, mất hoặc yếu phản xạ.",
+        "Sai: giai đoạn 4 từ 1–12 tháng co cứng, tăng phản xạ.",
+        "Sai: giai đoạn 3 từ 1–4 tuần tăng phản xạ với kích thích nhỏ.",
+        "Đúng: ngày thứ 2, phản xạ ban đầu trở lại là giai đoạn 2."
+      ]
+    },
+    {
+      "id": "BY609-036",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Shock tủy giai đoạn 3 4",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 §6.2",
+      "text": "Theo giáo trình bài 10, bệnh nhân 6 tháng sau chấn thương tủy có co cứng, tăng huyết áp nghiêm trọng, đổ mồ hôi, đau đầu, mất kiểm soát bàng quang và ruột, chân co bắt chéo, cứng khớp. Giai đoạn shock tủy phù hợp là gì?",
+      "options": [
+        "Giai đoạn 4: tăng phản xạ, co cứng",
+        "Giai đoạn 1: mất, yếu phản xạ",
+        "Giai đoạn 2: phản xạ đầu trở lại",
+        "Giai đoạn 3: tăng phản xạ sớm"
+      ],
+      "correct": 0,
+      "explanation": "Barem 10 §6.2: giai đoạn 3 từ 1–4 tuần tăng phản xạ với kích thích nhỏ; giai đoạn 4 từ 1–12 tháng tăng phản xạ, co cứng, tăng huyết áp nghiêm trọng, mồ hôi, đau đầu, mất kiểm soát bàng quang ruột, chân co bắt chéo, cứng khớp.",
+      "option_explanations": [
+        "Đúng: 6 tháng, co cứng và kích thích giao cảm là giai đoạn 4.",
+        "Sai: giai đoạn 1 vài giờ đến 1 ngày mất, yếu phản xạ.",
+        "Sai: giai đoạn 2 từ 1–3 ngày phản xạ ban đầu trở lại.",
+        "Sai: giai đoạn 3 từ 1–4 tuần tăng phản xạ kích thích nhỏ."
+      ]
+    },
+    {
+      "id": "BY609-037",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Phản xạ hành hang",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 §6.2",
+      "text": "Khám bệnh nhân chấn thương tủy: ngón tay trong hậu môn cảm nhận cơ thắt hậu môn co lại khi bóp, ấn vào quy đầu dương vật. Diễn giải đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Phản xạ hành hang còn vắng, shock thần kinh vẫn đang diễn tiến",
+        "Phản xạ hành hang đã trở lại, tổn thương tủy được coi là hoàn toàn",
+        "Phản xạ hành hang đã trở lại, thường báo hiệu thoát choáng tủy",
+        "Phản xạ hành hang còn vắng, thường cho thấy vẫn đang choáng tủy"
+      ],
+      "correct": 2,
+      "explanation": "Barem 10 §6.2 giai đoạn 2 (1–3 ngày): phản xạ hành hang trở lại, ngón tay trong hậu môn cảm nhận cơ thắt hậu môn co khi bóp hoặc ấn quy đầu dương vật hoặc âm vật, bệnh nhân thoát choáng tủy.",
+      "option_explanations": [
+        "Sai: dấu hiệu này đánh giá choáng tủy, không phải diễn tiến của shock thần kinh.",
+        "Sai: dấu hiệu này đánh giá thoát choáng tủy, không kết luận tổn thương tủy hoàn toàn.",
+        "Đúng: cơ thắt hậu môn co khi bóp quy đầu là hành hang trở lại, thoát choáng tủy.",
+        "Sai: cơ thắt đã co nên phản xạ hành hang không còn vắng."
+      ]
+    },
+    {
+      "id": "BY609-038",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Rối loạn phản xạ tự động trên T6",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 — Spinal shock",
+      "text": "Bệnh nhân tổn thương tủy mức T4, đã qua giai đoạn cấp của shock tủy, nay xuất hiện rối loạn phản xạ tự động. Theo slide bài 09, cặp điều kiện mức tổn thương và giai đoạn liên quan biểu hiện này là gì?",
+      "options": [
+        "Dưới mức T6, thường ở giai đoạn sau cấp, phản xạ trở lại",
+        "Trên mức T6, thường ở giai đoạn sau cấp, phản xạ trở lại",
+        "Dưới mức T6, thường ở giai đoạn cấp, phản xạ đang mất",
+        "Trên mức T6, thường ở giai đoạn cấp, phản xạ đang mất"
+      ],
+      "correct": 1,
+      "explanation": "Slide 09 Spinal shock: giai đoạn sau cấp các phản xạ tự động trở lại bình thường, bệnh nhân có rối loạn phản xạ tự động khi mức tổn thương trên T6; T4 nằm trên T6.",
+      "option_explanations": [
+        "Sai: giai đoạn sau cấp đúng, nhưng slide nêu mức tổn thương trên T6, không phải dưới T6.",
+        "Đúng: tổn thương trên T6 và giai đoạn sau cấp, phản xạ tự động đã trở lại.",
+        "Sai: cả mức dưới T6 và giai đoạn cấp đều không khớp điều kiện slide nêu.",
+        "Sai: mức trên T6 đúng, nhưng rối loạn phản xạ tự động xuất hiện ở giai đoạn sau cấp."
+      ]
+    },
+    {
+      "id": "BY609-039",
+      "type": "concept",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Thời gian shock tủy",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Barem 09 — Spinal shock",
+      "text": "Theo đoạn văn slide bài 09 về spinal shock, không theo bảng so sánh, shock tủy có thể kéo dài từ vài giờ đến tối đa bao lâu?",
+      "options": [
+        "Đến 6 tuần sau chấn thương tủy",
+        "Đến 1 ngày sau chấn thương tủy",
+        "Đến 12 tháng sau chấn thương tủy",
+        "Đến 72 giờ sau chấn thương tủy"
+      ],
+      "correct": 0,
+      "explanation": "Slide 09 đoạn văn Spinal shock: thời gian shock tủy có thể kéo dài từ vài giờ đến 6 tuần. Cờ mâu thuẫn nội bộ: bảng so sánh cùng slide ghi 48–72 giờ ngay sau chấn thương tủy; câu hỏi neo đoạn văn và chỉ hỏi giới hạn trên.",
+      "option_explanations": [
+        "Đúng: đoạn văn slide 09 ghi shock tủy kéo dài từ vài giờ đến 6 tuần.",
+        "Sai: 1 ngày là giới hạn trên của giai đoạn 1 theo giáo trình bài 10 §6.2.",
+        "Sai: 12 tháng là giới hạn trên của giai đoạn 4 theo giáo trình bài 10 §6.2.",
+        "Sai: 72 giờ là giới hạn trên của khoảng 48–72 giờ trong bảng so sánh slide 09."
+      ]
+    },
+    {
+      "id": "BY609-040",
+      "type": "vignette",
+      "topic": "Tiến triển và tiên lượng",
+      "subtopic": "Trình tự hồi phục liệt",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §6.2",
+      "text": "Theo slide bài 09, cặp trình tự hồi phục khi liệt đỡ dần và các thời kỳ khi liệt không hồi phục là gì?",
+      "options": [
+        "Cảm giác, phản xạ, vận động — tự động tủy, shock tủy, suy mòn",
+        "Cảm giác, vận động, phản xạ — shock tủy, tự động tủy, suy mòn",
+        "Cảm giác, phản xạ, vận động — shock tủy, tự động tủy, suy mòn",
+        "Phản xạ, cảm giác, vận động — shock tủy, tự động tủy, suy mòn"
+      ],
+      "correct": 2,
+      "explanation": "Slide 09 §6.2.1: liệt đỡ dần và hồi phục theo trình tự cảm giác, các phản xạ, vận động. §6.2.2: liệt không đỡ, không hồi phục trải qua 3 thời kỳ shock tủy, tự động tủy, suy mòn.",
+      "option_explanations": [
+        "Sai: thời kỳ shock tủy đến trước tự động tủy khi liệt không hồi phục.",
+        "Sai: phản xạ hồi phục trước vận động, vận động hồi phục sau cùng.",
+        "Đúng: cảm giác, phản xạ, vận động; và shock tủy, tự động tủy, suy mòn.",
+        "Sai: cảm giác hồi phục trước phản xạ, không phải phản xạ trước cảm giác."
+      ]
+    },
+    {
+      "id": "BY609-041",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "Gãy cột sống không liệt tủy",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 09 §5.1",
+      "text": "Nam 34 tuổi ngã từ giàn giáo, đau vùng thắt lưng tăng rõ khi cố ngồi dậy và giảm cơ năng cột sống. Toàn thân ít biểu hiện, vận động và cảm giác hai chân bình thường, không bí đái. Nhận định và hướng xử trí phù hợp nhất là gì?",
+      "options": [
+        "Gãy cột sống không liệt tủy, theo dõi đau và cơ năng, chụp khi triệu chứng tăng",
+        "Gãy cột sống không liệt tủy, nẹp hoặc bột lưng ngay trước khi đánh giá độ vững",
+        "Gãy cột sống không liệt tủy, tập cơ năng Magnus ngay trước khi chụp kiểm tra",
+        "Gãy cột sống không liệt tủy, bất động cột sống và chụp kiểm tra tổn thương"
+      ],
+      "correct": 3,
+      "explanation": "Barem 09 §5.1: gãy không liệt tủy toàn thân ít biểu hiện, đau tăng khi vận động, giảm cơ năng; §7.1 bất động và §5.1.4 chụp kiểm tra lún, vỡ, trật trước khi chọn phương pháp điều trị thực thụ.",
+      "option_explanations": [
+        "Sai: trì hoãn chụp nguy cơ bỏ sót lún, vỡ, trật; cần bất động và chụp kiểm tra ngay từ đầu.",
+        "Sai: nẹp hoặc bột lưng chọn theo mức mất vững, cần chụp đánh giá tổn thương trước khi quyết định.",
+        "Sai: Magnus dành cho gãy lưng, thắt lưng vững, không liệt; chưa chụp thì chưa xác định được độ vững.",
+        "Đúng: nhận định không liệt theo §5.1, bất động theo §7.1 và chụp kiểm tra theo §5.1.4 bài 09."
+      ]
+    },
+    {
+      "id": "BY609-042",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "Khám thực thể cột sống",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem 09 §5.1.3",
+      "text": "Nữ 47 tuổi đau cột sống lưng sau ngã ngồi, không liệt. Theo slide bài 09, bộ khám thực thể tại cột sống cần thực hiện gồm những thao tác nào?",
+      "options": [
+        "Nhìn cơ cạnh sống, sờ mỏm ngang hai bên, đo khoảng cách hai gai sau",
+        "Nhìn cơ cạnh sống, sờ cơ và gai sau, đo khoảng cách hai gai sau",
+        "Nhìn cơ cạnh sống, sờ cơ và gai sau, khám phản xạ gân xương hai chân",
+        "Sờ cơ và gai sau, đo khoảng cách hai gai sau, khám trương lực cơ thắt"
+      ],
+      "correct": 1,
+      "explanation": "Barem 09 §5.1.3: khám thực thể gồm nhìn cơ cạnh sống, sờ nắn cơ và gai sau, đo khoảng cách gai sau; bài 10 bổ sung co cứng cơ cạnh sống cùng vị trí đau.",
+      "option_explanations": [
+        "Sai: sờ mỏm ngang thay mất sờ cơ và gai sau trong bộ khám thực thể §5.1.3 bài 09.",
+        "Đúng: đủ nhìn cơ cạnh sống, sờ cơ và gai sau, đo khoảng cách gai sau theo §5.1.3 bài 09.",
+        "Sai: phản xạ gân xương thuộc khám thần kinh, thay mất thao tác đo khoảng cách gai sau ở §5.1.3.",
+        "Sai: trương lực cơ thắt thuộc khám cơ tròn, thay mất thao tác nhìn cơ cạnh sống ở §5.1.3."
+      ]
+    },
+    {
+      "id": "BY609-043",
+      "type": "vignette",
+      "topic": "Hội chứng tủy và kiểu liệt",
+      "subtopic": "Triệu chứng liệt tủy",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §5.2.1",
+      "text": "Nam 26 tuổi tai nạn giao thông, ngay sau chấn thương hai chân liệt mềm đồng đều, mất hoàn toàn vận động, cảm giác và phản xạ dưới mức tổn thương, kèm bí đái và bí ỉa. Chẩn đoán phù hợp nhất là gì?",
+      "options": [
+        "Hội chứng tủy trung tâm, tay yếu và liệt rõ hơn chân sau chấn thương",
+        "Liệt tủy hoàn toàn xuất hiện ngay sau chấn thương, kèm bí đái, bí ỉa",
+        "Hội chứng Brown–Séquard, yếu cùng bên và mất cảm giác ở bên đối diện",
+        "Shock tủy giai đoạn mạn, tăng trương lực cơ và tăng phản xạ gân xương"
+      ],
+      "correct": 1,
+      "explanation": "Barem 09 §5.2.1: liệt xuất hiện ngay sau chấn thương, đồng đều, mềm, hoàn toàn cả vận động, cảm giác và phản xạ, kèm bí đái, bí ỉa; vị trí liệt theo mức tổn thương tủy.",
+      "option_explanations": [
+        "Sai: tủy trung tâm tay yếu rõ hơn chân, ca này liệt hai chân hoàn toàn đồng đều.",
+        "Đúng: liệt mềm hoàn toàn ngay sau chấn thương kèm bí đái, bí ỉa đúng §5.2.1 bài 09.",
+        "Sai: Brown–Séquard yếu cùng bên, mất cảm giác đối bên; ca này mất cả hai bên đồng đều.",
+        "Sai: giai đoạn mạn tăng trương lực, tăng phản xạ; ca này ngay sau chấn thương, liệt mềm mất phản xạ."
+      ]
+    },
+    {
+      "id": "BY609-044",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Shock chấn thương phối hợp và shock thần kinh",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 §5.2.2–5.2.3",
+      "text": "Nam 31 tuổi gãy cột sống ngực có liệt tủy, đau và co cứng cơ cạnh sống tại vị trí gãy. Kèm vỡ lách, huyết áp tụt, mạch nhanh, da lạnh ẩm. Song song bất động cột sống, xử trí toàn thân ưu tiên là gì?",
+      "options": [
+        "Hồi sức shock thần kinh do mất trương lực giao cảm gây giãn mạch",
+        "Điều trị bảo tồn gãy vững không liệt bằng nẹp bất động cột sống lưng",
+        "Hồi sức shock chấn thương do tổn thương phối hợp gây mất máu cấp",
+        "Theo dõi shock tủy do mất tạm thời phản xạ dưới mức tổn thương tủy"
+      ],
+      "correct": 2,
+      "explanation": "Barem 09 §5.2.2–5.2.3: triệu chứng xương gãy giống gãy không liệt; toàn thân có thể shock chấn thương nếu tổn thương phối hợp, và shock thần kinh. Mạch nhanh, da lạnh kèm vỡ lách hướng tới mất máu.",
+      "option_explanations": [
+        "Sai: shock thần kinh da ấm đỏ, mạch chậm không bù; ca này mạch nhanh, da lạnh kèm nguồn mất máu.",
+        "Sai: ca này có liệt tủy và shock, không phải gãy vững không liệt để bảo tồn đơn thuần.",
+        "Đúng: vỡ lách gây mất máu là tổn thương phối hợp gây shock chấn thương theo §5.2.3 bài 09, cần hồi sức ngay.",
+        "Sai: shock tủy là mất phản xạ dưới tổn thương, không giải thích mạch nhanh, da lạnh do vỡ lách."
+      ]
+    },
+    {
+      "id": "BY609-045",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "Khám vận động, cảm giác, cơ tròn",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Chẩn đoán",
+      "text": "Nữ 39 tuổi chấn thương cột sống ngực, hai chân yếu và tê bì từ vùng dưới tổn thương trở xuống, không kiểm soát được ruột và bàng quang. Theo giáo trình bài 10, bộ khám thần kinh cần ghi nhận gồm gì?",
+      "options": [
+        "Vận động cứng hay mềm, mức hoàn toàn; cảm giác nông, sâu; cơ tròn ruột, bàng quang",
+        "Vận động cứng hay mềm, mức hoàn toàn; cảm giác nông, sâu; trương lực cơ thắt hậu môn",
+        "Vận động cứng hay mềm, mức hoàn toàn; mức cảm giác theo khoanh; cơ tròn ruột, bàng quang",
+        "Vận động cứng hay mềm, mức hoàn toàn; cảm giác nông, sâu; phản xạ hành hang"
+      ],
+      "correct": 0,
+      "explanation": "Barem 10 phần Chẩn đoán: khám vận động liệt cứng hay mềm, hoàn toàn hay không; cảm giác nông, sâu, tê bì dưới tổn thương; rối loạn cơ tròn ruột, bàng quang.",
+      "option_explanations": [
+        "Đúng: đủ vận động, cảm giác nông sâu và cơ tròn ruột, bàng quang theo phần Chẩn đoán bài 10.",
+        "Sai: trương lực cơ thắt là một phần khám cơ tròn, chưa đủ ghi nhận rối loạn ruột và bàng quang.",
+        "Sai: mức cảm giác theo khoanh thay mất khám cảm giác nông và sâu theo phần Chẩn đoán bài 10.",
+        "Sai: phản xạ hành hang đánh giá thoát choáng tủy, thay mất khám cơ tròn ruột, bàng quang của bài 10."
+      ]
+    },
+    {
+      "id": "BY609-046",
+      "type": "vignette",
+      "topic": "Đại cương và cơ chế chấn thương",
+      "subtopic": "Cơ chế chấn thương ước lượng tổn thương giải phẫu",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Chẩn đoán",
+      "text": "Nam 28 tuổi tai nạn xe máy, cổ bị gập và xoay mạnh. Theo giáo trình bài 10, cơ chế này cho phép ước lượng tổn thương giải phẫu nào là phù hợp nhất?",
+      "options": [
+        "Sập đĩa đệm, rách vòng xơ, thoát vị đĩa đệm, chèn ép rễ, cột sống còn vững",
+        "Tổn thương xương, dây chằng, đĩa đệm, tủy trung tâm, liệt thường không hoàn toàn",
+        "Lún hình chêm thân đốt, biến dạng gù, độ vững tùy mức lún, tủy ít ảnh hưởng",
+        "Trật khớp một hoặc hai bên, rách dây chằng, gãy xương, tủy bị kéo giãn và ép"
+      ],
+      "correct": 3,
+      "explanation": "Barem 10: cơ chế chấn thương cho phép ước lượng tổn thương giải phẫu; gập–xoay hay gặp ở cổ, thắt lưng, mất vững do trật một hoặc hai bên, rách dây chằng, gãy xương, tủy kéo giãn, ép kèm rễ.",
+      "option_explanations": [
+        "Sai: tổn thương đĩa đệm đơn thuần, cột sống còn vững không đúng gập–xoay gây mất vững.",
+        "Sai: tổn thương xương, dây chằng, đĩa đệm kèm tủy trung tâm là cơ chế ưỡn quá mức kiểu whiplash ở cổ.",
+        "Sai: lún chêm, gù, tủy ít ảnh hưởng là cơ chế ép ở lưng, thắt lưng, độ vững tùy mức lún và số đốt.",
+        "Đúng: gập–xoay gây trật khớp, rách dây chằng, gãy xương, tủy kéo giãn và ép theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-047",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "X-quang cột sống và phim há miệng",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Chẩn đoán hình ảnh",
+      "text": "Nữ 52 tuổi ngã đập vùng cổ cao, đau cổ, nghi tổn thương mỏm nha. Ngoài bộ phim thẳng, nghiêng và chếch ba phần tư, phim X-quang bổ sung chuyên biệt nào được chỉ định cho nghi ngờ này?",
+      "options": [
+        "X-quang cúi và ưỡn vùng cổ, đánh giá độ vững khi vận động",
+        "X-quang chếch ba phần tư vùng cổ, bộc lộ diện khớp hai bên",
+        "X-quang há miệng vùng cổ cao, bộc lộ đốt trục và mỏm nha",
+        "X-quang chếch hai bên vùng cổ, bộc lộ lỗ liên hợp và cuống đốt"
+      ],
+      "correct": 2,
+      "explanation": "Barem 10 phần Chẩn đoán hình ảnh: X-quang thẳng, nghiêng, chếch 3/4 đánh giá tổn thương xương; nghi tổn thương mỏm nha thì chụp X-quang há miệng.",
+      "option_explanations": [
+        "Sai: phim cúi, ưỡn đánh giá vận động, không phải phim bổ sung nêu cho nghi tổn thương mỏm nha.",
+        "Sai: phim chếch 3/4 đánh giá xương, diện khớp nói chung, không phải phim chuyên cho mỏm nha.",
+        "Đúng: nghi mỏm nha thì chụp há miệng theo phần Chẩn đoán hình ảnh bài 10.",
+        "Sai: phim chếch hai bên bộc lộ lỗ liên hợp, cuống đốt, không thay phim há miệng cho mỏm nha."
+      ]
+    },
+    {
+      "id": "BY609-048",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "CT cột sống",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem 09 §5.1.4",
+      "text": "Nam 44 tuổi gãy cột sống thắt lưng không liệt, X-quang thẳng, nghiêng thấy lún, vỡ thân đốt, mảnh xương đẩy vào ống sống và nghi mất vững. Theo slide bài 09, cận lâm sàng nào đánh giá tổn thương xương, mức mất vững và chèn ép ống sống?",
+      "options": [
+        "X-quang chếch ba phần tư, chủ yếu đánh giá xương và diện khớp thắt lưng",
+        "CT scanner thắt lưng, đánh giá xương vỡ, mất vững, chèn ép ống sống",
+        "MRI cột sống thắt lưng, chủ yếu đánh giá tủy, đĩa đệm, rễ và dây chằng",
+        "X-quang thẳng và nghiêng, chủ yếu phát hiện lún, vỡ, trật thân đốt sống"
+      ],
+      "correct": 1,
+      "explanation": "Barem 09 §5.1.4: CT scanner đánh giá mức độ tổn thương, chèn ép ống sống; bài 10 bổ sung CT kiểm tra tổn thương xương, mức độ mất vững của cột sống.",
+      "option_explanations": [
+        "Sai: phim chếch 3/4 đánh giá xương, diện khớp nói chung, kém CT ở mảnh xương vỡ và mức mất vững.",
+        "Đúng: CT đánh giá xương vỡ, mức mất vững và chèn ép ống sống theo §5.1.4 bài 09, bổ sung bài 10.",
+        "Sai: MRI mạnh về tủy, đĩa đệm, rễ, dây chằng; fact xương vỡ và mất vững hướng tới CT theo §5.1.4.",
+        "Sai: phim thẳng, nghiêng đã phát hiện lún, vỡ, trật; chưa đủ đánh giá mảnh xương và chèn ép ống sống."
+      ]
+    },
+    {
+      "id": "BY609-049",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "MRI và bộ ba chẩn đoán hình ảnh khi liệt tủy",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §5.2.4",
+      "text": "Nữ 35 tuổi gãy cột sống ngực có liệt tủy, đã chụp X-quang thẳng, nghiêng và CT scanner. Cần đánh giá phần mềm thần kinh trong ống sống để hoàn thiện bộ ba chẩn đoán hình ảnh. Chỉ định tiếp theo là gì?",
+      "options": [
+        "MRI đánh giá xương và mức mất vững; hoàn thiện bộ ba hình ảnh ngực",
+        "CT scanner đánh giá xương và mức mất vững; hoàn thiện bộ ba hình ảnh",
+        "CT scanner đánh giá tủy, đĩa đệm, dây chằng; hoàn thiện bộ ba hình ảnh",
+        "MRI đánh giá tủy, đĩa đệm và dây chằng; hoàn thiện bộ ba hình ảnh"
+      ],
+      "correct": 3,
+      "explanation": "Barem 09 §5.2.4: khi liệt tủy cận lâm sàng gồm X-quang, CT scanner, MRI tủy, đĩa đệm, dây chằng; bài 10 nêu MRI xác định tổn thương tủy, màng tủy, đĩa đệm, rễ, dây chằng.",
+      "option_explanations": [
+        "Sai: MRI mạnh về tủy, màng tủy, đĩa đệm, rễ, dây chằng; xương và mất vững là vai trò của CT.",
+        "Sai: CT đã chụp và mạnh về xương, mất vững; phần mềm thần kinh cần MRI để hoàn thiện bộ ba.",
+        "Sai: CT mạnh về xương, mất vững, chèn ép ống sống; tủy, đĩa đệm, dây chằng là vai trò của MRI.",
+        "Đúng: MRI đánh giá tủy, đĩa đệm, dây chằng, hoàn thiện bộ ba X-quang, CT, MRI theo §5.2.4 bài 09."
+      ]
+    },
+    {
+      "id": "BY609-050",
+      "type": "vignette",
+      "topic": "Tiến triển và tiên lượng",
+      "subtopic": "Tiên lượng mất hoàn toàn vận động và cảm giác",
+      "bloom": "Evaluate",
+      "difficulty": 2,
+      "source": "Barem 10 — Tiên lượng",
+      "text": "Nam 30 tuổi tổn thương tủy ngực, mất hoàn toàn vận động và cảm giác dưới mức tổn thương. Khi tư vấn tiên lượng hồi phục thần kinh cho gia đình, nhận định đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Ít khả năng hồi phục thần kinh, kể cả khi theo dõi và tập luyện dài hạn",
+        "Thường phục hồi vận động tốt, nhất là khi cảm giác hồi phục trước vận động",
+        "Có thể hồi một phần vận động, tiên lượng ở mức trung bình theo thời gian",
+        "Thường hồi cảm giác trước, rồi vận động hồi tốt theo trình tự hồi phục"
+      ],
+      "correct": 0,
+      "explanation": "Barem 10 phần Tiên lượng: mất hoàn toàn vận động và cảm giác thì ít khả năng hồi phục; hồi một phần là khi còn cảm giác, phục hồi tốt là khi còn vận động.",
+      "option_explanations": [
+        "Đúng: mất hoàn toàn vận động và cảm giác ít khả năng hồi phục thần kinh theo bài 10.",
+        "Sai: phục hồi vận động tốt là tiên lượng khi còn vận động, không phải mất hoàn toàn hai chức năng.",
+        "Sai: hồi một phần vận động là tiên lượng khi mất vận động nhưng còn cảm giác theo bài 10.",
+        "Sai: trình tự cảm giác, phản xạ, vận động thuộc ca liệt đỡ dần; ca này ít khả năng hồi phục."
+      ]
+    },
+    {
+      "id": "BY609-051",
+      "type": "vignette",
+      "topic": "Tiến triển và tiên lượng",
+      "subtopic": "Tiên lượng theo cảm giác và vận động còn lại",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem 10 — Tiên lượng",
+      "text": "Hai bệnh nhân tổn thương tủy: bệnh nhân thứ nhất mất hoàn toàn vận động nhưng còn cảm giác; bệnh nhân thứ hai còn vận động yếu dưới mức tổn thương. Cặp tiên lượng đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Thứ nhất có thể hồi một phần vận động; thứ hai phục hồi tốt",
+        "Thứ nhất khả năng phục hồi tốt; thứ hai hồi một phần vận động",
+        "Cả hai đều ít khả năng hồi phục thần kinh dưới mức tổn thương",
+        "Cả hai đều hồi phục hoàn toàn vận động trong năm đầu tiên"
+      ],
+      "correct": 0,
+      "explanation": "Barem 10 phần Tiên lượng: mất hoàn toàn vận động, còn cảm giác có thể hồi một phần vận động; còn vận động khả năng phục hồi tốt.",
+      "option_explanations": [
+        "Đúng: còn cảm giác hồi một phần, còn vận động phục hồi tốt theo bài 10.",
+        "Sai: cặp tiên lượng bị đảo ngược so với bài 10.",
+        "Sai: ít khả năng hồi phục là khi mất hoàn toàn cả vận động và cảm giác, không phải hai ca này.",
+        "Sai: bài 10 không khẳng định hồi phục hoàn toàn trong năm đầu cho cả hai ca."
+      ]
+    },
+    {
+      "id": "BY609-052",
+      "type": "vignette",
+      "topic": "Tiến triển và tiên lượng",
+      "subtopic": "Thời gian hồi phục và đánh giá tiên lượng",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "Barem 10 — Tiên lượng",
+      "text": "Nữ 27 tuổi tổn thương tủy không hoàn toàn, sau 8 tháng vẫn đang cải thiện dần. Gia đình hỏi hồi phục còn kéo dài bao lâu và theo dõi bằng gì. Tư vấn đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Hồi phục chủ yếu sáu tuần đầu, ca nặng một năm; đánh giá Frankel, ASIA, chức năng",
+        "Phần lớn hồi phục năm đầu, ca nặng nhiều năm; đánh giá X-quang, CT cột sống định kỳ",
+        "Hồi phục chủ yếu sáu tuần đầu, ca nặng một năm; đánh giá X-quang, CT cột sống định kỳ",
+        "Phần lớn hồi phục năm đầu, ca nặng nhiều năm; đánh giá Frankel, ASIA, chức năng"
+      ],
+      "correct": 3,
+      "explanation": "Barem 10 phần Tiên lượng: phần lớn hồi phục trong năm đầu, trường hợp nặng kéo dài nhiều năm; đánh giá bằng Frankel, ASIA và phục hồi chức năng thần kinh.",
+      "option_explanations": [
+        "Sai: bộ đánh giá đúng nhưng mốc sáu tuần, một năm không đúng thời gian hồi phục theo bài 10.",
+        "Sai: thời gian đúng nhưng đánh giá tiên lượng dựa vào Frankel, ASIA, chức năng, không dựa vào phim.",
+        "Sai: cả mốc thời gian và cách đánh giá đều trái phần Tiên lượng bài 10.",
+        "Đúng: phần lớn năm đầu, ca nặng nhiều năm, đánh giá Frankel, ASIA, chức năng theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-053",
+      "type": "vignette",
+      "topic": "Tiến triển và tiên lượng",
+      "subtopic": "Tiến triển gãy không liệt tủy",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §6.1",
+      "text": "Nam 41 tuổi gãy cột sống thắt lưng không liệt tủy, được phát hiện và điều trị kịp thời. Theo slide bài 09, mốc phục hồi sức lao động kỳ vọng và hậu quả nếu bỏ sót tổn thương là gì?",
+      "options": [
+        "Kịp thời phục hồi lao động sau 6–12 tuần; bỏ sót đau, giảm cơ năng",
+        "Kịp thời phục hồi lao động sau 6–12 tháng; bỏ sót đau, giảm cơ năng",
+        "Kịp thời phục hồi lao động sau 6–12 tháng; bỏ sót hồi phục hoàn toàn",
+        "Kịp thời phục hồi lao động sau 6–12 tuần; bỏ sót hồi phục hoàn toàn"
+      ],
+      "correct": 1,
+      "explanation": "Barem 09 §6.1: không liệt điều trị kịp thời phục hồi sức lao động sau 6–12 tháng; bỏ sót, điều trị muộn, không đúng để lại đau, giảm cơ năng.",
+      "option_explanations": [
+        "Sai: mốc đúng là 6–12 tháng, không phải 6–12 tuần.",
+        "Đúng: kịp thời 6–12 tháng, bỏ sót để lại đau, giảm cơ năng theo §6.1 bài 09.",
+        "Sai: bỏ sót tổn thương để lại di chứng đau, giảm cơ năng, không hồi phục hoàn toàn.",
+        "Sai: cả mốc tuần và hậu quả bỏ sót đều trái §6.1 bài 09."
+      ]
+    },
+    {
+      "id": "BY609-054",
+      "type": "vignette",
+      "topic": "Sơ cứu, bất động và hồi sức",
+      "subtopic": "Sơ cứu, bất động và vận chuyển",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §7.1",
+      "text": "Tại hiện trường, bệnh nhân nghi gãy cột sống, huyết áp tụt, nguy cơ shock, chưa ổn định. Người nhà giục chuyển ngay. Xử trí đúng theo slide bài 09 là gì?",
+      "options": [
+        "Bất động cột sống, giảm đau, truyền dịch, chuyển ngay tới cơ sở chuyên khoa",
+        "Bất động cột sống, giảm đau, giữ ấm, theo dõi mạch, chuyển khi đã ổn định",
+        "Bất động cột sống, giảm đau, truyền dịch, vận chuyển khi bệnh nhân ổn định",
+        "Đặt sonde tiểu, giảm đau, truyền dịch, vận chuyển khi bệnh nhân đã ổn định"
+      ],
+      "correct": 2,
+      "explanation": "Barem 09 §7.1: sơ cứu gồm bất động; shock hoặc nguy cơ shock dùng giảm đau, truyền dịch; vận chuyển khi ổn định.",
+      "option_explanations": [
+        "Sai: vận chuyển khi chưa ổn định trái §7.1 bài 09 dù bất động, giảm đau, truyền dịch đều đúng.",
+        "Sai: giữ ấm, theo dõi mạch thay mất truyền dịch khi có shock hoặc nguy cơ shock theo §7.1.",
+        "Đúng: bất động, giảm đau, truyền dịch, vận chuyển khi ổn định theo §7.1 bài 09.",
+        "Sai: sonde tiểu thay mất bất động cột sống, nguy cơ làm nặng tổn thương khi vận chuyển."
+      ]
+    },
+    {
+      "id": "BY609-055",
+      "type": "concept",
+      "topic": "Sơ cứu, bất động và hồi sức",
+      "subtopic": "Bốn mục tiêu điều trị cấp cứu tổn thương tủy",
+      "bloom": "Remember",
+      "difficulty": 1,
+      "source": "Barem 10 — Mục tiêu điều trị",
+      "text": "Theo giáo trình bài 10, bộ bốn mục tiêu điều trị cấp cứu bệnh nhân tổn thương tủy sống gồm những mục tiêu nào?",
+      "options": [
+        "Nắn cố định xương, phòng biến chứng, phục hồi chức năng, tạo hình vùng gù cột sống lưng",
+        "Tránh tổn thương thứ phát, nắn cố định xương, phòng biến chứng, tạo hình đốt sống cột sống",
+        "Tránh tổn thương thứ phát, nắn cố định xương, phòng biến chứng, phục hồi chức năng",
+        "Tránh tổn thương thứ phát, nắn cố định xương, corticosteroid, phục hồi chức năng"
+      ],
+      "correct": 2,
+      "explanation": "Barem 10 phần Mục tiêu điều trị: phòng tổn thương tủy nặng hơn, tránh thứ phát; nắn chỉnh, cố định xương; phòng biến chứng; phục hồi chức năng.",
+      "option_explanations": [
+        "Sai: tạo hình vùng gù thay mất mục tiêu tránh tổn thương thứ phát trong bộ bốn bài 10.",
+        "Sai: tạo hình đốt sống là thủ thuật riêng, thay mất mục tiêu phục hồi chức năng trong bộ bốn.",
+        "Đúng: đủ bốn mục tiêu tránh thứ phát, nắn cố định xương, phòng biến chứng, phục hồi chức năng.",
+        "Sai: corticosteroid là biện pháp phòng thứ phát, thay mất mục tiêu phòng biến chứng trong bộ bốn."
+      ]
+    },
+    {
+      "id": "BY609-056",
+      "type": "vignette",
+      "topic": "Sơ cứu, bất động và hồi sức",
+      "subtopic": "Bất động cột sống cổ tại hiện trường",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Xử trí chấn thương cột sống cổ, Sơ cứu",
+      "text": "Nữ 23 tuổi nghi chấn thương cột sống cổ sau tai nạn, đầu đang nghiêng sang một bên. Cách bất động cổ đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Thẳng hàng bằng tay đỡ, tránh gập, nghiêng, túi cát cổ gáy, hai bên vật mềm",
+        "Thẳng hàng bằng nẹp cổ, tránh gập, nghiêng, túi cát dưới đầu, hai bên vật cứng",
+        "Thẳng hàng bằng nẹp cổ, tránh gập, nghiêng, khăn chèn hõm thắt lưng, hai bên vật cứng",
+        "Thẳng hàng nẹp hoặc tay đỡ, tránh gập, nghiêng, túi cát cổ gáy, vật cứng hai bên"
+      ],
+      "correct": 3,
+      "explanation": "Barem 10 phần Sơ cứu cổ: giữ đầu, cổ, cột sống thẳng hàng bằng nẹp cổ hoặc tay đỡ, tránh gập cổ, nghiêng đầu, túi cát chèn cổ gáy giữ cong sinh lý, cố định hai bên bằng gạch hoặc vật cứng.",
+      "option_explanations": [
+        "Sai: vật mềm hai bên không cố định tránh nghiêng đầu như gạch hoặc vật cứng theo bài 10.",
+        "Sai: túi cát chèn cổ gáy giữ cong sinh lý, không đặt dưới đầu nâng đầu khỏi trục thẳng hàng.",
+        "Sai: khăn chèn hõm thắt lưng thuộc bất động lưng, thắt lưng; cổ cần túi cát chèn cổ gáy.",
+        "Đúng: thẳng hàng, tránh gập nghiêng, túi cát cổ gáy, vật cứng hai bên theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-057",
+      "type": "vignette",
+      "topic": "Sơ cứu, bất động và hồi sức",
+      "subtopic": "Hồi sức chấn thương cột sống cổ",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Xử trí chấn thương cột sống cổ, Hồi sức",
+      "text": "Nam 36 tuổi chấn thương cột sống cổ, huyết áp tụt, mạch chậm trong shock thần kinh, thân nhiệt giảm. Bộ hồi sức đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Oxy qua mặt nạ thường, bồi phụ dịch, atropine mạch chậm, dopamine hoặc vasopressin, giữ thân nhiệt, sonde dạ dày, sonde tiểu",
+        "Oxy 100%, bồi phụ dịch, atropine mạch chậm, dopamine hoặc vasopressin, giữ thân nhiệt, sonde dạ dày, sonde tiểu",
+        "Oxy 100%, bồi phụ dịch, atropine mạch chậm, dopamine hoặc vasopressin, giữ thân nhiệt, sonde tiểu, theo dõi nước tiểu",
+        "Oxy 100%, bồi phụ dịch, tăng dopamine khi mạch chậm, vasopressin nâng áp, giữ thân nhiệt, sonde dạ dày, sonde tiểu"
+      ],
+      "correct": 1,
+      "explanation": "Barem 10 phần Hồi sức cổ: oxy 100%, bồi phụ đủ dịch, atropine tĩnh mạch nếu mạch chậm, dopamine, vasopressin trợ tim nâng huyết áp trong shock thần kinh, giữ thân nhiệt, sonde dạ dày tránh trào ngược, sonde tiểu.",
+      "option_explanations": [
+        "Sai: hồi sức cổ theo bài 10 dùng oxy 100%, mặt nạ thường thay mất mức oxy trong bộ hồi sức.",
+        "Đúng: đủ oxy 100%, dịch, atropine mạch chậm, vận mạch, giữ thân nhiệt, hai sonde theo bài 10.",
+        "Sai: theo dõi nước tiểu thay mất sonde dạ dày tránh trào ngược trong bộ hồi sức cổ bài 10.",
+        "Sai: mạch chậm cần atropine tĩnh mạch; tăng dopamine thay mất atropine trong bộ hồi sức bài 10."
+      ]
+    },
+    {
+      "id": "BY609-058",
+      "type": "vignette",
+      "topic": "Sơ cứu, bất động và hồi sức",
+      "subtopic": "Vận chuyển bệnh nhân chấn thương cột sống cổ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Xử trí chấn thương cột sống cổ, Vận chuyển",
+      "text": "Bệnh nhân chấn thương cột sống cổ đã bất động, cần chuyển từ mặt đất lên cáng. Kỹ thuật vận chuyển đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Nhiều người hỗ trợ, lên cáng đồng thời, cổ ngực lưng tạo thành một khối thẳng",
+        "Nhiều người hỗ trợ, lên cáng từng đoạn đầu xuống chân, cổ ngực lưng giữ thẳng",
+        "Nhiều người hỗ trợ, lên cáng đồng thời, cổ ngực lưng một khối, đầu nghiêng nhẹ",
+        "Nhiều người hỗ trợ, lên cáng đồng thời, cổ giữ thẳng, ngực lưng gập nhẹ theo cáng"
+      ],
+      "correct": 0,
+      "explanation": "Barem 10 phần Vận chuyển cổ: nhiều người hỗ trợ, lên hoặc xuống cáng đồng thời, giữ cột sống thẳng, cổ–ngực–lưng một khối thống nhất.",
+      "option_explanations": [
+        "Đúng: nhiều người, đồng thời, cổ ngực lưng một khối thẳng theo phần Vận chuyển bài 10.",
+        "Sai: lên cáng phải đồng thời, lên từng đoạn đầu xuống chân làm xoắn, gập cột sống.",
+        "Sai: đầu nghiêng nhẹ phá vỡ thẳng hàng cổ, ngực, lưng một khối khi vận chuyển.",
+        "Sai: ngực, lưng gập nhẹ theo cáng phá vỡ khối thẳng cổ, ngực, lưng thống nhất."
+      ]
+    },
+    {
+      "id": "BY609-059",
+      "type": "vignette",
+      "topic": "Sơ cứu, bất động và hồi sức",
+      "subtopic": "Bất động cột sống lưng, thắt lưng",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Xử trí chấn thương cột sống lưng, thắt lưng, Sơ cứu",
+      "text": "Nam 48 tuổi nghi gãy cột sống thắt lưng, được đặt nằm trên ván cứng. Cách cố định đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Đai qua đầu, ngực, bụng, gối, cổ chân; chèn hõm thắt lưng giữ cong sinh lý cột sống",
+        "Đai qua đầu, ngực, khung chậu, gối, cổ chân; chèn túi cát hai bên cổ gáy bệnh nhân",
+        "Đai qua đầu, ngực, khung chậu, đùi, cổ chân; chèn hõm thắt lưng giữ cong sinh lý",
+        "Đai qua đầu, ngực, khung chậu, gối, cổ chân; chèn hõm thắt lưng giữ cong sinh lý"
+      ],
+      "correct": 3,
+      "explanation": "Barem 10 phần Sơ cứu lưng, thắt lưng: nằm ván cứng, đai qua đầu, ngực, khung chậu, gối, cổ chân; bao cát nhỏ hoặc khăn chèn hõm thắt lưng giữ cong sinh lý.",
+      "option_explanations": [
+        "Sai: đai qua bụng thay mất đai qua khung chậu trong năm vị trí cố định theo bài 10.",
+        "Sai: túi cát hai bên cổ gáy thuộc bất động cổ; lưng, thắt lưng cần chèn hõm thắt lưng.",
+        "Sai: đai qua đùi thay mất đai qua gối trong năm vị trí cố định theo bài 10.",
+        "Đúng: đủ năm vị trí đai và chèn hõm thắt lưng giữ cong sinh lý theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-060",
+      "type": "vignette",
+      "topic": "Sơ cứu, bất động và hồi sức",
+      "subtopic": "Sơ cứu chấn thương cột sống lưng, thắt lưng",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Xử trí chấn thương cột sống lưng, thắt lưng, Sơ cứu",
+      "text": "Nữ 33 tuổi gãy cột sống lưng có liệt, đau nhiều, huyết áp chưa ổn định, nghi tổn thương phối hợp. Bộ xử trí sơ cứu đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Giảm đau, kiểm soát tuần hoàn tưới máu tủy, khám Frankel, ASIA, chức năng thần kinh, sonde niệu đạo, chuyển khi ổn định",
+        "Giảm đau, kiểm soát tuần hoàn tưới máu tủy, tìm phối hợp ngực, bụng, chi, sọ não, sonde niệu đạo, chuyển khi ổn định",
+        "Giảm đau, kiểm soát tuần hoàn tưới máu tủy, tìm phối hợp ngực, bụng, chi, sọ não, sonde niệu đạo, chuyển chuyên khoa ngay",
+        "Giảm đau, kiểm soát tuần hoàn tưới máu tủy, tìm phối hợp ngực, bụng, chi, sọ não, sonde dạ dày, chuyển khi sinh tồn ổn định"
+      ],
+      "correct": 1,
+      "explanation": "Barem 10 phần Sơ cứu lưng, thắt lưng: giảm đau; hồi sức kiểm soát tuần hoàn đảm bảo tưới máu tủy; tìm tổn thương phối hợp ngực, bụng, chi, sọ não; sonde niệu đạo; chuyển chuyên khoa khi sinh tồn ổn định.",
+      "option_explanations": [
+        "Sai: khám Frankel, ASIA thay mất tìm tổn thương phối hợp ngực, bụng, chi, sọ não.",
+        "Đúng: đủ giảm đau, tuần hoàn tưới máu tủy, tìm phối hợp, sonde niệu đạo, chuyển khi ổn định.",
+        "Sai: chuyển chuyên khoa khi sinh tồn ổn định, chuyển ngay lúc chưa ổn định trái sơ cứu bài 10.",
+        "Sai: sonde dạ dày thay mất sonde niệu đạo trong bộ sơ cứu lưng, thắt lưng bài 10."
+      ]
+    },
+    {
+      "id": "BY609-061",
+      "type": "vignette",
+      "topic": "Tổn thương thứ phát và corticosteroid",
+      "subtopic": "Định nghĩa tổn thương thứ phát",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Điều trị phòng tổn thương thứ phát",
+      "text": "Một bệnh nhân chấn thương cột sống cổ, lúc nhập viện còn cử động được hai chân yếu, vài giờ sau yếu tăng dần dù không có thêm va chạm. Theo giáo trình bài 10, tổn thương thứ phát được hiểu là gì?",
+      "options": [
+        "Tổn thương neuron và tổ chức thần kinh đệm tiếp nối",
+        "Tổn thương mạch máu tủy và dịch não tủy quanh tủy sống",
+        "Tổn thương tế bào Schwann và màng cứng quanh tủy sống",
+        "Tổn thương tế bào sừng trước và bao myelin quanh sợi trục"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10, mục Điều trị phòng tổn thương thứ phát: tổn thương thứ phát là thương tổn neuron và tổ chức thần kinh đệm như kết quả của tổn thương nguyên phát.",
+      "option_explanations": [
+        "Đúng: đúng định nghĩa bài 10 — neuron và thần kinh đệm tổn thương tiếp nối sau tổn thương nguyên phát.",
+        "Sai: mạch máu/dịch não tủy không phải cặp cấu trúc trong định nghĩa bài 10.",
+        "Sai: tế bào Schwann thuộc thần kinh ngoại vi, màng cứng không thuộc định nghĩa này.",
+        "Sai: sừng trước/bao myelin không phải định nghĩa tổn thương thứ phát của bài 10."
+      ]
+    },
+    {
+      "id": "BY609-062",
+      "type": "vignette",
+      "topic": "Tổn thương thứ phát và corticosteroid",
+      "subtopic": "Chỉ định methylprednisolone",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Corticosteroids",
+      "text": "Một bệnh nhân tổn thương tủy không xuyên thấu đến viện sau chấn thương 4 giờ, liệt không hoàn toàn, huyết động đã ổn định. Theo giáo trình bài 10, xử trí corticosteroid nào phù hợp?",
+      "options": [
+        "Bắt đầu methylprednisolone liều thấp ngay ở giờ thứ 4",
+        "Bắt đầu methylprednisolone liều cao sau giờ thứ 8",
+        "Bắt đầu methylprednisolone liều cao ngay ở giờ thứ 4",
+        "Bắt đầu methylprednisolone liều thấp sau giờ thứ 8"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10, mục Corticosteroids: methylprednisolone liều cao chỉ định cho tổn thương tủy không xuyên thấu trong 8 giờ đầu; ca này ở giờ thứ 4 nên còn trong cửa sổ. [CỜ: barem khác y văn/thực hành hiện đại về corticosteroid liều cao trong chấn thương tủy — key giữ theo barem để thi, áp dụng lâm sàng cần đối chiếu guideline hiện hành.]",
+      "option_explanations": [
+        "Sai: bài 10 ghi liều cao, không phải liều thấp.",
+        "Sai: sau 8 giờ methylprednisolone không hiệu quả theo bài 10.",
+        "Đúng: liều cao và trong 8 giờ đầu, đúng chỉ định bài 10 cho tổn thương không xuyên thấu.",
+        "Sai: vừa sai liều của bài 10, vừa qua cửa sổ 8 giờ đầu."
+      ]
+    },
+    {
+      "id": "BY609-063",
+      "type": "calc",
+      "topic": "Tổn thương thứ phát và corticosteroid",
+      "subtopic": "Tính liều methylprednisolone",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem 10 — Corticosteroids, kỹ thuật tiêm",
+      "text": "Một bệnh nhân 70 kg tổn thương tủy không xuyên thấu được bắt đầu methylprednisolone ở giờ thứ 2 sau chấn thương. Theo giáo trình bài 10, liều nạp và liều duy trì nào đúng?",
+      "options": [
+        "Nạp 2.100 mg trong 15 phút; duy trì 378 mg/giờ sau 45 phút",
+        "Nạp 378 mg trong 15 phút; duy trì 378 mg/giờ sau 45 phút",
+        "Nạp 2.100 mg trong 15 phút; duy trì 2.100 mg/giờ sau 45 phút",
+        "Nạp 210 mg trong 15 phút; duy trì 37,8 mg/giờ sau 45 phút"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10, mục Corticosteroids: nạp 30 mg/kg trong 15 phút = 30 × 70 = 2.100 mg; sau 45 phút duy trì 5,4 mg/kg/giờ = 5,4 × 70 = 378 mg/giờ.",
+      "option_explanations": [
+        "Đúng: 30 × 70 = 2.100 mg nạp/15 phút và 5,4 × 70 = 378 mg/giờ duy trì sau 45 phút.",
+        "Sai: lỗi lấy liều duy trì mỗi giờ làm liều nạp.",
+        "Sai: lỗi lấy liều nạp làm liều duy trì mỗi giờ.",
+        "Sai: lỗi lệch thập phân gấp 10 lần ở cả liều nạp và liều duy trì."
+      ]
+    },
+    {
+      "id": "BY609-064",
+      "type": "vignette",
+      "topic": "Tổn thương thứ phát và corticosteroid",
+      "subtopic": "Thời gian duy trì methylprednisolone",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Corticosteroids",
+      "text": "Một bệnh nhân tổn thương tủy không xuyên thấu nhận liều đầu methylprednisolone ở giờ thứ 5 sau chấn thương. Theo giáo trình bài 10, truyền duy trì kéo dài bao lâu?",
+      "options": [
+        "Duy trì truyền liên tục 24 giờ",
+        "Duy trì truyền liên tục 72 giờ",
+        "Duy trì truyền liên tục 12 giờ",
+        "Duy trì truyền 48 giờ rồi dừng"
+      ],
+      "correct": 3,
+      "explanation": "Bài 10, mục Corticosteroids: liều đầu trong 3 giờ đầu duy trì 24 giờ; liều đầu trong 3–8 giờ duy trì 48 giờ; sau 8 giờ không hiệu quả. Giờ thứ 5 thuộc khoảng 3–8 giờ.",
+      "option_explanations": [
+        "Sai: 24 giờ áp dụng khi liều đầu được đưa trong vòng 3 giờ, không phải giờ thứ 5.",
+        "Sai: 72 giờ vượt mốc duy trì dài nhất 48 giờ của bài 10.",
+        "Sai: 12 giờ không phải mốc duy trì nào của bài 10.",
+        "Đúng: liều đầu ở giờ thứ 5 thuộc khoảng 3–8 giờ nên duy trì 48 giờ."
+      ]
+    },
+    {
+      "id": "BY609-065",
+      "type": "vignette",
+      "topic": "Tổn thương thứ phát và corticosteroid",
+      "subtopic": "Kiểm soát huyết động",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Kiểm soát huyết động",
+      "text": "Một bệnh nhân chấn thương cột sống có tổn thương tủy, mất máu kèm giãn mạch do rối loạn thần kinh thực vật, huyết áp động mạch đang 92 mmHg. Theo giáo trình bài 10, mục tiêu huyết áp động mạch cần duy trì là bao nhiêu?",
+      "options": [
+        "65–85 mmHg",
+        "85–105 mmHg",
+        "110–140 mmHg",
+        "145–165 mmHg"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10, mục Kiểm soát huyết động: do mất máu và rối loạn thần kinh thực vật gây giãn mạch, duy trì huyết áp động mạch 110–140 mmHg để tưới máu tủy tốt (barem không ghi rõ tâm thu hay trung bình, giữ nguyên văn).",
+      "option_explanations": [
+        "Sai: 65–85 mmHg thấp hơn khoảng barem bài 10 §5 yêu cầu duy trì.",
+        "Sai: 85–105 mmHg vẫn dưới khoảng 110–140 mmHg của barem.",
+        "Đúng: barem bài 10 §5 ghi nguyên văn “huyết áp động mạch 110–140 mmHg” (không nói rõ tâm thu hay trung bình — giữ nguyên văn như barem).",
+        "Sai: 145–165 mmHg cao hơn khoảng barem yêu cầu."
+      ]
+    },
+    {
+      "id": "BY609-066",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Chỉ định Magnus",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §7.2.1",
+      "text": "Một bệnh nhân gãy cột sống thắt lưng vững, không liệt tủy, được chọn điều trị cơ năng tập luyện theo tuần. Theo slide bài 09, phương pháp nào được chỉ định cho trường hợp này?",
+      "options": [
+        "Nắn chỉnh, bất động bột Boehler/Watson–Jones",
+        "Tập luyện cơ năng theo tuần kiểu Magnus",
+        "Bất động nẹp lưng–thắt lưng, hạn chế vận động",
+        "Phẫu thuật kết xương, giải ép tủy sống lưng"
+      ],
+      "correct": 1,
+      "explanation": "Bài 09 §7.2.1: gãy cột sống lưng/thắt lưng vững, không liệt tủy dùng phương pháp cơ năng của Magnus (hoặc nắn chỉnh bất động bột).",
+      "option_explanations": [
+        "Sai: Boehler/Watson–Jones là nắn chỉnh bất động bột, không phải tập cơ năng theo tuần.",
+        "Đúng: Magnus là phương pháp cơ năng cho gãy lưng/thắt lưng vững, không liệt (§7.2.1 bài 09).",
+        "Sai: nẹp lưng–thắt lưng là bất động bảo tồn, không phải chương trình tập cơ năng theo tuần.",
+        "Sai: phẫu thuật dành cho gãy không vững có liệt tủy theo §7.2.2 bài 09."
+      ]
+    },
+    {
+      "id": "BY609-067",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Magnus tuần 2–3",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 09 §7.2.1",
+      "text": "Một bệnh nhân gãy cột sống thắt lưng vững, không liệt tủy, đang điều trị Magnus và bước sang tuần thứ 2–3. Theo slide bài 09, hoạt động nào thuộc giai đoạn này?",
+      "options": [
+        "Tự nghiêng người, tập ngồi dậy",
+        "Tập đứng, tập đi, các động tác",
+        "Nằm nghiêng, xoa bóp cơ lưng",
+        "Nằm ngửa, cử động chân tay nhẹ nhàng"
+      ],
+      "correct": 2,
+      "explanation": "Bài 09 §7.2.1, kỹ thuật Magnus: tuần đầu nằm ngửa cử động nhẹ; tuần 2–3 nằm nghiêng, xoa bóp cơ; tuần 4–5 tự nghiêng, tập ngồi; tuần 6 đứng/đi.",
+      "option_explanations": [
+        "Sai: tự nghiêng và tập ngồi thuộc tuần 4–5.",
+        "Sai: tập đứng, tập đi thuộc tuần thứ 6.",
+        "Đúng: tuần 2–3 cho nằm nghiêng và xoa bóp cơ.",
+        "Sai: nằm ngửa cử động nhẹ là tuần đầu của Magnus."
+      ]
+    },
+    {
+      "id": "BY609-068",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Magnus tuần 6",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 09 §7.2.1",
+      "text": "Một bệnh nhân gãy cột sống lưng vững, không liệt tủy, điều trị Magnus tiến triển tốt và đã đến tuần thứ 6. Theo slide bài 09, bệnh nhân được tập gì ở giai đoạn này?",
+      "options": [
+        "Tập đứng, tập đi, các động tác",
+        "Nằm ngửa, cử động chân tay nhẹ nhàng",
+        "Nằm nghiêng, xoa bóp cơ lưng",
+        "Tự nghiêng người, tập ngồi dậy"
+      ],
+      "correct": 0,
+      "explanation": "Bài 09 §7.2.1, kỹ thuật Magnus: tuần thứ 6 tập đứng, tập đi, các động tác, sau các giai đoạn nằm ngửa, nằm nghiêng và tập ngồi.",
+      "option_explanations": [
+        "Đúng: tuần 6 tập đứng, tập đi và các động tác.",
+        "Sai: nằm ngửa cử động nhẹ là tuần đầu.",
+        "Sai: nằm nghiêng, xoa bóp cơ là tuần 2–3.",
+        "Sai: tự nghiêng, tập ngồi là tuần 4–5."
+      ]
+    },
+    {
+      "id": "BY609-069",
+      "type": "concept",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Boehler/Watson–Jones",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem 09 §7.2.1",
+      "text": "Theo slide bài 09, với gãy cột sống lưng/thắt lưng vững, không liệt tủy, phương pháp nắn chỉnh rồi bất động bằng bột mang tên nào?",
+      "options": [
+        "Phương pháp cơ năng Magnus",
+        "Khung Halo kéo cột sống cổ",
+        "Ghép xương Albe, kết xương Novak",
+        "Boehler, Watson–Jones bất động bột"
+      ],
+      "correct": 3,
+      "explanation": "Bài 09 §7.2.1: bên cạnh Magnus, phương pháp nắn chỉnh bất động bột là Boehler, Watson–Jones cho gãy vững không liệt tủy.",
+      "option_explanations": [
+        "Sai: Magnus là phương pháp cơ năng tập luyện, không phải nắn chỉnh bất động bột.",
+        "Sai: khung Halo là kéo cột sống cổ mất vững theo bài 10.",
+        "Sai: Albe/Novak là làm cứng ngoài khớp trong phẫu thuật gãy không vững có liệt (§7.2.2).",
+        "Đúng: Boehler, Watson–Jones là phương pháp nắn chỉnh bất động bột ở §7.2.1 bài 09."
+      ]
+    },
+    {
+      "id": "BY609-070",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Nẹp cổ 8 tuần",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Cổ, điều trị bảo tồn",
+      "text": "Một bệnh nhân tổn thương cột sống cổ nhỏ, không gây mất vững cột sống, không chèn ép tủy. Theo giáo trình bài 10, điều trị bảo tồn bằng nẹp cổ kéo dài bao lâu?",
+      "options": [
+        "Nẹp cổ liên tục trong 4 tuần",
+        "Nẹp cổ liên tục trong 6 tuần",
+        "Nẹp cổ liên tục trong 8 tuần",
+        "Nẹp cổ liên tục trong 10 tuần"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống cổ — điều trị bảo tồn: tổn thương nhỏ không mất vững điều trị bằng nẹp cổ trong vòng 8 tuần.",
+      "option_explanations": [
+        "Sai: ngắn hơn thời gian nẹp cổ của bài 10.",
+        "Sai: ngắn hơn thời gian nẹp cổ của bài 10.",
+        "Đúng: nẹp cổ trong vòng 8 tuần cho tổn thương nhỏ không mất vững.",
+        "Sai: dài hơn thời gian nẹp cổ của bài 10."
+      ]
+    },
+    {
+      "id": "BY609-071",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Khung Halo 12 tuần",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Cổ, điều trị bảo tồn",
+      "text": "Một bệnh nhân gãy cột sống cổ mất vững được chọn điều trị bảo tồn bằng kéo theo giáo trình bài 10. Khung Halo được sử dụng trong thời gian bao lâu?",
+      "options": [
+        "Kéo khung Halo trong 9 tuần",
+        "Kéo khung Halo trong 12 tuần",
+        "Kéo khung Halo trong 15 tuần",
+        "Kéo khung Halo trong 18 tuần"
+      ],
+      "correct": 1,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống cổ — điều trị bảo tồn: khung Halo sử dụng cho gãy mất vững, kéo trong vòng 12 tuần.",
+      "option_explanations": [
+        "Sai: ngắn hơn mốc kéo khung Halo của bài 10.",
+        "Đúng: khung Halo cho gãy cổ mất vững kéo trong vòng 12 tuần.",
+        "Sai: dài hơn mốc kéo khung Halo của bài 10.",
+        "Sai: dài hơn mốc kéo khung Halo của bài 10."
+      ]
+    },
+    {
+      "id": "BY609-072",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Gãy flexion lưng–thắt lưng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Lưng–thắt lưng, điều trị bảo tồn",
+      "text": "Một bệnh nhân gãy cột sống lưng–thắt lưng kiểu gập về phía trước (flexion), chức năng thần kinh của tủy không bị ảnh hưởng. Theo giáo trình bài 10, hướng điều trị nào phù hợp?",
+      "options": [
+        "Bảo tồn bằng nẹp/bột lưng–thắt lưng",
+        "Mổ mở cung sau, nẹp vít cố định lưng",
+        "Tạo hình đốt sống, bơm xi măng qua kim",
+        "Kéo giãn cột sống lưng, bất động ván cứng"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống lưng–thắt lưng — điều trị bảo tồn: hầu hết gãy flexion điều trị bảo tồn nếu chức năng thần kinh tủy không bị ảnh hưởng.",
+      "option_explanations": [
+        "Đúng: gãy flexion, thần kinh tủy không ảnh hưởng thì điều trị bảo tồn bằng nẹp/bột.",
+        "Sai: mổ mở cung sau dành cho chỉ định như thần kinh tiến triển do chèn ép hoặc mất vững nhiều.",
+        "Sai: tạo hình đốt sống là thủ thuật cho gãy nén loãng xương/u cột sống theo bài 10.",
+        "Sai: kéo giãn/bất động ván cứng không phải hướng bảo tồn gãy flexion của bài 10."
+      ]
+    },
+    {
+      "id": "BY609-073",
+      "type": "vignette",
+      "topic": "Điều trị bảo tồn",
+      "subtopic": "Nẹp/bột lưng–thắt lưng 6–12 tuần",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Lưng–thắt lưng, điều trị bảo tồn",
+      "text": "Một bệnh nhân gãy cột sống lưng–thắt lưng được điều trị bảo tồn bằng nẹp bất động hoặc bó bột. Theo giáo trình bài 10, thời gian bất động là bao lâu tùy mức độ mất vững?",
+      "options": [
+        "1–5 tuần",
+        "6–12 tuần",
+        "13–18 tuần",
+        "19–24 tuần"
+      ],
+      "correct": 1,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống lưng–thắt lưng — điều trị bảo tồn: nẹp bất động lưng–thắt lưng hoặc bó bột để từ 6–12 tuần tùy mức độ mất vững.",
+      "option_explanations": [
+        "Sai: 1–5 tuần ngắn hơn thời gian bất động barem bài 10 §6.1 quy định.",
+        "Đúng: barem bài 10 §6.1 — bất động 6–12 tuần bằng nẹp bột/túi cát; hết thời gian này mới tập đi nạng, tập đứng, tập ngồi.",
+        "Sai: 13–18 tuần dài hơn khoảng 6–12 tuần của barem.",
+        "Sai: 19–24 tuần dài hơn nhiều so với khoảng barem quy định."
+      ]
+    },
+    {
+      "id": "BY609-074",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Mổ gãy không vững có liệt, Albe/Novak",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 §7.2.2",
+      "text": "Một bệnh nhân gãy cột sống lưng không vững, có liệt tủy. Theo slide bài 09, nhận định nào đúng về hướng điều trị và vị trí của phương pháp làm cứng ngoài khớp?",
+      "options": [
+        "Bảo tồn Magnus; Albe/Novak là lựa chọn chính",
+        "Bảo tồn Magnus; Albe/Novak ít được sử dụng",
+        "Phẫu thuật cột sống; Albe/Novak là lựa chọn chính",
+        "Phẫu thuật cột sống; Albe/Novak ít được sử dụng"
+      ],
+      "correct": 3,
+      "explanation": "Bài 09 §7.2.2: gãy không vững, có liệt tủy thì phẫu thuật; phương pháp làm cứng ngoài khớp ghép xương Albe, kết xương Novak ít dùng.",
+      "option_explanations": [
+        "Sai: Magnus dành cho gãy vững không liệt (§7.2.1), và Albe/Novak được ghi là ít dùng.",
+        "Sai: Magnus không áp dụng cho gãy không vững có liệt tủy ở §7.2.2.",
+        "Sai: hướng phẫu thuật đúng, nhưng Albe/Novak không phải lựa chọn chính.",
+        "Đúng: gãy không vững có liệt tủy thuộc §7.2.2 phẫu thuật, Albe/Novak ít dùng."
+      ]
+    },
+    {
+      "id": "BY609-075",
+      "type": "concept",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Kết xương bên trong, mở mảnh bên, cắt cung sau",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem 09 §7.2.2",
+      "text": "Theo slide bài 09, ngoài làm cứng ngoài khớp ít dùng, phẫu thuật cho gãy cột sống không vững có liệt tủy gồm những thủ thuật nào?",
+      "options": [
+        "Kết xương bên trong, mở mảnh bên, ghép xương Albe",
+        "Kết xương bên trong, mở mảnh bên, cắt cung sau toàn bộ",
+        "Kết xương Novak, mở mảnh bên, cắt cung sau toàn bộ",
+        "Kết xương bên trong, bơm xi măng đốt, cắt cung sau toàn bộ"
+      ],
+      "correct": 1,
+      "explanation": "Bài 09 §7.2.2: phẫu thuật kết xương bên trong, mở mảnh bên, cắt cung sau toàn bộ; Albe/Novak là làm cứng ngoài khớp ít dùng.",
+      "option_explanations": [
+        "Sai: ghép xương Albe thuộc làm cứng ngoài khớp ít dùng, không thuộc bộ ba này.",
+        "Đúng: đúng bộ ba thủ thuật nguyên văn §7.2.2 bài 09.",
+        "Sai: kết xương Novak thuộc làm cứng ngoài khớp ít dùng, thay cho kết xương bên trong.",
+        "Sai: bơm xi măng là tạo hình đốt sống theo bài 10, không có trong §7.2.2 bài 09."
+      ]
+    },
+    {
+      "id": "BY609-076",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Mổ sớm giải ép cố định",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem 10 — Chiến lược điều trị cấp cứu",
+      "text": "Một bệnh nhân chấn thương cột sống có mảnh xương và dị vật chèn ép tủy, cột sống mất vững, đang được hồi sức ổn định. Theo giáo trình bài 10, chiến lược phẫu thuật cấp cứu nào phù hợp?",
+      "options": [
+        "Mổ sớm giải ép tủy, không cố định xương vững chắc",
+        "Mổ muộn giải ép tủy, lấy mảnh xương/dị vật, cố định",
+        "Mổ sớm giải ép tủy, lấy mảnh xương/dị vật, cố định",
+        "Mổ sớm cố định vững, không lấy mảnh xương/dị vật"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10, mục Chiến lược điều trị cấp cứu: mổ sớm để giải phóng chèn ép tủy, loại bỏ mảnh xương/dị vật gây chèn ép, cố định xương vững chắc; đường mổ có thể phía trước hoặc phía sau.",
+      "option_explanations": [
+        "Sai: giải ép mà không cố định vững thì chưa xử lý mất vững cột sống.",
+        "Sai: bài 10 chủ trương mổ sớm, không trì hoãn giải ép và cố định.",
+        "Đúng: mổ sớm giải ép, lấy mảnh xương/dị vật và cố định vững đúng chiến lược bài 10.",
+        "Sai: cố định mà không lấy mảnh xương/dị vật thì chưa giải phóng chèn ép tủy."
+      ]
+    },
+    {
+      "id": "BY609-077",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Chỉ định mổ cột sống cổ",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Cổ, điều trị phẫu thuật",
+      "text": "Một bệnh nhân chấn thương cột sống cổ được hội chẩn về điều trị phẫu thuật. Theo giáo trình bài 10, bộ chỉ định phẫu thuật cột sống cổ gồm những tình trạng nào?",
+      "options": [
+        "Chèn ép tủy, mất vững cột sống, đau cổ kéo dài",
+        "Chèn ép tủy, biến dạng gù/vẹo, đau cổ kéo dài",
+        "Mất vững cột sống, biến dạng gù/vẹo, đau cổ kéo dài",
+        "Chèn ép tủy, mất vững cột sống, biến dạng gù/vẹo"
+      ],
+      "correct": 3,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống cổ — điều trị phẫu thuật: chỉ định là chèn ép tủy, cột sống mất vững, biến dạng (gù, vẹo).",
+      "option_explanations": [
+        "Sai: đau cổ kéo dài không thuộc bộ chỉ định mổ cổ của bài 10.",
+        "Sai: đau cổ kéo dài không thuộc bộ chỉ định mổ cổ của bài 10.",
+        "Sai: đau cổ kéo dài không thuộc bộ chỉ định mổ cổ của bài 10.",
+        "Đúng: đúng bộ ba chỉ định mổ cổ của bài 10."
+      ]
+    },
+    {
+      "id": "BY609-078",
+      "type": "concept",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Phương tiện và mục đích mổ cổ",
+      "bloom": "Understand",
+      "difficulty": 2,
+      "source": "Barem 10 — Cổ, điều trị phẫu thuật",
+      "text": "Theo giáo trình bài 10, phẫu thuật cột sống cổ dùng phương tiện nào và đạt những mục đích gì tại ổ gãy?",
+      "options": [
+        "Ghép xương Albe nối mảnh gãy, tạo hình đốt, giải ép, xử lý đĩa",
+        "Nẹp/vít/chỉ thép nối mảnh gãy, tạo hình đốt, giải ép, xử lý đĩa",
+        "Khung Halo nối mảnh gãy, tạo hình đốt, giải ép, xử lý đĩa đệm",
+        "Nẹp/vít/chỉ thép nối mảnh gãy, bơm xi măng, giải ép, xử lý đĩa"
+      ],
+      "correct": 1,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống cổ — điều trị phẫu thuật: nẹp, vít, chỉ thép kết nối mảnh gãy và giữ cố định; phẫu thuật tạo hình đốt sống, giải phóng chèn ép tủy, loại bỏ tổn thương đĩa đệm.",
+      "option_explanations": [
+        "Sai: ghép xương Albe là làm cứng ngoài khớp ít dùng theo bài 09, không phải mô tả mổ cổ bài 10.",
+        "Đúng: đúng phương tiện và mục đích mổ cổ nguyên văn bài 10.",
+        "Sai: khung Halo là bảo tồn kéo gãy cổ mất vững, không phải phương tiện mổ cổ.",
+        "Sai: bơm xi măng là tạo hình đốt sống xâm lấn tối thiểu, không nằm trong mô tả mổ cổ này."
+      ]
+    },
+    {
+      "id": "BY609-079",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Vỡ nhiều mảnh mất vững lưng–thắt lưng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Lưng–thắt lưng, phẫu thuật",
+      "text": "Một bệnh nhân gãy cột sống lưng–thắt lưng, đốt sống vỡ thành nhiều mảnh gây mất vững cột sống. Theo giáo trình bài 10, hướng điều trị nào được đặt ra?",
+      "options": [
+        "Phẫu thuật cột sống lưng–thắt lưng",
+        "Điều trị bảo tồn bằng nẹp/bột 6–12 tuần",
+        "Nẹp cổ bảo tồn cột sống cổ trong 8 tuần",
+        "Phương pháp cơ năng Magnus tập theo tuần"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống lưng–thắt lưng — phẫu thuật: chỉ định gồm đốt sống vỡ thành nhiều mảnh gây mất vững cột sống.",
+      "option_explanations": [
+        "Đúng: vỡ nhiều mảnh gây mất vững là một chỉ định phẫu thuật lưng–thắt lưng của bài 10.",
+        "Sai: nẹp/bột bảo tồn dành cho gãy flexion thần kinh tủy không ảnh hưởng.",
+        "Sai: nẹp cổ dành cho tổn thương cổ nhỏ không mất vững.",
+        "Sai: Magnus dành cho gãy lưng/thắt lưng vững không liệt theo bài 09."
+      ]
+    },
+    {
+      "id": "BY609-080",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Thần kinh tiến triển do chèn ép",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Lưng–thắt lưng, phẫu thuật",
+      "text": "Một bệnh nhân gãy cột sống lưng–thắt lưng có rối loạn thần kinh tiến triển, hình ảnh cho thấy mảnh vỡ và đĩa đệm kẹt gây chèn ép tủy. Theo giáo trình bài 10, xử trí nào phù hợp?",
+      "options": [
+        "Mổ cố định vững cột sống, không giải phóng chèn ép",
+        "Mổ trì hoãn giải ép sau khi thần kinh ổn định hẳn",
+        "Mổ giải phóng chèn ép tủy ngay trong đợt cấp",
+        "Bảo tồn nẹp/bột, theo dõi thần kinh tiến triển"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10, mục Xử trí chấn thương cột sống lưng–thắt lưng — phẫu thuật: chỉ định khi rối loạn thần kinh tiến triển do chèn ép tủy (mảnh vỡ, đĩa đệm kẹt) với bằng chứng chèn ép trên chẩn đoán hình ảnh.",
+      "option_explanations": [
+        "Sai: cố định mà không giải ép thì chưa xử lý nguyên nhân thần kinh tiến triển.",
+        "Sai: thần kinh tiến triển kèm bằng chứng chèn ép là chỉ định mổ, không chờ ổn định.",
+        "Đúng: đúng chỉ định phẫu thuật giải phóng chèn ép tủy của bài 10.",
+        "Sai: bảo tồn nẹp/bột không giải quyết chèn ép gây thần kinh tiến triển."
+      ]
+    },
+    {
+      "id": "BY609-081",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Ngưỡng mất vững lưng–thắt lưng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Phẫu thuật lưng–thắt lưng, chỉ định",
+      "text": "Nam 34 tuổi ngã từ độ cao, gãy đốt sống thắt lưng, hình ảnh cho thấy chiều cao thân đốt giảm 60% và gập góc (gù) 35%, cột sống mất vững nhiều. Theo giáo trình bài 10, hướng xử trí phù hợp nhất là gì?",
+      "options": [
+        "Điều trị bảo tồn bằng nẹp lưng–thắt lưng 6–12 tuần",
+        "Phẫu thuật cố định cột sống lưng–thắt lưng bị gãy",
+        "Tập cơ năng Magnus theo lộ trình từng tuần tại giường",
+        "Tạo hình đốt sống bằng bơm xi măng qua kim nhỏ"
+      ],
+      "correct": 1,
+      "explanation": "Bài 10, mục phẫu thuật lưng–thắt lưng: mất vững nhiều gây giảm chiều cao đốt sống thường trên 50% hoặc gập góc (gù) trên 30% (đơn vị % nguyên văn của barem) là chỉ định phẫu thuật; ca này vượt cả hai ngưỡng.",
+      "option_explanations": [
+        "Sai: nẹp/bột 6–12 tuần là điều trị bảo tồn cho gãy vững hơn, không đạt ngưỡng mất vững này.",
+        "Đúng: giảm chiều cao trên 50% và gù trên 30% là chỉ định mổ theo bài 10.",
+        "Sai: Magnus dành cho gãy lưng/thắt lưng vững, không liệt (bài 09 §7.2.1).",
+        "Sai: bơm xi măng dành cho gãy nén loãng xương/u cột sống, không phải mất vững nhiều do chấn thương này."
+      ]
+    },
+    {
+      "id": "BY609-082",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Phức hợp dây chằng phía sau",
+      "bloom": "Apply",
+      "difficulty": 3,
+      "source": "Barem 10 — Phẫu thuật lưng–thắt lưng, chỉ định",
+      "text": "Nữ 41 tuổi chấn thương cột sống thắt lưng, thân đốt chỉ lún nhẹ và thần kinh còn nguyên, nhưng MRI cho thấy tổn thương dây chằng vàng, dây chằng liên gai, dây chằng trên gai và dây chằng diện khớp. Theo giáo trình bài 10, nhận định xử trí đúng là gì?",
+      "options": [
+        "Nẹp lưng–thắt lưng 6–12 tuần, theo dõi thần kinh",
+        "Tập cơ năng Magnus từng tuần, theo dõi thần kinh",
+        "Phẫu thuật cố định cột sống thắt lưng bị mất vững",
+        "Theo dõi MRI định kỳ, chưa cố định cột sống lưng"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10, chỉ định mổ lưng–thắt lưng gồm tổn thương phức hợp dây chằng phía sau giúp ổn định cột sống (dây chằng vàng, liên gai, trên gai, diện khớp), kể cả khi thân đốt lún ít và thần kinh còn nguyên.",
+      "option_explanations": [
+        "Sai: nẹp lưng–thắt lưng 6–12 tuần là bảo tồn cho gãy vững hơn, không xử trí mất vững do phức hợp dây chằng sau.",
+        "Sai: Magnus dành cho gãy lưng/thắt lưng vững, không liệt (bài 09 §7.2.1), không phải tổn thương dây chằng sau gây mất vững.",
+        "Đúng: tổn thương phức hợp dây chằng phía sau là một chỉ định phẫu thuật riêng theo bài 10.",
+        "Sai: chỉ theo dõi hình ảnh để lại cột sống mất vững, không thay cố định phẫu thuật theo chỉ định này."
+      ]
+    },
+    {
+      "id": "BY609-083",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Mở cung sau và nẹp vít",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Phẫu thuật lưng–thắt lưng, phương pháp",
+      "text": "Nam 28 tuổi gãy vỡ nhiều mảnh đốt sống thắt lưng, mảnh vỡ chèn ép ống sống và yếu hai chân tiến triển dần. Theo giáo trình bài 10, phương pháp phẫu thuật phù hợp nhất là gì?",
+      "options": [
+        "Mở cung sau giải ép, nẹp vít trên/dưới đốt gãy",
+        "Mở cung sau giải ép, không đặt nẹp vít cố định",
+        "Đặt nẹp vít trên/dưới đốt gãy, không mở cung sau",
+        "Ghép xương tăng cứng vùng gãy, không mở cung sau"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10, phương pháp mổ lưng–thắt lưng: giải phóng chèn ép ống tủy bằng mở cung sau (laminectomy) và cố định bằng nẹp vít trên và dưới đốt gãy, có thể ghép xương tăng độ cứng.",
+      "option_explanations": [
+        "Đúng: đủ hai phần giải ép bằng mở cung sau và cố định nẹp vít trên–dưới đốt gãy, ghép xương khi cần.",
+        "Sai: giải ép đơn độc bỏ qua cố định cột sống mất vững do vỡ nhiều mảnh.",
+        "Sai: cố định đơn độc bỏ qua giải phóng mảnh vỡ đang chèn ép ống sống gây yếu tiến triển.",
+        "Sai: ghép xương chỉ tăng độ cứng khi kết hợp xương, không thay mở cung sau giải ép."
+      ]
+    },
+    {
+      "id": "BY609-084",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Vertebroplasty",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Tạo hình đốt sống và vùng gù",
+      "text": "Nữ 76 tuổi loãng xương, gãy nén một thân đốt sống gây đau nhiều, được chọn thủ thuật xâm lấn tối thiểu đưa kim vào thân đốt và bơm xi măng trực tiếp, không đặt bóng trước. Thủ thuật này là gì?",
+      "options": [
+        "Kyphoplasty — tạo hình vùng gù bằng bóng thổi căng",
+        "Laminectomy — mở cung sau để giải ép ống tủy sống",
+        "Khung Halo — kéo cố định cột sống cổ mất vững",
+        "Vertebroplasty — bơm xi măng qua kim vào thân đốt"
+      ],
+      "correct": 3,
+      "explanation": "Bài 10: tạo hình đốt sống (vertebroplasty) bơm xi măng qua kim vào thân đốt để giảm đau và tăng cường đốt sống, dùng cho gãy nén ở loãng xương và u cột sống.",
+      "option_explanations": [
+        "Sai: kyphoplasty phải đưa bóng thổi căng mở rộng đốt nén trước khi bơm xi măng.",
+        "Sai: mở cung sau là giải ép ống tủy trong mổ lưng–thắt lưng, không bơm xi măng.",
+        "Sai: khung Halo dành cho gãy cổ mất vững, không liên quan gãy nén loãng xương.",
+        "Đúng: bơm xi măng qua kim không qua bước bóng là vertebroplasty theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-085",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Kyphoplasty",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Tạo hình đốt sống và vùng gù",
+      "text": "Nam 72 tuổi u cột sống gây gãy nén thân đốt, ê-kíp dự định đưa bóng vào thân đốt, thổi căng để mở rộng đốt bị nén, rồi mới bơm xi măng. Thủ thuật được mô tả là gì?",
+      "options": [
+        "Vertebroplasty — bóng mở rộng đốt nén, rồi bơm xi măng",
+        "Vertebroplasty — bơm xi măng trực tiếp, không đặt bóng",
+        "Kyphoplasty — bóng mở rộng đốt nén, rồi bơm xi măng",
+        "Kyphoplasty — bơm xi măng trực tiếp, không đặt bóng"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10: ở tạo hình vùng gù (kyphoplasty), bóng được đưa vào trước và thổi căng để mở rộng đốt sống bị nén ép trước khi bơm xi măng; chỉ định gồm gãy nén loãng xương và u cột sống.",
+      "option_explanations": [
+        "Sai: vertebroplasty bơm xi măng qua kim mà không có bước bóng mở rộng trước.",
+        "Sai: mô tả kỹ thuật đúng của vertebroplasty, nhưng ca này có bước bóng trước bơm xi măng.",
+        "Đúng: bóng thổi căng mở rộng đốt nén rồi bơm xi măng là kyphoplasty theo bài 10.",
+        "Sai: kyphoplasty bắt buộc có bóng mở rộng đốt nén trước, không bơm xi măng trực tiếp."
+      ]
+    },
+    {
+      "id": "BY609-086",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Biến chứng rò xi măng",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Biến chứng tạo hình đốt sống",
+      "text": "Sau tạo hình đốt sống, hình ảnh kiểm tra cho thấy xi măng thoát ra ngoài thân đốt vào mô mềm xung quanh và một phần vào tĩnh mạch quanh đốt sống. Cặp hậu quả tương ứng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Rò mô mềm gây đau rễ; vào tĩnh mạch gây tắc mạch",
+        "Rò mô mềm gây hoại tử; vào tĩnh mạch gây đau rễ",
+        "Rò mô mềm gây tắc mạch; vào tĩnh mạch gây hoại tử",
+        "Rò mô mềm gây hoại tử; vào tĩnh mạch gây tắc mạch"
+      ],
+      "correct": 3,
+      "explanation": "Bài 10, biến chứng tạo hình: xi măng rò ra mô mềm xung quanh gây hoại tử, đi vào tĩnh mạch quanh đốt sống gây tắc mạch; rò vào lỗ ra của rễ thần kinh mới gây đau rễ.",
+      "option_explanations": [
+        "Sai: đau rễ do xi măng rò vào lỗ ra của rễ, không phải rò mô mềm xung quanh.",
+        "Sai: xi măng vào tĩnh mạch gây tắc mạch, không gây đau rễ.",
+        "Sai: hai hậu quả bị đảo vị trí; hoại tử gắn với rò mô mềm, tắc mạch gắn với vào tĩnh mạch.",
+        "Đúng: đúng cặp vị trí rò–hậu quả theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-087",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Tắc mạch do xi măng",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 10 — Biến chứng tạo hình đốt sống",
+      "text": "Trong lúc bơm xi măng tạo hình đốt sống, bệnh nhân đột ngột khó thở nặng và rối loạn ý thức, nghi xi măng đã theo hệ tĩnh mạch đi lên. Biến chứng nguy hiểm nhất cần nghĩ tới theo giáo trình bài 10 là gì?",
+      "options": [
+        "Tắc động mạch phổi hoặc não do xi măng đi lên",
+        "Hoại tử mô mềm do xi măng rò ra quanh thân đốt",
+        "Viêm da quanh vết mổ trong quá trình liền vết mổ",
+        "Đau rễ thần kinh do xi măng rò vào lỗ ra của rễ"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10: biến chứng nguy hiểm nhất của tạo hình đốt sống là xi măng đi lên và tắc ở động mạch phổi, não; các biến chứng còn lại là hoại tử mô mềm và đau rễ.",
+      "option_explanations": [
+        "Đúng: xi măng vào tĩnh mạch đi lên tắc động mạch phổi/não là biến chứng nguy hiểm nhất theo bài 10.",
+        "Sai: hoại tử mô mềm là biến chứng tại chỗ quanh đốt, không phải nguy hiểm nhất toàn thân.",
+        "Sai: viêm da vết mổ thuộc biến chứng liền vết mổ, không liên quan xi măng theo tĩnh mạch.",
+        "Sai: đau rễ là biến chứng tại chỗ khi xi măng rò vào lỗ rễ, không giải thích khó thở và rối loạn ý thức."
+      ]
+    },
+    {
+      "id": "BY609-088",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Điều trị toàn thân §7.3",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 §7.3",
+      "text": "Bệnh nhân liệt hai chân sau chấn thương cột sống phải nằm điều trị dài ngày. Theo slide bài 09 §7.3, kế hoạch điều trị toàn thân gồm đúng bộ nào sau đây?",
+      "options": [
+        "Nuôi dưỡng; bí đái; bí ỉa; chống loét; chống huyết khối; chống tư thế xấu; PHCN",
+        "Nuôi dưỡng; bí đái; bí ỉa; chống loét; chống bội nhiễm; chống tư thế xấu; PHCN",
+        "Nuôi dưỡng; bí đái; bí ỉa; chống loét; chống bội nhiễm; chống huyết khối; PHCN",
+        "Nuôi dưỡng; bí đái; bí ỉa; chống huyết khối; chống bội nhiễm; chống tư thế xấu; PHCN"
+      ],
+      "correct": 1,
+      "explanation": "Bài 09 §7.3 điều trị toàn thân gồm đủ bảy mục: nuôi dưỡng, bí đái, bí ỉa, chống loét, chống bội nhiễm, chống tư thế xấu và PHCN.",
+      "option_explanations": [
+        "Sai: bộ này thay chống bội nhiễm của §7.3 bằng chống huyết khối, nên thiếu một mục §7.3.",
+        "Đúng: đủ cả bảy mục §7.3, gồm chống bội nhiễm và chống tư thế xấu.",
+        "Sai: bộ này thay chống tư thế xấu của §7.3 bằng chống huyết khối, nên thiếu một mục §7.3.",
+        "Sai: bộ này thay chống loét của §7.3 bằng chống huyết khối, nên thiếu một mục §7.3."
+      ]
+    },
+    {
+      "id": "BY609-089",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Ngồi dậy và vận động sớm",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Chống loét và vận động sớm",
+      "text": "Bệnh nhân chấn thương cột sống đã được phẫu thuật cố định cột sống vững chắc, sinh tồn ổn định. Theo giáo trình bài 10, bước vận động nào giúp tránh loét, biến chứng phổi và huyết khối tĩnh mạch sâu?",
+      "options": [
+        "Ngồi dậy và vận động sớm trước cố định vững chắc",
+        "Ngồi dậy và vận động muộn sau nhiều tuần nằm giường",
+        "Tập ngồi dậy và vận động sớm sau cố định vững chắc",
+        "Vận động sớm tại giường, tránh ngồi dậy sau phẫu thuật"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10: tập ngồi dậy và vận động sớm giúp tránh loét, biến chứng phổi và huyết khối tĩnh mạch sâu, những biến chứng đe dọa tính mạng; phẫu thuật cố định vững giúp bệnh nhân ngồi dậy sớm.",
+      "option_explanations": [
+        "Sai: vận động sớm chỉ thực hiện được an toàn khi cột sống đã cố định vững chắc.",
+        "Sai: chờ nhiều tuần nằm giường làm tăng nguy cơ loét, biến chứng phổi và huyết khối tĩnh mạch sâu.",
+        "Đúng: ngồi dậy và vận động sớm sau cố định vững là bước bài 10 nêu để phòng ba biến chứng này.",
+        "Sai: tránh ngồi dậy bỏ qua chính bước tập ngồi dậy mà bài 10 nhấn mạnh."
+      ]
+    },
+    {
+      "id": "BY609-090",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Trở mình xoa bóp chống loét",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Chống loét và vận động sớm",
+      "text": "Bệnh nhân liệt tứ chi nằm lâu, da vùng cùng cụt và gót chân bắt đầu đỏ do tì đè. Biện pháp chăm sóc tại giường đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Trở mình thường xuyên, kê đệm cứng vùng tì đè",
+        "Trở mình thường xuyên, xoa bóp các vùng tì đè",
+        "Giữ một tư thế lâu, kê đệm cứng vùng tì đè",
+        "Giữ một tư thế lâu, xoa bóp các vùng tì đè"
+      ],
+      "correct": 1,
+      "explanation": "Bài 10: thường xuyên trăn trở (trở mình), xoa bóp cho bệnh nhân, nhất là vùng tì đè, để hồi lưu máu và chống loét.",
+      "option_explanations": [
+        "Sai: đệm cứng tăng tì đè tại chỗ, ngược mục tiêu hồi lưu máu vùng tì đè.",
+        "Đúng: trở mình thường xuyên kèm xoa bóp vùng tì đè giúp hồi lưu máu, chống loét theo bài 10.",
+        "Sai: giữ tư thế lâu trên đệm cứng làm tì đè nặng thêm, không chống được loét.",
+        "Sai: giữ một tư thế lâu duy trì tì đè liên tục, xoa bóp đơn độc không thay trở mình."
+      ]
+    },
+    {
+      "id": "BY609-091",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Chăm sóc bàng quang",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Chăm sóc bàng quang và ruột",
+      "text": "Bệnh nhân tổn thương tủy bị bí tiểu, bàng quang căng to và nguy cơ nhiễm trùng đường tiểu. Kế hoạch chăm sóc bàng quang đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Đặt sonde tiểu; uống nhiều nước; thay sonde mỗi ngày",
+        "Đặt sonde tiểu; hạn chế nước uống; kẹp ngắt quãng",
+        "Đặt sonde tiểu; hạn chế nước uống; thay sonde mỗi ngày",
+        "Đặt sonde tiểu; uống nhiều nước; kẹp sonde ngắt quãng"
+      ],
+      "correct": 3,
+      "explanation": "Bài 10: đặt ống thông tiểu tránh bàng quang căng và suy thận; uống nhiều nước phòng nhiễm trùng bàng quang; kẹp ống thông ngắt quãng để tập phản xạ.",
+      "option_explanations": [
+        "Sai: thay sonde mỗi ngày không tập được phản xạ bàng quang như kẹp ngắt quãng.",
+        "Sai: hạn chế nước uống ngược nguyên tắc uống nhiều nước để phòng nhiễm trùng bàng quang.",
+        "Sai: vừa hạn chế nước uống, vừa bỏ kẹp ngắt quãng tập phản xạ của bài 10.",
+        "Đúng: đủ ba thành phần sonde tiểu, uống nhiều nước và kẹp ngắt quãng tập phản xạ."
+      ]
+    },
+    {
+      "id": "BY609-092",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Chăm sóc ruột",
+      "bloom": "Apply",
+      "difficulty": 1,
+      "source": "Barem 10 — Chăm sóc bàng quang và ruột",
+      "text": "Bệnh nhân liệt hai chân sau chấn thương cột sống bị táo bón nhiều ngày, bụng chướng nhẹ. Kế hoạch chăm sóc ruột đúng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Ăn rau quả chất xơ; đại tiện giờ cố định; nhuận tràng khi táo",
+        "Ăn rau quả chất xơ; đại tiện khi có cảm giác; nhuận tràng khi táo",
+        "Ăn rau quả chất xơ; đại tiện giờ cố định; chỉ uống nước khi táo",
+        "Ăn rau quả chất xơ; đại tiện khi có cảm giác; chỉ uống nước khi táo"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10: ăn nhiều rau quả có chất xơ, đại tiện theo một giờ nhất định hằng ngày; khi táo bón dùng thuốc nhuận tràng hoặc thụt tháo.",
+      "option_explanations": [
+        "Đúng: chất xơ, giờ đại tiện cố định và nhuận tràng khi táo bón đúng chăm sóc ruột bài 10.",
+        "Sai: đại tiện tùy cảm giác bỏ qua nguyên tắc một giờ cố định hằng ngày của bài 10.",
+        "Sai: khi táo bón, bài 10 dùng nhuận tràng hoặc thụt tháo, không chỉ uống nước chờ đợi.",
+        "Sai: vừa bỏ giờ đại tiện cố định, vừa bỏ nhuận tràng/thụt tháo khi táo bón."
+      ]
+    },
+    {
+      "id": "BY609-093",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Biến chứng nằm bất động lâu",
+      "bloom": "Analyze",
+      "difficulty": 2,
+      "source": "Barem 10 — Biến chứng do gãy xương",
+      "text": "Bệnh nhân gãy cột sống phải nằm bất động nhiều tuần, chưa phẫu thuật. Nhóm biến chứng do nằm lâu cần chủ động phòng theo giáo trình bài 10 là gì?",
+      "options": [
+        "Xi măng rò mô mềm, tắc mạch, đau rễ thần kinh",
+        "Gãy lỏng dụng cụ, xương không liền, viêm xương mổ",
+        "Huyết khối tĩnh mạch sâu, huyết khối phổi, viêm phổi, loét",
+        "Chảy máu, nhiễm trùng, rò dịch não tủy sau mổ"
+      ],
+      "correct": 2,
+      "explanation": "Bài 10, biến chứng do gãy xương/nằm bất động lâu: huyết khối tĩnh mạch sâu chi dưới và khung chậu, huyết khối phổi, viêm phổi, đau do tì đè và loét.",
+      "option_explanations": [
+        "Sai: đây là biến chứng tạo hình đốt sống bằng xi măng.",
+        "Sai: đây là biến chứng dụng cụ kết xương và liền vết mổ sau phẫu thuật.",
+        "Đúng: đúng nhóm biến chứng nằm bất động lâu theo bài 10.",
+        "Sai: đây là biến chứng do phẫu thuật, bệnh nhân chưa mổ."
+      ]
+    },
+    {
+      "id": "BY609-094",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Rò dịch não tủy sau mổ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Biến chứng do phẫu thuật",
+      "text": "Ba ngày sau mổ cố định cột sống, vết mổ rỉ dịch trong liên tục, thấm ướt băng dù không có máu hay mủ. Biến chứng phẫu thuật cần nghĩ tới theo giáo trình bài 10 là gì?",
+      "options": [
+        "Rò dịch não tủy qua vết mổ sau phẫu thuật",
+        "Lỏng tuột dụng cụ kết hợp xương sau phẫu thuật",
+        "Xương gãy không liền sau khi kết hợp xương",
+        "Xi măng rò vào lỗ ra của rễ thần kinh sống"
+      ],
+      "correct": 0,
+      "explanation": "Bài 10, biến chứng do phẫu thuật gồm chảy máu, nhiễm trùng và rò dịch não tủy; dịch trong rỉ qua vết mổ hướng tới rò dịch não tủy.",
+      "option_explanations": [
+        "Đúng: dịch trong rỉ liên tục qua vết mổ là biểu hiện rò dịch não tủy.",
+        "Sai: lỏng tuột dụng cụ thường biểu hiện đau/mất vững và thấy trên hình ảnh, không rỉ dịch trong.",
+        "Sai: xương không liền là biến chứng muộn của liền xương, không gây rỉ dịch ngày thứ ba.",
+        "Sai: xi măng rò lỗ rễ gây đau rễ sau tạo hình đốt sống, ca này mổ cố định không bơm xi măng."
+      ]
+    },
+    {
+      "id": "BY609-095",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Biến chứng dụng cụ kết xương",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Biến chứng do phẫu thuật",
+      "text": "Nhiều tháng sau mổ nẹp vít cột sống, bệnh nhân đau lưng trở lại, hình ảnh cho thấy vít lỏng, một vít gãy và ổ gãy chưa liền xương. Nhóm biến chứng này theo giáo trình bài 10 là gì?",
+      "options": [
+        "Hoại tử mô và hoại thư quanh vùng vết mổ",
+        "Rò dịch não tủy và viêm xương tại vết mổ",
+        "Chảy máu và nhiễm trùng ngay sau phẫu thuật",
+        "Gãy lỏng tuột dụng cụ và xương không liền"
+      ],
+      "correct": 3,
+      "explanation": "Bài 10, biến chứng do phẫu thuật gồm gãy, lỏng, tuột dụng cụ kết hợp xương và xương không liền, bên cạnh chảy máu, nhiễm trùng, rò dịch não tủy.",
+      "option_explanations": [
+        "Sai: hoại tử/hoại thư thuộc biến chứng liền vết mổ, không phải hình ảnh vít lỏng gãy.",
+        "Sai: rò dịch não tủy và viêm xương không mô tả tình trạng dụng cụ lỏng gãy.",
+        "Sai: chảy máu/nhiễm trùng là biến chứng sớm sau mổ, không giải thích vít gãy và chưa liền xương muộn.",
+        "Đúng: đúng cặp biến chứng dụng cụ và liền xương theo bài 10."
+      ]
+    },
+    {
+      "id": "BY609-096",
+      "type": "vignette",
+      "topic": "Điều trị toàn thân và biến chứng",
+      "subtopic": "Biến chứng liền vết mổ",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 10 — Biến chứng do phẫu thuật",
+      "text": "Sau mổ cột sống, bệnh nhân đau tăng tại vết mổ và sốt nhẹ. Theo giáo trình bài 10, nhóm biến chứng trong quá trình liền vùng mổ gồm đúng bộ nào sau đây?",
+      "options": [
+        "Viêm xương; hoại tử mô; rò dịch não tủy; phù nề; viêm da",
+        "Viêm xương; hoại tử mô; hoại thư; phù nề vết mổ; viêm da",
+        "Viêm xương; hoại tử mô; hoại thư; rò dịch não tủy; viêm da",
+        "Viêm xương; hoại tử mô; hoại thư; phù nề; rò dịch não tủy"
+      ],
+      "correct": 1,
+      "explanation": "Bài 10: biến chứng trong quá trình liền vùng mổ gồm viêm xương, hoại tử mô, hoại thư, phù nề vết mổ, viêm da quanh và tại vết mổ.",
+      "option_explanations": [
+        "Sai: rò dịch não tủy không thuộc nhóm liền vùng mổ, bộ này thiếu hoại thư.",
+        "Đúng: đủ năm mục viêm xương, hoại tử mô, hoại thư, phù nề và viêm da theo bài 10.",
+        "Sai: rò dịch não tủy không thuộc nhóm liền vùng mổ, bộ này thiếu phù nề vết mổ.",
+        "Sai: rò dịch não tủy thuộc biến chứng phẫu thuật nói chung, bộ này thiếu viêm da của nhóm liền vùng mổ."
+      ]
+    },
+    {
+      "id": "BY609-097",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "Khám khoanh tủy chi trên C5–T1",
+      "bloom": "Apply",
+      "difficulty": 2,
+      "source": "Barem 09 — Sơ đồ khám vận động, cảm giác, phản xạ theo khoanh tủy",
+      "text": "Bệnh nhân chấn thương cột sống cổ được khám vận động và phản xạ chi trên theo khoanh tủy C5–T1 theo sơ đồ slide bài 09. Bộ khám đúng là gì?",
+      "options": [
+        "Delta–nhị đầu–cổ tay–tam đầu–ngón–chày trước; phản xạ nhị đầu–cánh tay quay–tam đầu",
+        "Delta–nhị đầu–cổ tay–tam đầu–ngón–chày trước; phản xạ nhị đầu–cánh tay quay–gót chân",
+        "Delta–nhị đầu–cổ tay–tam đầu–ngón–gian cốt; phản xạ nhị đầu–cánh tay quay–gót chân",
+        "Delta–nhị đầu–cổ tay–tam đầu–ngón–gian cốt; phản xạ nhị đầu–cánh tay quay–tam đầu"
+      ],
+      "correct": 3,
+      "explanation": "Slide bài 09, bảng chi trên C5–T1: vận động gồm deltoid, biceps, duỗi/gấp cổ tay, triceps, gấp/duỗi ngón, gian cốt; phản xạ gồm nhị đầu, cánh tay quay (brachioradialis) và tam đầu.",
+      "option_explanations": [
+        "Sai: cơ chày trước thuộc chi dưới, nhóm cơ chi trên trong sơ đồ tận cùng ở gian cốt.",
+        "Sai: cả cơ chày trước và phản xạ gót chân đều thuộc chi dưới, không thuộc bảng C5–T1.",
+        "Sai: phản xạ gót chân thuộc chi dưới, không thuộc bảng phản xạ C5–T1.",
+        "Đúng: đủ nhóm cơ chi trên tận gian cốt và ba phản xạ nhị đầu–cánh tay quay–tam đầu theo sơ đồ bài 09."
+      ]
+    },
+    {
+      "id": "BY609-098",
+      "type": "vignette",
+      "topic": "Lâm sàng và cận lâm sàng",
+      "subtopic": "Phản xạ bổ sung và rễ chi dưới",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 — Sơ đồ khám vận động, cảm giác, phản xạ theo khoanh tủy",
+      "text": "Bệnh nhân chấn thương cột sống cổ được khám thần kinh theo sơ đồ khoanh tủy slide bài 09: Hoffmann dương tính và đáp ứng gan bàn chân duỗi. Để hoàn tất hàng phản xạ bổ sung của sơ đồ, còn cần khám phản xạ nào, và mỗi vận động khớp chi dưới gồm mấy rễ liên tiếp?",
+      "options": [
+        "Inverted radial; mỗi vận động khớp chi dưới gồm 4 rễ liên tiếp",
+        "Inverted radial; mỗi vận động khớp chi dưới gồm 3 rễ liên tiếp",
+        "Brachioradialis; mỗi vận động khớp chi dưới gồm 3 rễ liên tiếp",
+        "Brachioradialis; mỗi vận động khớp chi dưới gồm 4 rễ liên tiếp"
+      ],
+      "correct": 0,
+      "explanation": "Slide bài 09 ghi hàng phản xạ bổ sung gồm extensor plantar response (duỗi gan bàn chân), Hoffmann's reflex và inverted radial reflex; bảng chi dưới ghi mỗi vận động khớp gồm 4 dây thần kinh tủy liên tiếp.",
+      "option_explanations": [
+        "Đúng: inverted radial hoàn tất hàng bổ sung và mỗi vận động khớp chi dưới gồm 4 rễ liên tiếp.",
+        "Sai: phản xạ còn lại đúng là inverted radial, nhưng số rễ đúng là 4 liên tiếp, không phải 3.",
+        "Sai: brachioradialis thuộc bảng chính chi trên và số rễ đúng là 4, không phải 3.",
+        "Sai: brachioradialis là phản xạ cánh tay quay trong bảng chính chi trên, không thuộc hàng bổ sung."
+      ]
+    },
+    {
+      "id": "BY609-099",
+      "type": "vignette",
+      "topic": "Shock thần kinh và shock tủy",
+      "subtopic": "Phân biệt shock thần kinh và shock mất máu",
+      "bloom": "Analyze",
+      "difficulty": 3,
+      "source": "Barem 09 — Neurogenic shock; Barem 10 — Shock thần kinh, hồi sức chấn thương cột sống cổ",
+      "text": "Nam 26 tuổi chấn thương cột sống cổ, liệt tứ chi, huyết áp tụt, mạch chậm 48 lần/phút, da ấm đỏ, thân nhiệt hơi thấp và không thấy nguồn chảy máu rõ. Theo dấu hiệu shock thần kinh ở slide bài 09 và hồi sức cổ ở giáo trình bài 10, bộ xử trí đúng là gì?",
+      "options": [
+        "Dịch truyền; truyền máu tĩnh mạch; dopamine nâng áp",
+        "Truyền máu; atropine tĩnh mạch; dopamine nâng áp",
+        "Dịch truyền; atropine tĩnh mạch; dopamine nâng áp",
+        "Dịch truyền; atropine tĩnh mạch; truyền máu nâng áp"
+      ],
+      "correct": 2,
+      "explanation": "Slide bài 09: shock thần kinh có da ấm đỏ do giãn mạch, bệnh nhân không tăng nhịp bù và có thể chậm mạch. Bài 10: hồi sức cổ gồm bồi phụ đủ dịch, atropine tĩnh mạch nếu mạch chậm, dopamine/vasopressin nâng huyết áp và giữ thân nhiệt; vẫn phải tìm tổn thương phối hợp gây chảy máu.",
+      "option_explanations": [
+        "Sai: truyền máu thay atropine bỏ qua xử trí mạch chậm 48 lần/phút của ca này.",
+        "Sai: truyền máu thay bồi phụ dịch không đúng bộ hồi sức shock thần kinh của bài 10 khi chưa thấy nguồn chảy máu.",
+        "Đúng: dịch kèm atropine cho mạch chậm và dopamine nâng áp đúng hồi sức bài 10 cho shock thần kinh bài 09.",
+        "Sai: truyền máu thay thuốc vận mạch không xử trí giãn mạch do mất trương lực giao cảm."
+      ]
+    },
+    {
+      "id": "BY609-100",
+      "type": "vignette",
+      "topic": "Phẫu thuật và tạo hình đốt sống",
+      "subtopic": "Ca tổng hợp mất vững và chèn ép tiến triển",
+      "bloom": "Evaluate",
+      "difficulty": 3,
+      "source": "Barem 10 — Phẫu thuật lưng–thắt lưng; kiểm soát huyết động",
+      "text": "Nam 38 tuổi gãy vỡ đốt sống thắt lưng gây mất vững, mảnh vỡ chèn ép tủy trên hình ảnh và yếu hai chân tiến triển, huyết áp động mạch đang thấp. Kế hoạch tổng thể đúng nhất theo giáo trình bài 10 là gì?",
+      "options": [
+        "Nẹp bảo tồn 6–12 tuần; duy trì huyết áp 110–140 mmHg; phòng thứ phát",
+        "Mổ sớm giải ép–cố định; duy trì huyết áp 110–140 mmHg; phòng thứ phát",
+        "Mổ sớm giải ép–cố định; để huyết áp thấp tự hồi; phòng thứ phát",
+        "Nẹp bảo tồn 6–12 tuần; để huyết áp thấp tự hồi; phòng thứ phát"
+      ],
+      "correct": 1,
+      "explanation": "Bài 10: rối loạn thần kinh tiến triển do chèn ép tủy kèm bằng chứng hình ảnh và mất vững là chỉ định mổ; mổ sớm giải ép, lấy mảnh xương/dị vật, cố định vững; duy trì huyết áp động mạch 110–140 mmHg (nguyên văn, không rõ tâm thu hay trung bình) để tưới máu tủy và phòng tổn thương thứ phát.",
+      "option_explanations": [
+        "Sai: nẹp bảo tồn không xử trí chèn ép tiến triển kèm mất vững, dù mốc huyết áp đúng.",
+        "Đúng: mổ sớm giải ép–cố định kèm duy trì huyết áp động mạch 110–140 mmHg và phòng tổn thương thứ phát.",
+        "Sai: để huyết áp thấp tự hồi làm giảm tưới máu tủy, ngược kiểm soát huyết động bài 10.",
+        "Sai: vừa bảo tồn trước chèn ép tiến triển, vừa để huyết áp thấp làm giảm tưới máu tủy."
+      ]
+    }
+  ]
+}
